@@ -49,14 +49,11 @@ python -m playwright install chromium        # only for rendering and layout QA
 # all tables and figures of the manuscript, no API key needed
 jupyter nbconvert --to notebook --execute notebooks/03_evaluation.ipynb
 
-# regenerate one profile from the cached documents and cached LLM replies
-LLM_MODE=replay python -m scripts.generate_profile CROX --provider openai --model gpt-6.2-sol --tag gpt
-
-# end to end test without any LLM
+# one profile end to end, with a scripted model instead of an LLM (no API key)
 python -m tests.test_scripted
 ```
 
-Every LLM reply is cached under `data/cache/llm/`, keyed by the full request, so replay mode reproduces each run exactly without calling any API. Live mode needs a `SEC_IDENTITY` string ("Name email") and the key of the chosen provider in the environment (`GEMINI_API_KEY`, `DEEPSEEK_API_KEY`, `OPENAI_API_KEY` or `ANTHROPIC_API_KEY`). Keys are never stored in the repository.
+Every LLM reply is cached under `data/cache/llm/` and every generated page is saved in `outputs/profiles/`, so the evaluation is reproduced exactly without calling any API. Replaying a whole agent run stops at the first verifier feedback, because the verifier was improved after the runs; regenerating a page needs live mode. Live mode needs a `SEC_IDENTITY` string ("Name email") and the key of the chosen provider in the environment (`GEMINI_API_KEY`, `DEEPSEEK_API_KEY`, `OPENAI_API_KEY` or `ANTHROPIC_API_KEY`). Keys are never stored in the repository.
 
 The evaluation notebook runs in two modes. In public mode (this repository) it rescores the 42 pages of the seven listed companies from scratch, checks that they match the committed CSV files, and builds every table. The Fortidia rows come from the committed CSV files, because the Fortidia inputs are licensed (see below). With the private data in place it reruns the full evaluation.
 
@@ -68,7 +65,7 @@ The Fortidia case uses statutory accounts from the Italian business register and
 
 ## Changes after the evaluation
 
-Reviewing the pages showed that a mix of brands or segments reads faster as a donut than as a stacked bar. The rule is in `prompts.DONUT_MIX` and is switched on with `--donut-mix` in `generate_profile.py`. It is off by default, because the prompt is part of the cache key and the evaluated runs must replay exactly.
+Reviewing the pages showed that a mix of brands or segments reads faster as a donut than as a stacked bar. The rule is in `prompts.DONUT_MIX` and is switched on with `--donut-mix` in `generate_profile.py`. It is off by default, so that the evaluated configuration stays unchanged.
 
 ### Fixed bug
 
