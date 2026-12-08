@@ -1,0 +1,161 @@
+{
+ "10K-ITEM1": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Item 1 - Business"
+ },
+ "10K-ITEM1A": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Item 1A - Risk factors"
+ },
+ "10K-ITEM7": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Item 7 - MD&A"
+ },
+ "10K-NOTE-1": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 1 - BASIS OF PRESENTATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES"
+ },
+ "10K-NOTE-2": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 2 - RECENT ACCOUNTING PRONOUNCEMENTS"
+ },
+ "10K-NOTE-3": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 3 - PROPERTY AND EQUIPMENT, NET"
+ },
+ "10K-NOTE-4": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 4 - GOODWILL AND INTANGIBLE ASSETS, NET"
+ },
+ "10K-NOTE-5": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 5 - ACCRUED EXPENSES AND OTHER LIABILITIES"
+ },
+ "10K-NOTE-6": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 6 - LEASES"
+ },
+ "10K-NOTE-7": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 7 - FAIR VALUE MEASUREMENTS"
+ },
+ "10K-NOTE-8": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 8 - DERIVATIVE FINANCIAL INSTRUMENTS"
+ },
+ "10K-NOTE-9": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 9 - BORROWINGS"
+ },
+ "10K-NOTE-10": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 10 - EQUITY"
+ },
+ "10K-NOTE-11": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 11 - REVENUES"
+ },
+ "10K-NOTE-12": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 12 - SHARE-BASED COMPENSATION"
+ },
+ "10K-NOTE-13": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 13 - INCOME TAXES"
+ },
+ "10K-NOTE-14": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 14 - EARNINGS PER SHARE"
+ },
+ "10K-NOTE-15": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 15 - COMMITMENTS AND CONTINGENCIES"
+ },
+ "10K-NOTE-16": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 16 - OPERATING SEGMENTS AND GEOGRAPHIC INFORMATION"
+ },
+ "10K-NOTE-17": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 17 - LEGAL PROCEEDINGS"
+ },
+ "10K-NOTE-18": {
+  "form": "10-K",
+  "date": "2026-02-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 18 - EMPLOYEE BENEFIT PLAN"
+ },
+ "ER": {
+  "form": "8-K Item 2.02 (Ex. 99.1)",
+  "date": "2026-10-29",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000058/crox-20261029.htm",
+  "title": "Latest earnings release (8-K Ex. 99.1)"
+ },
+ "PROXY": {
+  "form": "DEF 14A",
+  "date": "2026-04-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000020/crox-20260423.htm",
+  "title": "Proxy statement (DEF 14A)"
+ }
+}

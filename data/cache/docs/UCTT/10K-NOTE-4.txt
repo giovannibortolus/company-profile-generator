@@ -1,0 +1,97 @@
+FAIR VALUE
+
+The fair value hierarchy requires an entity to maximize the use of observable 
+inputs and minimize the use of unobservable inputs when measuring fair value. 
+The following table summarizes, for assets or liabilities measured at fair 
+value, the respective fair value and the classification by level of input within
+the fair value hierarchy:
+
+ Fair Value Measurement 
+at
+
+ Reporting Date Using
+ Description December 26, 2025 Quoted Prices in 
+Significant Significant
+
+ Active Markets for 
+Other Observable Unobservable
+
+ Identical Assets 
+Inputs Inputs
+
+ (Level 1) 
+(Level 2) (Level 3)
+ (In millions)
+ Other non-current assets:
+ Plan assets $0.7 $ 
+$ $0.7
+ Other liabilities:
+ Pension obligation $2.3 $ 
+$ $2.3
+
+ Fair Value Measurement 
+at
+
+ Reporting Date Using
+ Description December 27, 2024 Quoted Prices in 
+Significant Significant
+
+ Active Markets for 
+Other Observable Unobservable
+
+ Identical Assets 
+Inputs Inputs
+
+ (Level 1) 
+(Level 2) (Level 3)
+ (In millions)
+ Other non-current assets:
+ Plan assets $0.1 $ 
+$ $0.1
+ Other liabilities:
+ Pension obligation $1.7 $ 
+$ $1.7
+ Contingent earn-out $0.1 $ 
+$ $0.1
+
+The estimated fair value of pension obligation is based on expected years of 
+service and average compensation. The valuation model used to value pension 
+obligations utilizes mortality rate, inflation, interest rate risks and changes 
+in the life expectancy for pensioners. These assumptions are routinely made in 
+the appraisal process by the independent actuary resulting in a Level 3 
+classification. As of December 26, 2025, the Company's aggregate pension benefit
+obligations are $15.2 million, exceeding the fair value of the pension plan 
+assets of $13.6 million, resulting in underfunded pension benefit obligations of
+$1.6 million. The Company recognizes the overfunded or underfunded status of 
+defined benefit pension plans, measured as the difference between the fair value
+of plan assets and the benefit obligation, with overfunded plans recorded as 
+assets and underfunded plans recorded as liabilities.
+
+Prior to fiscal year 2025, the Company measured its contingent earn-out 
+liabilities at fair value on a recurring basis using a Monte Carlo simulation 
+model. The significant unobservable inputs used in the model included the 
+forecasted operating profit of the acquired business during the earn-out period 
+ended in calendar year 2025. Significant increases or decreases to the 
+forecasted results would result in a significantly higher or lower liability, 
+with a higher liability capped by the contractual maximum of the contingent 
+earn-out obligation. Ultimately, the liability will be equivalent to the amount 
+paid, and the difference between the fair value estimate and amount paid will be
+recorded in earnings. The amount paid that is less than or equal to the 
+contingent earn-out liability on the acquisition date is reflected as cash used 
+in financing activities in the consolidated statements of cash flows. Any amount
+paid in excess of the contingent earn-out liability on the acquisition date is 
+reflected as cash used in operating activities in the consolidated statements of
+cash flows.
+
+In the first quarter of fiscal year 2025, the Company reassessed the fair value 
+of the contingent earn-out associated with the acquisition of HIS, decreasing 
+the fair value from $0.1 million as of December 27, 2024, to zero.
+
+In 2025 and 2024, the Company recorded a $0.1 million and $29.0 million gain, 
+respectively, from changes in the fair value of contingent earn-out related to 
+the acquisition of HIS. These amounts were recorded as other income (expense), 
+net, in the Consolidated Statements of Operations.
+
+There were no transfers in or out of any level during the fiscal year ended 
+December 26, 2025 or December 27, 2024. Fair value adjustments were noncash, and
+therefore did not impact the Company’s liquidity or capital resources.

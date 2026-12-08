@@ -1,0 +1,882 @@
+SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES
+
+Integer Holdings Corporation (together with its consolidated subsidiaries, 
+“Integer” or the “Company”) is a publicly traded corporation listed on the New 
+York Stock Exchange under the symbol “ITGR.” Integer is one of the world’s 
+largest medical device contract development and manufacturing organizations, 
+primarily serving the cardio and vascular, neuromodulation, and cardiac rhythm 
+management markets. The Company’s primary customers include large, 
+multi-national original equipment manufacturers (“OEMs”) and their affiliated 
+subsidiaries.
+
+Basis of Presentation and Principles of Consolidation
+
+The consolidated financial statements have been prepared in conformity with 
+accounting principles generally accepted in the United States of America 
+(“GAAP”) and include the accounts of Integer Holdings Corporation and its wholly
+owned subsidiaries. All intercompany balances and transactions have been 
+eliminated in consolidation. Unless otherwise indicated, amounts provided in 
+these Notes pertain to continuing operations.
+
+Use of Estimates
+
+The preparation of financial statements in conformity with GAAP requires 
+management to make estimates and assumptions that affect the reported amounts of
+assets and liabilities and disclosure of contingent assets and liabilities at 
+the date of the financial statements and reported amounts of sales and expenses 
+during the reporting periods. Actual results could differ materially from those 
+estimates.
+
+Cash and Cash Equivalents
+
+Cash and cash equivalents consist of cash and highly liquid, short-term 
+investments with maturities at the time of purchase of three months or less.
+
+Concentration of Credit Risk
+
+Financial instruments that potentially subject the Company to concentration of 
+credit risk consist principally of accounts receivable. A significant portion of
+the Company’s sales and accounts receivable are to three customers, all in the 
+medical device industry, and, as such, the Company is directly affected by the 
+condition of those customers and that industry. However, the credit risk 
+associated with trade receivables is partially mitigated due to the stability of
+those customers. The Company performs on-going credit evaluations of its 
+customers. Note 20, “Revenue from Contracts with Customers,” contains 
+information on sales and accounts receivable for these customers. The Company 
+maintains cash deposits with major banks, which from time to time may exceed 
+insured limits. The Company performs on-going credit evaluations of its banks.
+
+Trade Accounts Receivable and Provision for Current Expected Credit Losses
+
+The Company provides credit, in the normal course of business, to its customers 
+in the form of trade receivables. Credit is extended based on evaluation of a 
+customer’s financial condition and collateral is not required. The Company 
+maintains a provision for those customer receivables that it does not expect to 
+collect. In accordance with Accounting Standards Codification (“ASC”) Topic 326,
+the Company accrues its estimated losses from uncollectable accounts receivable 
+to the provision based upon recent historical experience, the length of time the
+receivable has been outstanding, other specific information as it becomes 
+available, and reasonable and supportable forecasts not already reflected in the
+historical loss information. Provisions for current expected credit losses are 
+charged to current operating expenses. Actual losses are charged against the 
+provision when incurred.
+
+Factoring Arrangements
+
+The Company has receivable factoring arrangements, pursuant to which certain 
+receivables may be sold on a non-recourse basis to financial institutions. 
+Transactions under the receivables factoring arrangements are accounted for as 
+sales under ASC 860, Transfers and Servicing of Financial Assets, with the sold 
+receivables removed from the Company’s Consolidated Balance Sheets. Under these 
+arrangements, the Company does not maintain any beneficial interest in the 
+receivables sold. Once sold, the receivables are no longer available to satisfy 
+creditors in the event of bankruptcy. Sale proceeds are reflected in Cash flows 
+from operating activities on the Consolidated Statements of Cash Flows. 
+Factoring fees are recorded in Selling, general, and administrative expenses in 
+the Company’s Consolidated Statements of Operations. During the years ended 
+December 31, 2025 and December 31, 2024, the Company sold accounts receivable of
+$228.7 million and $231.0 million, respectively. During the years ended December
+31, 2025, 2024 and 2023, the Company recorded factoring fees of $1.5 million, 
+$1.7 million, and $1.1 million, respectively.
+
+(1.) SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+Supplier Financing Arrangements
+
+The Company utilizes supplier financing arrangements with financial institutions
+to sell certain accounts receivable on a non-recourse basis. These transactions 
+are treated as a sale of, and are accounted for as a reduction to, accounts 
+receivable. The agreements transfer control and risk related to the receivables 
+to the financial institutions. The Company has no continuing involvement in the 
+transferred receivables subsequent to the sale. Fees for supplier financing 
+arrangements are recorded in Selling, general, and administrative expenses in 
+the Company’s Consolidated Statements of Operations. During the years ended 
+December 31, 2025, 2024 and 2023, the Company sold and de-recognized accounts 
+receivable of $173.7 million, $156.6 million and $139.4 million, respectively. 
+During the years ended December 31, 2025, 2024 and 2023, the Company recorded 
+costs associated with the supplier financing arrangements of $2.0 million, $2.2 
+million, and $1.8 million, respectively.
+
+Inventories
+
+Inventories are stated at the lower of cost, determined using the first-in 
+first-out method, or net realizable value. Net realizable value is the estimated
+selling prices in the ordinary course of business, less reasonably predictable 
+costs of completion, disposal, and transportation. Write-downs for excess, 
+obsolete or expired inventory are based primarily on how long the inventory has 
+been held, historical sales volume, and estimates of forecasted net sales of 
+that product. A significant change in the timing or level of demand for products
+may result in recording additional write-downs for excess, obsolete or expired 
+inventory in the future. Note 5, “Inventories,” contains additional information 
+on the Company’s inventory.
+
+Leases
+
+The Company determines if an arrangement is, or contains, a lease at inception 
+and classifies it at as finance or operating. The Company has operating and 
+finance leases for office and manufacturing facilities, machinery, computer 
+hardware, office equipment, and vehicles. Short-term finance lease liabilities 
+are included in Accrued expenses and other current liabilities on the 
+Consolidated Balance Sheets.
+
+Lease right-of-use (“ROU”) assets and corresponding liabilities are recognized 
+based on the present value of the lease payments over the lease term at 
+commencement date. When discount rates implicit in leases cannot be readily 
+determined, the Company uses its incremental borrowing rate based on information
+available at commencement date in determining the present value of future 
+payments. The incremental borrowing rate is determined based on the Company’s 
+recent debt issuances, the Company’s specific credit rating, lease term and the 
+currency in which lease payments are made.
+
+Lease terms may include options to extend or terminate the lease when it is 
+reasonably certain that the Company will exercise such option. Costs associated 
+with operating leases are recognized within operating expenses on a 
+straight-line basis over the lease term. Finance lease assets are amortized 
+within operating expenses on a straight-line basis over the shorter of the 
+estimated useful lives of the assets or, in the instance where title does not 
+transfer at the end of the lease term, the lease term. The interest component of
+a finance lease is included in Interest expense and recognized using the 
+effective interest method over the lease term. The Company combines lease and 
+non-lease components for all asset classes. For certain leases where rent 
+escalates based upon a change in a financial index, such as the Consumer Price 
+Index, the difference between the rate at lease inception and the subsequent 
+fluctuations in that rate are included in variable lease costs. Additionally, 
+because the Company does not separate lease and non-lease components, variable 
+costs also include payments to the landlord for common area maintenance, real 
+estate taxes, insurance and other operating expenses. The Company does not apply
+the recognition requirements to leases with lease terms of 12 months or less. 
+Note 15, “Leases,” contains additional information on the Company’s leases.
+
+Property, Plant and Equipment (“PP&E”)
+
+PP&E is carried at cost less accumulated depreciation. Depreciation is computed 
+by the straight-line method over the estimated useful lives of the assets, as 
+follows: buildings and building improvements 12-30 years; machinery and 
+equipment 3-10 years; office equipment 3-10 years; and leasehold improvements 
+over the remaining lives of the improvements or the lease term, whichever is 
+shorter. The costs of repairs and maintenance are expensed as incurred; renewals
+and betterments are capitalized. Upon retirement or sale of an asset, its cost 
+and related accumulated depreciation or amortization is removed from the 
+accounts and any gain or loss is recorded in operating income or expense. The 
+Company also reviews its PP&E for impairment when impairment indicators exist. 
+When impairment indicators exist, the Company determines if the carrying value 
+of its fixed assets exceeds the related undiscounted future cash flows. In cases
+where the carrying value of the Company's long-lived assets or asset groups 
+(excluding goodwill and indefinite-lived intangible assets) exceeds the related 
+undiscounted cash flows, the carrying value is written down to fair value. Fair 
+value is generally determined using a discounted cash flow analysis. Note 6, 
+“Property, Plant and Equipment, Net,” contains additional information on the 
+Company’s PP&E.
+
+(1.) SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+Fair Value Measurements
+
+Fair value is defined as the price that would be received to sell an asset or 
+paid to transfer a liability (i.e. the “exit price”) in an orderly transaction 
+between market participants at the measurement date. ASC 820, Fair Value 
+Measurements, establishes a hierarchy for inputs used in measuring fair value 
+that maximizes the use of observable inputs and minimizes the use of 
+unobservable inputs by requiring that the most observable inputs be used when 
+available. Observable inputs are inputs that market participants would use in 
+pricing the asset or liability developed based on market data obtained from 
+sources independent of the Company. Unobservable inputs are inputs that reflect 
+the Company’s assumptions about the assumptions market participants would use in
+pricing the asset or liability developed based on the best information available
+in the circumstances. The hierarchy is broken down into three levels based on 
+the reliability of inputs as follows:
+
+Level 1 - Valuation is based on quoted prices in active markets for identical 
+assets or liabilities that the Company has the ability to access. Level 1 
+valuations do not entail a significant degree of judgment.
+
+Level 2 - Valuation is determined from quoted prices for similar assets or 
+liabilities in active markets, quoted prices for identical instruments in 
+markets that are not active or by model-based techniques in which all 
+significant inputs are observable in the market.
+
+Level 3 - Valuation is based on unobservable inputs that are significant to the 
+overall fair value measurement. The degree of judgment in determining fair value
+is greatest for Level 3 valuations.
+
+Fair value is a market-based measure considered from the perspective of a market
+participant rather than an entity-specific measure. Therefore, even when market 
+assumptions are not readily available, assumptions are required to reflect those
+that market participants would use in pricing the asset or liability at the 
+measurement date. Note 18, “Financial Instruments and Fair Value Measurements,” 
+contains additional information on assets and liabilities recorded at fair value
+in the consolidated financial statements.
+
+Acquisitions
+
+The Company accounts for acquisitions under the acquisition method of accounting
+for business combinations. Results of operations of acquired companies are 
+included in the Company’s results of operations as of the respective acquisition
+dates. The purchase price of each acquisition is allocated to the net assets 
+acquired based on estimates of their fair values at the date of the acquisition.
+Any purchase price in excess of these net assets is recorded as goodwill.
+
+All direct acquisition-related costs are expensed as incurred and are recognized
+as a component of Restructuring and other charges. The allocation of purchase 
+price in certain cases may be subject to revision based on the final 
+determination of fair values during the measurement period, which may be up to 
+one year from the acquisition date.
+
+Assets Held for Sale and Discontinued Operations
+
+An asset, group of assets, or qualifying business are considered held for sale 
+when they meet all the applicable criteria, including: (i) having the authority 
+to sell, (ii) being available to sell in their present condition, (iii) having 
+an active program to locate buyers, (iv) being actively marketed at current fair
+value, and (v) considered probable of selling within one year.
+
+Assets and liabilities of a qualifying business are excluded from the net assets
+of continuing operations, separated in a disposal group and classified as held 
+for sale in the period in which the held for sale criteria was met. Corporate 
+debt is not included as a component of the disposal group, regardless of 
+repayment provisions, and only debt directly attributable to the divested 
+operations may be included as held for sale. Assets and liabilities held for 
+sale are recorded at the lower of its carrying amount or estimated fair value 
+less expected cost to sell and any unrecognized other comprehensive loss. The 
+fair value of the assets and liabilities held for sale are based on significant 
+inputs that are unobservable and thus represent Level 3 measurements. Assets 
+held for sale do not experience any subsequent depreciation or amortization 
+after being classified as held for sale. Assets held for sale are reviewed for 
+impairment at least quarterly, and if the carrying amount of the disposal group 
+exceeds the estimated fair value less cost to sell, a loss is recognized.
+
+(1.) SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+The Company reports the results of operations of a business as discontinued 
+operations if a disposal represents a strategic shift that has (or will have) a 
+major effect on an entity’s operations and financial results when the business 
+is sold and meets the criteria for being classified as held for sale. Assets and
+liabilities of a disposal group classified as held for sale and related to 
+discontinued operations are presented as held for sale for all current and prior
+periods presented within the Consolidated Balance Sheets. The results of 
+discontinued operations are reported in Income (loss) from discontinued 
+operations, net of tax in the accompanying Consolidated Statements of Operations
+for the current and prior periods commencing in the period in which the business
+meets the held for sale criteria, and includes any gain or loss recognized on 
+closing, or adjustment of the carrying amount to fair value less cost to sell 
+while being held for sale. Income (loss) from discontinued operations, net of 
+tax includes only direct costs attributable to the divested business and 
+excludes any indirect cost allocation associated with any shared or corporate 
+led functions unless otherwise dedicated to the divested business. Transactions 
+between the businesses held for sale and businesses held for use that are 
+expected to continue to exist after the disposal are not eliminated to 
+appropriately reflect the continuing operations and balances held for sale. 
+Interest costs from corporate debt, excluding loss on extinguishment of debt, 
+may be included as a component of Income (loss) from discontinued operations, 
+net of tax specifically attributable to interest from corporate debt that is 
+obligated to be repaid following the completion of a divestiture; plus the 
+allocation of interest cost from corporate debt not directly attributable to or 
+related to other operations based on the ratio of net assets of the disposal 
+group held for sale to the consolidated net assets plus consolidated debt, 
+excluding debt assumed in transaction, required to be repaid, or directly 
+attributable to other operations of the Company. See Note 3, “Discontinued 
+Operations,” for further details.
+
+Contingent Consideration
+
+In circumstances where an acquisition involves a contingent consideration 
+arrangement, the Company recognizes a liability equal to the fair value of the 
+contingent payments it expects to make as of the acquisition date. Increases or 
+decreases in the fair value of the contingent consideration liability can result
+from changes in discount periods and rates, as well as changes in the timing, 
+amount of, or the likelihood of achieving the applicable performance target. 
+Increases in projected revenues, estimated cash flows and probabilities of 
+payment may result in significantly higher fair value measurements; decreases in
+these items may have the opposite effect. Increases in the discount rates in 
+periods prior to payment may result in significantly lower fair value 
+measurements and decreases in the discount rates may have the opposite effect.
+
+The contingent consideration fair value measurement is based on significant 
+inputs not observable in the market and therefore constitute Level 3 inputs 
+within the fair value hierarchy. The Company determines the initial fair value 
+of contingent consideration liabilities using a Monte Carlo (“Monte Carlo”) 
+valuation model, which involves a simulation of future revenues during the earn 
+out-period using management’s best estimates, or a probability-weighted 
+discounted cash flow analysis.
+
+In periods subsequent to the initial measurement, contingent consideration 
+liabilities are remeasured to fair value each reporting period until the 
+contingent consideration is settled using various assumptions including 
+estimated revenues (based on internal operational budgets and long-range 
+strategic plans), discount rates, revenue volatility and projected payment 
+dates. The current portion of contingent consideration liabilities is included 
+in Accrued expenses and other current liabilities and the non-current portion is
+included in Other long-term liabilities on the Consolidated Balance Sheets. 
+Adjustments to the fair value of contingent consideration liabilities are 
+included in Restructuring and other charges in the Consolidated Statements of 
+Operations, and cash flows from operating activities in the Consolidated 
+Statements of Cash Flows. Note 18, “Financial Instruments and Fair Value 
+Measurements,” contains additional information on contingent consideration 
+recorded at fair value in the consolidated financial statements.
+
+Goodwill
+
+Goodwill represents the excess of cost over the fair value of identifiable net 
+assets of a business acquired and is assigned to one or more reporting units. 
+The Company’s reporting unit is the same as its reportable segment. The Company 
+tests the reporting unit’s goodwill for impairment at least annually as of the 
+last day of the fiscal year and between annual tests if an event occurs or 
+circumstances change that would more-likely-than-not reduce the fair value of 
+the reporting unit below its carrying amount. In conducting its goodwill test, 
+the Company either performs a qualitative assessment or a quantitative 
+assessment. A qualitative assessment requires that the Company consider events 
+or circumstances including, but not limited to, macro-economic conditions, 
+market and industry conditions, cost factors, competitive environment, changes 
+in strategy, changes in customers, changes in the Company’s stock price, results
+of the last impairment test, and the operational stability and the overall 
+financial performance of the reporting unit. If, after assessing the totality of
+events or circumstances, the Company determines that it is more likely than not 
+that the fair value of its reporting unit is greater than the carrying amount, 
+then the quantitative goodwill impairment test is not performed. The Company may
+elect to bypass the qualitative analysis and perform a quantitative analysis.
+
+(1.) SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+If the qualitative assessment indicates that the quantitative analysis should be
+performed or if management elects to bypass a qualitative analysis to perform a 
+quantitative analysis, the Company then evaluates goodwill for impairment by 
+comparing the fair value of its reporting unit to its carrying value, including 
+the associated goodwill. To determine the fair value, the Company uses a 
+combination of the income approach based on estimated discounted future cash 
+flows and the market approach based on comparable publicly traded companies. The
+cash flow assumptions consider historical and forecasted revenue, operating 
+costs and other relevant factors.
+
+The Company completed its annual goodwill impairment test as of December 31, 
+2025 and determined, after performing a quantitative analysis of its reporting 
+unit, that the fair value of the reporting unit exceeds its carrying amount.
+
+Other Intangible Assets
+
+Other intangible assets consist of purchased technology and patents, customer 
+relationships and trademarks. Definite-lived intangible assets are amortized on 
+an accelerated or straight-line basis, which approximates the projected cash 
+flows used to determine the fair value of those definite-lived intangible assets
+at the time of acquisition, as follows: purchased technology and patents 5-20 
+years; customer relationships 7-20 years and other intangible assets 1-20 years.
+Certain trademark assets are considered indefinite-lived intangible assets and 
+are not amortized. The Company expenses the costs incurred to renew or extend 
+the term of intangible assets.
+
+The Company reviews its definite-lived intangible assets for impairment when 
+impairment indicators exist. When impairment indicators exist, the Company 
+determines if the carrying value of its definite-lived intangible assets or 
+asset groups exceeds the related undiscounted future cash flows. In cases where 
+the carrying value exceeds the undiscounted future cash flows, the carrying 
+value is written down to fair value. Fair value is generally determined using a 
+discounted cash flow analysis.
+
+The Company assesses its indefinite-lived intangible assets for impairment 
+periodically to determine if any adverse conditions exist that would indicate 
+impairment or when impairment indicators exist. The Company assesses its 
+indefinite-lived intangible assets for impairment at least annually by comparing
+the fair value of the indefinite-lived intangible asset to its carrying value. 
+The fair value is determined using the relief from royalty method, which is 
+based on unobservable, Level 3, inputs.
+
+Refer to Note 7, “Goodwill and Other Intangible Assets, Net,” for further 
+details of the Company’s goodwill and other intangible assets.
+
+Equity Investments
+
+The Company holds long-term, strategic investments in companies to promote 
+business and strategic objectives. These investments are included in Other 
+long-term assets on the Consolidated Balance Sheets. Equity investments are 
+measured and recorded as follows:
+
+• Non-marketable equity securities are equity securities without readily 
+determinable fair value that are measured and recorded at fair value with 
+changes in fair value recognized within net income. The Company measures the 
+securities at cost minus impairment, if any, plus or minus changes resulting 
+from qualifying observable price changes. If an impairment is recognized on the 
+Company’s non-marketable equity securities during the period, these assets are 
+classified as Level 3 within the fair value hierarchy based on the nature of the
+fair value inputs.
+
+• Equity method investments are equity securities in investees the Company does 
+not control but over which it has the ability to exercise influence. Equity 
+method investments are recorded at cost and are adjusted to recognize (1) the 
+Company’s share, based on percentage ownership or other contractual basis, of 
+the investee’s income or loss, (2) additional contributions made and dividends 
+or other distributions received, and (3) impairments resulting from 
+other-than-temporary declines in fair value.
+
+Realized and unrealized gains and losses resulting from changes in fair value or
+the sale of these equity investments are recorded through (Gain) loss on equity 
+investments, net. For some investments, the Company records its share of the 
+investee’s income or loss one quarter in arrears due to the timing of its 
+receipt of such information. The carrying value of the Company’s non-marketable 
+equity securities is adjusted for qualifying observable price changes resulting 
+from the issuance of similar or identical securities by the same issuer. 
+Determining whether an observed transaction is similar to a security within the 
+Company’s portfolio requires judgment based on the rights and preferences of the
+securities. Recording upward and downward adjustments to the carrying value of 
+the Company’s equity securities as a result of observable price changes requires
+quantitative assessments of the fair value of these securities using various 
+valuation methodologies and involves the use of estimates.
+
+(1.) SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+Non-marketable equity securities and equity method investments (collectively 
+referred to as non-marketable equity investments) are also subject to periodic 
+impairment reviews. The Company’s quarterly impairment analysis considers both 
+qualitative and quantitative factors that may have a significant impact on the 
+investee’s fair value. Qualitative factors considered include the investee’s 
+financial condition and business outlook, market for technology, operational and
+financing cash flow activities, technology and regulatory approval progress, and
+other relevant events and factors affecting the investee. When indicators of 
+impairment exist, quantitative assessments of the fair value of the Company’s 
+non-marketable equity investments are prepared.
+
+To determine the fair value of these investments, the Company uses all pertinent
+financial information available related to the investees, including financial 
+statements, market participant valuations from recent and proposed equity 
+offerings, and other third-party data. Non-marketable equity securities are 
+tested for impairment using a qualitative model similar to the model used for 
+goodwill and long-lived assets. Upon determining that an impairment may exist, 
+the security’s fair value is calculated and compared to its carrying value and 
+an impairment is recognized immediately if the carrying value exceeds the fair 
+value. Equity method investments are subject to periodic impairment reviews 
+using the other-than-temporary impairment model, which considers the severity 
+and duration of a decline in fair value below cost and the Company’s ability and
+intent to hold the investment for a sufficient period of time to allow for 
+recovery.
+
+The Company has determined that its investments are not considered variable 
+interest entities. The Company’s exposure related to these entities is limited 
+to its recorded investment. These investments are in start-up research and 
+development companies whose fair value is highly subjective in nature and 
+subject to future fluctuations, which could be significant. Refer to Note 18, 
+“Financial Instruments and Fair Value Measurements,” for additional information 
+on the Company’s equity investments.
+
+Debt Issuance Costs and Discounts
+
+Debt issuance costs and discounts associated with the issuance of debt by the 
+Company are deferred and amortized over the lives of the related debt. Debt 
+issuance costs incurred in connection with the Company’s issuance of its 
+revolving credit facility are classified within Other long-term assets and 
+amortized to Interest expense on a straight-line basis over the contractual term
+of the revolving credit facility. Debt issuance costs and discounts related to 
+the Company’s term-debt are recorded as a reduction of the carrying value of the
+related debt and are amortized to Interest expense using the effective interest 
+method over the period from the date of issuance to the maturity date. Upon 
+prepayment of the related debt, the Company also recognizes a proportionate 
+amount of the costs as extinguishment of debt. Costs treated as extinguishment 
+of debt are expensed and included in Interest expense in the accompanying 
+Consolidated Statements of Operations. The amortization of debt issuance costs 
+and discounts, and debt extinguishment charges are included in Debt related 
+charges included in interest expense in the Consolidated Statements of Cash 
+Flows. Note 9, “Debt,” contains additional information on the Company’s debt 
+issuance costs and discounts.
+
+Income Taxes
+
+The consolidated financial statements of the Company have been prepared using 
+the asset and liability approach to account for income taxes, which requires the
+recognition of deferred income taxes for the expected future tax consequences of
+net operating losses, credits, and temporary differences between the financial 
+statement carrying amounts and the tax bases of assets and liabilities. A 
+valuation allowance is provided on deferred tax assets if it is determined, 
+within each taxing jurisdiction, that it is more likely than not that the asset 
+will not be realized.
+
+The Company accounts for uncertain tax positions using a more likely than not 
+recognition threshold. The evaluation of uncertain tax positions is based on 
+factors including, but not limited to, changes in tax law, the measurement of 
+tax positions taken or expected to be taken in tax returns, the effective 
+settlement of matters subject to audit, new audit activity and changes in facts 
+or circumstances related to a tax position. These tax positions are evaluated on
+a quarterly basis. The Company recognizes interest expense related to uncertain 
+tax positions as Provision for income taxes. Penalties, if incurred, are 
+recognized as a component of Selling, general and administrative (“SG&A”) 
+expenses.
+
+The Company and its subsidiaries file a consolidated United States (“U.S.”) 
+federal income tax return. State tax returns are filed on a combined or separate
+basis depending on the applicable laws in the jurisdictions where the tax 
+returns are filed. The Company also files foreign tax returns on a separate 
+company basis in the countries in which it operates.
+
+(1.) SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+Derivative Financial Instruments
+
+The Company recognizes all derivative financial instruments in its consolidated 
+financial statements at fair value. The accounting for changes in the fair value
+of a derivative instrument depends on whether it has been designated and 
+qualifies as part of a hedging relationship and, if so, the reason for holding 
+it. The Company’s use of derivative instruments is generally limited to cash 
+flow hedges to minimize foreign currency exposure on foreign currency 
+transactions, which are typically designated in hedging relationships, and 
+intercompany balances, which are not designated as hedging instruments. Under 
+master agreements with the respective counterparties to the Company’s derivative
+contracts, subject to applicable requirements, it has the right of set-off and 
+is allowed to net settle transactions of the same type with a single net amount 
+payable by one party to the other. Foreign currency contracts are recorded in 
+the Consolidated Balance Sheets at fair value and the related gains or losses 
+are deferred as a component of Accumulated other comprehensive income (loss) 
+(“AOCI”) in the Consolidated Balance Sheets until the underlying transaction is 
+recorded in earnings. When the hedged item is realized, gains or losses are 
+reclassified from AOCI to the Consolidated Statement of Operations on the same 
+line item as the underlying transaction. In the event the forecasted 
+transactions do not occur, or it becomes probable that they will not occur, the 
+Company reclassifies any gain or loss on the related cash flow hedge to earnings
+in the respective period. Cash flows related to these derivative financial 
+instruments are included in cash flows from operating activities. Foreign 
+currency contracts not designated as hedging relationships are recorded in the 
+Consolidated Balance Sheets at fair value and resulting gains or losses are 
+recorded in the Consolidated Statement of Operations.
+
+Revenue Recognition
+
+The majority of the Company’s revenues consist of sales of various medical 
+devices and products to large, multinational OEMs and their affiliated 
+subsidiaries. The Company considers the customer’s purchase order, which in some
+cases is governed by a long-term agreement, and the Company’s corresponding 
+sales order acknowledgment as the contract with the customer. The majority of 
+customers’ purchase orders and the Company’s corresponding sales order 
+acknowledgments have an original expected duration of one year or less. 
+Consideration payable to customers is included in the transaction price. In 
+accordance with ASC 340-40-25-4, the Company expenses incremental costs of 
+obtaining a contract when incurred because the amortization period is less than 
+one year.
+
+The Company recognizes revenue from contracts with customers as performance 
+obligations are satisfied when the customer obtains control of the products. 
+Control is defined as the ability to direct the use of and obtain substantially 
+all of the remaining benefits from the products. The customer obtains control of
+the products when title and risk of ownership transfers to them, which is 
+primarily based upon shipping terms. Most of the Company’s revenues are 
+recognized at the point in time when the products are shipped to customers. When
+a contract with a customer relates to products with no alternative use and the 
+Company has an enforceable right to payment, including reasonable profit, for 
+performance completed to date throughout the duration of the contract, revenue 
+is recognized over time as control is transferred to the customer. When revenue 
+is recognized over time, the Company uses an input measure to determine progress
+towards completion and total estimated costs at completion. Under this method, 
+sales and gross profit are recognized generally as actual costs are incurred. 
+Revenue is recognized net of sales tax, value-added taxes and other taxes.
+
+Performance Obligations
+
+The Company assesses whether promises are separate and distinct in the context 
+of the contract. If promises are not separate and distinct, they are aggregated 
+with other promises until they are separate and distinct, resulting in a 
+performance obligation. The Company considers each shipment of an individual 
+product included on a purchase order to be a separate performance obligation 
+because the customer obtains economic benefit as each shipment occurs. Standard 
+payment terms range from 30 to 90 days and may include a discount for early 
+payment.
+
+The Company does not offer its customers a right of return. Rather, the Company 
+warrants that each unit received by the customer will meet the agreed upon 
+technical and quality specifications and requirements. If the units do not meet 
+these requirements, the customer can return the non-compliant units as a 
+corrective action under the warranty. The remedy offered to the customer is 
+repair of the returned units or replacement if repair is not viable. 
+Accordingly, the Company records a warranty reserve and any warranty activities 
+are not considered to be a separate performance obligation.
+
+(1.) SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+Contract Balances
+
+The timing of revenue recognition, billings and cash collections results in 
+billed accounts receivable and less frequently, contract liabilities. Accounts 
+receivable are recorded when the right to consideration becomes unconditional. 
+Contract liabilities are recorded when customers pay or are billed in advance of
+the Company’s satisfaction of its performance obligations. The current portion 
+of contract liabilities is included in Accrued expenses and other current 
+liabilities and the non-current portion is included in Other long-term 
+liabilities on the Consolidated Balance Sheets. For contracts with customers 
+where revenue is recognized over time, the Company records a contract asset when
+revenue is earned but not yet billed associated with non-cancellable customer 
+orders. Contract assets are presented as a current asset on the Consolidated 
+Balance Sheets.
+
+Transaction Price
+
+Generally, the transaction price of the Company’s contracts consists of a unit 
+price for each individual product included in the contract. The unit price can 
+be fixed or variable based on the number of units ordered. In some instances, 
+the transaction price also includes a rebate for meeting certain volume-based 
+targets over a specified period of time. The transaction price of a contract is 
+determined based on the unit price and the number of units ordered, reduced by 
+the rebate expected to be earned on those units. Rebates are estimated based on 
+the expected achievement of volume-based targets using the most likely amount 
+method and are updated quarterly. Adjustments to these estimates are recognized 
+in the period in which they are identified. When contracts with customers 
+include consideration payable at the beginning of the contract, the transaction 
+price is reduced at the later of when the Company recognizes revenue for the 
+transfer of the related goods to the customer or when the Company pays or 
+promises to pay the consideration. Volume discounts and rebates and other 
+pricing reductions earned by customers are offset against their receivable 
+balances.
+
+The transaction price is allocated to each performance obligation on a relative 
+standalone selling price basis. As the majority of products sold to customers 
+are manufactured to meet the specific requirements and technical specifications 
+of that customer, the products are considered unique to that customer and the 
+unit price stated in the contract is considered the standalone selling price.
+
+Contract Modifications
+
+Contract modifications, which can include a change in scope, price, or both, 
+most often occur related to contracts that are governed by a long-term 
+arrangement. Contract modifications typically relate to the same products 
+already governed by the long-term arrangement, and therefore, are accounted for 
+as part of the existing contract. If a contract modification adds additional 
+products, it is accounted for as a separate contract.
+
+Environmental Costs
+
+Environmental expenditures that relate to an existing condition caused by past 
+operations and that do not provide future benefits are expensed as incurred. 
+Liabilities are recorded when environmental assessments are made, the 
+requirement for remedial efforts is probable and the amount of the liability can
+be reasonably estimated. Liabilities are recorded generally no later than the 
+completion of feasibility studies. The Company has a process in place to 
+monitor, identify, and assess how the current activities for known exposures are
+progressing against the recorded liabilities. The process is also designed to 
+identify other potential remediation sites that are not presently known.
+
+Restructuring and Other Charges
+
+The Company continuously evaluates the business and identifies opportunities to 
+realign its resources to better serve its customers and markets, improve 
+operational efficiency and capabilities, and lower its operating costs or 
+improve profitability. To realize the benefits associated with these 
+opportunities, the Company undertakes restructuring-type activities to transform
+its business. The Company incurs costs associated with these activities, which 
+primarily include exit and disposal costs and other costs directly related to 
+the restructuring initiative. These actions may result in voluntary or 
+involuntary employee termination benefits. Voluntary termination benefits are 
+accrued when an employee accepts the related offer. Involuntary termination 
+benefits are accrued upon the commitment to a termination plan and the benefit 
+arrangement is communicated to affected employees, or when liabilities are 
+determined to be probable and estimable, depending on the existence of a 
+substantive plan for severance or termination. All other exit costs are expensed
+as incurred. The Company records exit and disposal costs (“restructuring 
+charges”) as incurred in accordance with ASC 420, Exit or Disposal Cost 
+Obligations, and are classified within Restructuring and other charges, while 
+other costs directly related to the restructuring initiatives 
+(“restructuring-related charges”) are classified within Cost of sales, Selling, 
+general and administrative, and Research, development and engineering expenses 
+in the Consolidated Statements of Operations.
+
+(1.) SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+In addition, from time to time, the Company incurs costs associated with 
+acquiring and integrating businesses, and certain other general expenses, 
+including asset impairments. The Company classifies costs associated with these 
+items within Restructuring and other charges in the Consolidated Statements of 
+Operations. Refer to Note 12, “Restructuring and Other Charges,” for additional 
+information.
+
+Research, Development and Engineering (“RD&E”)
+
+RD&E costs are expensed as incurred. The primary costs are salary and benefits 
+for personnel, material costs used in development projects and subcontracting 
+costs.
+
+Product Warranties
+
+The Company allows customers to return defective or damaged products for credit,
+replacement, or repair. The Company warrants that its products will meet 
+customer specifications and will be free from defects in materials and 
+workmanship. The Company accrues its estimated exposure to warranty claims, 
+through Cost of Sales, based upon experience and other specific information as 
+it becomes available. The product warranty liability is classified as Accrued 
+expenses and other current liabilities on the Consolidated Balance Sheets. 
+Adjustments to pre-existing estimated exposure for warranties are made as 
+changes to the obligations become reasonably estimable. The Company’s product 
+warranty liability totaled $0.7 million and $1.4 million as of December 31, 2025
+and December 31, 2024, respectively.
+
+Stock-Based Compensation
+
+The Company recognizes stock-based compensation expense for its compensation 
+plans. These plans include stock options, restricted stock units (“RSUs”) and 
+performance-based restricted stock units (“PRSUs”). For the Company’s PRSUs, in 
+addition to service conditions, the ultimate number of shares to be earned 
+depends on the achievement of targets based on market conditions, such as total 
+shareholder return, or performance conditions based on the Company’s operating 
+results. The Company records forfeitures of equity awards in the period in which
+they occur.
+
+The fair value of the stock-based compensation is determined at the grant date. 
+The Company uses the Black-Scholes standard option pricing model (“Black-Scholes
+model”) to determine the fair value of stock options. The fair value of each RSU
+is determined based on the Company’s closing stock price on the date of grant. 
+The fair value of each PRSU is determined based on either the Company’s closing 
+stock price on the date of grant or through a Monte Carlo valuation model for 
+those awards that include a market-based condition. The Black-Scholes and Monte 
+Carlo valuation models incorporate assumptions as to stock price volatility, the
+expected life of stock option or PRSU awards, a risk-free interest rate, 
+illiquidity discount and dividend yield.
+
+The Company recognizes compensation expense over the required service or vesting
+period based on the fair value of the award on the date of grant. Certain 
+executive stock-based awards contain market, performance and service conditions.
+Compensation expense for awards with market conditions is recognized over the 
+service period and is not reversed if the market condition is not met. 
+Compensation expense for awards with performance conditions is reassessed each 
+reporting period and recognized based upon the probability that the performance 
+targets will be achieved.
+
+All stock option awards granted under the Company’s compensation plans have an 
+exercise price equal to the closing stock price on the date of grant, a ten-year
+contractual life and generally vest annually over a three-year vesting term. 
+RSUs typically vest in equal annual installments over a 3 year period. RSUs 
+issued to members of the Company’s Board of Directors as a portion of their 
+annual retainer vest quarterly over a one-year vesting term. Earned PRSUs 
+typically vest three years from the date of grant.
+
+The Company records deferred tax assets for awards that result in deductions on 
+the Company’s income tax returns, based on the amount of stock-based 
+compensation expense recognized and the statutory tax rate in the jurisdiction 
+in which it will receive a deduction. Differences between the deferred tax 
+assets recognized for financial reporting purposes and the actual tax deduction 
+reported on the income tax return are recorded as a component of Provision for 
+income taxes in the Consolidated Statements of Operations. Note 11, “Stock-Based
+Compensation,” contains additional information on the Company’s stock-based 
+compensation.
+
+(1.) SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+Defined Benefit Plans
+
+The Company recognizes on its Consolidated Balance Sheets as an asset or 
+liability the overfunded or underfunded status of its defined benefit plans 
+provided to its employees located in Mexico and Switzerland. This asset or 
+liability is measured as the difference between the fair value of plan assets, 
+if any, and the benefit obligation of those plans. For these plans, the benefit 
+obligation is the projected benefit obligation, which is calculated based on 
+actuarial computations of current and future benefits for employees. Actuarial 
+gains or losses and prior service costs or credits that arise during the period,
+but are not included as components of net periodic benefit expense, are 
+recognized as a component of AOCI on the Consolidated Balance Sheets. The 
+Company records the service cost component of net benefit costs in Cost of sales
+and SG&A expenses. The interest cost component of net benefit costs is recorded 
+in Interest expense and the remaining components of net benefit costs, 
+amortization of net losses and expected return on plan assets, are recorded in 
+Other loss, net.
+
+Foreign Currency Translation and Remeasurement
+
+The Company translates all assets and liabilities of its foreign subsidiaries, 
+where the U.S. dollar is not the functional currency, at the period-end exchange
+rate and translates income and expenses at the average exchange rates in effect 
+during the period. The net effect of this translation is recorded in the 
+consolidated financial statements as a component of AOCI. Translation 
+adjustments are not adjusted for income taxes as they relate to permanent 
+investments in the Company’s foreign subsidiaries.
+
+The Company has foreign operations in the Dominican Republic, Ireland, Malaysia,
+Mexico, Switzerland, and Uruguay, which expose the Company to foreign currency 
+exchange rate fluctuations due to transactions denominated in Dominican pesos, 
+Euros, Malaysian ringgits, Mexican pesos, Swiss francs, and Uruguayan pesos. To 
+the extent that monetary assets and liabilities, including short-term and 
+long-term intercompany loans, are recorded in a currency other than the 
+functional currency of the subsidiary, these amounts are remeasured each period 
+at the period-end exchange rate, with the resulting gain or loss being recorded 
+in Other loss, net in the Consolidated Statements of Operations. Net foreign 
+currency transaction losses included in Other loss, net amounted to $6.1 
+million, $3.2 million and $1.0 million for the years ended December 31, 2025, 
+2024 and 2023, respectively, and primarily related to the fluctuation of the 
+U.S. dollar relative to the Euro and the remeasurement of certain intercompany 
+loans.
+
+Earnings Per Share (“EPS”)
+
+Basic EPS is calculated using the weighted average number of shares outstanding 
+during the period. Diluted EPS is calculated using the weighted average number 
+of shares outstanding during the period plus, if dilutive, common stock 
+equivalents outstanding during the period and stock issuable upon conversion of 
+convertible debt instruments. The Company's common stock equivalents consist of 
+shares issuable upon the release of RSUs and PRSUs and the incremental shares of
+common stock issuable upon the exercise of stock options. The dilutive effect of
+these common stock equivalents is reflected in diluted EPS by application of the
+treasury stock method. The dilutive effect of shares issuable upon conversion of
+convertible debt instruments are included in the calculation of diluted EPS 
+under the if-converted method. The Company is required to settle the principal 
+amount of its convertible debt instruments in cash and may elect to settle the 
+remaining conversion obligation (the in-the-money portion) in cash, shares of 
+the Common Stock, or a combination thereof. Therefore, the dilutive impact of 
+applying the if-converted method is limited to the in-the-money portion, if any,
+of the convertible debt instrument. Note 16, “Earnings Per Share,” contains 
+additional information on the computation of the Company’s EPS.
+
+Comprehensive Income
+
+The Company’s comprehensive income as reported in the Consolidated Statements of
+Comprehensive Income includes net income, foreign currency translation 
+adjustments, the net change in cash flow hedges, net of tax, and defined benefit
+plan liability adjustments, net of tax. The Consolidated Statements of 
+Comprehensive Income and Note 17, “Stockholders’ Equity,” contain additional 
+information on the computation of the Company’s comprehensive income.
+
+(1.) SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+Recent Accounting Pronouncements
+
+In the normal course of business, management evaluates all new Accounting 
+Standards Updates (“ASU”) and other accounting pronouncements issued by the 
+Financial Accounting Standards Board (“FASB”), Securities and Exchange 
+Commission (“SEC”), or other authoritative accounting bodies to determine the 
+potential impact they may have on the Company’s Consolidated Financial 
+Statements. Other than those discussed below, management does not expect any of 
+the recently issued accounting pronouncements, which have not already been 
+adopted, to have a material impact on the Company’s Consolidated Financial 
+Statements.
+
+Accounting Guidance Adopted During the Period
+
+In November 2024, the FASB issued ASU 2024-04, Debt with Conversion and Other 
+Options (Subtopic 470-20): Induced Conversions of Convertible Debt Instruments. 
+The ASU clarifies the assessment of whether certain settlements of convertible 
+debt instruments should be accounted for as an inducement conversion or 
+extinguishment of convertible debt. The ASU is effective for annual reporting 
+periods beginning after December 15, 2025, and interim reporting periods within 
+those annual reporting periods, with early adoption permitted. The Company 
+adopted this ASU as of January 1, 2025. At adoption, there were no impacts to 
+the condensed consolidated financial statements. See Note 9, “Debt,” for further
+detail.
+
+In December 2023, the FASB issued ASU 2023-09, Income Taxes (Topic 
+740)-Improvements to Income Tax Disclosures, which requires public entities, on 
+an annual basis, to provide disclosure of specific categories in the rate 
+reconciliation, as well as disclosure of income taxes paid disaggregated by 
+jurisdiction. The ASU is effective for annual periods beginning after December 
+15, 2024, with early adoption permitted. The Company adopted ASU 2023-09 for the
+year ended December 31, 2025, and applied the new disclosure requirements 
+retrospectively to the all periods presented. Prior period disclosures have been
+adjusted to reflect the new disclosure requirements. See Note 13, “Income 
+Taxes,” for further detail.
+
+Accounting Guidance to be Adopted in Future Periods
+
+In December 2025, the FASB issued ASU 2025-10, Government Grants (Topic 832): 
+Accounting for Government Grants Received by Business Entities. The ASU improves
+GAAP by establishing authoritative guidance on the accounting for government 
+grants received by business entities. This ASU is effective for fiscal years 
+beginning after December 15, 2028, with early adoption permitted. The Company is
+evaluating the impact this ASU will have on its Consolidated Financial 
+Statements.
+
+In November 2024, the FASB issued ASU 2024-03, Income Statement - Reporting 
+Comprehensive Income - Expense Disaggregation Disclosures (Subtopic 220-40): 
+Disaggregation of Income Statement Expenses. The ASU is intended to improve 
+disclosures about a public business entity’s expense and provide more detailed 
+information to investors about the types of expenses in commonly presented 
+expense captions. The ASU is effective for fiscal years beginning after December
+15, 2026, and interim periods within fiscal years beginning after December 15, 
+2027, with early adoption permitted. The ASU will affect only the Company’s 
+disclosures and will not impact its results of operations or financial 
+condition. The Company is currently evaluating the timing of its adoption.

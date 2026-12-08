@@ -1,0 +1,89 @@
+SEGMENT AND GEOGRAPHIC INFORMATION
+
+The Company operates as one operating segment. The Company's chief operating 
+decision maker ("CODM") is its President and Chief Executive Officer, who 
+reviews financial information presented on a consolidated basis. The CODM uses 
+consolidated income from continuing operations to make key operating decisions, 
+including resource allocations and performance assessments.
+
+Selected financial information with respect to the Company’s single operating 
+segment was as follows (in thousands).
+
+ 2025 
+2024 2023
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────
+ Sales $ 
+1,853,637 $ 1,716,596 $ 1,555,656
+ Cost of sales 
+1,353,251 1,257,582 1,145,767
+ Gross profit 
+500,386 459,014 409,889
+ Operating expenses:
+ Selling, general and administrative 
+211,748 185,202 173,171
+ Research, development and engineering 
+49,499 53,425 61,967
+ Restructuring and other charges 
+17,875 12,149 11,428
+ Total operating expenses 
+279,122 250,776 246,566
+ Operating income 
+221,264 208,238 163,323
+ Interest expense 
+43,206 56,374 51,275
+ (Gain) loss on equity investments, net (550) 
+780 5,691
+ Other loss, net 
+53,212 3,521 975
+ Income from continuing operations before income taxes 
+125,396 147,563 105,382
+ Provision for income taxes 
+22,566 26,510 16,239
+ Income from continuing operations $ 
+102,830 $ 121,053 $ 89,143
+
+See the consolidated financial statements for other financial information 
+regarding the Company’s operating segment.
+
+Sales, allocated based on where the products are shipped, by significant country
+were as follows (in thousands):
+
+ 2025 2024 
+2023
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────────────
+ Sales by geographic area:
+ United States $ 979,807 $ 938,675 
+$ 872,926
+ Non-Domestic locations:
+ Costa Rica 173,524 124,694 
+108,421
+ Puerto Rico 131,261 137,057 
+121,487
+ Ireland 99,160 84,407 
+69,092
+ Rest of world 469,885 431,763 
+383,730
+ Total sales $ 1,853,637 $ 1,716,596 
+$ 1,555,656
+
+PP&E, aggregated based on the physical location of the tangible long-lived 
+assets, by geographic area were as follows (in thousands):
+
+ December 31, 
+December 31,
+
+ 2025 
+2024
+ Long-lived tangible assets by geographic area:
+ United States $ 297,441 
+$ 260,220
+ Ireland 160,511 
+139,889
+ Mexico 45,922 
+37,838
+ Rest of world 32,553 
+27,851
+ Total $ 536,427 
+$ 465,798

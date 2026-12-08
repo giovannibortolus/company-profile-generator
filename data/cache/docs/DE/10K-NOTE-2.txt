@@ -1,0 +1,394 @@
+2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND NEW ACCOUNTING PRONOUNCEMENTS
+
+The following are significant accounting policies in addition to those included 
+in other notes to the consolidated financial statements.
+
+Use of Estimates in Financial Statements
+
+Certain accounting policies require management to make estimates and assumptions
+in determining the amounts reflected in the financial statements and related 
+disclosures. Actual results could differ from those estimates.
+
+Revenue Recognition
+
+General
+
+Sales of equipment and service parts are recognized when we transfer control of 
+the good to the independent customer, which generally occurs upon shipment. In 
+most situations, the independent customer is a dealer, which subsequently sells 
+the equipment and service parts purchased from us to a retail customer, who can 
+finance the equipment with the financial services segment or another source of 
+financing. In some situations, we sell directly to a retail customer. The term 
+“customer” includes both dealers and retail customers to whom we make direct 
+sales.
+
+Interest-Free Periods and Past-Due Interest
+
+We charge dealers interest on outstanding balances from the earlier of when 
+goods are sold to a retail customer by the dealer or the expiration of the 
+interest-free period granted at the time of the sale to the dealer. 
+Interest-free periods are determined based on the type of equipment sold and the
+time of year of the sale. These periods range from one to twelve months for most
+equipment. Interest-free periods may not be extended. Interest charged may
+
+not be forgiven, and past due interest rates are charged at higher rates. If the
+interest-free or below market interest rate period exceeds one year, we adjust 
+the expected sales revenue for the effects of the time value of money using a 
+current market interest rate. The revenue related to the financing component is 
+recognized in “Finance and interest income” using the interest method. We do not
+adjust the sales price to account for a financing component if the expected 
+interest-free or below market period is one year or less.
+
+Right of Return
+
+Generally, no right of return exists on sales of equipment. Dealers cannot 
+cancel purchases after we recognize a sale and are responsible for payment even 
+if the equipment is not sold to a retail customer. Service parts and certain 
+attachment returns are estimable and accrued at the time a sale is recognized. 
+The estimated returns are based on historical return rates, current dealer 
+inventory levels, and current economic conditions. The estimated returns are 
+recorded in “Other assets” for the inventory value of estimated returns, 
+adjusted for restocking fees. The estimated dealer refund liability, adjusted 
+for restocking fees, is recorded in “Accounts payable and accrued expenses.”
+
+Remanufacturing
+
+We remanufacture used engines and components (cores) that are sold to dealers 
+and retail customers for maintenance and repair parts. Revenue for 
+remanufactured components is recognized using the same criteria as other parts 
+sales. When a remanufactured part is sold, we collect a deposit that is repaid 
+if the customer returns a core that meets certain specifications within a 
+defined time period. The deposit received from the customer is recognized as a 
+liability in “Accounts payable and accrued expenses” and the used component that
+is expected to be returned is recognized in “Other assets.” When a customer 
+returns a core, the deposit is repaid, the liability reversed, and the returned 
+core is recorded in inventory to be remanufactured and sold to another customer.
+If a core is not returned within the required time, the deposit is recognized as
+revenue in “Net sales,” and the cost of the core is recorded as an expense in 
+“Cost of sales.”
+
+Bundled Technology
+
+Certain equipment is sold with precision guidance, telematics, and other 
+information gathering and analyzing capabilities. These technology solutions 
+require hardware, software, and may include an obligation to provide services 
+for a period of time. These solutions are mostly bundled with the sale of the 
+equipment but can also be purchased or renewed separately. The revenue related 
+to the hardware and embedded software is recognized at the time of the equipment
+sale and recorded in “Net sales.” The revenue for the future services and 
+usage-based software is deferred and recognized over the service period. The 
+deferred revenue is recorded as a contract liability in “Accounts payable and 
+accrued expenses.”
+
+Financing Revenue and Origination Costs
+
+Financing revenue and deferred costs on the origination of financing receivables
+are recorded over the lives of the related receivables using the interest 
+method. Deferred costs are
+
+recognized as a reduction to “Finance and interest income.” Income and deferred 
+costs on the origination of operating leases are recognized on a straight-line 
+basis over the scheduled lease terms in “Finance and interest income.”
+
+Sales Incentives
+
+We offer sales incentive programs to promote the sale of our products from the 
+dealer to the retail customer. At the time of the sale to a dealer, we record an
+estimated cost for the sales incentive programs as a reduction to the sales 
+price. The estimated cost is based on historical data, announced and expected 
+incentive programs, field inventory levels, and forecasted sales volumes. The 
+final cost of these programs is determined at the end of the measurement period 
+for volume-based incentives or when the dealer sells the equipment to a retail 
+customer. One type of sales incentive program offered to dealers is pool funds 
+in which we award dealers funds based on new equipment sales. Dealers can use 
+these funds to incentivize sales from the dealer to the end customer. Pool 
+funds, as well as some other incentive programs, are recorded in “Trade accounts
+and notes receivable - net” when we have the contractual right and the intent to
+offset against the existing dealer receivables. Actual cost differences from the
+original cost estimate are recognized in “Net sales.”
+
+Product Warranties
+
+For equipment and service parts sales, we provide a standard warranty. At the 
+time a sale is recognized, the estimated future warranty costs are recorded. The
+warranty liability is estimated based on historical warranty claims rate 
+experience and the estimated amount of equipment still under warranty. The 
+historical claims rate is primarily determined by a review of five-year claims 
+costs while also taking into consideration current quality developments. The 
+amount of equipment still under warranty is estimated based on dealer 
+inventories and retail sales.
+
+We also offer extended warranty arrangements for purchase at the customer’s 
+option. The premiums for extended warranties are recognized in “Other income” 
+primarily in proportion to the costs expected to be incurred over the contract 
+period. The unamortized extended warranty premiums (deferred revenue) are 
+recorded in “Accounts payable and accrued expenses” (see Note 18).
+
+Sales and Transaction Taxes
+
+We collect and remit taxes for revenue producing transactions as necessary based
+on various tax laws. These taxes include sales, use, value-added, and some 
+excise taxes. We elected to exclude these taxes from the determination of the 
+sales price. These taxes are not included in revenues.
+
+Contract Costs
+
+Incremental costs of obtaining an equipment revenue contract are recognized as 
+an expense when incurred since the amortization period would be one year or 
+less.
+
+Advertising Costs
+
+Advertising costs are charged to “Selling, administrative and general expenses” 
+as incurred. Advertising costs were $235 in 2025, $230 in 2024, and $244 in 
+2023.
+
+Depreciation and Amortization
+
+Property and equipment, capitalized software, and other intangible assets are 
+stated at cost less accumulated depreciation or amortization. These assets are 
+depreciated over their estimated useful lives using the straight-line method. 
+Equipment on operating leases is depreciated over the terms of the leases using 
+the straight-line method. Property and equipment expenditures for new and 
+upgraded products, increased capacity, and the replacement or major renewal of 
+significant items are capitalized. Expenditures for maintenance, repairs, and 
+minor renewals are charged to expense as incurred.
+
+Cash and Cash Equivalents
+
+We consider investments with purchased maturities of three months or less to be 
+cash equivalents.
+
+Restricted Cash
+
+Restricted cash includes cash and cash equivalents that are restricted from 
+withdrawal or use under the terms of securitization agreements (see Note 12) and
+cash held to meet governmental and legal requirements. Restricted cash is 
+recorded in “Other assets.”
+
+Marketable Securities
+
+We have investments in debt and equity securities that are recorded in 
+“Marketable securities,” which include investments in debt securities that are 
+more than three months to maturity at the date of purchase. Debt securities are 
+classified as held-to-maturity or available-for-sale at the time of purchase and
+at each balance sheet date. Most of our debt securities are classified as 
+available-for-sale and are carried at fair value with unrealized gains or 
+losses, net of tax, reported in other comprehensive income. Held-to-maturity 
+securities are carried at amortized cost. Equity securities are carried at fair 
+value with changes in fair value recorded in “Other income.” We generally 
+determine realized gains or losses on sales of investments based on specific 
+identification and include them in “Other income” on the statements of 
+consolidated income (see Notes 10 and 25).
+
+Receivables and Allowances
+
+All financing and trade receivables are reported on the balance sheet at 
+outstanding principal and accrued interest, adjusted for:
+
+ write-offs
+
+ allowance for credit losses
+
+ unamortized deferred fees or costs on originated financing receivables
+
+The allowance is a reduction to the receivable balances, and the provision is 
+recorded in “Selling, administrative and general expenses.” The allowance for 
+credit losses is an estimate of the credit losses expected over the life of our 
+receivable portfolio. Non-performing receivables are included in the estimate of
+expected credit losses. The allowance is measured on a collective basis for 
+receivables with similar risk characteristics. Receivables that do not share 
+risk characteristics are evaluated on an individual basis. Risk characteristics 
+include:
+
+ finance product category
+ ────────────────────────────
+
+ market
+
+ geography
+
+ credit risk
+
+ remaining balance
+
+We utilize the following loss forecast models to estimate expected credit 
+losses:
+
+ Linear regression models are used for large and complex retail customer 
+receivable pools, which represent more than 90% of retail customer receivables. 
+These statistical models utilize independ...
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+─────────────────────────────────────────
+
+ Weighted average remaining maturity (WARM) models are used for smaller and 
+less complex retail customer receivable pools.
+
+ Historical loss rate models are used on wholesale receivables, with 
+consideration of current economic conditions and dealer financial risk.
+
+Management reviews each model’s output quarterly, and qualitative adjustments 
+are incorporated as necessary (see Note 11).
+
+Long-Lived Assets, Goodwill, and Other Intangible Asset Impairment
+
+We evaluate the carrying value of long-lived assets (including equipment on 
+operating leases, property and equipment, goodwill, and other intangible assets)
+when events or circumstances warrant such a review. If the carrying value of the
+long-lived asset is considered impaired, the long-lived asset is written down to
+its fair value (see Notes 4 and 25).
+
+Goodwill and unamortized intangible assets are tested for impairment annually at
+the end of the third quarter of each fiscal year, and more often if events or 
+circumstances may have caused the fair value to fall below the carrying value. 
+Goodwill is allocated and reviewed for impairment by reporting unit. Goodwill is
+allocated to the reporting unit in which the business that created the goodwill 
+resides. To test for goodwill impairment, the carrying value of each reporting 
+unit is compared with its fair value. If the carrying value of the goodwill is 
+considered impaired, the impairment is measured as the reporting unit’s carrying
+value minus the fair value. We determined that there was no impairment to 
+goodwill during the annual goodwill impairment review.
+
+Derivative Financial Instruments
+
+It is our policy to use derivative transactions only to manage exposures from 
+the normal course of business. We do not execute derivative transactions for the
+purpose of creating speculative positions or trading. Our financial services 
+operations have interest rate and foreign currency exposure between (a) the 
+receivable or lease portfolio and (b) how those portfolios are funded. We also 
+have foreign currency exposures at some of our foreign and domestic operations 
+related to buying, selling, and financing in currencies other than the 
+functional currencies. In addition, we have interest rate and foreign currency 
+exposure at certain equipment operations units for sales incentive programs.
+
+All derivatives are recorded at fair value on the consolidated balance sheets. 
+Cash collateral received or paid is not offset against the derivative fair 
+values on the balance sheets. The cash flows from the derivative contracts are 
+recorded in operating activities in the statements of consolidated cash flows. 
+Each derivative is designated as a cash flow hedge, fair value hedge, net 
+investment hedge, or remains undesignated.
+
+Changes in the fair value of derivatives are recorded as follows:
+
+ Cash flow hedges: Recorded in other comprehensive income (OCI) and 
+reclassified to the income statement when the effects of the item being hedged 
+are recognized in the income statement. These a...
+
+ Fair value hedges: Recorded in interest expense, and the gains or losses are 
+offset by the fair value gains or losses on the hedged items (fixed-rate 
+borrowings), which are also recorded in int...
+
+ Net investment hedges: Changes attributable to spot rate changes are recorded 
+in OCI within “Cumulative translation adjustment” to offset the effects of 
+foreign currency changes on the related ...
+
+ Derivatives not designated as hedging instruments: Changes in the fair value 
+of undesignated hedges are recognized as they occur in the income statement.
+
+All designated hedges are formally documented as to the relationship with the 
+hedged item as well as the risk-management strategy. Both at inception and on an
+ongoing basis, the hedging instrument is assessed for its effectiveness. Net 
+investment hedge effectiveness is assessed using the spot method. If and when a 
+derivative is determined not to be highly effective as a hedge, the underlying 
+hedged transaction is no longer likely to occur, the hedge designation is 
+removed, or the derivative is terminated, hedge accounting is discontinued (see 
+Note 26).
+
+Redeemable Noncontrolling Interest
+
+We record redeemable noncontrolling interest at the greater of the redemption 
+fair value or the carrying value of the noncontrolling interest adjusted for 
+income or loss and changes in other
+
+comprehensive income components. We have a redeemable noncontrolling interest 
+related to the acquisition of Kreisel Electric Inc. (Kreisel) in 2022. The 
+transaction included a call option to purchase the remaining ownership interest 
+in Kreisel in 2027. The minority interest holders also have a put option that 
+would require us to purchase the holders’ ownership interest in 2027. The put 
+and call options cannot be separated from the noncontrolling interest. Due to 
+the redemption features, the minority interest is classified as redeemable 
+noncontrolling interest in our consolidated balance sheets.
+
+Foreign Currency Translation
+
+The functional currencies for most of our foreign operations are their 
+respective local currencies. The assets and liabilities of these operations are 
+translated into U.S. dollars using the exchange rates at the end of the period. 
+The revenues and expenses are translated at weighted-average rates for the 
+period. The gains or losses from these translations are recorded in OCI.
+
+Foreign currency gains or losses and foreign exchange components of derivative 
+contracts are included in net income, with trade flow activity recorded in “Cost
+of sales,” sales incentive activity recorded in “Net sales,” and all other 
+activity recorded in “Other operating expenses.” The pretax net loss for foreign
+exchange in 2025, 2024, and 2023 was $60, $63, and $159, respectively. Foreign 
+exchange components of net investment derivative contracts are included in OCI 
+within “Cumulative translation adjustment.”
+
+New Accounting Pronouncements Adopted
+
+We closely monitor all Accounting Standard Updates (ASUs) issued by the 
+Financial Accounting Standards Board (FASB) and other authoritative guidance. We
+adopted the following standards in 2025, none of which had a material effect on 
+our consolidated financial statements:
+
+ No. 2023-07 — Segment Reporting (Topic 280): Improvements to Reportable 
+Segment Disclosures
+ No. 2023-05 — Business Combinations – Joint Venture Formations (Subtopic 
+805-60): Recognition and Initial Measurement
+ No. 2022-03 — Fair Value Measurement (Topic 820): Fair Value Measurement of 
+Equity Securities Subject to Contractual Sale Restrictions
+
+Accounting Pronouncements to be Adopted
+
+In December 2025, the FASB issued ASU 2025-10, Government Grants (Topic 832): 
+Accounting for Government Grants Received by Business Entities, which provides 
+updated guidance on how to recognize, measure, and present government grants. 
+The ASU will be effective for us beginning with our interim reporting for fiscal
+year 2030, with early adoption permitted. We are assessing the effect of this 
+update on our consolidated financial statements.
+
+In September 2025, the FASB issued ASU 2025-06, Intangibles - Goodwill and Other
+- Internal-Use Software (Subtopic 350-40): Targeted Improvements to the 
+Accounting for Internal-Use Software, which provides updated guidance for the 
+capitalization of internal-use software. The ASU will be effective for us 
+beginning with our interim reporting for fiscal year 2029, with early adoption
+
+permitted. We are assessing the effect of this update on our consolidated 
+financial statements.
+
+In November 2024, the FASB issued ASU 2024-03, Income Statement - Reporting 
+Comprehensive Income - Expense Disaggregation Disclosures (Subtopic 220-40): 
+Disaggregation of Income Statement Expenses, which expands disclosures about 
+specific expense categories presented on the face of the income statement. In 
+January 2025, the FASB issued ASU 2025-01, Income Statement - Reporting 
+Comprehensive Income - Expense Disaggregation Disclosures (Subtopic 220-40), 
+which clarifies the effective date of ASU 2024-03. The ASU will be effective for
+us beginning with our annual reporting for fiscal year 2028 and interim periods 
+thereafter. We are assessing the effect of ASU 2024-03 on our related 
+disclosures.
+
+In December 2023, the FASB issued ASU 2023-09, Income Taxes (Topic 740): 
+Improvements to Income Tax Disclosures, which expands disclosures in an entity’s
+income tax rate reconciliation table and cash taxes paid both in the U.S. and 
+foreign jurisdictions. The ASU will be effective for us beginning with our 
+annual reporting for fiscal year 2026. We are assessing the effect of this 
+update on our related disclosures.
+
+We will also adopt the following standards in future periods, none of which are 
+expected to have a material effect on our consolidated financial statements. All
+other accounting standards issued but not yet adopted were not applicable to us.
+
+ No. 2025-11 — Interim Reporting (Topic 270): Narrow-Scope Improvements
+ No. 2025-09 — Derivatives and Hedging (Topic 815): Hedge Accounting 
+Improvements
+ No. 2025-07 — Derivatives and Hedging (Topic 815) and Revenue from Contracts 
+with Customers (Topic 606): Derivatives Scope Refinements and Scope 
+Clarification for Share-Based Noncash Considerat...
+ No. 2025-05 — Financial Instruments – Credit Losses (Topic 326): Measurement 
+of Credit Losses for Accounts Receivable and Contract Assets
+ No. 2024-04 — Debt – Debt with Conversion and Other Options (Subtopic 470-20):
+Induced Conversions of Convertible Debt Instruments
+ No. 2023-06 — Disclosure Improvements: Codification Amendments in Response to 
+the SEC’s Disclosure Update and Simplification Initiative

@@ -1,0 +1,270 @@
+ITEM 1. BUSINESS
+
+OVERVIEW
+
+Founded in 1965, we are in the business of improving entertainment experiences by inventing and innovating technologies that advance audio and video capture, transmission, and playback. We enable highly compelling experiences for consumers of movies and TV shows, music, sports and more by meeting the needs of content creators, distributors, and consumer electronics manufacturers. We have been at the forefront of multiple audio and video revolutions over the last sixty years including the transitions from mono to stereo then surround, analog to digital, and terrestrial broadcasting to streaming. Our strength and durability stem from our ability to combine our expertise in signal processing with our close relationships with artists and other industry experts to continually bring to the creative community technology that allows them to express themselves in new and compelling ways.
+
+Dolby provides technologies such as Dolby Vision and Dolby Atmos to support high-quality entertainment from a consumer perspective. Many of our technologies are fundamental to the creation and delivery of audio and video content. While some of our technology represents relatively elemental functions like audio signal compression that enable playback, we also offer technology that is innovating in personalized streaming video and intelligent picture optimization. We derive the majority of our revenue from licensing audio and video technology to electronics manufacturers, and a lesser portion of our revenue by offering premium audio and video technologies to cinema exhibitors and video streaming providers.
+
+STRATEGY
+
+Key elements of our strategy include:
+
+Advancing the Science of Sight and Sound. We apply our understanding of the human senses, audio, and imaging engineering by collaborating with music, TV and movie creators, and innovating in emerging categories like user-generated content and live-streamed sports, to develop and update technologies aimed at enabling and improving how people experience and interact with entertainment content.
+
+Delivering Superior Creative Experiences. We promote the use of our solutions as creative tools that allow filmmakers, musical artists, sound mixers, and other content creators and providers to fully express their creative intent to their audiences. Our technologies and solutions significantly improve delivery and playback so that consumers may enjoy richer, clearer, and immersive sound and sight experiences.
+
+Building Ecosystems that Benefit from and Sustain Demand for our Solutions. We work closely with content creators, content distributors, and device manufacturers to enable them to deliver great experiences to their audiences, creating a virtuous cycle of product development, improved experiences, and sustained demand for our solutions. We also work closely with technology developers to create and promote standardized technologies that enable content to be enjoyed any place, any time on a broad range of devices.
+
+Expanding the Reach of our Technologies. We look for new and innovative ways to apply our expertise in the science of sight and sound to expand the reach of our technologies to new content, media, devices, and audiences. 
+
+PRODUCTS AND REVENUE GENERATION
+
+We generate most of our revenue by licensing technology, our brand, and patents to device manufacturers, and selling cinema hardware and services to movie exhibitors.
+
+The following table presents a summary of the composition of our revenue for all periods presented. Refer to Note 2 "Summary of Significant Accounting Policies" and Note 3 "Revenue Recognition" to our consolidated financial statements for further detail. Fiscal Year Ended
+Revenue September 25, September 26, September 27,
+2026 2025 2024
+Licensing 93% 93% 93%
+Products and services 7% 7% 7%
+Total 100% 100% 100%
+
+Licensing
+
+The two primary components of our licensing business are Branded Technologies which include Branded Audio Codecs, Dolby Atmos, and Dolby Vision, and Patents, which include Audio Patents and Imaging Patents.
+
+We generated 93% of our total revenue in fiscal 2026 primarily from agreements to license branded technology and patents that enable approximately 1,000 device makers and implementation licensees to enable and enhance the audio and visual capabilities of their products by incorporating our technology.
+
+Branded Technology Licensing
+
+Dolby branded technologies offer enhanced audio and video experiences for consumers. Dolby branded technologies enjoy widespread adoption, are occasionally mandated as standards, and are frequently considered fundamental to a wide variety of devices and types of entertainment content, including movies, TV shows, sports, and music.
+
+Our branded technology solutions are complete solutions. We provide licensees with software, patent rights, and know-how to enable and enhance content creation, delivery, and playback. Our branded offerings are designed to support ease of adoption and deployment. Additionally, our device partners derive value from the use of the Dolby brand, which is synonymous with high quality entertainment. 
+
+Dolby branded technologies are part of a unique and broad ecosystem that includes content creators, distributors (such as streaming media companies and broadcasters), and device manufacturers. Initial ecosystem adoption of these technologies yields a virtuous cycle. The more content made available using our branded technologies, the higher the likelihood that more devices embed our technology to facilitate the playback of that content. The more device manufacturers include our technology, the more content creators and distributors want to make content available in Dolby formats. 
+
+Branded Audio Codecs
+
+A significant portion of our branded licensing is centered on audio codecs: compression and decompression technologies for audio. The most important of these are the following: 
+
+•Dolby Digital Plus ("DD+"). DD+ is an advanced surround sound audio codec technology that enables the Dolby audio experience across home theaters, smartphones, operating systems, and browsers. A versatile, bandwidth efficient, and scalable home theater grade audio codec for A/V content, DD+ is designed to deliver up to 7.1 channels of surround sound across multiple platforms and content types. 
+
+•Dolby AC-4. Dolby AC-4 is an audio codec that delivers equivalent experiences at half the bitrate of DD+, its predecessor. Dolby AC-4 matches the delivery method with the optimal configuration, enabling encodes tailored for broadcast or streaming and catering to headphone or speaker playback. It is also capable of delivering enhanced, user-configurable, and accessible experiences. The Dolby AC-4 coding system utilizes new aspects of object audio for features like dialogue enhancement or commentator substitution.
+
+Dolby Atmos and Dolby Vision
+
+Dolby Atmos and Dolby Vision are Dolby’s next generation of branded licensing products. They represent significant innovations, and enable consumers to enjoy increasingly immersive audio and video experiences. Dolby Atmos and Dolby Vision include encoding technologies that artists use to create more compelling and immersive audio and video experiences, as well as a set of decoding technologies that device manufacturers include on their devices to decode the content the artists have created. 
+
+•Dolby Atmos. Dolby Atmos is a three-dimensional audio experience with object-based sound technology using up to 128 audio objects that can be positioned anywhere to allow for precise placement and movement of sound in a three-dimensional space. This is achieved by adding height channels and spatially encoded digital signals. Dolby Atmos can adapt to varied playback environments and devices, including stereo headphones, speakers, TVs, soundbars, Audio/Video Receivers ("AVRs"), and automotive systems. 
+
+•Dolby Vision. Dolby Vision is a visual technology that uses High-Dynamic Range ("HDR") to improve the quality of images in movies, TV shows, sports, games, UGC, and XR content. Dolby Vision is designed to make images appear more realistic by enhancing details in both dark and bright areas, and by increasing brightness, increasing the range of colors, and depicting deep blacks. It includes dynamic metadata that adjusts the picture based on a display's capabilities on a per-frame or per-shot basis. Dolby Vision 2, the next generation of Dolby Vision, expands our market opportunity by further enhancing picture quality and offering content intelligence and authentic motion with Dolby Vision 2 Max for premium televisions and Dolby Vision 2 for mainstream televisions.
+
+A device must support Dolby Atmos and Dolby Vision to fully experience content in Dolby Atmos and Dolby Vision. Ecosystems for these products flourish because creatives appreciate that creating content using Dolby Atmos and Dolby Vision tools enables them to express their creativity in unique and compelling ways. Distributors see value in distributing this differentiated content. Device manufacturers understand that consumers want to enjoy content in the highest quality possible and will express a preference for devices with Dolby Atmos and Dolby Vision playback. 
+
+The volume of content available in Dolby Atmos and Dolby Vision formats has increased in recent periods. In addition to strong momentum in music, TV shows and movies, our technologies are gaining increased adoption in user-generated content, audiobooks, and live sports. The increasing availability of Dolby Atmos and Dolby Vision content provides device manufacturers with an incentive to license our technology in order to make it available to their customers.
+
+Revenue Generation
+
+We license our branded technologies via a direct sales force that works with approximately 1,000 device makers and implementation licensees all over the globe. Licensing usually occurs in two stages. First, we license to semiconductor manufacturers who incorporate our technologies in Integrated Circuits ("ICs") that they sell to Original Equipment Manufacturers ("OEMs") of consumer entertainment devices. These semiconductor licensees pay us a nominal initial fee for use of our technology and the services that we provide in their implementation process. Second, we license OEMs, who are then authorized to purchase chips from the chip makers, and incorporate those chips into Dolby-approved products. In addition to the two-stage model, we also license directly to integrated chip and device makers. 
+
+Our branded licensing customers typically enter into a per unit royalty arrangement whereby they pay us for each unit they sell. In accordance with Generally Accepted Accounting Principles in the United States ("U.S. GAAP"), we estimate the number of units each customer sells every quarter and record it as revenue, and then true up that estimate when we get the actual unit sales data, typically one quarter in arrears. This method can lead to variability in revenue in any given quarter.
+
+Some of our customers choose to enter into a minimum volume commitment where they commit to a certain minimum number of devices in exchange for a lower price per unit. If the customer sells more than the number of units they committed to, they pay a set per unit royalty for each incremental unit. These are annual and sometimes multiyear deals, where the value of the committed volume is generally recognized as revenue up front. These contract structures, as well as the occasional fixed fee contract whereby a licensee pays for unlimited units, are often selected by large customers and can also lead to variability in quarterly revenue.
+
+We price our products based on value and volume, among other factors.
+
+With respect to value, the advanced features of Dolby Atmos and Dolby Vision enhance the audio and video capabilities of our consumer electronics OEM partners' products and many of those partners can charge a premium for devices that include these technologies. Branded audio codecs can be implemented standalone but are necessary components for an effective Dolby Atmos implementation. Generally, the more technologies a customer licenses, the higher the total royalty per device.
+
+Higher volumes generally equate to lower prices. This dynamic manifests at a market level for device families that represent significant volume. For example, in 2025, there were over one billion mobile devices, approximately 200 million TVs and, approximately 90 million cars sold. Accordingly, Average Revenue Per Unit ("ARPU") for cars is higher than ARPU for TVs, which is higher than ARPU for mobile phones.
+
+6
+
+Patent Licensing
+
+We generate patent licensing revenue primarily from licensing Dolby-owned patents essential to standardized audio and video technologies. These technologies are fundamental to the capture, storage, transmission and playback of audio and video, and are used across a broad range of products, devices, and services. These technologies are embedded in billions of products sold each year throughout the world, including streaming devices, televisions, gaming consoles, automotive media consoles, and security cameras. As the value created by the use of standardized audio and video technologies has extended beyond end-user devices, our patent pool partners have begun to expand their licensing activities and engagement models to include services that utilize these technologies, such as video distribution platforms and data center infrastructure.
+
+Technology Standards
+
+The standardized technologies at the core of our patent licenses are generally developed in an open, collaborative process under the auspices of international standard-setting organizations like ETSI, ISO, IEC and/or ITU. Active participants are leaders in the field, and often include businesses (large and small), research institutes, and universities. Participants, including Dolby, contribute specialized expertise and/or technology with the goal of creating common industry solutions to address technical challenges. Given the collaborative and meritocratic nature of the standardization process, the resulting technology solution is both state-of-the-art and designed to meet the requirements of the market, increasing the likelihood of industry adoption. 
+
+For audio and video codecs, the standardization process is centered on creating interoperable solutions that work in a uniform manner despite increasingly complex device requirements. The resulting standardized technologies are intended to connect billions of disparate devices worldwide in a way that allows for seamless communication. These technology standards have played an essential role in advancing the technology of media capture, storage, transmission, and playback through multiple generations of technological development. For example, the Advanced Video Coding ("AVC") codec helped enable standard-definition streaming over the internet, while the next-generation High Efficiency Video Coding ("HEVC") codec optimized streaming for higher-definition formats like 4K.
+
+Looking forward, Dolby intends to continue to actively participate (both in standards bodies and independently) in the development of next-generation standardized audio and video technologies. 
+
+Key Current Programs
+
+The majority of revenue from Dolby’s patent licensing comes from licensing standard essential patents associated with standardized Advanced Audio Coding ("AAC"), AVC, and HEVC codecs, each of which is described below.
+
+• AAC, High Efficiency Advanced Audio Coding ("HE-AAC"), and Extended HE-AAC. The AAC family of audio codecs comprises some of the most efficient audio coding technologies available today. These codecs are designed to provide high quality audio at lower bitrates than prior coding formats. The AAC family of codecs is widely deployed across most consumer media playback devices. 
+
+• AVC. The AVC digital video codec is highly efficient and is widely implemented in video playback devices including Set-Top Boxes ("STBs"), mobile devices, cameras, and broadcast television services and other products. AVC is the most widely deployed video codec used by broadcasters and video streaming companies. 
+
+• HEVC. HEVC is a next-generation digital video codec that compresses video more efficiently than AVC, leading to an average bitrate reduction of up to 50%. HEVC enables the distribution of higher-quality video, such as 4K streaming. HEVC is especially useful for streaming video on mobile devices, where data usage and processing power are often limited.
+
+In addition, we also license patents essential to other audio, video, and communications codec technologies, such as AV1, MPEG H, Opus, and Versatile Video Coding ("VVC"). These technologies and licensing programs are in earlier phases of technology adoption and licensing program maturity.
+
+Revenue Generation
+
+Given the collaborative nature of the standardization process, Dolby generally owns only a portion of the patent rights incorporated into a given technology standard. As such, patent licensing solutions are not Dolby-branded, and we can directly offer licensees only a portion of the rights necessary to practice the relevant standard. 
+
+7
+
+Our preferred solution to these ownership dynamics is the patent pool.
+
+A patent pool is a collaborative structure administered by a patent pool administrator and comprised of multiple patent owners (referred to as licensors) who agree to jointly license their patents relevant to a particular technology. There can be dozens of licensors contributing intellectual property ("IP") to a patent pool for a standardized technology. 
+
+By bringing together multiple patent owners to offer a combined solution, pools offer a number of advantages over direct licensing, including the following:
+
+•Pools dramatically decrease transaction costs for most licensees and, to a lesser extent, for most licensors;
+
+•Pools offer licensees relatively simple access to fundamental technology in a simplified ‘one-stop shop,’ enabling licensees to focus their resources on developing their own products and technologies; 
+
+•Pools enable widespread, rapid adoption of a technology, which accelerates research into subsequent technologies and catalyzes downstream competition;
+
+•Pools allow licensors like Dolby to focus on innovation rather than sales, marketing, and licensing activities; and 
+
+•The pool structure naturally leads to more transparent and consistent licensing terms. 
+
+Patent pools employ a variety of licensing revenue models, including per-unit, per-subscriber, and fixed-fee royalties, and sometimes include royalty caps or committed volume arrangements in exchange for a lower price per unit. The fees charged for licensing pooled patents are initially determined by market forces - a careful balance of the need to compensate innovators with the desire to develop an active licensee base. For example, Access Advance LLC’s ("Access Advance") Video Distribution Patent ("VDP") Pool adopted a service-based royalty model based on the recognition that social media and streaming platforms benefit from the VDP’s patented compression codec technologies that enable large-scale video distribution at manageable cost. The balance of licensor and licensee interests is also a core consideration in the development of non-fee licensing terms.
+
+Licensing fees collected from companies implementing the technology are distributed to the licensors by the patent pool administrator after deducting an administration fee. Royalty share among the pool licensors is determined based on the value of the patents each licensor contributes to the pool, as governed by allocation rules negotiated among the pool licensors.
+
+We operate as licensors in patent pools administered by several patent pool administrators including Access Advance, Sisvel, Via, and Vectis IP Ltd ("Vectis"). We are a majority stockholder and licensor in Via, which we co-own with Philips and Mitsubishi. We hold a minority ownership interest in Access Advance. Patent pool administration fees are paid as a percentage of royalties collected for services rendered by the pool administrator such as royalty collection, allocation and compliance, financial reporting, and tax planning and preparation.
+
+The vast majority of our patent licensing revenue comes from patent pools in the form of royalties, and a minority of our patent licensing revenue is generated from bilateral licensing agreements between Dolby and licensees, with licensing fees negotiated directly with the licensee. We also generate revenue from Via administration fees.
+
+Recoveries
+
+We also generate licensing revenue via recoveries, which is revenue attributable to unlicensed or under-reported distribution of products incorporating our technologies in prior periods. Recoveries arise in the context of both branded technology licensing and patent licensing, and usually result from a settlement following a licensee audit under an existing license agreement, or as part of back-royalties paid in connection with a license agreement with a new licensee. Within the Results of Operations section of Part II, Item 7 "Management's Discussion and Analysis of Financial Condition and Results of Operations," revenue attributable to previous periods' usage including settlements are collectively referred to as "recoveries." Recoveries are a recurring element of our business and are subject to fluctuation and unpredictability.
+
+Dolby Cinema
+
+Dolby Cinemas are Premium Large Format ("PLF") cinemas that deliver a Dolby branded premium cinema offering with Dolby Vision, Dolby Atmos, and a proprietary Dolby theater design. We typically provide Dolby Cinema 
+
+8
+
+exhibitors with the requisite Dolby technology at minimal or no upfront cost and generate revenue from these sites through a share of box office receipts, which we recognize as licensing revenue. We draw on the expertise of our creative and technical teams to deliver high quality and consistent experiences to our exhibitor partners. Dolby Cinemas deliver a unique, high-end theater experience. The proprietary theater design differentiates Dolby Cinema from competing PLFs as well as our exhibitor partner’s other theaters that use Dolby manufactured and distributed cinema hardware, including those that may utilize Dolby Atmos and/or Dolby Vision.
+
+Products and Services
+
+Cinema Products and Services
+
+We design and manufacture audio, imaging, accessibility, and other hardware and software solutions primarily for the cinema, with occasional applications in the television, broadcast, and live entertainment industries.
+
+Cinema Imaging Products include digital cinema servers used to load, store, decrypt, decode, watermark, and playback digital film files for presentation on cinema projectors. It also includes software used to encrypt, encode, and package digital media files for distribution.
+
+Cinema Audio Products include cinema processors, amplifiers, and loudspeakers used to decode, render, and optimally play back digital cinema soundtracks, including those using Dolby Atmos.
+
+In addition, we offer various services to support theatrical and television production for cinema, broadcast, and home entertainment, including equipment training and maintenance, mixing room alignment, equalization, as well as audio, color, and light image calibration. We also provide Post-Contract Support ("PCS") for products sold and equipment installed at Dolby Cinema theaters operated by exhibitor partners, and we support the implementation of our technologies into products manufactured by our licensees.
+
+Revenue Generation
+
+We generate revenue from Dolby Cinema Products by selling and leasing products to exhibitors, excluding Dolby Cinemas, and offering PCS to exhibitors.
+
+Dolby OptiView
+
+Dolby OptiView is our proprietary content delivery system enabling immersive, interactive, and social experiences with real-time engagement for live events, such as live sports. Dolby OptiView comprises a number of products that work individually or together to optimize these experiences. Dolby OptiView is designed to provide a high-quality, synchronized viewer experience across the globe, with minimal delay – as low as sub-second. This enables our customers to engage viewers effectively with interaction tools that strengthen connections and drive participation. Dolby OptiView Ads is an advertisement delivery system that is designed to increase the impact of advertisements delivered with video services through just-in-time delivery, personalization, and customizable on-screen presentation. Dolby OptiView Ads integrates with advertising platforms like Google Ad Manager.
+
+As the world of streaming audiovisual content continues to evolve, understanding and engaging viewers presents a challenge for content creators and distributors. We partner with our customers to innovate on the Dolby OptiView platform to increase audience engagement and deliver value to our enterprise customers.
+
+Revenue Generation
+
+Dolby OptiView is a software as a service (SaaS) product licensed directly to enterprises via a consumption-based revenue model. 
+
+SALES AND MARKETING
+
+Our marketing efforts focus on cultivating strong relationships with consumers, creators and our partners in an effort to demonstrate how Dolby’s innovations in product and services transform entertainment experiences. We sell our solutions primarily using an internal sales organization to various customers in the markets where we operate. We also license our technologies and IP indirectly through patent pools, where owners of IP covering technology standards aggregate their patents and offer the pooled patents to implementers through patent pool licensing administrators who are responsible for the sales and marketing of the pooled patents. We maintain more than 20 sales offices in key regions around the globe.
+
+9
+
+We promote our solutions and our brand through industry events such as tradeshows, film festivals, movie premieres, and product launches, as well as through our website, public relations, direct marketing, co-marketing programs, and social media. In addition, we hold the naming rights to the Dolby Theatre, home to the Academy Awards® in Hollywood, California, where we showcase our technology and host high-profile events. We also hold the naming rights to Dolby Live at the Park MGM in Las Vegas, Nevada. Dolby Live is a fully integrated performance venue offering live concerts in Dolby Atmos. 
+
+END MARKETS
+
+We generated 93% of our revenues in fiscal 2026 by licensing technology, brand, and patents, primarily to device manufacturers. The following table presents the end market composition of revenue from our licensing business for all periods presented:
+
+Fiscal Year Ended
+Market September 25, September 26, September 27, Main Components of Each Category
+2026 2025 2024
+Broadcast 34% 34% 35% Televisions and STBs
+Mobile 21% 22% 20% Smartphones and Tablets
+CE 11% 12% 14% Digital Media Adapters ("DMAs"), Blu-ray Disc devices, AVRs, Soundbars, and Digital Versatile Disc ("DVDs")
+PC 11% 12% 12% Windows and macOS devices
+Other 23% 20% 19% Dolby Cinema, Gaming consoles, Automotive, Patent pool administrative fees, and VDP licensing revenue
+Total 100% 100% 100%
+
+INTELLECTUAL PROPERTY
+
+Our base of IP assets includes patents, trademarks, copyrights, and trade secrets developed based on our technical expertise.
+
+As of September 25, 2026, we had approximately 32,000 issued and effective patents and approximately 7,000 pending patent applications in more than 200 jurisdictions throughout the world. In fiscal 2026, we were issued 2,805 new patents.
+
+We pursue a general practice of filing patent applications for our technologies in the United States and foreign countries where our customers manufacture, distribute, or sell licensed products. We actively pursue new applications to expand our patent portfolio to address new technological innovations, and we also make strategic acquisitions of technology and patents from time to time. We have multiple patents covering aspects and improvements for many of our technologies.
+
+Our issued patents expire at various times, ranging from 2026 through 2049. For a discussion of certain risks related to patent expiration, please refer to Part I, Item 1A “Risk Factors” in this annual report on Form 10-K, under the heading "Our revenue could decline if we are unable to maintain patent coverage for our technologies."
+
+We have approximately 1,600 trademark registrations throughout the world for a variety of wordmarks, logos, and slogans. Our trademarks cover our various products, technologies, improvements, and features, as well as the services that we provide. These trademarks are an integral part of our technology licensing program as licensees typically place our branding on their products that incorporate our technologies to inform consumers that the products have met our quality specifications.
+
+We protect our IP rights both domestically and internationally. From time to time, OEMs have failed to report or have underreported shipments of their products that incorporate our technologies. We anticipate that such issues will continue to occur. Accordingly, we have taken steps in the past to enforce our IP rights and expect to continue doing so in the future.
+
+RESEARCH AND DEVELOPMENT
+
+We conduct research and development activities at numerous locations in the United States ("U.S.") and internationally. Dolby’s history of innovation has resulted in many forms of IP. This IP generates licensing revenue that enables us to fund and pursue further innovation.
+
+10
+
+Most of our research and development resources are focused on audio and video technologies for consumer entertainment. A significant portion of the research and development budget is dedicated to forward looking research because innovation is a core and critical function at Dolby. The goal of our research teams is to maintain leadership in all our current markets while simultaneously inventing new experiences. Our researchers work on every stage in the product development cycle because the end markets we serve are constantly evolving to take advantage of the latest innovations, and keeping our offerings on the cutting edge helps us keep our partnerships strong and productive.
+
+PRODUCT MANUFACTURING
+
+Our hardware product quality is enabled through the use of well-established, and in some cases, highly automated, assembly processes along with rigorous testing of our products. We rely primarily upon contract manufacturers for the majority of our production capacity. We purchase components and fabricated parts from multiple suppliers; however, we rely on sole source suppliers for certain components used to manufacture our products. We source components and fabricated parts both domestically and internationally.
+
+COMPETITION
+
+The entertainment industry is highly competitive, and we face aggressive competition in all areas of our business. Some of our current and future competitors may have significantly greater financial, technical, marketing, and other resources than we do, or may have more experience or advantages in the markets in which they compete. In addition, some of our current or potential competitors may be able to offer integrated systems in certain markets for entertainment technologies, including audio and imaging, which could make competing technologies that we develop or acquire obsolete. By offering an integrated system solution, these potential competitors may also be able to offer competing technologies at lower prices than we can, which could adversely affect our operating results.
+
+Many end products that include our audio and video technologies also include technologies developed by our competitors. We believe that the principal competitive factors in our markets include some or all of the following:
+
+•Degree of access and inclusion in industry standards;
+
+•Technological performance, flexibility, and range of application;
+
+•Brand recognition and reputation;
+
+•Timeliness and relevance of new product introductions;
+
+•Quality and reliability of products and services;
+
+•Relationships with producers, directors, and distributors in the film and television industry, with television broadcast industry leaders, with Over-The-Top ("OTT") industry leaders, and with the management of semiconductor and Consumer Electronics ("CE") OEMs;
+
+•Availability of compatible high quality audio and video content; and
+
+•Price.
+
+Certain foreign governments and industry participants have advanced arguments under competition laws that exert downward pressure on royalties for IP, which can impact the licensing fees that we are able to collect. The regulatory enforcement activities in such jurisdictions can be unpredictable.
+
+Our technologies, products, and services span the audio and imaging sectors of several distinct and diverse industries, including the broadcast, mobile, consumer entertainment, Personal Computer ("PC"), gaming, automotive, cinema, and other industries. The lack of a clear definition of the markets in which our products, services, and technologies are sold or licensed, the nature of our technologies, their potential use for various commercial applications, and the diverse nature of and lack of detailed reporting by our competitors, make it impracticable to quantify our position.
+
+HUMAN CAPITAL
+
+At Dolby, we strive to act as a good partner to our customers, employees, shareholders, and communities. We are committed to fostering a workplace environment in which every employee can contribute their fullest potential and make a positive impact through their roles.
+
+11
+
+Details of this work, along with our sustainability, social impact, employee wellbeing, and inclusion and belonging initiatives, are included in our Sustainability Report, and we encourage you to read it on our website to learn more. Nothing in our Sustainability Report shall be deemed incorporated by reference into this Annual Report on Form 10-K. 
+
+As of September 25, 2026, we had approximately 2,000 employees worldwide, of whom approximately 1,000 were based outside of the U.S. None of our employees are represented by a labor union, except to the extent certain employees outside the United States are represented by national trade unions or local works councils. We have not experienced any work stoppages, and we believe that our employee relations are strong.
+
+Compensation and Benefits
+
+We offer competitive compensation (including salary, incentive bonus, and equity) and benefits packages in each of our locations around the globe. In addition to comprehensive health benefits and the Employee Stock Purchase Plan ("ESPP"), depending on the location, employees may also enjoy free or subsidized fitness programs, commuter benefits, wellness credits, tuition reimbursement opportunities, and personal development courses, among other benefits. 
+
+Board Oversight of Human Capital Management 
+
+Through our Compensation Committee, our Board of Directors provides oversight of human capital matters. Our Nominating and Governance Committee works with the Board of Directors on management succession planning. The Board and Board committees are supported in these efforts by our management team and People, Legal and Compliance teams. 
+
+CORPORATE AND AVAILABLE INFORMATION
+
+We were founded in London, England in 1965 and incorporated in the State of New York in 1967. We reincorporated in California in 1976 and reincorporated in Delaware in September 2004. Our principal corporate offices are located at 1275 Market Street, San Francisco, California 94103. Our telephone number is (415) 558-0200.
+
+Our website is www.dolby.com. We make available on our website our Annual Report on Form 10-K, Quarterly Reports on Form 10-Q, Current Reports on Form 8-K, and any amendments to those reports, as soon as reasonably practicable after we electronically file such material with, or furnish it to, the U.S. Securities and Exchange Commission ("SEC"). Our SEC reports can be accessed through the Investor Relations section of our website at www.investor.dolby.com. The information found on our website is not part of this or any other report we file with or furnish to the SEC. The SEC also maintains a website that contains our SEC filings at www.sec.gov.

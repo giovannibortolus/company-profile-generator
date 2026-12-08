@@ -1,0 +1,3 @@
+ticker,model,verified,items,unverified_final,problems_first_submission,invalid_json_submissions,rule_violations_final,mandatory_missed,duplicates,style_issues,submissions,tool_calls,q3,q4,operating_rows,overflow_px,input_tokens,output_tokens,cost_usd,seconds,accepted
+TTE,dspro,36,37,3,5,0,0,0,0,0,4,11,revenue_by_segment,recent_mna,4,31,475149,72973,0.3581,710.6,True
+FORTIDIA,dspro,35,35,0,2,0,0,0,0,0,3,5,ownership_management,recent_mna,5,12,248367,64472,0.2981,670.2,True

@@ -1,0 +1,112 @@
+Note 5 - Leases
+
+Information regarding the Company's lease assets and liabilities were as 
+follows:
+
+ 2026 2025
+ ───────────────────────────────────────────────────────────────────────────────
+──
+ Assets
+ Operating lease right-of-use assets $ 2,697 $ 2,725
+ Finance lease assets(1) 1,413 1,488
+ Total lease assets $ 4,110 $ 4,213
+ Liabilities
+ Current
+ Operating lease liabilities(2) $ 192 $ 208
+ Finance lease liabilities(2) 94 78
+ Long-term
+ Operating lease liabilities 2,414 2,460
+ Finance lease liabilities(3) 1,319 1,401
+ Total lease liabilities $ 4,019 $ 4,147
+
+_______________
+
+(1) Included in other long-term assets in the consolidated balance sheets.
+
+(2) Included in other current liabilities in the consolidated balance sheets.
+
+(3) Included in other long-term liabilities in the consolidated balance sheets.
+
+ 2026 2025
+ ───────────────────────────────────────────────────────────────────────
+ Weighted-average remaining lease term (years)
+ Operating leases 19 20
+ Finance leases 23 25
+ Weighted-average discount rate
+ Operating leases 3.20% 3.05%
+ Finance leases 4.72% 4.63%
+
+The components of lease expense, excluding short-term lease costs and sublease 
+income (which were immaterial), were as follows:
+
+ 2026 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────
+ Operating lease costs(1) $ 282 $ 271 $ 
+284
+ Finance lease costs:
+ Amortization of lease assets(1) 106 102 97
+ Interest on lease liabilities(2) 64 63 58
+ Variable lease costs(1) 195 182 
+163
+ Total lease costs $ 647 $ 618 $ 
+602
+
+_______________
+
+(1) Included in selling, general and administrative expenses and merchandise 
+costs in the consolidated statements of income.
+
+(2) Included in interest expense and merchandise costs in the consolidated 
+statements of income.
+
+Supplemental cash flow information related to leases were as follows:
+
+ 2
+026 2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────────────────────────────────────────
+ Cash paid for amounts included in the measurement of lease liabilities:
+ Operating cash flows — operating leases 
+$ 312 $ 255 $ 274
+ Operating cash flows — finance leases 
+62 58 58
+ Financing cash flows — finance leases 
+89 147 136
+ Operating lease assets obtained in exchange for new or modified leases 
+238 294 125
+ Finance lease assets obtained in exchange for new or modified leases 
+122 131 200
+
+As of August 30, 2026, future minimum payments during the next five fiscal years
+and thereafter are as follows:
+
+ Operating Leases(1) 
+Finance Leases
+ 2027 $ 252 $ 
+146
+ 2028 258 
+142
+ 2029 226 
+130
+ 2030 204 
+118
+ 2031 186 97
+ Thereafter 2,399 
+1,657
+ Total(2) 3,525 
+2,290
+ Less amount representing interest 919 
+877
+ Present value of lease liabilities $ 2,606 $ 
+1,413
+
+_______________
+
+(1) Operating lease payments have not been reduced by expected future sublease 
+income of $90.
+
+(2)
+
+Excludes $1,667 of lease payments

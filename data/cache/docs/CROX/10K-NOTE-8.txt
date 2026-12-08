@@ -1,0 +1,128 @@
+DERIVATIVE FINANCIAL INSTRUMENTS
+
+As of December 31, 2025, we have derivatives not designated as hedging 
+instruments (“non-hedged derivatives”), which consist of foreign currency 
+forward contracts primarily used to hedge monetary assets and liabilities 
+denominated in non-functional currencies, and cash flow hedges (“hedged 
+derivatives”), which are used to minimize the variability in cash flows caused 
+by fluctuations in foreign currency exchange rates related to our external sales
+and external purchases of inventory. During the years ended December 31, 2025, 
+December 31, 2024, and December 31, 2023, there was a gain of $0.2 million, a 
+gain of $0.8 million, and a loss of $0.8 million, respectively, recognized due 
+to reclassification from ‘Accumulated other comprehensive loss’ to ‘Revenues’ or
+‘Cost of sales’ related to our hedged derivatives. During the next twelve 
+months, we estimate that a loss of $0.9 million will be reclassified to the 
+consolidated statement of operations.
+
+The fair values of derivative assets and liabilities, net, all of which are 
+classified as Level 2, are reported within either ‘Prepaid expenses and other 
+assets’ or ‘Accrued expenses and other liabilities’ in the consolidated balance 
+sheets and were:
+
+ December 31, 2025 
+December 31, 2024
+ Derivative Assets 
+Derivative Liabilities Derivative Assets 
+Derivative Liabilities
+ (in thousands)
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+───────────────────────────────────────────
+ Non-hedged derivatives:
+ Forward foreign currency exchange contracts $ 
+888 $ (291) $ 2,691
+$ (3,433)
+ Hedged derivatives:
+ Cash flow foreign currency contracts 109 
+(961) 1,242 
+(856)
+ Total derivatives 997 
+(1,252) 3,933 
+(4,289)
+ Netting of counterparty contracts (268) 
+268 (2,762) 
+2,762
+ Total derivatives, net of counterparty contracts $ 
+729 $ (984) $ 1,171
+$ (1,527)
+
+The notional amounts of outstanding forward foreign currency exchange contracts 
+shown below report the total U.S. Dollar equivalent position and the net 
+contract fair values for each foreign currency position.
+
+ December 31, 2025 
+December 31, 2024
+ Notional 
+Fair Value Notional Fair Value
+ (in thousands)
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+─────────────────
+ Non-hedged derivatives:
+ British Pound Sterling $ 
+69,908 $ (154) $ 28,223 $ 
+536
+ South Korean Won 
+18,690 257 9,274 655
+ Euro 
+12,712 18 49,833 
+(1,303)
+ Brazilian Real 
+12,026 28 — —
+ Japanese Yen 
+7,882 354 5,510 289
+ Canadian Dollar (1) 
+4,938 94 5,579 (221)
+ Singapore Dollar — 
+— 31,524 
+(1,251)
+ Other currencies (1) — 
+— 19,528 553
+ Total non-hedged derivatives 
+126,156 597 149,471 
+(742)
+ Hedged derivatives:
+ Euro 
+39,909 (279) 17,246 628
+ South Korean Won 
+23,963 (494) 8,790 614
+ Japanese Yen 
+9,342 109 — —
+ British Pound Sterling 
+7,931 (82) 23,678 (303)
+ Chinese Yuan — 
+— 40,458 (553)
+ Australian Dollar 
+7,677 (46) — —
+ Canadian Dollar 
+7,595 (60) — —
+ Total hedged derivatives 
+96,417 (852) 90,172 386
+ Total derivatives $ 
+222,573 $ (255) $ 239,643 $ 
+(356)
+ Latest maturity date, non-hedged derivatives January 2026 
+January 2025
+ Latest maturity date, hedged derivatives December 2026 
+October 2025
+
+(1) Amounts as of December 31, 2024, have been reclassified to conform to 
+current period presentation.
+
+Amounts reported in ‘Foreign currency gains (losses), net’ in the consolidated 
+statements of operations include both realized and unrealized gains (losses) 
+from foreign currency transactions and derivative contracts and were as follows:
+
+ Year Ended 
+December 31,
+ 2025 
+2024 2023
+ (in thousands)
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────────────────────────────────────────────────────────
+ Foreign currency transaction gains (losses) $ 
+8,704 $ (4,693) $ (1,992)
+ Foreign currency forward exchange contracts gains (losses) 
+1,139 (2,084) 752
+ Foreign currency gains (losses), net $ 
+9,843 $ (6,777) $ (1,240)

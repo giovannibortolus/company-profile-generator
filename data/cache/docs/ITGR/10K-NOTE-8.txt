@@ -1,0 +1,32 @@
+ACCRUED EXPENSES AND OTHER CURRENT LIABILITIES
+
+Accrued expenses and other current liabilities comprise the following (in 
+thousands):
+
+ December 31,
+ 2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────
+ Salaries and benefits $ 38,875 $ 
+34,921
+ Profit sharing and bonuses 26,599 
+36,795
+ Short-term finance lease liabilities 7,843 
+4,561
+ Contingent consideration 7,000 —
+ Accrued interest 6,442 
+4,201
+ Contract liabilities 5,213 
+4,440
+ Financing agreements 5,163 
+3,748
+ Income taxes payable 3,248 
+2,978
+ Product warranties 716 
+1,410
+ Cash flow hedges 77 
+6,091
+ Other 8,636 
+9,178
+ Total $ 109,812 $ 
+108,323

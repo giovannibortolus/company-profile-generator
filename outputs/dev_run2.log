@@ -1,0 +1,96 @@
+{
+ "ticker": "HON",
+ "verified": "23/23",
+ "rules": [],
+ "tool_calls": 5,
+ "submissions": 4,
+ "seconds": 82.9,
+ "usage": {
+  "input_tokens": 134221,
+  "output_tokens": 13212,
+  "calls": 5,
+  "cached_calls": 0
+ },
+ "html": "/home/claude/capstone/outputs/profiles/HON_gemini.html"
+}
+{
+ "ticker": "EL",
+ "verified": "22/22",
+ "rules": [],
+ "tool_calls": 10,
+ "submissions": 5,
+ "seconds": 94.1,
+ "usage": {
+  "input_tokens": 271741,
+  "output_tokens": 16007,
+  "calls": 10,
+  "cached_calls": 0
+ },
+ "html": "/home/claude/capstone/outputs/profiles/EL_gemini.html"
+}
+{
+ "ticker": "ISRG",
+ "verified": "19/19",
+ "rules": [],
+ "tool_calls": 8,
+ "submissions": 5,
+ "seconds": 53.6,
+ "usage": {
+  "input_tokens": 206439,
+  "output_tokens": 15342,
+  "calls": 8,
+  "cached_calls": 0
+ },
+ "html": "/home/claude/capstone/outputs/profiles/ISRG_gemini.html"
+}
+{
+ "ticker": "DPZ",
+ "verified": "21/21",
+ "rules": [],
+ "tool_calls": 8,
+ "submissions": 3,
+ "seconds": 66.7,
+ "usage": {
+  "input_tokens": 186407,
+  "output_tokens": 8189,
+  "calls": 8,
+  "cached_calls": 0
+ },
+ "html": "/home/claude/capstone/outputs/profiles/DPZ_gemini.html"
+}
+{
+ "ticker": "ADBE",
+ "verified": "18/21",
+ "rules": [],
+ "tool_calls": 10,
+ "submissions": 5,
+ "seconds": 48.5,
+ "usage": {
+  "input_tokens": 248444,
+  "output_tokens": 13354,
+  "calls": 10,
+  "cached_calls": 0
+ },
+ "html": "/home/claude/capstone/outputs/profiles/ADBE_gemini.html"
+}
+{
+ "ticker": "DE",
+ "verified": "22/22",
+ "rules": [
+  {
+   "rule": "leverage",
+   "severity": "warning",
+   "detail": "net debt/EBITDA 6.24x not discussed"
+  }
+ ],
+ "tool_calls": 8,
+ "submissions": 4,
+ "seconds": 71.9,
+ "usage": {
+  "input_tokens": 211380,
+  "output_tokens": 13427,
+  "calls": 8,
+  "cached_calls": 0
+ },
+ "html": "/home/claude/capstone/outputs/profiles/DE_gemini.html"
+}

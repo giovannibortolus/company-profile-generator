@@ -1,0 +1,140 @@
+{
+ "10K-ITEM1": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Item 1 - Business"
+ },
+ "10K-ITEM1A": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Item 1A - Risk factors"
+ },
+ "10K-ITEM7": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Item 7 - MD&A"
+ },
+ "10K-NOTE-1": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 1 - ORGANIZATION AND SIGNIFICANT ACCOUNTING POLICIES"
+ },
+ "10K-NOTE-2": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 2 - ACQUISITIONS"
+ },
+ "10K-NOTE-3": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 3 - REVENUE"
+ },
+ "10K-NOTE-4": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 4 - PREPAID EXPENSES AND OTHER CURRENT ASSETS"
+ },
+ "10K-NOTE-5": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 5 - PROPERTY AND EQUIPMENT"
+ },
+ "10K-NOTE-6": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 6 - LEASES"
+ },
+ "10K-NOTE-7": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 7 - INTANGIBLE ASSETS"
+ },
+ "10K-NOTE-8": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 8 - ACCRUED EXPENSES AND OTHER CURRENT LIABILITIES"
+ },
+ "10K-NOTE-9": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 9 - LONG-TERM DEBT"
+ },
+ "10K-NOTE-10": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 10 - STOCK-BASED COMPENSATION"
+ },
+ "10K-NOTE-11": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 11 - STOCKHOLDERS' EQUITY"
+ },
+ "10K-NOTE-12": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 12 - COMMITMENTS AND CONTINGENCIES"
+ },
+ "10K-NOTE-13": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 13 - INCOME TAXES"
+ },
+ "10K-NOTE-14": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 14 - EARNINGS PER SHARE"
+ },
+ "10K-NOTE-15": {
+  "form": "10-K",
+  "date": "2026-02-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+  "period": "2026-01-03",
+  "title": "10-K Note 15 - SEGMENT INFORMATION"
+ },
+ "ER": {
+  "form": "8-K Item 2.02 (Ex. 99.1)",
+  "date": "2026-11-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000043/yeti-20261112.htm",
+  "title": "Latest earnings release (8-K Ex. 99.1)"
+ },
+ "PROXY": {
+  "form": "DEF 14A",
+  "date": "2026-03-26",
+  "url": "https://www.sec.gov/Archives/edgar/data/1670592/000114036126011375/edge20057452x1_def14a.htm",
+  "title": "Proxy statement (DEF 14A)"
+ }
+}

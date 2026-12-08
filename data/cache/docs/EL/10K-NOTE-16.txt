@@ -1,0 +1,192 @@
+COMMITMENTS AND CONTINGENCIES
+
+Contractual Obligations
+
+The following table summarizes scheduled maturities of the Company’s contractual
+obligations for which cash flows are fixed and determinable as of June 30, 2026:
+
+ 
+ Payments Due in Fiscal
+ (In millions) Total 
+2027 2028 2029 
+2030 2031 Thereafter
+ Debt service (1) $ 
+10,767 $ 790 $ 974 $ 
+243 $ 1,583 $ 807 $ 6,370
+ Unconditional purchase obligations (2) 
+3,974 2,224 444 334 
+283 265 424
+ Gross unrecognized tax benefits and interest – current (3) 2 
+2 — — —
+— —
+ Total contractual obligations(4) $ 
+14,743 $ 3,016 $ 1,418 $ 
+577 $ 1,866 $ 1,072 $ 6,794
+
+(1) Includes long-term and current debt and the related projected interest 
+costs. Refer to Note 6 - Leases for information regarding future minimum lease 
+payments relating to the Company’s finance leases. Interest costs on long-term 
+and current debt in fiscal 2027, 2028, 2029, 2030, 2031 and thereafter are 
+projected to be $290 million, $274 million, $243 million, $233 million, $807 
+million and $1,469 million, respectively. Projected interest costs on variable 
+rate instruments were calculated using market rates at June 30, 2026.
+
+(2) Unconditional purchase obligations primarily include: service provider 
+contract commitments, inventory commitments, accrued restructuring, advertising 
+commitments, information technology contract commitments and royalty payments 
+pursuant to license agreements. Amounts under service provider contract 
+commitments were estimated based on the current expectations of service and 
+performance levels under the contract. Future royalty and advertising 
+commitments were estimated based on planned future sales for the term that was 
+in effect at June 30, 2026, without consideration for potential renewal periods.
+
+(3) Refer to Note 8 - Income Taxes for information regarding unrecognized tax 
+benefits. As of June 30, 2026, the noncurrent portion of the Company’s 
+unrecognized tax benefits, including related accrued interest and penalties, was
+$194 million. At this time, the settlement period for the noncurrent portion of 
+the unrecognized tax benefits, including related accrued interest and penalties,
+cannot be determined and therefore was not included.
+
+(4) Refer to Note 6 - Leases for information regarding future minimum lease 
+payments relating to the Company’s operating leases.
+
+Legal Proceedings
+
+The Company is involved, from time to time, in litigation and other legal 
+proceedings incidental to its business, including product liability (including 
+asbestos-related claims), advertising, regulatory, employment, intellectual 
+property, real estate, environmental, trade relations, securities, tax, and 
+privacy matters.
+
+The Company records accruals for loss contingencies when a loss is probable and 
+reasonably estimable, and estimates reasonably possible losses or ranges of 
+losses in excess of accrued amounts, when such estimates can be made. Such 
+estimates involve significant judgment regarding future events and 
+uncertainties, including timing of related payments, and are adjusted as 
+appropriate. Legal defense costs are expensed as incurred.
+
+See below for the assessment of loss contingencies related to the Company's 
+Securities Class Action and Derivative Matters and Cosmetic Talcum Powder 
+Matters.
+
+Management believes that the outcome of all other pending litigation and legal 
+proceedings will not have a material adverse effect on the Company’s operations 
+or consolidated financial statements. Reasonably possible losses in excess of 
+accrued amounts are not expected to be material.
+
+Management’s assessments of the Company’s pending litigation and other legal 
+proceedings, including the Securities Class Action and Derivative Matters and 
+Cosmetic Talcum Powder Matters, are subject to inherent uncertainties and may 
+change based on future developments.
+
+Securities Class Action and Derivative Matters
+
+On December 7, 2023 and January 22, 2024, purported securities class action 
+complaints were filed in the United States District Court for the Southern 
+District of New York against the Company and its then Chief Executive Officer 
+and Chief Financial Officer. The actions were consolidated on February 20, 2024.
+On March 22, 2024, plaintiffs filed a consolidated amended complaint alleging 
+violations of Sections 10(b) and 20(a) of the Securities Exchange Act of 1934 
+based on alleged materially false and misleading statements between February 3, 
+2022 and October 31, 2023. On March 31, 2025, the Court denied defendants' 
+motion to dismiss. On April 2, 2026, the parties reached an agreement in 
+principle to settle the securities class action litigation. In light of these 
+discussions, the Company recorded a loss contingency of $210 million relating to
+a potential settlement of the securities class action in Other accrued 
+liabilities in the accompanying consolidated balance sheet during the fiscal 
+2026 third quarter, as well as recorded a receivable for the estimated probable 
+amounts expected to be paid by insurance carriers. As of June 30, 2026, the 
+total settlement of $210 million has been funded, which includes the amounts 
+paid by the insurance carriers, and as such there are no amounts related to this
+matter reflected in the accompanying consolidated balance sheet. This matter is 
+subject to final approval from the Court.
+
+Stockholder derivative complaints were filed on February 1, 2024 and March 15, 
+2024 in the same court against certain current and former officers and directors
+of the Company and were voluntarily dismissed without prejudice in April 2024. 
+The Company subsequently received stockholder litigation demands requesting that
+the Board investigate similar allegations. A committee of the Board has been 
+formed to review these demands and make recommendations, as appropriate.
+
+Two additional stockholder derivative complaints were filed on May 8, 2025 in 
+the United States District Court for the Southern District of New York; one 
+stockholder derivative complaint was filed on June 23, 2025 in the Supreme Court
+of the State of New York in Kings County; and four additional stockholder 
+derivative complaints were filed on September 15, 2025, September 26, 2025, 
+November 11, 2025 and November 12, 2025 in the Delaware Court of Chancery 
+against certain current and former officers and directors, asserting claims 
+including breach of fiduciary duty, unjust enrichment, as well as claims of 
+waste, gross mismanagement and insider trading. One of the Delaware complaints 
+originally filed in September was voluntarily dismissed (as it was filed on 
+behalf of an individual rather than a related trust that held Company stock) and
+refiled on November 11, 2025 by actual shareholders. The four Delaware 
+stockholder derivative actions were consolidated into a single case and 
+plaintiffs in that consolidated derivative action are due to file a single, 
+consolidated complaint on August 24, 2026. One additional stockholder derivative
+complaint was filed on July 24, 2026 in the Delaware Court of Chancery against 
+certain current and former officers and directors, asserting claims 
+substantially similar to those in the other Delaware complaints.
+
+The Company believes that it is not possible at this time to reasonably assess 
+the outcome of these derivative matters or to estimate the loss or range of 
+losses, if any.
+
+Cosmetic Talcum Powder Matters
+
+The Company has been named as a defendant in civil actions alleging that certain
+cosmetic talcum powder products were contaminated with asbestos. These matters 
+generally involve multiple co-defendants. The Company stands behind the safety 
+of its products for intended use, and the Company and its legal counsel believe 
+that the Company has strong legal grounds to contest these cases and is 
+challenging them vigorously. The Company cannot predict the outcome of each 
+individual case pending against it.
+
+In fiscal 2025, in view of the number of cases pending against the Company as 
+well as the evolution of the litigation landscape and expectations regarding 
+future claims at that time, the Company took action from the end of August 2024 
+through October 2024 to mitigate a portion of its future exposure. During that 
+period, the Company entered into agreements with certain plaintiff law firms to 
+resolve over 200 pending matters, which was a portion of the pending matters 
+that existed at that time, and establish a framework for resolving potential 
+future claims brought by these plaintiff law firms from January 1, 2025 through 
+December 31, 2029, subject to annual caps (the "Talcum litigation settlement 
+agreements").
+
+In connection with the Talcum litigation settlement agreements, the Company 
+recorded a charge of $159 million in the fiscal 2025 first quarter, representing
+its best estimate of probable losses for current and potential future claims 
+under these agreements, and as of June 30, 2026, $24 million and $67 million are
+recorded in Other accrued liabilities and Other noncurrent liabilities, 
+respectively, in the accompanying consolidated balance sheet for these 
+liabilities. Additional charges and reasonably possible losses related to these 
+Talcum litigation settlement agreements, in excess of the initial charge have 
+not been and are not expected to be material.
+
+Outside of the Talcum litigation settlement agreements, other claims are brought
+and may be brought by plaintiff firms not party to those agreements. As of June 
+30, 2026, there were 118 cases pending against the Company in U.S. state courts,
+as compared to 84 cases as of June 30, 2025. During the year ended June 30, 
+2026, 100 cases were filed and 66 cases were resolved. For certain claims 
+brought against the Company that have advanced to later stages, specific 
+accruals are recorded as appropriate, and for the remaining pending claims, the 
+Company estimates losses on an aggregate basis based on historical experience.
+
+While amounts recorded (outside the Talcum litigation settlement agreements) for
+the years ended June 30, 2026, 2025 and 2024, respectively, to either settle 
+cases, or accrue for probable losses, are not material, adverse outcomes on 
+pending or future claims could be material. The Company cannot reasonably 
+estimate the range of possible losses in excess of accrued amounts for these or 
+future matters. The assessment of the Company’s current cases is ongoing and 
+could change in light of the discovery of additional facts with respect to these
+cases not presently known to the Company, further legal analysis, or 
+determinations by courts, juries or other finders of fact or deciders of law 
+that vary from the Company’s evaluation of the probable liability or outcome of 
+such cases. The number of new cases filed against the Company has increased in 
+recent periods, consistent with broader trends in litigation involving talcum 
+products generally, and the Company expects that the number of new cases filed 
+against it, and the number of cases pending against it, may continue to increase
+in future periods.
+
+For the cosmetic talcum powder matters, the Company maintains insurance policies
+with limited coverage that may offset a portion of defense and settlement costs,
+subject to policy terms. Historical recoveries have not been material.

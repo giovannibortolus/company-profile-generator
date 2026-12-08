@@ -1,0 +1,415 @@
+ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS
+
+The following discussion contains forward-looking statements that are subject to risks and uncertainties. Actual results may differ materially from those referred to herein due to a number of factors, including but not limited to key challenges listed below and risks described in Part I, Item 1A "Risk Factors" and elsewhere in this Annual Report on Form 10-K. We disclaim any duty to update any of the forward-looking statements after the date of this Annual Report on Form 10-K to conform our prior statements to actual results.
+
+Investors and others should note that we disseminate information to the public about our company, our products, services, and other matters through various channels, including our website (www.dolby.com), our investor relations website (http://investor.dolby.com), SEC filings, press releases, public conference calls, and webcasts, in order to achieve broad, non-exclusionary distribution of information to the public. We encourage investors and others to review the information we make public through these channels, as such information could be deemed to be material information.
+
+MACROECONOMIC CONDITIONS
+
+Our revenue can be negatively impacted by macroeconomic conditions, including but not limited to, the financial health of our licensees, inflation, heightened interest rates, foreign exchange rates, shortages or rising costs of material, increased shipping costs, tariffs and trade barriers, war and other international conflicts, labor disputes, reduced discretionary consumer spending, and reduced new product investment by our customers. Increases in trade barriers may, directly or indirectly, increase the cost of producing or delivering our products, increase the costs to our licensees of licensing our technology, preclude licensee products from certain markets, and may decrease demand for our products and services. Our business may also be impacted by global material shortages that affect the sectors in which we operate, such as shortages and potential shortages that impact the pricing and availability of memory components and ICs for the consumer electronics market. If the foregoing or similar factors increase the costs or lead times required for our licensees to manufacture and export their products, such as consumer electronics products and cars, and that results in higher prices or longer lead times for end consumers, sales of those products may decrease and thus royalty payments payable to Dolby that are based on unit shipments may decrease.
+
+Macroeconomic conditions also impart substantial uncertainty into our operating environment and may lead to follow-on negative economic effects like recession or heightened inflation, each of which presents additional challenges for our business. For example, recent conflicts in the Middle East have increased uncertainty around shipping costs and delays, the availability of materials, and other supply chain issues that may impact our licensees in the short and long term. Uncertainty and its related impacts, or an adverse economic climate generally, may impact consumer demand for our licensees’ products that incorporate our technology and for our own products and services. Such conditions may also cause delays or a decrease in the adoption of our technologies into new products by partners and licensees, or lead manufacturers to discontinue including our technology in their products or to seek price reductions. Further, the noted macroeconomic conditions and related uncertainty may negatively impact transaction cycles and our recovery of revenue associated with past unauthorized or unreported usage.
+
+The future implications of these macroeconomic conditions on our business, results of operations and overall financial position remain uncertain. We continue to monitor the evolving macroeconomic environment, including international conflicts and the imposition of tariffs and other trade barriers, and the potential impacts on our business. Further discussion of the potential impacts of these macroeconomic effects on our business can be found in Part I, Item 1A "Risk Factors."
+
+LICENSING
+
+The majority of our revenue is derived from two licensing models: Branded Technology Licensing and Patent Licensing, each of which individually comprises a substantial portion of our revenue. While each has had successes, they share certain challenges. In particular, factors such as global supply constraints or device lifecycles may impact licensing revenue. Further, in certain countries, we and other IP owners face difficulties enforcing contractual and IP rights, including instances in which our licensees fail to accurately report the shipment of products using our technologies. Finally, we face geopolitical challenges including changes in diplomatic and trade relationships, trade protection measures including the imposition of tariffs, and import or export licensing requirements. Further discussion of the potential impacts of the key challenges on our business can be found in Part I, Item 1A "Risk Factors."
+
+Branded Technology Licensing
+
+Dolby’s branded technology licensing offers complete technology solutions to our licensees, primarily device manufacturers. Licenses include rights to software, patent rights, know-how, and the relevant Dolby brand. Our branded technologies are primarily comprised of Branded Audio Codecs (DD+ and AC-4) and Dolby Atmos and Dolby Vision (Dolby Atmos for audio, and Dolby Vision for imaging). Licensing revenue is primarily driven by the adoption of our technologies on devices and the number of devices shipped by licensees. Our branded audio codecs have broad penetration across a diverse set of devices and end markets. Revenue from these technologies is primarily driven by device shipments from licensees, and as such, is impacted by consumer spending. The remaining portion of our branded licensing revenue is derived from Dolby Vision and Dolby Atmos. Dolby Vision and Dolby Atmos have not been in the market as long as our branded audio codecs, thus revenue growth is driven by device shipments, increased adoption, and the addition of new licensees. 
+
+We are focused on expanding our leadership in audio and imaging solutions for premium entertainment content by increasing the number of Dolby experiences that people can enjoy, which will drive revenue growth across the markets we serve. We work across our ecosystem of partners including creators, distributors, and device manufacturers to increase the number of Dolby experiences that people can enjoy by enhancing content, including movies and TV, music and live sports, using Dolby branded technologies. Increased content in these areas increases our value proposition across our end markets. In movies and TV, thousands of movie titles and tens of thousands of TV episodes have been created and released in Dolby Atmos and/or Dolby Vision. Major streaming services such as Netflix, Disney+, Apple TV, Amazon, HBO Max, Paramount+, Peacock, and other streaming services internationally, continue to enhance content in Dolby Vision and/or Dolby Atmos. In fiscal 2026, various sport events were broadcast in Dolby Atmos and/or Dolby Vision, such as the 2026 FIFA World Cup, the Super Bowl, the 2026 Olympic Winter Games, and the ICC Men's T20 Cricket World Cup. Apple is currently streaming the 2026 Formula One season in Dolby Vision and Dolby Atmos for the first time. Additionally, Amazon Prime Video recently announced that it has added support for Dolby Vision to its ad-supported tier.
+
+Patent Licensing
+
+Our patents are incorporated into the AAC, HE-AAC, and Extended HE-AAC standards for audio, and the AVC and HEVC standards for imaging. The licensing of these patents forms the core of our patent licensing. Revenue generated through our patent licensing model is driven primarily by our royalty share within patent pools, licensee penetration, device shipments, and the introduction of new standardized technologies and patent programs. Historically, our patent licensing model has focused primarily on devices incorporating these technologies. As the value created by the use of standardized audio and video technologies has evolved, our patent pool partners’ licensing activities have begun expanding to include services that utilize these technologies, such as video distribution platforms and cloud-based media processing.
+
+In fiscal 2026, we saw continued progress in the development of Access Advance’s VDP Pool, which grew to include 47 licensors, including the addition of Sharp and M&K. The pool now includes some of the largest global social media platforms among its licensees, including the addition of Meta and the expansion of Alibaba’s license to cover its full video ecosystem. In the fourth quarter, Via formally launched the Dynamic Random-Access Memory ("DRAM") program, the first patent pool aimed at facilitating collaborative licensing for the datacenter market. The DRAM program encompasses patented technology that modern data processing relies on for high-performance computing and artificial intelligence applications. 
+
+In video programs, Access Advance renewed licenses in its HEVC program through 2030 for all of its approximately 400 licensees, including Samsung, Google, LG, Panasonic, and Sony. Access Advance also added 75 new licensees to the program including Meta, Xiaomi, Hisense, Transsion and Roku. We generate revenue from Access Advance’s video programs by licensing our imaging patents through them and, by virtue of our minority interest in Access Advance, generate income from administration fees.
+
+Via completed the sale of its HEVC/VVC program to Access Advance in fiscal 2026, reducing market fragmentation and helping ensure that essential video technologies remain easily accessible through clear, predictable, and efficient mechanisms. Also in fiscal 2026, we expanded our VVC portfolio through the acquisition of 680 patent assets, including 250 granted patents.
+
+In Audio, Via added 36 new licensees to its AAC program in fiscal 2026, including Meta and Honor. 
+
+Other notable developments outside of our core audio and video programs this fiscal year include 12 new licensees joining Via’s Qi wireless program, including Sony and Belkin, with Oppo joining in early fiscal 2027, and 5 
+
+new licensees joining the Opus interactive voice and audio transmission program administered by Vectis. Dolby is a licensor in both programs.
+
+Revenue from our patent licensing is driven, in part, by the adoption and use of the standardized technologies in which we participate by implementers. As in any technology licensing business, it is possible that changing partner preferences, consumer preferences, or other market dynamics could lead to increased or decreased adoption, or the use of alternative technologies.
+
+Revenue derived from our patent licensing programs is also driven by the success of the patent pools in which we participate, which is driven by licensee, licensor, and program renewals. The revenue we derive from patent pools also depends significantly on the patent pool administrators’ success in negotiating licenses with companies already using the relevant standard (i.e. licensee penetration). Additionally, our licensing revenue from patent pools is driven, in part, by the royalty share among pool licensors, which is determined based on the value of the patents each licensor contributes to the pool, as governed by allocation rules negotiated among the pool licensors.
+
+The standardized technologies at the core of our patent licensing are intended for broad use across all device categories that play back audio and visual content. Implementers, including device manufacturers and video distribution platforms, typically negotiate and acquire the patent rights for these technologies for implementation across all their devices and services in their applicable markets.
+
+For a discussion of certain risks related to our patent licensing model, please refer to Part I, Item 1A "Risk Factors" in this annual report on Form 10-K, in particular the sections under the headings "Technology Standards" and "Intellectual Property."
+
+Licensing End Markets
+
+The following are highlights and key challenges related to Dolby’s licensing businesses, by market.
+
+Broadcast
+
+Highlights
+
+We have an established global presence and broad adoption of our branded audio and patent licensing technologies in broadcast services and devices, which primarily include TVs and STBs. We work with many TV OEMs and strategic partners to enable and promote Dolby Vision and Dolby Atmos experiences within their TV lineups. We have strong attach rates for Dolby Atmos and Dolby Vision with high end TVs and continue to grow adoption on mid-range TVs. Many partners continue to expand their support of the combined Dolby Vision and Dolby Atmos experience. Dolby Vision 2 is now in market with some Hisense TVs, and by the end of calendar year 2026, TCL and Philips are expected to begin shipping TVs with Dolby Vision 2.
+
+Key Challenges
+
+Our pursuit of new licensees and further adoption of our technologies by existing licensees may be impacted by a number of factors. We must continue to present compelling reasons for consumers to demand our audio and video technologies, including ensuring that there is a breadth of available content in our formats and such content is being widely distributed. To the extent that OEMs do not incorporate our technologies in current and future products or our technology is not included in future broadcast industry standards, our revenue could be negatively impacted. Changing trends in the way that video content is distributed and consumed may impact our business and future growth in the broadcast market, such as the trend away from subscription-based cable and satellite television providers toward streaming services. 
+
+Mobile
+
+Highlights
+
+We continue to promote adoption of our technologies across major mobile ecosystems, including Apple and Android. Dolby Atmos and Dolby Vision are included throughout the Apple device line-up and in Apple TV, and Dolby Atmos is supported by Apple Music. Dolby Vision, Dolby Vision Capture, and Dolby Atmos have been supported on all iPhones since the iPhone 12, including the recently introduced iPhone Duo. An increasing number of Android device manufacturers have adopted Dolby Vision and Dolby Vision Capture on high end devices and we are focused on the opportunity to significantly increase our adoption. We have strong adoption of Dolby Atmos and our branded audio codecs across high-end Android mobile devices and are focused on growing our presence on low and mid-tier 
+
+36
+
+phones. The breadth of mobile devices supporting Dolby technologies continues to increase globally. In fiscal 2026, Xiaomi announced its flagship Redmi Note 15 Pro series that supports Dolby Vision, Dolby Vision Capture, and Dolby Atmos. Motorola Vietnam launched its latest razr mobile phones supporting Dolby Vision and Dolby Atmos. OPPO launched the Find X10 series which supports Dolby Vision Capture. Our patent licensing technologies are adopted broadly throughout the mobile device ecosystem.
+
+We increasingly see adoption of our technologies in other personal, battery powered electronics, including devices providing augmented reality and virtual reality experiences. Meta recently announced that Meta AI glasses are the first global consumer device capable of capturing audio in Dolby Atmos. RayNeo, a leading provider of augmented reality glasses, launched the RayNeo GT Max, the first AR smart glasses supporting Dolby Vision. Insta360, a leader in the action and panoramic cameras segments, launched the Luna Ultra, which supports Dolby Vision capture. Meta began supporting Dolby Vision on Facebook, after recently announcing support for Dolby Vision on Instagram. Douyin, known in many parts of the world as TikTok, has made Dolby Vision available to it users in China and has offered their users the ability to capture, share, and edit content in Dolby Vision.
+
+Key Challenges
+
+Growth in this market is dependent on several factors. Due to short product life cycles, mobile device OEMs can readily add or remove certain of our technologies from their devices. Our success depends on our ability to address the rapid pace of change in mobile devices, and we must continuously collaborate with mobile device OEMs to incorporate our technologies. We rely on a small number of partnerships with key participants in this market. If we are unable to maintain these key relationships, we may experience a decline in mobile devices incorporating our technologies. To the extent that OEMs do not incorporate our technologies in current and future products or our technology is not included in future mobile industry standards, our revenue could be impacted. We must also continue to support the development and distribution of Dolby-enabled content via various ecosystems. 
+
+Consumer Electronics
+
+Highlights
+
+We have an established presence in the home entertainment market across devices such as wireless and smart speakers, soundbars, DMAs (devices that connect a home media system to the internet), and AVRs, through the inclusion of our branded audio codecs, and increasingly through the inclusion of Dolby Atmos and Dolby Vision. Our patent licensing technologies also have broad adoption in the home entertainment market. We continue to focus on expanding the availability of Dolby technologies to new devices. 
+
+Key Challenges
+
+We must continue to present compelling reasons for consumers to demand our technologies wherever they enjoy entertainment content, while promoting creation and broad availability of content in our formats. With relatively short product life cycles for many consumer electronics, OEMs can add or remove certain of our technologies from their products which could impact our revenue. In addition, to the extent that our technology is not included in future industry standards, our revenue could be impacted. 
+
+Personal Computers
+
+Highlights
+
+DD+ enhances audio playback in Mac computers through the operating system with native support in the Safari browser, and Windows-based PCs through PC OEM implementations and native support in the Microsoft Edge browser. Dolby's presence in these browsers enables us to reach more users through various types of content, including streaming video entertainment. A number of PCs from partners such as Apple, Lenovo, Dell, Samsung, Microsoft, and ASUS also support Dolby Vision and/or Dolby Atmos, with continued expansion of applications through music, streaming, and gaming. In fiscal 2026, Google announced that select Googlebook models, the first laptops designed for Gemini Intelligence and a unified operating system, support Dolby Atmos.
+
+Key Challenges
+
+Demand for PCs has fluctuated significantly in recent years. We must continuously collaborate and maintain our key partnerships with PC manufacturers to incorporate our technologies, and we must continue to support the 
+
+37
+
+development and distribution of Dolby-enabled content via various ecosystems. To the extent that PC manufacturers do not incorporate our technologies in current and future products, our revenue could be impacted.
+
+Other Markets 
+
+Highlights
+
+We generate revenue from the automotive industry primarily through the adoption of Dolby Atmos in cars. As of the end of fiscal 2026, we have announced partnerships with over 40 car makers that are shipping or have announced models that support our technologies, up from over 20 car makers at the end of fiscal 2025. BMW, Mahindra, Hyundai, BYD, Lexus, NIO, Volkswagen, and Buick announced new models that support Dolby Atmos in fiscal 2026. Google announced support for Dolby Atmos through Android Auto with partners including BMW, Genesis, Kia, Mahindra, Mercedes, Renault, and Skoda. We also announced that we have partnered with Qualcomm to integrate Dolby’s latest technology into Qualcomm’s Gen 5 Snapdragon Automotive platform.
+
+Gaming consoles such as the Sony PlayStation and the Microsoft Xbox use DD+ to support gaming content and streaming for movie and television content. The PlayStation 5 supports compatible Dolby Atmos-enabled living room devices. The Xbox Series X and Series S gaming consoles support Dolby Vision and Dolby Atmos for streaming and gaming content. Additionally, our technologies continue to be incorporated into the latest headphones by various OEMs. 
+
+Key Challenges
+
+Our automotive-related revenue growth will be impacted if OEMs do not incorporate our technologies in their latest products. The long development cycle of the automotive industry reduces the frequency of our opportunities to be incorporated into additional products. Additionally, the automotive industry is cyclical, so our revenue from the auto market is affected by the broader cycles of the industry. Consumer demand for gaming devices is impacted by anticipation of console refresh cycles, which could result in fluctuations in our revenue. In addition, the gaming console market has competition from mobile devices and gaming PCs, which have faster refresh cycles and appeal to a broader consumer base.
+
+Included within Other Markets is also licensing revenue from audio and video technologies used to create Dolby experiences through Dolby Cinema.
+
+Dolby Cinema
+
+Highlights: We continue to expand our global presence for Dolby Cinema, with sites located in the U.S. and internationally. Additionally, in fiscal 2026, we increased the number of Dolby Atmos and Dolby Vision theaters or exhibitors in South Korea, China, Thailand, Vietnam, Taiwan, Austria, Germany, and in the U.S.
+
+Key Challenges: Although the PLF market for the cinema industry has been growing, Dolby Cinema competes with other existing offerings. Our success depends on our partners and their success, and our ability to differentiate our offering and deploy new sites. In addition, the success of our Dolby Cinema offering is tied to global movie production and box office performance generally.
+
+PRODUCTS AND SERVICES
+
+A majority of our Products and Services revenue is derived from the sale of audio and imaging products for the cinema industry. Revenue from Dolby OptiView is also included in products and services.
+
+Cinema Products and Services
+
+Highlights
+
+To help enable the playback of content in Dolby formats, we offer a range of servers, which include the IMS3000 (an integrated imaging and audio server with Dolby Atmos), and audio processors, such as the CP950, to cinema exhibitors globally. Dolby Atmos has been adopted broadly across studios, content creators, post-production facilities, and exhibitors. As of the end of fiscal 2026, there are over 8,700 Dolby Atmos screens installed or committed and over 5,900 Dolby Atmos theatrical titles have been announced or released.
+
+38
+
+We also offer a variety of other cinema products, such as the Dolby Multichannel Amplifier and our high-power flexible line of speakers. These products allow us to offer exhibitors a more complete Dolby Atmos solution that is often more cost effective than other commercially available options.
+
+Key Challenges
+
+Demand for our cinema products is dependent upon our partners and their success in the market, industry and economic cycles, box office performance, and our ability to develop and introduce new technologies, further our relationships with content creators, and promote new cinematic audio and video experiences. A significant portion of our growth opportunity lies in international markets, which are subject to geopolitical risks. We may also be faced with pricing pressures or competing technologies, which would affect our revenue. In addition, supply chain constraints may impact our ability to provide cinema products and services to our customers. Long lead times and increased cost of materials due to the macroeconomic conditions, including higher interest rates have also negatively impacted the financial health of our cinema customers and partners, leading to reduced new product investment and lower demand.
+
+Dolby OptiView
+
+Highlights
+
+Our strategy for Dolby OptiView is to expand our addressable market by offering solutions that increase audience engagement to companies offering real-time digital experiences. 
+
+We are initially focusing on live sports as a key vertical. We are delivering solutions to improve the streaming experience and drive fan engagement, which is a top priority for the sports industry. These solutions include ultra-low latency streaming of audiovisual content, which enables more interactivity around live content for fantasy sports, betting, communal viewing, and many other benefits; and optimized advertising delivery which increases revenue by delivering ads that are personalized to viewers and more integrated with the content they are watching. 
+
+In fiscal 2026, horse racing streaming providers Roberts Communications Network and William Hill began deploying Dolby OptiView for ultra-low latency video streaming. Google announced that Dolby OptiView Ads has been certified through their Ad Manager Technology Partner program. The certification recognizes the performance and monetization improvements that Dolby OptiView Ads delivers when integrated with Google Ad Manager, and creates an opportunity to partner with Google to reach their Google Ad Manager customers more efficiently and with the benefit of Google’s endorsement. We also announced that Genius Sports adopted Dolby OptiView. Genius Sports is a leading data, technology, and broadcast partner that serves the global sports, betting, and media ecosystem. We announced that the Seattle Seahawks are the first team to integrate Dolby OptiView into their live streaming coverage. 
+
+Key Challenges
+
+Dolby OptiView is an early-stage business, and it is uncertain when or if it will be a material revenue driver. Our success in this market will depend on adoption by companies building real-time digital experiences that increase audience engagement, the volume of usage of the services and our ability to monetize our services. In addition, the development and maintenance needed to provide a reliable and scalable platform may require us to incur additional costs to develop new skills within our existing employee base or hire external specialized talent. Although the market for real-time experiences has been growing, Dolby OptiView competes with other offerings from third parties.
+
+CRITICAL ACCOUNTING POLICIES AND ESTIMATES
+
+Our consolidated financial statements and accompanying notes are prepared in accordance with U.S. GAAP, pursuant to SEC rules and regulations. The preparation of these financial statements requires us to establish accounting policies and make certain estimates and assumptions that affect the reported amounts of assets and liabilities, revenue and expenses. The SEC considers an accounting policy and estimate to be critical if it is both important to a company’s financial condition or results of operations and requires significant judgment by management in its application. On a regular basis, we evaluate our assumptions, judgments, and estimates, and historically, actual results have not differed significantly from them. If actual results or events differ materially from our judgments and estimates, our reported financial condition and results of operation for future periods could be materially affected. We have reviewed the selection and development of the critical accounting policies and estimates discussed below with the Audit Committee of our Board of Directors.
+
+39
+
+Revenue Recognition
+
+We derive our revenue primarily from the licensing of our technologies and patents. In determining how revenue should be recognized, a five-step process is used, which requires judgment and estimates within the revenue recognition process. Generally, revenue is recognized upon transfer of control of promised products, services or IP rights to customers in an amount that reflects the consideration that we expect to receive in exchange for those products, services or licensing of the IP rights. The primary judgments include estimating sales-based revenue in advance of receiving statements from our licensees, estimating variable consideration, identifying the performance obligations in the contract, and determining whether the performance obligations are distinct, and allocating consideration accordingly. 
+
+Most of our licensing arrangements are structured as sales-based whereby we are paid a unit-based royalty. The unit-based sales data that triggers the royalty obligation is generally reported to us in the quarter after triggering the royalty obligation. We apply the royalty exception to these arrangements, which requires that we recognize sales-based royalties when the sales occur based on our estimates. Our estimates of royalty-based revenue take into consideration the macroeconomic effect of global events, such as inflation, elevated interest rates, economic impacts related to industry challenges, or other economic conditions, which may impact supply chain activities as well as demand for shipments. These estimates also involve the use of historical data and judgment for several key attributes including industry estimates of expected shipments, the percentage of markets using our technologies, and average sale prices. Generally, our estimates represent the current period’s shipments for which we expect our licensees to submit royalty statements in the following quarter. Upon receipt of royalty statements from the licensees with the actual reporting of sales-based royalties that we previously estimated, we record a favorable or unfavorable adjustment based on the difference, if any, between estimated and actual sales. 
+
+We also enter into fixed and guaranteed licensing fee arrangements, that require the licensee to pay a fixed, non-refundable fee. In these cases, control is transferred and the transaction price - the amount we expect to be entitled to in exchange for the license right - is recognized upon the later of contract execution or the effective date. Transaction price is determined at contract execution and, to the extent variable consideration applies, is updated each subsequent reporting period until the completion of the contract. We evaluate whether other distinct performance obligations exist, such as PCS, and determine the stand-alone selling price. We do so by considering actual stand-alone sales in addition to market conditions such as competitor pricing strategies, customer specific information and industry technology lifecycles, internal conditions such as cost and pricing practices, or applying the residual approach method when the selling price of the good, most commonly a license, is highly variable or uncertain. In addition, we evaluate whether a significant financing component exists when we recognize revenue in advance of customer payments that occur over time and extend beyond one year. In general, if the payment arrangements extend beyond the first year of the contract, we treat a portion of the payments as a financing component. The discount rate used for each arrangement reflects the rate that would be used in a separate financing transaction between us and the licensee at contract inception and takes into account the credit characteristics of the licensee and market interest rates as of the date of the agreement. If we assess the financing component to be significant to the contract, the amount of fixed fee revenue recognized at the beginning of the license term will be reduced by the calculated financing component. The portion related to the financing component is recorded as interest income, and is not material to our consolidated financial statements. 
+
+For additional information, see Note 3 "Revenue Recognition" to our consolidated financial statements in Part II, Item 8 of this Annual Report on Form 10-K.
+
+IMPACT OF NEW ACCOUNTING STANDARDS NOT YET ADOPTED
+
+For information on recent accounting standards that have not been adopted yet and the impact of these standards on our consolidated financial statements, refer to Note 2 "Summary of Significant Accounting Policies" to our consolidated financial statements in this Annual Report on Form 10-K.
+
+RESULTS OF OPERATIONS
+
+For each line item included on our consolidated statements of operations described and analyzed below, the significant factors identified as the leading drivers contributing to the overall fluctuation are presented in descending order of their impact on the overall change (from an absolute value perspective). This discussion and analysis highlights comparisons of material changes in the consolidated financial statements for the years ended September 25, 2026 and September 26, 2025. For the discussion and analysis highlighting comparisons of material changes in the consolidated financial statements for the years ended September 26, 2025 and September 27, 2024, 
+
+40
+
+refer to Part II, Item 7 "Management's Discussion and Analysis of Financial Condition and Results of Operations" included in our Annual Report on Form 10-K for the year ended September 26, 2025, which is incorporated herein by reference. Note that adjustments related to sales-based royalties that were misreported by licensees as well as unlicensed settlement activity, are collectively referred to as "recoveries." Amounts displayed, except percentages, are in thousands.
+
+Revenue and Gross Margin
+
+Licensing
+
+Licensing revenue consists of fees earned from licensing our technologies to customers who incorporate them into their products or use them in their services to enable and enhance audio and imaging capabilities. The technologies that we license are either internally developed, acquired, or licensed from third parties. We also generate administrative fees for managing patent pools on behalf of third party patent owners through our subsidiary, Via. A significant portion of our licensing revenue pertains to customer-shipment royalties that we recognize based on estimates of our licensees’ shipments. To the extent that shipment data reported by licensees differs from estimates we made and recorded, we recognize an adjustment to revenue for such difference in the period we receive the reported shipment data.
+
+Our cost of licensing consists mainly of amortization of certain purchased intangible assets and intangible assets acquired in business combinations, depreciation, third party royalty obligations, and patent pool fees.Fiscal Year Ended Change
+Licensing September 25, September 26, $ %
+2026 2025
+Revenue $ 1,321,201 $ 1,248,017 $ 73,184 6%
+Percentage of total revenue 93 % 93 %
+Cost of licensing 103,235 83,619 19,616 23%
+Gross profit 1,217,966 1,164,398 53,568 5%
+Gross margin 92 % 93 %
+
+Fiscal Year Ended
+Licensing Revenue By Market September 25, 2026 September 26, 2025
+Broadcast $ 446,957 34% $ 428,471 34%
+Mobile 281,722 21% 268,568 22%
+CE 150,046 11% 150,704 12%
+PC 145,906 11% 151,894 12%
+Other 296,570 23% 248,380 20%
+Total licensing revenue $ 1,321,201 100% $ 1,248,017 100%
+
+Factor Licensing Revenue Gross Margin
+Other á Higher revenue from imaging patents, most notably from the Video Distribution Program, Dolby Cinema and Dolby Atmos adoption in cars, partially offset by lower gaming console unit shipments â Lower gross margin primarily due to accelerated depreciation on projectors and higher admin fee costs
+Broadcast á Higher revenue primarily from recoveries, partially offset by lower true-up and timing of minimum volume commitments
+Mobile á Higher revenue from Dolby Atmos and Dolby Vision adoption and higher recoveries, partially offset by timing of minimum volume commitments in our patent programs
+PC â Lower revenue primarily from lower unit shipments and lower recoveries, partially offset by higher revenue in our imaging patent programs
+CE â Lower revenue from lower unit shipments, partially offset by higher recoveries, higher revenue from our patent programs and adoption of Dolby Atmos
+
+Products and Services
+
+Products revenue is generated from the sale of audio, imaging, accessibility, and other hardware and software solutions primarily for the cinema, with occasional applications in the television, broadcast, and live entertainment industries. Also included in Products revenue are amounts relating to certain Dolby Cinema arrangements that are considered sales-type leases that involve fixed or minimum fees. Cost of products includes materials, labor, manufacturing overhead, amortization of certain intangible assets, and certain third party royalty obligations.
+
+41
+
+Services revenue consists of fees charged to support theatrical and television production for cinema exhibition, broadcast, and home entertainment, including equipment training and maintenance, mixing room alignment, equalization, as well as audio, color, and light image calibration. Services revenue also includes PCS for products sold and equipment installed at Dolby Cinema theaters operated by exhibitor partners and support for the implementation of our technologies into products manufactured by our licensees. Also included in Services revenue are amounts generated through Dolby OptiView. Cost of services consists of personnel and personnel-related costs for providing our professional services, software maintenance and support, external contractors, and other direct expenses incurred on behalf of customers.Fiscal Year Ended Change
+Products and Services September 25, September 26, $ %
+2026 2025
+Revenue $ 99,666 $ 101,113 $ (1,447) (1)%
+Percentage of total revenue 7 % 7 %
+Cost of products and services 83,264 76,513 6,751 9%
+Gross profit 16,402 24,600 (8,198) (33)%
+Gross margin 16 % 24 %
+
+ Factor Products and Services Revenue Gross Margin
+Products ßà No significant fluctuations ßà No significant fluctuations
+Services ßà No significant fluctuations â Lower gross margin due to higher Dolby Cloud Solutions customer support costs and Dolby Cinema equipment maintenance costs
+
+Operating Expenses
+
+Research and Development
+
+Research and Development ("R&D") expenses consist primarily of employee compensation and benefits expenses, stock-based compensation, external contractor costs, depreciation and amortization, facilities costs, costs for outside materials, and information technology expenses.
+
+Fiscal Year Ended Change
+September 25, September 26, $
+2026 2025
+Research and development $262,780 $261,792 $988
+Percentage of total revenue 18% 19%
+
+ Category Key Drivers
+Research and Development ßà No significant fluctuations
+
+Sales and Marketing
+
+Sales and Marketing ("S&M") expenses consist primarily of employee compensation and benefits expenses, stock-based compensation, marketing and promotional expenses for events such as trade shows and conferences, marketing campaigns, travel-related expenses, contractor fees, facilities costs, depreciation and amortization, information technology expenses, and legal costs associated with unreported and underreported use of our IP.Fiscal Year Ended Change
+September 25, September 26, $ %
+2026 2025
+Sales and marketing $350,011 $360,711 $(10,700) (3)%
+Percentage of total revenue 25% 27%
+
+Category Key Drivers
+Marketing â Lower costs of $4.5 million primarily due to non-repeating marketing activities in the prior year
+Taxes and Insurance â Lower costs of $4.2 million due to favorable tax adjustments and refunds
+
+42
+
+General and Administrative
+
+General and Administrative ("G&A") expenses consist primarily of employee compensation and benefits expenses, stock-based compensation, depreciation and amortization, facilities and information technology costs, as well as professional fees and other costs associated with external contractors.Fiscal Year Ended Change
+September 25, September 26, $ %
+2026 2025
+General and administrative $301,589 $286,529 $15,060 5%
+Percentage of total revenue 21% 21%
+
+Category Key Drivers
+Legal, Professional, and Contractors á Higher costs of $9.9 million primarily due to litigation expenses and patent pool program-related costs
+Stock-based Compensation á Higher costs of $4.4 million primarily due to one-time equity award modifications related to the CEO transition
+
+Restructuring Charges
+
+Restructuring charges recorded as operating expenses in our consolidated statements of operations represent costs associated with separate individual restructuring plans implemented in various fiscal periods. The extent of our costs arising as a result of these actions, including fluctuations in related balances between fiscal periods, is based on the nature of activities under the various plans.Fiscal Year Ended Change
+September 25, September 26, $ %
+2026 2025
+Restructuring charges $15,997 $15,007 $990 7%
+Percentage of total revenue 1% 1%
+
+Fiscal 2026 Restructuring Event
+
+In June 2026, we initiated restructuring actions with the purpose of reorganizing and consolidating certain activities and positions within our global business infrastructure. In connection with this plan, we recorded expense in fiscal 2026 of $3.3 million in severance and other related benefits. These activities resulted in estimated gross pre-tax operating income savings of approximately $2 million in fiscal 2026 and are expected to result in pre-tax savings of $10 million in fiscal 2027, due to estimated savings in compensation and benefits of impacted employees. The impact of these estimated savings on our operating expenses will be mostly offset by increased investment in our strategic priorities and the effects of inflation on our remaining expenses. Cash payment of the severance and other termination benefits are expected to be substantially completed by the end of the first quarter of fiscal 2027. We estimate that we will incur additional employee-related restructuring costs during fiscal 2027; however, we cannot estimate the total amount expected to be incurred as cost reduction actions continue to be evaluated. 
+
+Fiscal 2025 Restructuring Events 
+
+In September 2025, we initiated restructuring actions in order to centralize teams into fewer locations, relocate certain roles to provide better access to talent pools, encourage multi-disciplinary collaboration, and simplify operations. In connection with this plan, we recorded expense of $12.7 million in fiscal 2026 and $6.1 million in fiscal 2025 in severance and other related benefits. The majority of the components of this plan were substantially completed during fiscal 2026. Cash payment of the severance and other termination benefits were substantially completed by the end of fiscal 2026. These activities resulted in gross pre-tax operating income savings of approximately $20 million in fiscal 2026, due to savings in compensation and benefits of impacted employees, which was consistent with our expectations. The impact of these savings on our operating expenses was mostly offset by increased investment in our strategic priorities and the effects of inflation on our remaining expenses.
+
+43
+
+In November 2024, we initiated restructuring actions with the purpose of aligning our R&D resources, and to a lesser extent our S&M resources, with our highest strategic priorities. In connection with this plan, we recorded expense in fiscal 2025 of $9.2 million in severance and other related benefits. Cash payment of the severance and other termination benefits were substantially completed by the end of fiscal 2025. These activities resulted in gross pre-tax operating income savings of approximately $20 million in fiscal 2025, due to savings in compensation and benefits of impacted employees, which was consistent with our expectations. The impact of these savings on our operating expenses was mostly offset by increased investment in our strategic priorities and the effects of inflation on our remaining expenses.
+
+Fiscal 2024 Restructuring Event
+
+In April 2024, we initiated restructuring actions with the purpose of focusing our resources on our highest strategic priorities. These activities resulted in gross pre-tax operating income savings of approximately $11 million within fiscal 2025, which was consistent with our expectations. The impact of these savings on our operating expenses was mostly offset by increased investment in our strategic priorities and the effects of inflation on our remaining expenses.
+
+For additional information on our Restructuring programs, see Note 13 "Restructuring" to our consolidated financial statements.
+
+Other Income/Expense
+
+Other income/expense primarily consists of interest income earned on cash and investments and the net gains or losses from foreign currency transactions, derivative instruments, our proportionate share of net income or losses from our equity method investments, and gains and losses on the sales of marketable securities from our investment portfolio.Fiscal Year Ended Change
+Other income/(expense) September 25, September 26, $ %
+2026 2025
+Interest income/(expense), net $16,670 $15,376 $1,294 8%
+Other income, net 16,719 23,150 (6,431) (28)%
+Total $33,389 $38,526 $(5,137) (13)%
+
+Category Key Drivers
+Other Income â Lower income from our equity method investments in the current year
+
+Income Taxes
+
+Our effective tax rate is based on our fiscal year results and is affected each period end by several factors. These include differences from projected fiscal year results, changes to tax rates, the relative mix of income earned in our domestic and foreign jurisdictions, as well as discrete items such as changes to our uncertain tax benefits that may occur but are not necessarily consistent between periods. For additional information related to effective tax rates, see Note 12 "Income Taxes" to our consolidated financial statements.Fiscal Year Ended
+September 25, September 26,
+2026 2025
+Provision for income taxes (in thousands) $(77,855) $(46,993)
+Effective tax rate 23% 15%
+
+ Factor Impact On Effective Tax Rate
+Tax Contingencies á Lower benefit from release of certain tax contingencies due to the expiration of the statute of limitations.
+Research and Development á Lower benefit from R&D tax credits.
+Stock-based Compensation á Lower benefit related to the settlement of stock-based awards.
+Foreign Operations â Higher benefit from foreign earned income.
+
+44
+
+LIQUIDITY, CAPITAL RESOURCES, AND FINANCIAL CONDITION
+
+Our principal sources of liquidity are cash, cash equivalents, and investments, as well as cash flows from operations. We also have additional access to liquidity under a revolving credit facility, as noted in our Current Report on Form 8-K filed with the SEC on November 19, 2024. We believe that these sources will be sufficient to satisfy our currently anticipated cash requirements through at least the next twelve months.
+
+As of September 25, 2026, we had cash and cash equivalents of $622.9 million, which consisted of cash and highly liquid money market funds. In addition, we had short and long-term investments of $89.9 million, which primarily consisted of equity method investments and equity securities without a readily determinable fair value. 
+
+The following table presents selected financial information as of September 25, 2026 and September 26, 2025 (in thousands):September 25, September 26,
+2026 2025
+Cash and cash equivalents $ 622,876 $ 701,893
+Short-term investments 500 703
+Accounts receivable, net 301,081 331,096
+Accounts payable and accrued liabilities 379,274 387,096
+Working capital 911,386 950,471
+
+Capital Expenditures and Uses of Capital
+
+Historically, our capital expenditures consisted of purchases of land, building, building fixtures, laboratory equipment, office equipment, computer hardware and software, leasehold improvements, and production and test equipment. Currently, our capital expenditures primarily include expenditure amounts associated with our Dolby Cinema locations. We continue to invest in S&M and R&D to promote the overall growth of our business and technological innovation. 
+
+We continue to retain sufficient cash holdings to support our operations and we also have historically purchased investment-grade securities diversified among security types, industries, and issuers. We have used cash generated from our operations to fund a variety of activities related to our business in addition to our ongoing operations, including business expansion and growth, acquisitions, and repurchases of our Class A common stock. We have historically generated significant cash from operations. However, these cash flows and the value of and return on our investments could be affected by various risks and uncertainties, as described in Part I, Item 1A "Risk Factors."
+
+Shareholder Return
+
+We have returned cash to stockholders through both repurchases of Class A common stock under our repurchase program initiated in fiscal 2010 and our quarterly dividend program initiated in fiscal 2015. Refer to Note 9 "Stockholders' Equity and Stock-Based Compensation" to our consolidated financial statements for a summary of dividend payments made under the program during fiscal 2026 and additional information regarding our stock repurchase program.
+
+Stock Repurchase Program. Our stock repurchase program was approved in fiscal 2010, and since then we have completed approximately $3.3 billion of stock repurchases under the program. 
+
+Quarterly Dividend Program. During fiscal 2015, we initiated a recurring quarterly cash dividend program for our stockholders. For fiscal 2026, quarterly dividends of $0.36 per share were paid on our Class A and Class B common stock to eligible stockholders of record. On November 17, 2026, we announced a cash dividend of $0.39 per share of Class A and Class B common stock, payable on December 9, 2026, to stockholders of record as of the close of business on December 1, 2026.
+
+Cash Flows Analysis
+
+For the following comparative analysis performed for each of the sections of the consolidated statements of cash flows, the significant factors identified as the leading drivers contributing to the fluctuation are presented in descending order of their impact relative to the overall change (in thousands).
+
+45
+
+Operating ActivitiesFiscal Year Ended
+September 25, September 26,
+2026 2025
+Net cash provided by operating activities $ 399,545 $472,198
+
+Net cash provided by operating activities decreased $72.7 million in fiscal 2026 compared to fiscal 2025, primarily due to the following:Factor Impact On Cash Flows
+Operating assets and liabilities â Lower inflows due to higher contract assets and higher prepaids and other assets, offset by higher income taxes payable
+
+Investing ActivitiesFiscal Year Ended
+September 25, September 26,
+2026 2025
+Net cash used in investing activities $ (84,183) $ (10,586)
+
+Net cash used in investing activities was $73.6 million higher in fiscal 2026 compared to fiscal 2025, primarily due to the following:Factor Impact On Cash Flows
+Purchase of Intangible Assets â Higher outflows from the purchase of intangible assets
+Proceeds from Sale of Assets Held for Sale â Lower inflows from sale of held for sale assets
+Proceeds from Sale of Intangible Assets á Higher inflows from sale of intangible assets related to the HEVC/VVC program
+
+Financing ActivitiesFiscal Year Ended
+September 25, September 26,
+2026 2025
+Net cash used in financing activities $ (410,892) $ (247,238)
+
+Net cash used in financing activities was $163.7 million higher in fiscal 2026 compared to fiscal 2025, primarily due to the following:Factor Impact On Cash Flows
+Share Repurchases â Higher outflows due to higher common stock repurchases
+Common Stock Issuance â Lower inflows from employee stock option exercises
+
+Contractual Obligations and Commitments
+
+Naming Rights
+
+We are party to agreements for naming rights of certain facilities, most significantly for naming rights and related benefits with respect to the Dolby Theatre in Hollywood, California, the location of the Academy Awards®. The term of this agreement is 20 years, over which we will make payments on a semi-annual basis until fiscal 2032. We also hold the naming rights to Dolby Live at the Park MGM in Las Vegas, Nevada. Dolby Live is a fully integrated performance venue offering live concerts in Dolby Atmos. As of September 25, 2026, we had $55.4 million remaining to be paid under these agreements, with $11.1 million due during fiscal 2027. For additional details regarding our naming rights commitments, see Note 14 "Commitments and Contingencies" to our consolidated financial statements.
+
+Operating Leases
+
+We have commitments for future minimum rent made under non-cancelable leases for office space, including those payable to our principal stockholder and portions attributable to the noncontrolling interests in majority-owned subsidiaries. For additional details regarding our leases, see Note 7 "Leases" and Note 18 "Related Parties" to our consolidated financial statements.
+
+Purchase Obligations
+
+46
+
+Purchase obligations primarily consist of our non-cancelable commitments made under agreements to purchase goods and services related to Dolby Cinema and for purposes that include information technology and telecommunications, marketing and professional services, and manufacturing and other R&D activities. As of September 25, 2026, we had $107.9 million remaining on these commitments, with $47.5 million due during fiscal 2027. For additional details regarding our purchase obligations, see Note 14 "Commitments and Contingencies" to our consolidated financial statements.
+
+Donation Commitments
+
+Our donation commitments relate to non-cancelable obligations that consist of maintenance services and installation of audio and imaging products. As of September 25, 2026, we had $1.0 million remaining under these commitments, with $0.2 million due during fiscal 2027. For additional details regarding our donation commitments, see Note 14 "Commitments and Contingencies" to our consolidated financial statements.
+
+Unrecognized Tax Benefits
+
+As of September 25, 2026, we had an accrued liability for unrecognized tax benefits without interest, penalties, and related deferred tax assets, totaling $92.3 million. We are unable to estimate when any cash settlement with a taxing authority might occur.
+
+Indemnification Clauses
+
+In limited cases, our contractual agreements contain a clause under which we agree to provide indemnification to the counterparty, most commonly to licensees in connection with licensing arrangements that include our IP. In such cases, the indemnification arrangements usually provide for limitations on the scope or amount of potential obligations. We have also, in certain limited instances, elected to defend our licensees from third party IP infringement claims even when not contractually required to do so when it is in our interests. We have also entered into indemnification agreements with our officers, directors, and certain employees, and our bylaws contain similar indemnification obligations. For additional details regarding indemnification clauses within our contractual agreements, see Note 14 "Commitments and Contingencies" to our consolidated financial statements.

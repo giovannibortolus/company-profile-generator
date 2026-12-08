@@ -1,0 +1,138 @@
+Operating Segments and Geographic Information
+
+Operating Segments
+
+We operate as a single reportable segment. We derive the majority of our revenue
+from licensing audio and video technology to electronics manufacturers, and a 
+lesser portion of our revenue by offering premium audio and video technologies 
+to cinema exhibitors. Our Chief Operating Decision Maker ("CODM") is our Chief 
+Executive Officer, who reviews financial information presented on a consolidated
+basis to assess performance and allocate resources. Our CODM uses consolidated 
+net income, as reported on the consolidated statements of operations, as the 
+primary measure of segment profit or loss by comparing actual results to the 
+prior year comparative results and any internally or externally set 
+expectations. Our CODM does not assess segment performance or make operating 
+decisions using asset or liability information.
+
+The following table presents selected financial information and significant 
+segment expenses for the periods presented (in thousands):
+
+ Fiscal Year 
+Ended
+ September 25, 
+September 26, September 27,
+
+ 2026 
+2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────
+ Total revenue $ 
+1,420,867 $ 1,349,130 $1,273,721
+ Less:
+ Cost of licensing (1) 
+76,877 56,907 64,314
+ Cost of products and services (1) (2) 
+78,359 71,681 69,441
+ Research and development expense (1) (2) 
+222,177 223,292 225,449
+ Sales and marketing expense (1) (2) 
+305,966 314,466 291,508
+ General and administrative expense (1) (2) 
+246,997 235,254 222,922
+ Restructuring charges 
+15,997 15,007 6,384
+ Stock-based compensation 
+133,288 128,514 119,825
+ Amortization of acquisition-related intangibles 
+38,979 40,856 15,552
+ Interest (income)/expense, net 
+(16,670) (15,376) (34,077)
+ Equity method investees’ net income 
+(17,503) (24,065) (14,212)
+ Other income, net (1) (3) (980) 
+(891) (5,864)
+ Income tax expense 
+77,855 46,993 48,163
+ Net income including noncontrolling interest 
+259,525 256,492 264,316
+ Less: net income attributable to noncontrolling interest 
+(1,788) (1,474) (2,491)
+ Net income attributable to Dolby Laboratories, Inc. $ 
+257,737 $ 255,018 $261,825
+
+(1) Excludes amortization of acquisition-related intangibles presented 
+separately.
+
+(2) Excludes stock-based compensation expense presented separately.
+
+(3) Excludes our proportional share of net income in our equity method investees
+presented separately.
+
+Geographic Information
+
+The methods to determine revenue by geographic region for each of the three 
+categories included within total revenue in our consolidated statements of 
+operations are described within the table presented below.
+
+ Revenue Category Basis For Determining Geographic Location
+ Licensing Region in which our licensees’ headquarters are located
+ ───────────────────────────────────────────────────────────────────────────────
+──
+ Products Destination to which our products are shipped
+ Services Location in which the relevant services are performed
+
+The following tables present selected information regarding total revenue by 
+geographic location (amounts presented in thousands).
+
+Revenue Composition—U.S
+
+.
+
+and International
+
+ Fiscal Year Ended
+ Location September 25, September 26, 
+September 27,
+
+ 2026 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────
+ United States $ 630,675 $496,990 
+$450,265
+ International 790,192 852,140 
+823,456
+ Total revenue $ 1,420,867 $1,349,130 
+$1,273,721
+
+Revenue Concentration—Significant Individual Geographic Regions
+
+ Fiscal Year Ended
+ Location September 25, September 26, September 27,
+
+ 2026 2025 2024
+ ──────────────────────────────────────────────────────────────────────────────
+ United States 44% 37% 35%
+ South Korea 11% 12% 13%
+ China 22% 26% 22%
+ Japan 6% 7% 8%
+ Europe 11% 9% 12%
+ Other 6% 9% 10%
+ Total 100% 100% 100%
+
+Long-lived tangible assets, net of accumulated depreciation, by geographic 
+region were as follows (in thousands):
+
+ Location 
+September 25, September 26,
+
+ 
+ 2026 2025
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────
+ United States 
+$364,460 $374,683
+ International 
+92,886 95,925
+ Total long-lived tangible assets, net of accumulated depreciation 
+$457,346 $470,608

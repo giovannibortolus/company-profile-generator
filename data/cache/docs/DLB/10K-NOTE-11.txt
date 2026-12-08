@@ -1,0 +1,63 @@
+Earnings Per Share
+
+Basic EPS is computed by dividing net income attributable to Dolby Laboratories,
+Inc. by the number of weighted-average shares of Class A and Class B common 
+stock outstanding during the period. Through application of the treasury stock 
+method, diluted EPS is computed in the same manner, except that the number of 
+weighted-average
+
+shares outstanding is increased by the number of potentially dilutive shares 
+from employee incentive plans during the period.
+
+Basic and diluted EPS are computed independently for each fiscal quarter and 
+year-to-date period, which involves the use of different weighted-average share 
+count figures relating to quarterly and annual periods. As a result, and after 
+factoring the effect of rounding to the nearest cent per share, the sum of all 
+four quarter-to-date EPS figures may not equal year-to-date EPS.
+
+Potentially dilutive shares represent the hypothetical number of incremental 
+shares issuable under the assumed exercise of outstanding stock options (both 
+vested and unvested) and vesting of outstanding RSUs. The calculation of 
+dilutive shares outstanding excludes securities that would have an antidilutive 
+effect on EPS.
+
+The following table sets forth the computation of basic and diluted EPS 
+attributable to Dolby Laboratories, Inc. (in thousands, except per share 
+amounts):
+
+ Fiscal 
+Year Ended
+ September 
+25, September 26, September 27,
+
+ 2026 
+2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+───────
+ Numerator:
+ Net income attributable to Dolby Laboratories, Inc. $ 
+257,737 255,018 $ 261,825
+ Denominator:
+ Weighted-average shares outstanding—basic 
+94,568 95,868 95,544
+ Potential common shares from options to purchase common stock 23 
+358 586
+ Potential common shares from restricted stock units 961 
+1,213 1,158
+ Potential common shares from employee stock purchase plan 35 
+40 37
+ Weighted-average shares outstanding—diluted 
+95,587 97,479 97,325
+ Net income per share attributable to Dolby Laboratories, Inc.:
+ Basic $ 
+2.73 $ 2.66 $ 2.74
+ Diluted $ 
+2.70 $ 2.62 $ 2.69
+ Antidilutive awards excluded from calculation:
+ Stock options 
+3,334 1,448 1,152
+ Restricted stock units 5 
+1 10
+ Employee stock purchase plan 7 
+1 3

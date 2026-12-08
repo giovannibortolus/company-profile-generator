@@ -1,0 +1,1550 @@
+{
+ "ticker": "CROX",
+ "provider": "openai",
+ "model": "gpt-6.2-sol",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "Crocs, Inc.",
+   "ticker": "CROX",
+   "sector": "Consumer Cyclical",
+   "one_liner": "Global casual footwear company behind Crocs molded clogs and HEYDUDE lightweight loafers."
+  },
+  "fingerprint": {
+   "business_model": "Designs and markets branded casual footwear and accessories through wholesale and direct-to-consumer channels; outsources manufacturing.",
+   "revenue_model": "transactional",
+   "customer_type": "mixed",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 2,
+   "foreign_revenue_pct": 44.0,
+   "management_kpis": [
+    "Gross margin",
+    "Operating margin",
+    "Footwear unit sales",
+    "Average footwear selling price"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": null
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Crocs sells casual footwear and accessories in more than 85 countries through wholesale and direct-to-consumer channels.",
+   "description_source": {
+    "doc_id": "ER",
+    "quote": "The Company's brands include Crocs and HEYDUDE, and its products are sold in more than 85 countries through wholesale and direct-to-consumer channels."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Crocs franchise",
+       "text": "Clogs anchor the range; sandals broaden use and Jibbitz charms add personalization.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Central to our Crocs Brand\u2019s DNA are our clogs, sandals, and Jibbitz\u2122 charms, which are key product pillars that we believe will drive long-term growth."
+       }
+      },
+      {
+       "lead": "Product technology",
+       "text": "Proprietary Croslite material gives most Crocs shoes their lightweight feel.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The vast majority of Crocs\u2122 shoes feature Croslite\u2122 material, a proprietary, revolutionary technology that gives each pair of shoes the soft, comfortable, and lightweight qualities that our fans know and love."
+       }
+      },
+      {
+       "lead": "HEYDUDE franchise",
+       "text": "Wally and Wendy loafers anchor the range.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The Wally and Wendy are distinct and innovative loafer silhouettes and represent our icons."
+       }
+      },
+      {
+       "lead": "Channel mix",
+       "text": "DTC reached 52.1% of FY2025 sales, up from 49.7% in FY2024.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "During the years ended December 31, 2025, 2024, and 2023, 52.1%, 49.7%, and 48.0%, respectively, of our consolidated revenues were derived through our DTC channel."
+       }
+      },
+      {
+       "lead": "Customer exposure",
+       "text": "No customer represented 10% or more of FY2025 sales.",
+       "source": {
+        "doc_id": "10K-NOTE-16",
+        "quote": "There were no customers who represented 10% or more of consolidated revenues during the years ended December 31, 2025, 2024, and 2023."
+       }
+      },
+      {
+       "lead": "Growth markets",
+       "text": "Crocs prioritizes China, India, Japan, South Korea, the U.S. and Western Europe.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "For the Crocs Brand, we are currently focused on six Tier 1 markets: (i) China, (ii) India, (iii) Japan, (iv) South Korea, (v), the U.S., and (vi) Western Europe."
+       }
+      },
+      {
+       "lead": "HEYDUDE strategy",
+       "text": "HEYDUDE prioritizes stabilizing its U.S. business.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "For the HEYDUDE Brand, our current primary focus is to stabilize the U.S. marketplace, and we have made progress towards this goal."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "USD in millions, except per-pair data, volumes and percentages",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "gross_margin"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "fcf_margin"
+    },
+    {
+     "label": "Crocs footwear units",
+     "unit": "000 pairs",
+     "values": {
+      "FY2024": "127,000",
+      "FY2025": "128,938"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "Crocs Brand 128,938 127,000 1,938 1.5 %"
+     }
+    },
+    {
+     "label": "HEYDUDE footwear units",
+     "unit": "000 pairs",
+     "values": {
+      "FY2024": "26,950",
+      "FY2025": "22,457"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "HEYDUDE Brand 22,457 26,950 (4,493) (16.7) %"
+     }
+    },
+    {
+     "label": "Crocs footwear ASP",
+     "unit": "USD/pair",
+     "values": {
+      "FY2024": "25.52",
+      "FY2025": "25.40"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "Crocs Brand $ 25.40 $ 25.52 $ (0.12) (0.5) %"
+     }
+    },
+    {
+     "label": "HEYDUDE footwear ASP",
+     "unit": "USD/pair",
+     "values": {
+      "FY2024": "30.54",
+      "FY2025": "31.67"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "HEYDUDE Brand $ 31.67 $ 30.54 $ 1.13 3.7 %"
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Revenue CAGR",
+     "value": "4.4%",
+     "sub": "FY2022 to FY2025",
+     "basis": "data",
+     "why": "Revenue growth is the highest-ranked sector valuation driver."
+    },
+    {
+     "label": "Digital sales mix",
+     "value": "37.8%",
+     "sub": "FY2025; includes wholesale e-tailers",
+     "basis": "filing",
+     "why": "Captures online reach across both distribution channels.",
+     "source": {
+      "doc_id": "10K-ITEM1",
+      "quote": "Our digital sales in 2025 were 37.8% of consolidated revenues, compared to 37.2% and 37.9% of consolidated revenues in 2024 and 2023, respectively."
+     }
+    },
+    {
+     "label": "FY2026 sales guide",
+     "value": "~3%",
+     "sub": "Growth; prior guide 1% to 2%",
+     "basis": "filing",
+     "why": "Shows the latest direction of the revenue recovery.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Revenues to be up approximately 3% compared to full year 2025, up from our previous guidance of up 1% to 2% at currency rates as of October 26, 2026."
+     }
+    },
+    {
+     "label": "Q3 adj. op. margin",
+     "value": "22.3%",
+     "sub": "FY2026; vs 20.8% prior year",
+     "basis": "filing",
+     "why": "Tracks quarterly operating profitability on the company's adjusted basis.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Adjusted income from operations of $232 million increased 11.7% from $208 million, resulting in adjusted operating margin of 22.3% compared to 20.8%."
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Crocs funds the turnaround",
+   "subtitle": "FY2025 reportable brands",
+   "rationale": "Brand sales mix separates the core profit engine from the turnaround asset, using FY2025 consolidated revenue as the denominator and filing raw values in USD thousands.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "Share of FY2025 consolidated revenue",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Crocs Brand",
+       "value": 82.3,
+       "raw_value": 3325807
+      },
+      {
+       "label": "HEYDUDE Brand",
+       "value": 17.7,
+       "raw_value": 714840
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-11",
+      "quote": "Total HEYDUDE Brand (2) 714,840"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Profit engine",
+       "text": "Crocs Brand earned $1,111.7m in FY2025 operating income before corporate costs.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "During the year ended December 31, 2025, income from operations for our Crocs Brand segment was $1,111.7 million, a decrease of $70.3 million, or 6.0% from 2024."
+       }
+      },
+      {
+       "lead": "Impairment",
+       "text": "HEYDUDE trademark and goodwill write-downs drove most of the $738.1m in FY2025 consolidated asset impairments.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Asset impairments were $738.1 million, primarily driven by the partial impairment of the HEYDUDE indefinite-lived trademark and HEYDUDE Brand reporting unit goodwill."
+       }
+      },
+      {
+       "lead": "International mix",
+       "text": "International sales rose to 48.6% of Crocs Brand revenue in FY2025 from 44.1% in FY2024.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our international sales in 2025 were 48.6% of Crocs Brand revenues compared to 44.1% and 41.0% in 2024 and 2023, respectively."
+       }
+      },
+      {
+       "lead": "Wholesale reset",
+       "text": "HEYDUDE wholesale revenue fell 26.3% in FY2025.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Wholesale 336,325 456,472 (26.3)% (26.5)%"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "custom",
+   "title": "Recovery signals and risks",
+   "subtitle": "Q3 FY2026 results, 29-Oct-2026",
+   "rationale": "Channel and regional growth rates show where demand is recovering and where the turnaround remains unproven.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "+6.1%",
+     "label": "HEYDUDE Q3 FY2026 revenue growth",
+     "source": {
+      "doc_id": "ER",
+      "quote": "HEYDUDE Brand: Revenues increased 6.1% to $170 million, or 6.2% on a constant currency basis."
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Uneven rebound",
+       "text": "HEYDUDE wholesale grew 14.0%, but DTC rose just 0.1%.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Wholesale revenues increased 14.0% to $79 million, or 14.1% on a constant currency basis."
+       }
+      },
+      {
+       "lead": "Crocs geography",
+       "text": "Crocs Brand international sales rose 11.8%; North America fell 2.1%.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "International revenues increased 11.8% to $434 million, or 11.7% on a constant currency basis."
+       }
+      },
+      {
+       "lead": "Capital return",
+       "text": "Crocs repurchased $250m of shares in Q3 FY2026.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "During the quarter, we repurchased approximately 2.0 million shares for $250.0 million at the average share price of $123.32."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Tariffs",
+       "text": "U.S. tariffs and trade restrictions could raise landed footwear costs.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Government actions and regulations, such as export restrictions, tariffs, and other trade protection measures, could adversely affect our business."
+       }
+      },
+      {
+       "lead": "Outsourced sourcing",
+       "text": "Crocs relies entirely on third-party manufacturers outside the U.S.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We depend solely on third-party manufacturers located outside of the U.S."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Crocs is widely held; the proxy reports one vote per common share.",
+    "source": {
+     "doc_id": "PROXY",
+     "quote": "On the record date, there were 50,042,127 shares of our common stock outstanding, for aggregate votes of 50,042,127 (or one vote per share) on all matters at the Annual Meeting."
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 27,
+  "n_verified": 27,
+  "verified_share": 1.0,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "Crocs sells casual footwear and accessories in more than 85 countries through wholesale and direct-to-consumer channels.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Crocs franchise Clogs anchor the range; sandals broaden use and Jibbitz charms add personalization.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Product technology Proprietary Croslite material gives most Crocs shoes their lightweight feel.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "HEYDUDE franchise Wally and Wendy loafers anchor the range.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Channel mix DTC reached 52.1% of FY2025 sales, up from 49.7% in FY2024.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "Customer exposure No customer represented 10% or more of FY2025 sales.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Growth markets Crocs prioritizes China, India, Japan, South Korea, the U.S. and Western Europe.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b7",
+    "text": "HEYDUDE strategy HEYDUDE prioritizes stabilizing its U.S. business.",
+    "verified": true
+   },
+   {
+    "where": "q2.row5.row1",
+    "text": "Crocs footwear units | 127,000 | 128,938",
+    "verified": true
+   },
+   {
+    "where": "q2.row6.row1",
+    "text": "HEYDUDE footwear units | 26,950 | 22,457",
+    "verified": true
+   },
+   {
+    "where": "q2.row7.row1",
+    "text": "Crocs footwear ASP | 25.52 | 25.40",
+    "verified": true
+   },
+   {
+    "where": "q2.row8.row1",
+    "text": "HEYDUDE footwear ASP | 30.54 | 31.67",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "Revenue CAGR: 4.4% FY2022 to FY2025",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "37.8% FY2025; includes wholesale e-tailers",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "~3% Growth; prior guide 1% to 2%",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "22.3% FY2026; vs 20.8% prior year",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Crocs Brand: 82.3",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "HEYDUDE Brand: 17.7",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b1",
+    "text": "Profit engine Crocs Brand earned $1,111.7m in FY2025 operating income before corporate costs.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b2",
+    "text": "Impairment HEYDUDE trademark and goodwill write-downs drove most of the $738.1m in FY2025 consolidated asset impairments.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b3",
+    "text": "International mix International sales rose to 48.6% of Crocs Brand revenue in FY2025 from 44.1% in FY2024.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b4",
+    "text": "Wholesale reset HEYDUDE wholesale revenue fell 26.3% in FY2025.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1",
+    "text": "+6.1% HEYDUDE Q3 FY2026 revenue growth",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b1",
+    "text": "Uneven rebound HEYDUDE wholesale grew 14.0%, but DTC rose just 0.1%.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b2",
+    "text": "Crocs geography Crocs Brand international sales rose 11.8%; North America fell 2.1%.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b3",
+    "text": "Capital return Crocs repurchased $250m of shares in Q3 FY2026.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "Crocs is widely held; the proxy reports one vote per common share.",
+    "verified": true
+   }
+  ],
+  "problems": [],
+  "rule_violations": [
+   {
+    "rule": "controlling_holder",
+    "severity": "mandatory",
+    "detail": "a holder group controls about 67% of voting power (PROXY): use the ownership_management module (who controls, share classes, management ages)"
+   }
+  ],
+  "duplicates": [],
+  "style": []
+ },
+ "profile": {
+  "company": {
+   "name": "Crocs, Inc.",
+   "ticker": "CROX",
+   "sector": "Consumer Cyclical",
+   "one_liner": "Global casual footwear company behind Crocs molded clogs and HEYDUDE lightweight loafers."
+  },
+  "fingerprint": {
+   "business_model": "Designs and markets branded casual footwear and accessories through wholesale and direct-to-consumer channels; outsources manufacturing.",
+   "revenue_model": "transactional",
+   "customer_type": "mixed",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 2,
+   "foreign_revenue_pct": 44.0,
+   "management_kpis": [
+    "Gross margin",
+    "Operating margin",
+    "Footwear unit sales",
+    "Average footwear selling price"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": null
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Crocs sells casual footwear and accessories in more than 85 countries through wholesale and direct-to-consumer channels.",
+   "description_source": {
+    "doc_id": "ER",
+    "quote": "The Company's brands include Crocs and HEYDUDE, and its products are sold in more than 85 countries through wholesale and direct-to-consumer channels."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Crocs franchise",
+       "text": "Clogs anchor the range; sandals broaden use and Jibbitz charms add personalization.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Central to our Crocs Brand\u2019s DNA are our clogs, sandals, and Jibbitz\u2122 charms, which are key product pillars that we believe will drive long-term growth."
+       }
+      },
+      {
+       "lead": "Product technology",
+       "text": "Proprietary Croslite material gives most Crocs shoes their lightweight feel.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The vast majority of Crocs\u2122 shoes feature Croslite\u2122 material, a proprietary, revolutionary technology that gives each pair of shoes the soft, comfortable, and lightweight qualities that our fans know and love."
+       }
+      },
+      {
+       "lead": "HEYDUDE franchise",
+       "text": "Wally and Wendy loafers anchor the range.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The Wally and Wendy are distinct and innovative loafer silhouettes and represent our icons."
+       }
+      },
+      {
+       "lead": "Channel mix",
+       "text": "DTC reached 52.1% of FY2025 sales, up from 49.7% in FY2024.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "During the years ended December 31, 2025, 2024, and 2023, 52.1%, 49.7%, and 48.0%, respectively, of our consolidated revenues were derived through our DTC channel."
+       }
+      },
+      {
+       "lead": "Customer exposure",
+       "text": "No customer represented 10% or more of FY2025 sales.",
+       "source": {
+        "doc_id": "10K-NOTE-16",
+        "quote": "There were no customers who represented 10% or more of consolidated revenues during the years ended December 31, 2025, 2024, and 2023."
+       }
+      },
+      {
+       "lead": "Growth markets",
+       "text": "Crocs prioritizes China, India, Japan, South Korea, the U.S. and Western Europe.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "For the Crocs Brand, we are currently focused on six Tier 1 markets: (i) China, (ii) India, (iii) Japan, (iv) South Korea, (v), the U.S., and (vi) Western Europe."
+       }
+      },
+      {
+       "lead": "HEYDUDE strategy",
+       "text": "HEYDUDE prioritizes stabilizing its U.S. business.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "For the HEYDUDE Brand, our current primary focus is to stabilize the U.S. marketplace, and we have made progress towards this goal."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "USD in millions, except per-pair data, volumes and percentages",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "gross_margin"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "fcf_margin"
+    },
+    {
+     "label": "Crocs footwear units",
+     "unit": "000 pairs",
+     "values": {
+      "FY2024": "127,000",
+      "FY2025": "128,938"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "Crocs Brand 128,938 127,000 1,938 1.5 %"
+     }
+    },
+    {
+     "label": "HEYDUDE footwear units",
+     "unit": "000 pairs",
+     "values": {
+      "FY2024": "26,950",
+      "FY2025": "22,457"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "HEYDUDE Brand 22,457 26,950 (4,493) (16.7) %"
+     }
+    },
+    {
+     "label": "Crocs footwear ASP",
+     "unit": "USD/pair",
+     "values": {
+      "FY2024": "25.52",
+      "FY2025": "25.40"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "Crocs Brand $ 25.40 $ 25.52 $ (0.12) (0.5) %"
+     }
+    },
+    {
+     "label": "HEYDUDE footwear ASP",
+     "unit": "USD/pair",
+     "values": {
+      "FY2024": "30.54",
+      "FY2025": "31.67"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "HEYDUDE Brand $ 31.67 $ 30.54 $ 1.13 3.7 %"
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Revenue CAGR",
+     "value": "4.4%",
+     "sub": "FY2022 to FY2025",
+     "basis": "data",
+     "why": "Revenue growth is the highest-ranked sector valuation driver."
+    },
+    {
+     "label": "Digital sales mix",
+     "value": "37.8%",
+     "sub": "FY2025; includes wholesale e-tailers",
+     "basis": "filing",
+     "why": "Captures online reach across both distribution channels.",
+     "source": {
+      "doc_id": "10K-ITEM1",
+      "quote": "Our digital sales in 2025 were 37.8% of consolidated revenues, compared to 37.2% and 37.9% of consolidated revenues in 2024 and 2023, respectively."
+     }
+    },
+    {
+     "label": "FY2026 sales guide",
+     "value": "~3%",
+     "sub": "Growth; prior guide 1% to 2%",
+     "basis": "filing",
+     "why": "Shows the latest direction of the revenue recovery.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Revenues to be up approximately 3% compared to full year 2025, up from our previous guidance of up 1% to 2% at currency rates as of October 26, 2026."
+     }
+    },
+    {
+     "label": "Q3 adj. op. margin",
+     "value": "22.3%",
+     "sub": "FY2026; vs 20.8% prior year",
+     "basis": "filing",
+     "why": "Tracks quarterly operating profitability on the company's adjusted basis.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Adjusted income from operations of $232 million increased 11.7% from $208 million, resulting in adjusted operating margin of 22.3% compared to 20.8%."
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Crocs funds the turnaround",
+   "subtitle": "FY2025 reportable brands",
+   "rationale": "Brand sales mix separates the core profit engine from the turnaround asset, using FY2025 consolidated revenue as the denominator and filing raw values in USD thousands.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "Share of FY2025 consolidated revenue",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Crocs Brand",
+       "value": 82.3,
+       "raw_value": 3325807
+      },
+      {
+       "label": "HEYDUDE Brand",
+       "value": 17.7,
+       "raw_value": 714840
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-11",
+      "quote": "Total HEYDUDE Brand (2) 714,840"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Profit engine",
+       "text": "Crocs Brand earned $1,111.7m in FY2025 operating income before corporate costs.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "During the year ended December 31, 2025, income from operations for our Crocs Brand segment was $1,111.7 million, a decrease of $70.3 million, or 6.0% from 2024."
+       }
+      },
+      {
+       "lead": "Impairment",
+       "text": "HEYDUDE trademark and goodwill write-downs drove most of the $738.1m in FY2025 consolidated asset impairments.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Asset impairments were $738.1 million, primarily driven by the partial impairment of the HEYDUDE indefinite-lived trademark and HEYDUDE Brand reporting unit goodwill."
+       }
+      },
+      {
+       "lead": "International mix",
+       "text": "International sales rose to 48.6% of Crocs Brand revenue in FY2025 from 44.1% in FY2024.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our international sales in 2025 were 48.6% of Crocs Brand revenues compared to 44.1% and 41.0% in 2024 and 2023, respectively."
+       }
+      },
+      {
+       "lead": "Wholesale reset",
+       "text": "HEYDUDE wholesale revenue fell 26.3% in FY2025.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Wholesale 336,325 456,472 (26.3)% (26.5)%"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "custom",
+   "title": "Recovery signals and risks",
+   "subtitle": "Q3 FY2026 results, 29-Oct-2026",
+   "rationale": "Channel and regional growth rates show where demand is recovering and where the turnaround remains unproven.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "+6.1%",
+     "label": "HEYDUDE Q3 FY2026 revenue growth",
+     "source": {
+      "doc_id": "ER",
+      "quote": "HEYDUDE Brand: Revenues increased 6.1% to $170 million, or 6.2% on a constant currency basis."
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Uneven rebound",
+       "text": "HEYDUDE wholesale grew 14.0%, but DTC rose just 0.1%.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Wholesale revenues increased 14.0% to $79 million, or 14.1% on a constant currency basis."
+       }
+      },
+      {
+       "lead": "Crocs geography",
+       "text": "Crocs Brand international sales rose 11.8%; North America fell 2.1%.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "International revenues increased 11.8% to $434 million, or 11.7% on a constant currency basis."
+       }
+      },
+      {
+       "lead": "Capital return",
+       "text": "Crocs repurchased $250m of shares in Q3 FY2026.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "During the quarter, we repurchased approximately 2.0 million shares for $250.0 million at the average share price of $123.32."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Tariffs",
+       "text": "U.S. tariffs and trade restrictions could raise landed footwear costs.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Government actions and regulations, such as export restrictions, tariffs, and other trade protection measures, could adversely affect our business."
+       }
+      },
+      {
+       "lead": "Outsourced sourcing",
+       "text": "Crocs relies entirely on third-party manufacturers outside the U.S.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We depend solely on third-party manufacturers located outside of the U.S."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Crocs is widely held; the proxy reports one vote per common share.",
+    "source": {
+     "doc_id": "PROXY",
+     "quote": "On the record date, there were 50,042,127 shares of our common stock outstanding, for aggregate votes of 50,042,127 (or one vote per share) on all matters at the Annual Meeting."
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-06",
+  "history": [
+   {
+    "fiscal_year": "FY2022",
+    "period_end": "2022-12-31",
+    "revenue_musd": 3555.0,
+    "ebitda_musd": 890.0,
+    "gross_profit_musd": 1860.3,
+    "net_income_musd": 540.2,
+    "fcf_musd": 499.0,
+    "net_debt_musd": 2130.8,
+    "revenue_growth_pct": 53.7,
+    "gross_margin_pct": 52.3,
+    "ebitda_margin_pct": 25.0,
+    "fcf_margin_pct": 14.0,
+    "operating_income_musd": 850.8,
+    "cfo_musd": 603.1,
+    "capex_musd": 104.2,
+    "capex_pct_revenue": 2.9,
+    "dividends_musd": null,
+    "buybacks_musd": 0.0,
+    "shareholder_returns_musd": 0.0,
+    "r_and_d_musd": 18.7,
+    "r_and_d_pct_revenue": 0.5,
+    "net_debt_to_ebitda_x": 2.39
+   },
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-12-31",
+    "revenue_musd": 3962.3,
+    "ebitda_musd": 1091.1,
+    "gross_profit_musd": 2210.0,
+    "net_income_musd": 792.6,
+    "fcf_musd": 814.8,
+    "net_debt_musd": 1515.0,
+    "revenue_growth_pct": 11.5,
+    "gross_margin_pct": 55.8,
+    "ebitda_margin_pct": 27.5,
+    "fcf_margin_pct": 20.6,
+    "operating_income_musd": 1036.8,
+    "cfo_musd": 930.4,
+    "capex_musd": 115.6,
+    "capex_pct_revenue": 2.9,
+    "dividends_musd": null,
+    "buybacks_musd": 175.0,
+    "shareholder_returns_musd": 175.0,
+    "r_and_d_musd": 21.4,
+    "r_and_d_pct_revenue": 0.5,
+    "net_debt_to_ebitda_x": 1.39
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-12-31",
+    "revenue_musd": 4102.1,
+    "ebitda_musd": 1091.8,
+    "gross_profit_musd": 2410.3,
+    "net_income_musd": 950.1,
+    "fcf_musd": 923.1,
+    "net_debt_musd": 1168.9,
+    "revenue_growth_pct": 3.5,
+    "gross_margin_pct": 58.8,
+    "ebitda_margin_pct": 26.6,
+    "fcf_margin_pct": 22.5,
+    "operating_income_musd": 1021.9,
+    "cfo_musd": 992.5,
+    "capex_musd": 69.3,
+    "capex_pct_revenue": 1.7,
+    "dividends_musd": null,
+    "buybacks_musd": 552.5,
+    "shareholder_returns_musd": 552.5,
+    "r_and_d_musd": 25.6,
+    "r_and_d_pct_revenue": 0.6,
+    "net_debt_to_ebitda_x": 1.07
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-12-31",
+    "revenue_musd": 4040.6,
+    "ebitda_musd": 535.8,
+    "gross_profit_musd": 2357.1,
+    "net_income_musd": -81.2,
+    "fcf_musd": 659.2,
+    "net_debt_musd": 1100.5,
+    "revenue_growth_pct": -1.5,
+    "gross_margin_pct": 58.3,
+    "ebitda_margin_pct": 13.3,
+    "fcf_margin_pct": 16.3,
+    "operating_income_musd": 149.5,
+    "cfo_musd": 710.4,
+    "capex_musd": 51.2,
+    "capex_pct_revenue": 1.3,
+    "dividends_musd": null,
+    "buybacks_musd": 582.3,
+    "shareholder_returns_musd": 582.3,
+    "r_and_d_musd": 29.6,
+    "r_and_d_pct_revenue": 0.7,
+    "net_debt_to_ebitda_x": 2.05
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 4176.8,
+    "growth_pct": 3.4,
+    "n_analysts": 13
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 4335.6,
+    "growth_pct": 3.8,
+    "n_analysts": 13
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": 4.4,
+   "latest_ebitda_margin_pct": 13.3,
+   "net_debt_to_ebitda_x": 1.58
+  },
+  "market": {
+   "name": "Crocs, Inc.",
+   "market_cap_musd": 7365.8,
+   "enterprise_value_musd": 8865.5,
+   "ev_to_ebitda_x": 9.361,
+   "ev_to_revenue_x": 2.162,
+   "trailing_pe_x": 12.203788,
+   "employees": 8010,
+   "hq": "Broomfield, CO, United States",
+   "sector": "Consumer Cyclical",
+   "industry": "Footwear & Accessories",
+   "website": "https://www.crocs.com",
+   "pct_held_insiders": 0.03165,
+   "pct_held_institutions": 1.0973
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-06",
+  "officers": [
+   {
+    "name": "Mr. Andrew  Rees",
+    "title": "CEO & Director",
+    "age": 58,
+    "yearBorn": 1967
+   },
+   {
+    "name": "Mr. Patraic  Reagan",
+    "title": "Executive VP & CFO",
+    "age": 53,
+    "yearBorn": 1972
+   },
+   {
+    "name": "Mr. Terence  Reilly",
+    "title": "Executive VP & Chief Brand Officer",
+    "age": 57,
+    "yearBorn": 1968
+   },
+   {
+    "name": "Ms. Anne  Mehlman",
+    "title": "Executive VP & Brand President for Crocs",
+    "age": 44,
+    "yearBorn": 1981
+   },
+   {
+    "name": "Mr. Rupert  Campbell",
+    "title": "Executive VP & President of the Heydude Brand",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Thomas  Britt",
+    "title": "Executive VP & Chief Information Officer",
+    "age": 61,
+    "yearBorn": 1964
+   },
+   {
+    "name": "Ms. Abigail Kathleen Ritter",
+    "title": "Senior Manager of Investor Relations & Strategic Finance",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Sara  Hoverstock",
+    "title": "Executive VP & Chief Legal Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Shannon  Sisler",
+    "title": "Executive VP & Chief People Officer",
+    "age": 50,
+    "yearBorn": 1975
+   },
+   {
+    "name": "Mr. Erik  Olson",
+    "title": "Senior Vice President of Global Sourcing & Product Execution",
+    "age": null,
+    "yearBorn": null
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.098900005,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "FMR, LLC",
+    "pct_held": 0.0729,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.0471,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "American Century Companies Inc",
+    "pct_held": 0.0454,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.045300003,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "LSV Asset Management",
+    "pct_held": 0.0401,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.035099998,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Franklin Templeton, Inc.",
+    "pct_held": 0.0298,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Fuller & Thaler Asset Management Inc.",
+    "pct_held": 0.0276,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Geode Capital Management, LLC",
+    "pct_held": 0.0256,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.03165,
+  "pct_held_institutions": 1.0973,
+  "business_summary": "Crocs, Inc. together with its subsidiaries, designs, develops, manufactures, markets, distributes, and sells casual lifestyle footwear and accessories for men, women, and kids under the Crocs and HEYDUDE Brands in the United States and internationally. The company offers various footwear products, including clogs, sandals, loafers, classics, fuzz, platforms, boots, sandals, slides, slippers, sneakers, flip flops, and flats, as well as totes, backpacks, belt bags, socks, bag charms, cases, attachments, cartoon characters products, and touchland and other accessories. It sells its products through wholesalers, retail stores, e-commerce sites, third-party marketplaces, outlet stores, and kiosks/store-in-store locations. Crocs, Inc. was founded in 1999 and is headquartered in Broomfield, Colorado."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-1": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 1 - BASIS OF PRESENTATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES"
+  },
+  "10K-NOTE-2": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 2 - RECENT ACCOUNTING PRONOUNCEMENTS"
+  },
+  "10K-NOTE-3": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 3 - PROPERTY AND EQUIPMENT, NET"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 4 - GOODWILL AND INTANGIBLE ASSETS, NET"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 5 - ACCRUED EXPENSES AND OTHER LIABILITIES"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 6 - LEASES"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 7 - FAIR VALUE MEASUREMENTS"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 8 - DERIVATIVE FINANCIAL INSTRUMENTS"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 9 - BORROWINGS"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 10 - EQUITY"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 11 - REVENUES"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 12 - SHARE-BASED COMPENSATION"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 13 - INCOME TAXES"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 14 - EARNINGS PER SHARE"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 15 - COMMITMENTS AND CONTINGENCIES"
+  },
+  "10K-NOTE-16": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 16 - OPERATING SEGMENTS AND GEOGRAPHIC INFORMATION"
+  },
+  "10K-NOTE-17": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 17 - LEGAL PROCEEDINGS"
+  },
+  "10K-NOTE-18": {
+   "form": "10-K",
+   "date": "2026-02-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 18 - EMPLOYEE BENEFIT PLAN"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-10-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000058/crox-20261029.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2026-04-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000020/crox-20260423.htm",
+   "title": "Proxy statement (DEF 14A)"
+  }
+ },
+ "kpi_mode": "adaptive",
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "footwear unit sales average footwear selling price",
+    "doc_ids": [
+     "10K-ITEM7"
+    ]
+   },
+   "result_chars": 3015
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "footwear unit sales 2025",
+    "doc_ids": [
+     "10K-ITEM7"
+    ]
+   },
+   "result_chars": 3021
+  },
+  {
+   "tool": "list_documents",
+   "args": {},
+   "result_chars": 2541
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "net leverage",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 3443
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "10K-ITEM7",
+    "page": 4
+   },
+   "result_chars": 6117
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "10K-ITEM7",
+    "page": 3
+   },
+   "result_chars": 6139
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "10K-ITEM7",
+    "page": 2
+   },
+   "result_chars": 6203
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 2,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q2.tile4: number '65' not found in source or data\n- q3.c1: value 3325.807 for 'Crocs Brand' not found in source or data\n- RULE controlling_holder (mandatory): a holder group controls about 67% of voting power (PROXY): use the ownership_management module (who controls, share classes, management ages)"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "67%",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 3023
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "beneficial ownership blackrock",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 3046
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "class voting power",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 2000
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "one vote per share",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 3007
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "andrew rees patraic reagan age",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 2806
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "3,325.8",
+    "doc_ids": [
+     "10K-ITEM7",
+     "10K-ITEM1"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- RULE controlling_holder (mandatory): a holder group controls about 67% of voting power (PROXY): use the ownership_management module (who controls, share classes, management ages)"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "67 voting",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 2006
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "our future growth may be dependent in part on heydude",
+    "doc_ids": [
+     "10K-ITEM1A"
+    ]
+   },
+   "result_chars": 3067
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "rule 14a-19 67%",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 1001
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "3,325.8 714.8",
+    "doc_ids": [
+     "10K-ITEM1",
+     "10K-ITEM7",
+     "ER"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- RULE controlling_holder (mandatory): a holder group controls about 67% of voting power (PROXY): use the ownership_management module (who controls, share classes, management ages)"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "we also repaid $21 million",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 2106
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "5% stockholders common stock",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 3112
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "acquisition completed",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q1 (business overview) uses only 52% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\n- Q3 uses only 46% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 0,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 25,
+ "submissions": 5,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8967133620689656,
+   "natural_fill": 0.522
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9708512931034483,
+   "natural_fill": 0.971
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.691864224137931,
+   "natural_fill": 0.46
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8432650862068966,
+   "natural_fill": 0.698
+  }
+ ],
+ "usage": {
+  "input_tokens": 603568,
+  "output_tokens": 14748,
+  "calls": 17,
+  "cached_calls": 0,
+  "cache_read_tokens": 518816
+ },
+ "seconds": 220.9
+}

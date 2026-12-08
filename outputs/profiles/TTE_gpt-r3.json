@@ -1,0 +1,1757 @@
+{
+ "ticker": "TTE",
+ "provider": "openai",
+ "model": "gpt-6.2-sol",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "TotalEnergies SE",
+   "ticker": "TTE",
+   "sector": "Energy",
+   "one_liner": "Integrated energy major spanning oil and gas production, LNG, refining, fuel marketing and power"
+  },
+  "fingerprint": {
+   "business_model": "Global integrated energy major with a low-cost upstream portfolio, gas-to-LNG integration and a growing power platform",
+   "revenue_model": "mixed",
+   "customer_type": "mixed",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 5,
+   "foreign_revenue_pct": 77.2,
+   "management_kpis": [
+    "Hydrocarbon production",
+    "Upstream operating cost",
+    "LNG sales",
+    "Net electricity production",
+    "Net investments",
+    "CFFO",
+    "ROACE",
+    "Gearing"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Signed U.S. and Malaysian gas acquisitions; closed EPH power-platform investment and Nigerian oil divestment; signed KKR renewables JV expansion"
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "TotalEnergies produces and markets oil, gas, biofuels, renewables and electricity. Its businesses span upstream production, LNG, power, refining and chemicals, and fuel marketing.",
+   "description_source": {
+    "doc_id": "NEWS-2",
+    "quote": "TotalEnergies is a global integrated energy company that produces and markets energies: oil and biofuels, natural gas, biogas and low-carbon hydrogen, renewables and electricity."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Upstream growth",
+       "text": "Q3 FY2026 output grew more than 4% YoY excluding Middle East disruptions, driven by project ramp-ups.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Excluding the Middle East impact, production growth exceeds 4% year-on-year, supported by the ramp-up of projects launched since 2025."
+       }
+      },
+      {
+       "lead": "U.S. LNG scale",
+       "text": "Exported 19 Mt in FY2025, including 14 Mt to Europe.",
+       "source": {
+        "doc_id": "NEWS-2",
+        "quote": "TotalEnergies is the number one exporter of U.S. LNG with 19 million tons exported in 2025, representing 18% of the whole U.S. production, out of which 14 million tons for Europe."
+       }
+      },
+      {
+       "lead": "Downstream reach",
+       "text": "Q3 FY2026 petroleum product sales were 3,972 kb/d, including bulk sales and trading.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "3,972 4,011 -1% 4,510 Total 4,159 4,418 -6%\n consolidated sales"
+       }
+      },
+      {
+       "lead": "Sales geography",
+       "text": "France generated $45.9bn of FY2025 external sales versus $90.6bn in the rest of Europe.",
+       "source": {
+        "doc_id": "20F-NOTE-5",
+        "quote": "External sales 45,866 90,558 \n 14,463 20,012 30,297 201,196"
+       }
+      },
+      {
+       "lead": "Power footprint",
+       "text": "Installed net generation capacity reached 33.8 GW at 30-Sep-2026, led by solar and gas.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Total 14.9 4.4 0.5 12.3 1.7 33.8 14.8 4.4 0.5 12.2 1.5 33.4"
+       }
+      },
+      {
+       "lead": "European renewables",
+       "text": "Signed for Shell's 4 GW renewables portfolio in Aug-2026; the signing release did not report closing.",
+       "source": {
+        "doc_id": "NEWS-10",
+        "quote": "The acquisition of a 4 GW renewables portfolio from Shell"
+       }
+      },
+      {
+       "lead": "Papua LNG pipeline",
+       "text": "Completed EPC tendering in Sep-2026; recommendations await co-venturer approval, with final investment decision still ahead at announcement.",
+       "source": {
+        "doc_id": "NEWS-8",
+        "quote": "Completion of the EPC tendering process, with\n contract award recommendations now ready to be approved by the co-venturers."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "USD unless otherwise noted; adjusted EBITDA and net investments are company-defined",
+   "chart": {
+    "series": [
+     "revenue",
+     "shareholder_returns"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "net_income"
+    },
+    {
+     "data": "cfo"
+    },
+    {
+     "label": "Adjusted EBITDA",
+     "unit": "$m",
+     "values": {
+      "FY2023": "50,030",
+      "FY2024": "43,143",
+      "FY2025": "40,555"
+     },
+     "source": {
+      "doc_id": "20F-ITEM5",
+      "quote": "Adjusted EBITDA (1) 40,555 43,143 50,030"
+     }
+    },
+    {
+     "label": "Net investments",
+     "unit": "$m",
+     "values": {
+      "FY2023": "16,837",
+      "FY2024": "17,829",
+      "FY2025": "17,091"
+     },
+     "source": {
+      "doc_id": "20F-ITEM5",
+      "quote": "Net investments (1) 17,091 17,829 16,837"
+     }
+    },
+    {
+     "label": "Hydrocarbon production",
+     "unit": "kboe/d",
+     "values": {
+      "FY2023": "2,483",
+      "FY2024": "2,434",
+      "FY2025": "2,529"
+     },
+     "source": {
+      "doc_id": "20F-ITEM5",
+      "quote": "Hydrocarbon production (kboe/d) 2,529 2,434 2,483"
+     }
+    },
+    {
+     "label": "Net electricity production",
+     "unit": "TWh",
+     "values": {
+      "FY2025": "48"
+     },
+     "source": {
+      "doc_id": "20F-ITEM5",
+      "quote": "Net electricity production reached 48\u202fTWh, up 17% year\u2011on\u2011year, helping reduce the average carbon intensity of all energy products sold to customers (\u201118.5% versus 2015)."
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Oil and gas output",
+     "value": "2.474",
+     "sub": "Mboe/d in Q3 FY2026",
+     "basis": "filing",
+     "why": "Latest quarterly upstream run rate",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Oil & Gas production reached 2.474 Mboe/d in the third quarter, up more than 3% quarter-to-quarter"
+     }
+    },
+    {
+     "label": "Upstream opex",
+     "value": "$4.7/boe",
+     "sub": "Q3 FY2026",
+     "basis": "filing",
+     "why": "Unit cost frames resilience to lower oil prices",
+     "source": {
+      "doc_id": "ER",
+      "quote": "with operating costs of $4.7/boe, anchored below $5/boe."
+     }
+    },
+    {
+     "label": "Net investment guidance",
+     "value": "~$15bn",
+     "sub": "FY2026, confirmed at Q3",
+     "basis": "filing",
+     "why": "Shows capital needs alongside shareholder returns",
+     "source": {
+      "doc_id": "ER",
+      "quote": "The Company confirms its planned investments for the year, for a net amount of around $15 billion over 2026, in line with the annual guidance."
+     }
+    },
+    {
+     "label": "LNG price outlook",
+     "value": ">$14",
+     "sub": "Per MBtu, Q4 FY2026",
+     "basis": "filing",
+     "why": "Forward realization reflects lagged commodity pricing",
+     "source": {
+      "doc_id": "ER",
+      "quote": "TotalEnergies anticipates an increasing average LNG selling price of above $14/Mbtu for the fourth quarter of 2026."
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Where earnings come from",
+   "subtitle": "FY2025 segment profit mix; Q3 FY2026 trading update",
+   "rationale": "Adjusted net operating income avoids understating upstream and LNG in an integrated model; shares use the $18,474m FY2025 business-segment total before Corporate.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2025 adjusted net operating income by segment",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Exploration & Production",
+       "value": 45.5,
+       "raw_value": 8399
+      },
+      {
+       "label": "Integrated LNG",
+       "value": 22.2,
+       "raw_value": 4109
+      },
+      {
+       "label": "Integrated Power",
+       "value": 12.0,
+       "raw_value": 2215
+      },
+      {
+       "label": "Refining & Chemicals",
+       "value": 12.9,
+       "raw_value": 2378
+      },
+      {
+       "label": "Marketing & Services",
+       "value": 7.4,
+       "raw_value": 1373
+      }
+     ],
+     "source": {
+      "doc_id": "20F-NOTE-4",
+      "quote": "Adjusted net operating income \n 8,399 4,109 2,215 2,378 1,373 \n (647) \u2013 17,827"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Refining uplift",
+       "text": "Q3 FY2026 downstream cash flow reached $4.6bn as refiners captured high margins on greater throughput.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Downstream achieved a record quarter with adjusted net operating income of $4.1 billion and cash flow of $4.6 billion, up close to $2 billion compared to the previous quarter."
+       }
+      },
+      {
+       "lead": "Cash returns",
+       "text": "Board authorized $2.5bn of buybacks in each of Q4 FY2026 and Q1 FY2027; interim dividend \u20ac0.90/share.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "the Board confirmed a third interim dividend of \u20ac0.90/share for fiscal year 2026, up 5.9% compared to 2025, and it authorized share buybacks for cancellation of $2.5 billion for the fourth quarter as well as for the first quarter 2027."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Commodity reversal",
+       "text": "A $10/b liquids-price move can swing annual operating cash flow by $2.8bn at $60 to $70 Brent.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Average +/- +/- +/-\n liquids price (17) 10 $/b 2.3 B$ 2.8 B$"
+       }
+      },
+      {
+       "lead": "Hormuz disruption",
+       "text": "Middle East conflict still affected under 5% of production at the Q3 update, mainly through constrained LNG exports.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "The impact of the conflict on production is currently decreasing compared to the third quarter and represents less than 5% of the Company\u2019s total production, primarily related to limited exports of LNG volumes via the Strait of Hormuz."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "recent_mna",
+   "title": "Portfolio rotation and deals",
+   "subtitle": "Selected FY2026 announcements and closings",
+   "rationale": "Recent transactions add operated gas supply and flexible generation while recycling capital from oil and developed renewables.",
+   "components": [
+    {
+     "type": "timeline",
+     "title": "Key transactions",
+     "events": [
+      {
+       "date": "Nov-2026",
+       "title": "Continental Resources gas",
+       "detail": "Signed U.S. upstream deal; no closing reported. Expected net addition of approximately 150 MMscf/d by 2032.",
+       "source": {
+        "doc_id": "NEWS-2",
+        "quote": "The transaction is expected to add approximately 150 MMscf/d 1 (equivalent to around 26 kboe/d) to TotalEnergies\u2019 net gas production in the United States by 2032."
+       }
+      },
+      {
+       "date": "Nov-2026",
+       "title": "Malaysia offshore gas",
+       "detail": "2 Nov: signed for 30% operated interests in Lang Lebah and B14; pending regulatory approvals.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "Upon completion of the transactions, which are subject to regulatory approvals, TotalEnergies will hold a 30% operated interest in both fields, alongside PTTEP (25%), KUFPEC (25%) and PCSB (20%)."
+       }
+      },
+      {
+       "date": "Oct-2026",
+       "title": "Renaissance JV oil exit",
+       "detail": "27 Oct: closed $800m sale of 10% interest to Vaaris; retained economics in three gas licenses.",
+       "source": {
+        "doc_id": "NEWS-4",
+        "quote": "Paris, October 27, 2026 - TotalEnergies announces that its subsidiary TotalEnergies EP Nigeria (TEPNG) has completed the divestment of its 10% non-operated interest in the Renaissance JV licenses to Vaaris for an aggregate amount of US$ 800 million."
+       }
+      },
+      {
+       "date": "Oct-2026",
+       "title": "KKR U.S. solar JV expansion",
+       "detail": "Signed to add Texas and Ohio solar at $1.2bn portfolio EV; closing expected in FY2026 subject to conditions.",
+       "source": {
+        "doc_id": "NEWS-3",
+        "quote": "The transaction reflects an enterprise value of $1.2 billion for the portfolio."
+       }
+      },
+      {
+       "date": "Apr-2026",
+       "title": "EPH flexible power platform",
+       "detail": "29 Apr: closed acquisition of 50% of EPH's Western European flexible generation platform, creating TTEP.",
+       "source": {
+        "doc_id": "NEWS-14",
+        "quote": "Paris, April 29, 2026 - TotalEnergies announces the completion of the acquisition agreed on 16 November 2025 of 50% of EPH\u2019s flexible power generation platform in Western Europe."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Nigeria farm-out",
+       "text": "30 Oct: signed OPL257 farm-out to SAPETRO; TotalEnergies will retain operatorship on completion.",
+       "source": {
+        "doc_id": "NEWS-6",
+        "quote": "Paris, October 30, 2026 - TotalEnergies has signed a Farm-Out Agreement to sell to South Atlantic Petroleum Limited (\u201cSAPETRO\u201d) a 40% participating interest in offshore block OPL257, Nigeria."
+       }
+      },
+      {
+       "lead": "Chevron offshore leases",
+       "text": "28 Oct: announced acquisition of 25% in 26 Chevron-operated U.S. offshore exploration leases.",
+       "source": {
+        "doc_id": "NEWS-5",
+        "quote": "Paris, October 28, 2026 - TotalEnergies announces the acquisition of a 25% working interest in 26 Chevron-operated exploration leases offshore the United States."
+       }
+      },
+      {
+       "lead": "Namibia operatorship",
+       "text": "3 Sep: closed Galp swap, taking a 40% operated stake in Namibia's Mopane discovery license.",
+       "source": {
+        "doc_id": "NEWS-7",
+        "quote": "TotalEnergies acquires from Galp a 40% operated\n interest in the PEL83 license, holding the Mopane discovery, and;"
+       }
+      },
+      {
+       "lead": "Masdar Asian renewables",
+       "text": "2 Apr: signed binding agreement for $2.2bn 50/50 JV across nine Asian countries.",
+       "source": {
+        "doc_id": "NEWS-13",
+        "quote": "have signed a binding agreement to establish a $2.2bn 50/50 joint venture (JV) that will merge their onshore renewable activities in nine countries across Asia."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "At 30-Sep-2026, net debt excluding leases was $13.8bn and gearing was 9.1%, versus 13.1% at 30-Jun-2026.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "Net 13,792 19,710 24,553\n debt ( a )\n Shareholders\u2019 132,698 128,408 115,281\n equity (TotalEnergies share)\n Non-controlling 4,268 2,545 2,384\n interests\n Shareholders' 136,966 130,953 117,665\n equity (b)\n Gearing 9.1% 13.1% 17.3%"
+    }
+   },
+   {
+    "text": "EPH became a strategic shareholder through share consideration representing approximately 4.2% of TotalEnergies' capital at closing.",
+    "source": {
+     "doc_id": "NEWS-14",
+     "quote": "the TotalEnergies SE Board of Directors has approved the issuance of around 95.4 million shares to EPH, representing approximately 4.2% of TotalEnergies\u2019 share capital, making EPH one of the Company\u2019s main shareholders."
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 34,
+  "n_verified": 34,
+  "verified_share": 1.0,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "TotalEnergies produces and markets oil, gas, biofuels, renewables and electricity. Its businesses span upstream production, LNG, power, refining and chemicals, and fuel marketing.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Upstream growth Q3 FY2026 output grew more than 4% YoY excluding Middle East disruptions, driven by project ramp-ups.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "U.S. LNG scale Exported 19 Mt in FY2025, including 14 Mt to Europe.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Downstream reach Q3 FY2026 petroleum product sales were 3,972 kb/d, including bulk sales and trading.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Sales geography France generated $45.9bn of FY2025 external sales versus $90.6bn in the rest of Europe.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "Power footprint Installed net generation capacity reached 33.8 GW at 30-Sep-2026, led by solar and gas.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "European renewables Signed for Shell's 4 GW renewables portfolio in Aug-2026; the signing release did not report closing.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b7",
+    "text": "Papua LNG pipeline Completed EPC tendering in Sep-2026; recommendations await co-venturer approval, with final investment decision still ahead at announcement.",
+    "verified": true
+   },
+   {
+    "where": "q2.row3.row1",
+    "text": "Adjusted EBITDA | 50,030 | 43,143 | 40,555",
+    "verified": true
+   },
+   {
+    "where": "q2.row4.row1",
+    "text": "Net investments | 16,837 | 17,829 | 17,091",
+    "verified": true
+   },
+   {
+    "where": "q2.row5.row1",
+    "text": "Hydrocarbon production | 2,483 | 2,434 | 2,529",
+    "verified": true
+   },
+   {
+    "where": "q2.row6.row1",
+    "text": "Net electricity production | 48",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "2.474 Mboe/d in Q3 FY2026",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "$4.7/boe Q3 FY2026",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "~$15bn FY2026, confirmed at Q3",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": ">$14 Per MBtu, Q4 FY2026",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Exploration & Production: 45.5",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Integrated LNG: 22.2",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Integrated Power: 12.0",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Refining & Chemicals: 12.9",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Marketing & Services: 7.4",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b1",
+    "text": "Refining uplift Q3 FY2026 downstream cash flow reached $4.6bn as refiners captured high margins on greater throughput.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b2",
+    "text": "Cash returns Board authorized $2.5bn of buybacks in each of Q4 FY2026 and Q1 FY2027; interim dividend \u20ac0.90/share.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e1",
+    "text": "Continental Resources gas. Signed U.S. upstream deal; no closing reported. Expected net addition of approximately 150 MMscf/d by 2032.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e2",
+    "text": "Malaysia offshore gas. 2 Nov: signed for 30% operated interests in Lang Lebah and B14; pending regulatory approvals.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e3",
+    "text": "Renaissance JV oil exit. 27 Oct: closed $800m sale of 10% interest to Vaaris; retained economics in three gas licenses.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e4",
+    "text": "KKR U.S. solar JV expansion. Signed to add Texas and Ohio solar at $1.2bn portfolio EV; closing expected in FY2026 subject to conditions.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e5",
+    "text": "EPH flexible power platform. 29 Apr: closed acquisition of 50% of EPH's Western European flexible generation platform, creating TTEP.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b1",
+    "text": "Nigeria farm-out 30 Oct: signed OPL257 farm-out to SAPETRO; TotalEnergies will retain operatorship on completion.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b2",
+    "text": "Chevron offshore leases 28 Oct: announced acquisition of 25% in 26 Chevron-operated U.S. offshore exploration leases.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b3",
+    "text": "Namibia operatorship 3 Sep: closed Galp swap, taking a 40% operated stake in Namibia's Mopane discovery license.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b4",
+    "text": "Masdar Asian renewables 2 Apr: signed binding agreement for $2.2bn 50/50 JV across nine Asian countries.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "At 30-Sep-2026, net debt excluding leases was $13.8bn and gearing was 9.1%, versus 13.1% at 30-Jun-2026.",
+    "verified": true
+   },
+   {
+    "where": "also.b2",
+    "text": "EPH became a strategic shareholder through share consideration representing approximately 4.2% of TotalEnergies' capital at closing.",
+    "verified": true
+   }
+  ],
+  "problems": [],
+  "rule_violations": [],
+  "duplicates": [],
+  "style": []
+ },
+ "profile": {
+  "company": {
+   "name": "TotalEnergies SE",
+   "ticker": "TTE",
+   "sector": "Energy",
+   "one_liner": "Integrated energy major spanning oil and gas production, LNG, refining, fuel marketing and power"
+  },
+  "fingerprint": {
+   "business_model": "Global integrated energy major with a low-cost upstream portfolio, gas-to-LNG integration and a growing power platform",
+   "revenue_model": "mixed",
+   "customer_type": "mixed",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 5,
+   "foreign_revenue_pct": 77.2,
+   "management_kpis": [
+    "Hydrocarbon production",
+    "Upstream operating cost",
+    "LNG sales",
+    "Net electricity production",
+    "Net investments",
+    "CFFO",
+    "ROACE",
+    "Gearing"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Signed U.S. and Malaysian gas acquisitions; closed EPH power-platform investment and Nigerian oil divestment; signed KKR renewables JV expansion"
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "TotalEnergies produces and markets oil, gas, biofuels, renewables and electricity. Its businesses span upstream production, LNG, power, refining and chemicals, and fuel marketing.",
+   "description_source": {
+    "doc_id": "NEWS-2",
+    "quote": "TotalEnergies is a global integrated energy company that produces and markets energies: oil and biofuels, natural gas, biogas and low-carbon hydrogen, renewables and electricity."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Upstream growth",
+       "text": "Q3 FY2026 output grew more than 4% YoY excluding Middle East disruptions, driven by project ramp-ups.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Excluding the Middle East impact, production growth exceeds 4% year-on-year, supported by the ramp-up of projects launched since 2025."
+       }
+      },
+      {
+       "lead": "U.S. LNG scale",
+       "text": "Exported 19 Mt in FY2025, including 14 Mt to Europe.",
+       "source": {
+        "doc_id": "NEWS-2",
+        "quote": "TotalEnergies is the number one exporter of U.S. LNG with 19 million tons exported in 2025, representing 18% of the whole U.S. production, out of which 14 million tons for Europe."
+       }
+      },
+      {
+       "lead": "Downstream reach",
+       "text": "Q3 FY2026 petroleum product sales were 3,972 kb/d, including bulk sales and trading.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "3,972 4,011 -1% 4,510 Total 4,159 4,418 -6%\n consolidated sales"
+       }
+      },
+      {
+       "lead": "Sales geography",
+       "text": "France generated $45.9bn of FY2025 external sales versus $90.6bn in the rest of Europe.",
+       "source": {
+        "doc_id": "20F-NOTE-5",
+        "quote": "External sales 45,866 90,558 \n 14,463 20,012 30,297 201,196"
+       }
+      },
+      {
+       "lead": "Power footprint",
+       "text": "Installed net generation capacity reached 33.8 GW at 30-Sep-2026, led by solar and gas.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Total 14.9 4.4 0.5 12.3 1.7 33.8 14.8 4.4 0.5 12.2 1.5 33.4"
+       }
+      },
+      {
+       "lead": "European renewables",
+       "text": "Signed for Shell's 4 GW renewables portfolio in Aug-2026; the signing release did not report closing.",
+       "source": {
+        "doc_id": "NEWS-10",
+        "quote": "The acquisition of a 4 GW renewables portfolio from Shell"
+       }
+      },
+      {
+       "lead": "Papua LNG pipeline",
+       "text": "Completed EPC tendering in Sep-2026; recommendations await co-venturer approval, with final investment decision still ahead at announcement.",
+       "source": {
+        "doc_id": "NEWS-8",
+        "quote": "Completion of the EPC tendering process, with\n contract award recommendations now ready to be approved by the co-venturers."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "USD unless otherwise noted; adjusted EBITDA and net investments are company-defined",
+   "chart": {
+    "series": [
+     "revenue",
+     "shareholder_returns"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "net_income"
+    },
+    {
+     "data": "cfo"
+    },
+    {
+     "label": "Adjusted EBITDA",
+     "unit": "$m",
+     "values": {
+      "FY2023": "50,030",
+      "FY2024": "43,143",
+      "FY2025": "40,555"
+     },
+     "source": {
+      "doc_id": "20F-ITEM5",
+      "quote": "Adjusted EBITDA (1) 40,555 43,143 50,030"
+     }
+    },
+    {
+     "label": "Net investments",
+     "unit": "$m",
+     "values": {
+      "FY2023": "16,837",
+      "FY2024": "17,829",
+      "FY2025": "17,091"
+     },
+     "source": {
+      "doc_id": "20F-ITEM5",
+      "quote": "Net investments (1) 17,091 17,829 16,837"
+     }
+    },
+    {
+     "label": "Hydrocarbon production",
+     "unit": "kboe/d",
+     "values": {
+      "FY2023": "2,483",
+      "FY2024": "2,434",
+      "FY2025": "2,529"
+     },
+     "source": {
+      "doc_id": "20F-ITEM5",
+      "quote": "Hydrocarbon production (kboe/d) 2,529 2,434 2,483"
+     }
+    },
+    {
+     "label": "Net electricity production",
+     "unit": "TWh",
+     "values": {
+      "FY2025": "48"
+     },
+     "source": {
+      "doc_id": "20F-ITEM5",
+      "quote": "Net electricity production reached 48\u202fTWh, up 17% year\u2011on\u2011year, helping reduce the average carbon intensity of all energy products sold to customers (\u201118.5% versus 2015)."
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Oil and gas output",
+     "value": "2.474",
+     "sub": "Mboe/d in Q3 FY2026",
+     "basis": "filing",
+     "why": "Latest quarterly upstream run rate",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Oil & Gas production reached 2.474 Mboe/d in the third quarter, up more than 3% quarter-to-quarter"
+     }
+    },
+    {
+     "label": "Upstream opex",
+     "value": "$4.7/boe",
+     "sub": "Q3 FY2026",
+     "basis": "filing",
+     "why": "Unit cost frames resilience to lower oil prices",
+     "source": {
+      "doc_id": "ER",
+      "quote": "with operating costs of $4.7/boe, anchored below $5/boe."
+     }
+    },
+    {
+     "label": "Net investment guidance",
+     "value": "~$15bn",
+     "sub": "FY2026, confirmed at Q3",
+     "basis": "filing",
+     "why": "Shows capital needs alongside shareholder returns",
+     "source": {
+      "doc_id": "ER",
+      "quote": "The Company confirms its planned investments for the year, for a net amount of around $15 billion over 2026, in line with the annual guidance."
+     }
+    },
+    {
+     "label": "LNG price outlook",
+     "value": ">$14",
+     "sub": "Per MBtu, Q4 FY2026",
+     "basis": "filing",
+     "why": "Forward realization reflects lagged commodity pricing",
+     "source": {
+      "doc_id": "ER",
+      "quote": "TotalEnergies anticipates an increasing average LNG selling price of above $14/Mbtu for the fourth quarter of 2026."
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Where earnings come from",
+   "subtitle": "FY2025 segment profit mix; Q3 FY2026 trading update",
+   "rationale": "Adjusted net operating income avoids understating upstream and LNG in an integrated model; shares use the $18,474m FY2025 business-segment total before Corporate.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2025 adjusted net operating income by segment",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Exploration & Production",
+       "value": 45.5,
+       "raw_value": 8399
+      },
+      {
+       "label": "Integrated LNG",
+       "value": 22.2,
+       "raw_value": 4109
+      },
+      {
+       "label": "Integrated Power",
+       "value": 12.0,
+       "raw_value": 2215
+      },
+      {
+       "label": "Refining & Chemicals",
+       "value": 12.9,
+       "raw_value": 2378
+      },
+      {
+       "label": "Marketing & Services",
+       "value": 7.4,
+       "raw_value": 1373
+      }
+     ],
+     "source": {
+      "doc_id": "20F-NOTE-4",
+      "quote": "Adjusted net operating income \n 8,399 4,109 2,215 2,378 1,373 \n (647) \u2013 17,827"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Refining uplift",
+       "text": "Q3 FY2026 downstream cash flow reached $4.6bn as refiners captured high margins on greater throughput.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Downstream achieved a record quarter with adjusted net operating income of $4.1 billion and cash flow of $4.6 billion, up close to $2 billion compared to the previous quarter."
+       }
+      },
+      {
+       "lead": "Cash returns",
+       "text": "Board authorized $2.5bn of buybacks in each of Q4 FY2026 and Q1 FY2027; interim dividend \u20ac0.90/share.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "the Board confirmed a third interim dividend of \u20ac0.90/share for fiscal year 2026, up 5.9% compared to 2025, and it authorized share buybacks for cancellation of $2.5 billion for the fourth quarter as well as for the first quarter 2027."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Commodity reversal",
+       "text": "A $10/b liquids-price move can swing annual operating cash flow by $2.8bn at $60 to $70 Brent.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Average +/- +/- +/-\n liquids price (17) 10 $/b 2.3 B$ 2.8 B$"
+       }
+      },
+      {
+       "lead": "Hormuz disruption",
+       "text": "Middle East conflict still affected under 5% of production at the Q3 update, mainly through constrained LNG exports.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "The impact of the conflict on production is currently decreasing compared to the third quarter and represents less than 5% of the Company\u2019s total production, primarily related to limited exports of LNG volumes via the Strait of Hormuz."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "recent_mna",
+   "title": "Portfolio rotation and deals",
+   "subtitle": "Selected FY2026 announcements and closings",
+   "rationale": "Recent transactions add operated gas supply and flexible generation while recycling capital from oil and developed renewables.",
+   "components": [
+    {
+     "type": "timeline",
+     "title": "Key transactions",
+     "events": [
+      {
+       "date": "Nov-2026",
+       "title": "Continental Resources gas",
+       "detail": "Signed U.S. upstream deal; no closing reported. Expected net addition of approximately 150 MMscf/d by 2032.",
+       "source": {
+        "doc_id": "NEWS-2",
+        "quote": "The transaction is expected to add approximately 150 MMscf/d 1 (equivalent to around 26 kboe/d) to TotalEnergies\u2019 net gas production in the United States by 2032."
+       }
+      },
+      {
+       "date": "Nov-2026",
+       "title": "Malaysia offshore gas",
+       "detail": "2 Nov: signed for 30% operated interests in Lang Lebah and B14; pending regulatory approvals.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "Upon completion of the transactions, which are subject to regulatory approvals, TotalEnergies will hold a 30% operated interest in both fields, alongside PTTEP (25%), KUFPEC (25%) and PCSB (20%)."
+       }
+      },
+      {
+       "date": "Oct-2026",
+       "title": "Renaissance JV oil exit",
+       "detail": "27 Oct: closed $800m sale of 10% interest to Vaaris; retained economics in three gas licenses.",
+       "source": {
+        "doc_id": "NEWS-4",
+        "quote": "Paris, October 27, 2026 - TotalEnergies announces that its subsidiary TotalEnergies EP Nigeria (TEPNG) has completed the divestment of its 10% non-operated interest in the Renaissance JV licenses to Vaaris for an aggregate amount of US$ 800 million."
+       }
+      },
+      {
+       "date": "Oct-2026",
+       "title": "KKR U.S. solar JV expansion",
+       "detail": "Signed to add Texas and Ohio solar at $1.2bn portfolio EV; closing expected in FY2026 subject to conditions.",
+       "source": {
+        "doc_id": "NEWS-3",
+        "quote": "The transaction reflects an enterprise value of $1.2 billion for the portfolio."
+       }
+      },
+      {
+       "date": "Apr-2026",
+       "title": "EPH flexible power platform",
+       "detail": "29 Apr: closed acquisition of 50% of EPH's Western European flexible generation platform, creating TTEP.",
+       "source": {
+        "doc_id": "NEWS-14",
+        "quote": "Paris, April 29, 2026 - TotalEnergies announces the completion of the acquisition agreed on 16 November 2025 of 50% of EPH\u2019s flexible power generation platform in Western Europe."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Nigeria farm-out",
+       "text": "30 Oct: signed OPL257 farm-out to SAPETRO; TotalEnergies will retain operatorship on completion.",
+       "source": {
+        "doc_id": "NEWS-6",
+        "quote": "Paris, October 30, 2026 - TotalEnergies has signed a Farm-Out Agreement to sell to South Atlantic Petroleum Limited (\u201cSAPETRO\u201d) a 40% participating interest in offshore block OPL257, Nigeria."
+       }
+      },
+      {
+       "lead": "Chevron offshore leases",
+       "text": "28 Oct: announced acquisition of 25% in 26 Chevron-operated U.S. offshore exploration leases.",
+       "source": {
+        "doc_id": "NEWS-5",
+        "quote": "Paris, October 28, 2026 - TotalEnergies announces the acquisition of a 25% working interest in 26 Chevron-operated exploration leases offshore the United States."
+       }
+      },
+      {
+       "lead": "Namibia operatorship",
+       "text": "3 Sep: closed Galp swap, taking a 40% operated stake in Namibia's Mopane discovery license.",
+       "source": {
+        "doc_id": "NEWS-7",
+        "quote": "TotalEnergies acquires from Galp a 40% operated\n interest in the PEL83 license, holding the Mopane discovery, and;"
+       }
+      },
+      {
+       "lead": "Masdar Asian renewables",
+       "text": "2 Apr: signed binding agreement for $2.2bn 50/50 JV across nine Asian countries.",
+       "source": {
+        "doc_id": "NEWS-13",
+        "quote": "have signed a binding agreement to establish a $2.2bn 50/50 joint venture (JV) that will merge their onshore renewable activities in nine countries across Asia."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "At 30-Sep-2026, net debt excluding leases was $13.8bn and gearing was 9.1%, versus 13.1% at 30-Jun-2026.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "Net 13,792 19,710 24,553\n debt ( a )\n Shareholders\u2019 132,698 128,408 115,281\n equity (TotalEnergies share)\n Non-controlling 4,268 2,545 2,384\n interests\n Shareholders' 136,966 130,953 117,665\n equity (b)\n Gearing 9.1% 13.1% 17.3%"
+    }
+   },
+   {
+    "text": "EPH became a strategic shareholder through share consideration representing approximately 4.2% of TotalEnergies' capital at closing.",
+    "source": {
+     "doc_id": "NEWS-14",
+     "quote": "the TotalEnergies SE Board of Directors has approved the issuance of around 95.4 million shares to EPH, representing approximately 4.2% of TotalEnergies\u2019 share capital, making EPH one of the Company\u2019s main shareholders."
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-06",
+  "history": [
+   {
+    "fiscal_year": "FY2022",
+    "period_end": "2022-12-31",
+    "revenue_musd": 280999.0,
+    "ebitda_musd": null,
+    "gross_profit_musd": null,
+    "net_income_musd": 20526.0,
+    "fcf_musd": null,
+    "net_debt_musd": 21235.0,
+    "revenue_growth_pct": 36.5,
+    "gross_margin_pct": null,
+    "ebitda_margin_pct": null,
+    "fcf_margin_pct": null,
+    "operating_income_musd": 50553.0,
+    "cfo_musd": 47367.0,
+    "capex_musd": null,
+    "capex_pct_revenue": null,
+    "dividends_musd": 9986.0,
+    "buybacks_musd": 7711.0,
+    "shareholder_returns_musd": 17697.0,
+    "r_and_d_musd": 762.0,
+    "r_and_d_pct_revenue": 0.3,
+    "net_debt_to_ebitda_x": null
+   },
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-12-31",
+    "revenue_musd": 237128.0,
+    "ebitda_musd": null,
+    "gross_profit_musd": null,
+    "net_income_musd": 21384.0,
+    "fcf_musd": null,
+    "net_debt_musd": 15592.0,
+    "revenue_growth_pct": -15.6,
+    "gross_margin_pct": null,
+    "ebitda_margin_pct": null,
+    "fcf_margin_pct": null,
+    "operating_income_musd": null,
+    "cfo_musd": 40679.0,
+    "capex_musd": null,
+    "capex_pct_revenue": null,
+    "dividends_musd": 7517.0,
+    "buybacks_musd": 9167.0,
+    "shareholder_returns_musd": 16684.0,
+    "r_and_d_musd": 774.0,
+    "r_and_d_pct_revenue": 0.3,
+    "net_debt_to_ebitda_x": null
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-12-31",
+    "revenue_musd": 214550.0,
+    "ebitda_musd": null,
+    "gross_profit_musd": null,
+    "net_income_musd": 15758.0,
+    "fcf_musd": null,
+    "net_debt_musd": 22151.0,
+    "revenue_growth_pct": -9.5,
+    "gross_margin_pct": null,
+    "ebitda_margin_pct": null,
+    "fcf_margin_pct": null,
+    "operating_income_musd": null,
+    "cfo_musd": 30854.0,
+    "capex_musd": null,
+    "capex_pct_revenue": null,
+    "dividends_musd": 7717.0,
+    "buybacks_musd": 7995.0,
+    "shareholder_returns_musd": 15712.0,
+    "r_and_d_musd": 805.0,
+    "r_and_d_pct_revenue": 0.4,
+    "net_debt_to_ebitda_x": null
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-12-31",
+    "revenue_musd": 201196.0,
+    "ebitda_musd": null,
+    "gross_profit_musd": null,
+    "net_income_musd": 13127.0,
+    "fcf_musd": null,
+    "net_debt_musd": 30415.0,
+    "revenue_growth_pct": -6.2,
+    "gross_margin_pct": null,
+    "ebitda_margin_pct": null,
+    "fcf_margin_pct": null,
+    "operating_income_musd": null,
+    "cfo_musd": 27343.0,
+    "capex_musd": null,
+    "capex_pct_revenue": null,
+    "dividends_musd": 8121.0,
+    "buybacks_musd": 7714.0,
+    "shareholder_returns_musd": 15835.0,
+    "r_and_d_musd": 810.0,
+    "r_and_d_pct_revenue": 0.4,
+    "net_debt_to_ebitda_x": null
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 225527.8,
+    "growth_pct": 23.7,
+    "n_analysts": 14
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 210967.4,
+    "growth_pct": -6.5,
+    "n_analysts": 13
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": -10.5,
+   "latest_ebitda_margin_pct": null,
+   "net_debt_to_ebitda_x": 0.52
+  },
+  "market": {
+   "name": "TotalEnergies SE",
+   "market_cap_musd": 191283.3,
+   "enterprise_value_musd": 222544.1,
+   "ev_to_ebitda_x": 4.578,
+   "ev_to_revenue_x": 1.038,
+   "trailing_pe_x": 8.72455,
+   "employees": 94847,
+   "hq": "Courbevoie, France",
+   "sector": "Energy",
+   "industry": "Oil & Gas Integrated",
+   "website": "https://totalenergies.com",
+   "pct_held_insiders": 0.08854,
+   "pct_held_institutions": 0.57504004
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-06",
+  "officers": [
+   {
+    "name": "Mr. Patrick  Pouyanne",
+    "title": "Chairman & CEO",
+    "age": 62,
+    "yearBorn": 1963
+   },
+   {
+    "name": "Mr. Jean-Pierre  Sbraire",
+    "title": "Chief Financial Officer",
+    "age": 60,
+    "yearBorn": 1965
+   },
+   {
+    "name": "Ms. Marie-No\u00eblle  Semeria",
+    "title": "Senior VP & Group CTO",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Renaud  Lions",
+    "title": "Senior Vice President of Investor Relations",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Emmanuelle  Gu\u00e9gan",
+    "title": "President of Marketing & Services",
+    "age": 54,
+    "yearBorn": 1971
+   },
+   {
+    "name": "Ms. Catherine  Remy",
+    "title": "President of People & Social Engagement",
+    "age": 47,
+    "yearBorn": 1978
+   },
+   {
+    "name": "Mr. Martin  Deffontaines",
+    "title": "Senior Vice President of Talent Management",
+    "age": 60,
+    "yearBorn": 1965
+   },
+   {
+    "name": "Mr. Stephane  Michel",
+    "title": "President of Gas, Renewables & Power",
+    "age": 52,
+    "yearBorn": 1973
+   },
+   {
+    "name": "Mr. Laurent  Vivier",
+    "title": "Senior Vice President of Middle East & North Africa - Exploration and Production",
+    "age": 55,
+    "yearBorn": 1970
+   },
+   {
+    "name": "Ms. Namita  Shah",
+    "title": "President of Asia & One Tech",
+    "age": 57,
+    "yearBorn": 1968
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Amundi",
+    "pct_held": 0.0806,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.0252,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Capital International Investors",
+    "pct_held": 0.0195,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Capital World Investors",
+    "pct_held": 0.0189,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Deutsche Bank AG",
+    "pct_held": 0.0176,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "JPMORGAN CHASE & CO",
+    "pct_held": 0.016900001,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "NORGES BANK",
+    "pct_held": 0.0162,
+    "date_reported": "2026-06-30 00:00:00"
+   },
+   {
+    "holder": "Wellington Management Group, LLP",
+    "pct_held": 0.0135,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Price (T.Rowe) Associates Inc",
+    "pct_held": 0.012999999,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "LBP AM SA",
+    "pct_held": 0.012200001,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.08854,
+  "pct_held_institutions": 0.57504004,
+  "business_summary": "TotalEnergies SE, an integrated energy company, produces and markets oil and biofuels, natural gas, biogas and low-carbon hydrogen, renewables, and electricity in France, the United States, Europe, Africa, and internationally. It operates through Exploration & Production, Integrated LNG, Integrated Power, Refining & Chemicals, and Marketing & Services segments. The Exploration & Production segment engages in the activities of exploration and production of oil and natural gas, as well as carbon storage. The Integrated LNG segment is involved in the upstream and midstream LNG activities, as well as biogas and synthetic methane activities, as well as gas trading. The Integrated Power segment engages in the generation, storage, electricity trading, and B2B-B2C distribution of gas and electricity. The Refining & Chemicals segment is involved in the industrial hub activities comprising the activities of refining, petrochemicals and specialty chemicals. This segment also includes the activities of oil supply, trading and marine shipping, as well as hydrogen activities. The Marketing & Services segment engages in the marketing activities in the field of petroleum products, as well as corresponding supply and logistics activities. The company was formerly known as TOTAL SE and changed its name to TotalEnergies SE in June 2021. TotalEnergies SE was incorporated in 1924 and is headquartered in Courbevoie, France."
+ },
+ "documents": {
+  "20F-ITEM4": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Item 4 - Information on the company (cross-reference only)"
+  },
+  "20F-ITEM5": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Item 5 - Operating and financial review"
+  },
+  "20F-ITEM3": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Item 3 - Key information and risk factors (cross-reference only)"
+  },
+  "20F-ITEM7": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Item 7 - Major shareholders (cross-reference only)"
+  },
+  "20F-NOTE-3": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 3 - Changes in TotalEnergies' perimeter"
+  },
+  "20F-NOTE-4": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 4 - Business segment information"
+  },
+  "20F-NOTE-5": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 5 - Segment Information by geographical area"
+  },
+  "20F-NOTE-6": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 6 - Main items related to operating activities"
+  },
+  "20F-NOTE-7": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 7 - Other items from operating activities"
+  },
+  "20F-NOTE-8": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 8 - Intangible and tangible assets"
+  },
+  "20F-NOTE-9": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 9 - Equity affiliates, other investments and related parties"
+  },
+  "20F-NOTE-10": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 10 - Shareholders' equity and share-based payments"
+  },
+  "20F-NOTE-11": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 11 - Payroll, staff and employee benefits obligations"
+  },
+  "20F-NOTE-12": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 12 - Income taxes"
+  },
+  "20F-NOTE-13": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 13 - Provisions and other non-current liabilities"
+  },
+  "20F-NOTE-14": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 14 - Off balance sheet commitments and lease contracts"
+  },
+  "20F-NOTE-15": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 15 - Financial assets and liabilities analysis per instrument class and strategy"
+  },
+  "20F-NOTE-16": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 16 - Financial structure and financial costs"
+  },
+  "20F-NOTE-17": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 17 - Financial instruments related to commodity contracts"
+  },
+  "20F-NOTE-19": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 19 - Consolidation scope"
+  },
+  "ER": {
+   "form": "6-K (Ex. 99)",
+   "date": "2026-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926120831/tm2628570d1_6k.htm",
+   "title": "Latest results release (6-K)"
+  },
+  "NEWS-1": {
+   "form": "6-K EX-99.2 (press release)",
+   "date": "2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926133120/tm2630845d1_6k.htm",
+   "title": "News: Malaysia: TotalEnergies Signs Agreements to Acquire Operated Interest in Two Major Offshore Gas Fields"
+  },
+  "NEWS-2": {
+   "form": "6-K EX-99.12 (press release)",
+   "date": "2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926133120/tm2630845d1_6k.htm",
+   "title": "News: United States: TotalEnergies Strengthens its Partnership with Continental Resources to Develop its Gas Production"
+  },
+  "NEWS-3": {
+   "form": "6-K EX-99.2 (press release)",
+   "date": "2026-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926120831/tm2628570d1_6k.htm",
+   "title": "News: United States: TotalEnergies Expands its Joint Venture with KKR with the Addition of a 700 MW Renewables Portfolio Paris, October 12, 2026 - TotalEnergies and KKR, a leading global investment firm, today announced the si"
+  },
+  "NEWS-4": {
+   "form": "6-K EX-99.5 (press release)",
+   "date": "2026-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926120831/tm2628570d1_6k.htm",
+   "title": "News: Nigeria: TotalEnergies Completes the Divestment of its Oil Interest in Renaissance JV (formerly SPDC) Paris, October 27, 2026 - TotalEnergies announces that its subsidiary TotalEnergies EP Nigeria (TEPNG) has completed t"
+  },
+  "NEWS-5": {
+   "form": "6-K EX-99.8 (press release)",
+   "date": "2026-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926120831/tm2628570d1_6k.htm",
+   "title": "News: United States: TotalEnergies Enters 26 Chevron-Operated Offshore Exploration Blocks, Strengthening the Successful U.S. Partnership Between Both Companies Paris, October 28, 2026 - TotalEnergies announces the acquisition "
+  },
+  "NEWS-6": {
+   "form": "6-K EX-99.11 (press release)",
+   "date": "2026-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926120831/tm2628570d1_6k.htm",
+   "title": "News: Nigeria: TotalEnergies Strengthens Its Partnership with SAPETRO to Support the Fast Development of OPL257 Paris, October 30, 2026 - TotalEnergies has signed a Farm-Out Agreement to sell to South Atlantic Petroleum Limite"
+  },
+  "NEWS-7": {
+   "form": "6-K EX-99.3 (press release)",
+   "date": "2026-10-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_6k.htm",
+   "title": "News: Namibia: TotalEnergies Completes its entry as Operator into PEL83 license, holding the giant Mopane discovery Paris, September 3, 2026 - TotalEnergies announces the completion of the transaction concluded with Galp in De"
+  },
+  "NEWS-8": {
+   "form": "6-K EX-99.4 (press release)",
+   "date": "2026-10-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_6k.htm",
+   "title": "News: Papua New Guinea: TotalEnergies Takes Decisive Steps Towards Final Investment Decision on Papua LNG Paris, September 7, 2026 - TotalEnergies announces that Papua LNG has achieved major contractual and commercial mileston"
+  },
+  "NEWS-9": {
+   "form": "6-K EX-99.7 (press release)",
+   "date": "2026-10-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_6k.htm",
+   "title": "News: Plastics Recycling: TotalEnergies Becomes the Sole Owner of the Grandpuits Advanced Plastics Recycling Plant Paris, September 11, 2026 - As part of the restructuring of Plastic Energy\u2019s shareholding, TotalEnergies agreed"
+  },
+  "NEWS-10": {
+   "form": "6-K EX-99.1 (press release)",
+   "date": "2026-09-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926104017/tm2624348d1_6k.htm",
+   "title": "News: Renewables in Europe: TotalEnergies Acquires Shell\u2019s Renewables Business"
+  },
+  "NEWS-11": {
+   "form": "6-K EX-99.1 (press release)",
+   "date": "2026-08-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926089374/tm2621809d1_6k.htm",
+   "title": "News: Malaysia: TotalEnergies Divests its Minority Non-Operated Interest in Marjoram Gas Field Paris, July 2 nd, 2026 - TotalEnergies announces the divestment to INPEX of its 85% interest in Block 2E offshore Malaysia, represe"
+  },
+  "NEWS-12": {
+   "form": "6-K EX-99.4 (press release)",
+   "date": "2026-08-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926089374/tm2621809d1_6k.htm",
+   "title": "News: Renewables: TotalEnergies Divests its Distributed Solar Generation Activities in Europe Paris, July 9, 2026 - In line with its strategy to refocus its renewable development on large utility-scale solar and wind farms in "
+  },
+  "NEWS-13": {
+   "form": "6-K EX-99.1 (press release)",
+   "date": "2026-05-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926054533/tm2613468d1_6k.htm",
+   "title": "News: TotalEnergies and Masdar to form $2.2 billion Joint Venture to Accelerate Renewable Energy Growth in Asia agreement to merge onshore renewable activities in nine countries across Asia"
+  },
+  "NEWS-14": {
+   "form": "6-K EX-99.9 (press release)",
+   "date": "2026-05-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926054533/tm2613468d1_6k.htm",
+   "title": "News: Europe: TotalEnergies finalizes the acquisition of 50% of a portfolio of flexible power generation assets from EPH Paris, April 29, 2026 - TotalEnergies announces the completion of the acquisition agreed on 16 November 2"
+  },
+  "NEWS-15": {
+   "form": "6-K EX-99.1 (press release)",
+   "date": "2026-04-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926038150/tm2610724d1_6k.htm",
+   "title": "News: Electricity: TotalEnergies partners with AllianzGI to develop 800 MW of battery storage projects in Germany is selling to Allianz 50% of its stake in 11 battery storage projects currently under construction"
+  },
+  "NEWS-16": {
+   "form": "6-K EX-99.3 (press release)",
+   "date": "2026-04-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926038150/tm2610724d1_6k.htm",
+   "title": "News: Tilenga Project: TotalEnergies Publishes Independent Assessment of the Land Acquisition Program in Uganda Paris, March 6, 2026 - TotalEnergies, operator of the Tilenga Project in Uganda through its affiliate TotalEnergie"
+  }
+ },
+ "kpi_mode": "adaptive",
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "net debt",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 3052
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "hydrocarbon production",
+    "doc_ids": [
+     "20F-ITEM5"
+    ]
+   },
+   "result_chars": 3265
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "20F-ITEM3",
+    "page": 1
+   },
+   "result_chars": 1203
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Net debt 1",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 3052
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "outlook",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 3083
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "NEWS-14",
+    "page": 1
+   },
+   "result_chars": 6774
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "NEWS-2",
+    "page": 1
+   },
+   "result_chars": 4980
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Net electricity production (TWh)",
+    "doc_ids": [
+     "20F-ITEM5"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Net debt-to-capital",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 3006
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "total lng sales",
+    "doc_ids": [
+     "20F-ITEM5",
+     "ER"
+    ]
+   },
+   "result_chars": 9953
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Gearing Net debt equity",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 3284
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "4th quarter net investments guidance",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "ER",
+    "page": 7
+   },
+   "result_chars": 11347
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "electricity production",
+    "doc_ids": [
+     "20F-ITEM5"
+    ]
+   },
+   "result_chars": 3209
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Russia impairment",
+    "doc_ids": [
+     "20F-ITEM5"
+    ]
+   },
+   "result_chars": 3088
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "ER",
+    "page": 6
+   },
+   "result_chars": 7653
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "NEWS-1",
+    "page": 1
+   },
+   "result_chars": 5201
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "cash flow brent sensitivities",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Net electricity production reached",
+    "doc_ids": [
+     "20F-ITEM5"
+    ]
+   },
+   "result_chars": 1073
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 8,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b3: number '2,389' not found in source or data\n- q4.c1.e1: number '23' not found in source or data\n- q4.c1.e4: number '700' not found in source or data\n- q4.c1.e5: number '29' not found in source or data\n- q4.c1.e5: number '50%' not found in source or data\n- q4.c2.b2: number '75%' not found in source or data\n- also.b1: number '9.1%' not found in source or data\n- also.b1: number '13.1%' not found in source or data\n- DUPLICATE: '10%' appears in q3.c2.b1, q4.c1.e3; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '50%' appears in q4.c1.e5, q4.c2.b1; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '40%' appears in q4.c2.b1, q4.c2.b3; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '$4.1bn' appears in q3.c2.b1, q3 chart (same value); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q1.c1.b2: 21 words (max 20); tighten it\n- STYLE: q3.c3.b1: 21 words (max 20); tighten it\n- STYLE: q4.c2.b2: 22 words (max 20); tighten it"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- STYLE: q1.c1.b2: 21 words (max 20); tighten it"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 0,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 22,
+ "submissions": 3,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8959805653710248,
+   "natural_fill": 0.841
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9682747148288974,
+   "natural_fill": 0.968
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8374558303886925,
+   "natural_fill": 0.837
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8488295053003534,
+   "natural_fill": 0.849
+  }
+ ],
+ "usage": {
+  "input_tokens": 327444,
+  "output_tokens": 12238,
+  "calls": 8,
+  "cached_calls": 0,
+  "cache_read_tokens": 265869
+ },
+ "seconds": 185.1
+}

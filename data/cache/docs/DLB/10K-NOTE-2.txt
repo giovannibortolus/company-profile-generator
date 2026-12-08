@@ -1,0 +1,438 @@
+. Summary of Significant Accounting Policies
+
+Concentration of Credit Risk
+
+Our financial instruments that are exposed to concentrations of credit risk 
+principally consist of cash, cash equivalents, restricted cash, investments, 
+accounts receivable, and contract assets. We maintain cash, cash equivalents, 
+and investments with multiple financial institutions that have high credit 
+standing, and that we believe are financially sound and have minimal credit risk
+exposure, although at times our balances may exceed the applicable insurance 
+coverage limits. We monitor and manage the overall counterparty credit risk 
+exposure of our cash balances to individual financial institutions on an ongoing
+basis. Our investment portfolio may consist of investment-grade securities 
+diversified amongst security types, industries, and issuers. All of our 
+securities are held in custody by large national financial institutions. Our 
+investment policy limits the amount of credit exposure to a maximum of 5% of our
+total portfolio to any one issuer, except for the U.S. Treasury, and we believe 
+no significant concentration risk exists with respect to these investments. We 
+also mitigate counterparty risk through entering into derivative contracts with 
+high-credit-quality financial institutions. Actual or potential defaults of one 
+or more financial institutions could impact our results of operations or 
+financial position, and make it challenging to find alternative qualified 
+counterparties.
+
+The majority of our licensing revenue is generated from customers outside of the
+U.S. We manage the credit risk posed by non-U.S. customers by performing regular
+evaluations of the creditworthiness of our licensing customers and recognize 
+revenue in accordance with U.S. GAAP.
+
+For fiscal 2026, 2025, and 2024, we did not have any individual customers that 
+accounted for 10% or more of our total revenue.
+
+Cash and Cash Equivalents
+
+We consider all short-term highly liquid investments with original maturities of
+90 days or less from the date of purchase to be cash equivalents. Cash and cash 
+equivalents primarily consist of funds held in general checking accounts and 
+money market accounts.
+
+Restricted Cash
+
+Restricted cash on our consolidated balance sheets consists of royalties payable
+to third-party licensors through certain Via-administered patent pools. 
+Restricted cash also consists of cash contributed by Dolby and third-party 
+licensors to Via, our subsidiary, that may only be used for licensor enforcement
+actions or licensee compliance activities related to certain Via-administered 
+patent pools. Restricted cash may also consist of other amounts for which 
+contractual conditions restrict the use of the cash for general operations.
+
+Investments
+
+Our investments primarily consist of our U.S. government money market funds, 
+equity securities, and our mutual fund investments held in our Supplemental 
+Executive Retirement Plan ("SERP"), which are classified as trading securities. 
+Investments that have an original maturity of 91 days or more at the date of 
+purchase and a current maturity of less than one year are classified as 
+short-term investments, while investments with a current maturity of more than 
+one year are classified as long-term investments. Available-For-Sale ("AFS") 
+securities, if any, and trading securities held in our SERP are recorded at fair
+value in our consolidated balance sheets. Unrealized gains and losses on AFS 
+securities are reported as a component of AOCI, while realized gains and losses 
+and credit losses are reported as a component of net income. Upon sale, gains 
+and losses are reclassified from AOCI into earnings, and are determined based on
+specific identification of securities sold.
+
+We evaluate our investment portfolio for impairment by comparing the fair value 
+with the cost basis for each of our investment securities. If the fair value of 
+the AFS securities, if any, is less than amortized cost, such securities are 
+considered impaired. If we have the intent to sell the debt security, or if it 
+is more likely than not that we will be required to sell the debt security 
+before recovery of its amortized cost, the difference between the amortized cost
+(net of allowance, if any) and the fair value of the securities is reported as 
+an impairment loss in net income. Impaired debt securities that we intend to 
+hold are evaluated to determine whether we need to recognize an allowance for 
+credit losses, limited to the difference between the fair value and amortized 
+cost of the security.
+
+Equity Securities
+
+Equity securities for which we possess the ability to exercise significant 
+influence, but not control, over operating and financing decisions are accounted
+for under the equity method. In applying the equity method, we record the 
+investment at cost and subsequently increase or decrease the carrying amount of 
+the investment by our proportionate share of the investee's net earnings or 
+losses. We record dividends or other equity distributions as reductions in the 
+carrying value of the investment. Our share of the equity method investee's net 
+income or loss is included in other income/(expense), net in the consolidated 
+statements of operations. Our equity method investments are included within 
+long-term investments in our consolidated balance sheets.
+
+We also hold several investments in equity securities of privately-held 
+companies without a readily determinable fair value, and equity securities of 
+publicly traded companies with a readily determinable fair value. The equity 
+securities without a readily determinable fair value are accounted for using the
+measurement alternative, which is cost, less any impairment, adjusted for 
+changes in fair value resulting from observable transactions for identical or 
+similar investments of the same issuer. We perform a qualitative assessment at 
+each reporting date to determine whether there are triggering events for 
+impairment. The equity securities with a readily determinable fair value are 
+measured at fair value, with any gains or losses recognized in other income, net
+on the consolidated statements of operations. These equity securities are 
+included within short-term and long-term investments in our consolidated balance
+sheets.
+
+Allowance for Credit Losses
+
+We maintain a provision for estimated credit losses on receivables resulting 
+from our customers' inability to make required payments. In determining the 
+provision, we pool receivables with similar risk characteristics to evaluate
+
+the collectability of our receivables. Risk characteristics considered in 
+creating these risk pools include assessing historical or expected loss 
+patterns, credit ratings, current macroeconomic conditions that could impact 
+collectability of cash flows, and structure of customer agreements. In cases 
+where circumstances have changed such that specific customers no longer share 
+similar risk characteristics, customers are excluded from their current pool and
+their risk profiles are evaluated separately. We recognize allowances for credit
+losses based on our actual historical loss information, the current business 
+environment, and reasonable and supportable forecasts. Actual future losses from
+uncollectible accounts may differ from our estimates.
+
+Inventories
+
+Inventories are accounted for using the first-in, first-out method, and are 
+valued at the lower of cost and net realizable value. We evaluate our ending 
+inventories for estimated excess quantities and obsolescence. Our evaluation 
+includes the analysis of future sales demand by product within specific time 
+horizons. Inventories in excess of projected future demand are written down to 
+their net realizable value. In addition, we assess the impact of changing 
+technology on our inventory balances and write-off inventories that are 
+considered obsolete. Write-downs and write-offs of inventory are recorded as 
+cost of products in our consolidated statements of operations. We classify 
+inventory that we do not expect to sell within twelve months as other 
+non-current assets in our consolidated balance sheets.
+
+Property, Plant, and Equipment
+
+PP&E is stated at cost less accumulated depreciation. Depreciation expense is 
+recognized on a straight-line basis according to estimated useful lives assigned
+to each of our different categories of PP&E as summarized within the following 
+table:
+
+ PP&E Category Useful Life
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────
+ Computer equipment and software 3 to 5 years
+ Machinery and equipment 3 to 8 years
+ Furniture and fixtures 5 to 8 years
+ Leasehold improvements Lesser of useful life or 
+related lease term
+ Equipment provided under operating leases 15 years
+ Buildings and building improvements 20 to 40 years
+
+We may encounter scenarios where assets we acquire may deviate from the 
+established standard useful life provided above. Such occurrences are evaluated 
+on a case by case basis, and are assigned a useful life commensurate with the 
+facts and circumstances associated with the specific PP&E being acquired. We 
+capitalize certain costs incurred during the construction phase of a project or 
+asset into construction-in-progress until the construction process is complete. 
+Once the related asset is placed into service, we transfer its carrying value 
+into the appropriate fixed asset category and begin depreciating the value over 
+its useful life.
+
+Equipment Provided Under Operating Leases. In arrangements that we assess as 
+operating leases, we recognize our equipment installed at third-party sites as 
+PP&E and depreciate the asset on a straight-line basis.
+
+Internal-use Software. We capitalize qualifying internal-use software 
+development costs, consisting primarily of external and internal labor, 
+including stock based compensation, incurred during the application development 
+stage. Costs incurred during the preliminary project and post-implementation 
+stages are charged to expense. Capitalized costs are included in PP&E, net of 
+accumulated amortization in our consolidated balance sheets. Our capitalized 
+internal-use software costs are amortized on a straight-line basis over 
+estimated useful lives of three years, unless another systematic and rational 
+basis is more representative of the software’s useful life.
+
+Business Combinations
+
+For business combinations, we recognize the identifiable assets acquired, the 
+liabilities assumed and any non-controlling interests in an acquiree, which are 
+measured based on the acquisition date fair value. Goodwill is measured as the 
+excess of consideration transferred over the net amounts of the identifiable 
+tangible and intangible assets acquired and the liabilities assumed at the 
+acquisition date.
+
+We use significant estimates and assumptions to determine the fair value of 
+assets acquired and liabilities assumed, any contractual obligations assumed, 
+pre-acquisition contingencies, and contingent consideration, and the related 
+useful lives of the acquired assets, when applicable, as of the acquisition 
+date. These estimates and assumptions are inherently uncertain and may be 
+subject to change as additional information is received and certain tax returns 
+are finalized.
+
+As a result, during the measurement period, which may be up to one year from the
+acquisition date, we may record adjustments to the assets acquired and 
+liabilities assumed with the corresponding offset to goodwill. After the 
+measurement period, any subsequent adjustments are recorded in the consolidated 
+statements of operations.
+
+Acquisition costs are recorded in G&A and S&M expenses on the consolidated 
+statements of operations, and are recognized as incurred.
+
+Goodwill, Intangible Assets, and Long-Lived Assets
+
+We perform an assessment of goodwill for potential impairment annually during 
+our third fiscal quarter or more frequently if an event occurs or circumstances 
+change that would more likely than not reduce the fair value of the reporting 
+unit below its carrying amount. For our annual goodwill test as of the fiscal 
+quarter ended June 26, 2026, a qualitative assessment was performed and we 
+concluded that it was more likely than not that its fair value was in excess of 
+its carrying amount. Accordingly, no quantitative assessment was performed and 
+no impairment was recorded. We did not incur any goodwill impairment losses in 
+any of the periods presented.
+
+Intangible assets are stated at their original cost less accumulated 
+amortization, and those with definite lives are amortized over their estimated 
+useful lives. Our intangible assets principally consist of acquired technology, 
+patents, customer relationships and contracts, the majority of which are 
+amortized on a straight-line basis over their useful lives using a range from 
+three to eighteen years.
+
+We review long-lived assets, including intangible assets, for impairment 
+whenever events or a change in circumstances indicate an asset or asset group’s 
+carrying value may not be recoverable. Recoverability of an asset or asset group
+is measured by comparing its carrying amount to the total future undiscounted 
+cash flows that it is expected to generate. If it is determined that an asset or
+asset group is not recoverable, an impairment loss is recorded in the amount by 
+which the carrying amount exceeds its estimated fair value.
+
+Revenue Recognition
+
+We enter into revenue arrangements with our customers to license technologies, 
+trademarks and patents for sound and imaging solutions, and to sell products and
+services. We recognize revenue when we satisfy a performance obligation by 
+transferring control over the use of a license, product, or service to a 
+customer.
+
+For additional financial information and a summary of our accounting policy, 
+refer to Note 3 "Revenue Recognition" to our consolidated financial statements.
+
+Cost of Revenue
+
+Cost of licensing. Cost of licensing primarily consists of amortization expenses
+associated with purchased intangible assets and intangible assets acquired in 
+business combinations. Cost of licensing also includes IP royalty obligations to
+third parties, depreciation of our Dolby Cinema equipment provided under 
+operating leases in collaborative arrangements, and direct fees incurred.
+
+Cost of products and services. Cost of products primarily consists of the cost 
+of materials related to products sold, applied labor, manufacturing overhead, 
+warranty costs, excess and obsolescence charges, and other inventory-related 
+expenses. Cost of products also includes third-party royalty obligations 
+associated with intellectual property incorporated into our products. Cost of 
+services primarily consists of the personnel and personnel-related costs of 
+employees performing our professional services, and those of outside 
+consultants, and reimbursable expenses incurred on behalf of customers.
+
+Stock-Based Compensation
+
+We measure expenses associated with all employee stock-based compensation awards
+using a fair-value method and record such expense in our consolidated financial 
+statements on a straight-line basis over the requisite service period.
+
+Advertising and Promotional Costs
+
+Advertising and promotional costs are charged primarily to S&M expense as 
+incurred. Our advertising and promotional costs were as follows (in thousands):
+
+ Fiscal Year Ended
+ September 25, 
+September 26, September 27,
+
+ 2026 2025
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────────────────
+ Advertising and promotional costs $ 50,341 
+$51,021 $57,338
+
+Foreign Currency Activities
+
+Foreign Currency Translation. We maintain business operations in foreign 
+countries. We translate the assets and liabilities of our international 
+subsidiaries, the majority of which are denominated in non-U.S. dollar 
+functional currencies, into U.S. dollars using exchange rates in effect at the 
+end of each period. Revenue and expenses of these subsidiaries are translated 
+using the average rates for the period. Gains and losses from these translations
+are included in AOCI within stockholders’ equity.
+
+Foreign Currency Transactions. Our domestic and foreign subsidiaries transact in
+currencies other than their functional currency. Therefore, we re-measure 
+non-functional currency assets and liabilities of these subsidiaries using 
+exchange rates at the end of each period. As a result, we recognize foreign 
+currency transaction and re-measurement gains and losses, which are recorded 
+within Other income, net in our consolidated statements of operations. These 
+gains and losses were as follows (in thousands):
+
+ Fiscal Year Ended
+ September 25, 
+September 26, September 27,
+
+ 2026 2025
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────────────────
+ Foreign currency transaction gains $ 1,214 
+$1,252 $1,800
+
+Non-designated Hedges. In an effort to reduce the risk that our earnings will be
+adversely affected by foreign currency exchange rate fluctuations, we enter into
+foreign currency forward contracts exclusively to hedge against assets and 
+liabilities for which we have foreign currency exchange rate exposure. These 
+derivative instruments are carried at fair value with changes in the fair value 
+recorded to other income/(expense), net, in our consolidated statements of 
+operations. While not designated as hedging instruments, these foreign currency 
+forward contracts are used to reduce the exchange rate risk associated primarily
+with intercompany receivables and payables. These contracts do not subject us to
+material balance sheet risk due to exchange rate movements as gains and losses 
+on these derivatives are intended to offset gains and losses on the related 
+receivables and payables for which we have foreign currency exchange rate 
+exposure. As of September 25, 2026 and September 26, 2025, the total notional 
+amounts of outstanding contracts were $134.2 million and $110.1 million, 
+respectively. As of September 25, 2026, the outstanding derivative instruments 
+had maturities of equal to or less than 28 days. The fair values of these 
+contracts are included within accrued liabilities in our consolidated balance 
+sheets.
+
+Cash Flow Hedges. We also enter into forward currency contracts exclusively 
+designated as cash flow hedges, which have a maturity of thirteen months or 
+less, to reduce the impact of currency volatility on U.S. dollar operating 
+expenses. As of September 25, 2026 and September 26, 2025, the total notional 
+amounts of outstanding contracts were $8.5 million and $85.8 million, 
+respectively. As of September 25, 2026, the outstanding derivative instruments 
+had maturities of equal to or less than one month. The gains and losses from the
+effective portions of cash flow hedges are recorded at fair value as a component
+of AOCI, until the hedged item is subsequently reclassified into earnings in the
+same period in which the hedged transaction affects earnings, with the 
+corresponding hedged item. Amounts reclassified are recorded to the same line 
+item in the consolidated statements of operations as the impact of the hedge 
+transaction, concurrently with the hedged costs.
+
+The pre-tax loss attributed to the effective portion of cash flow hedges 
+recognized in AOCI was $2.7 million in fiscal 2026. The pre-tax gain attributed 
+to the effective portion of cash flow hedges recognized in AOCI was $1.0 million
+in fiscal 2025. The pre-tax effective portion of the gains reclassified to the 
+consolidated statements of operations in fiscal 2026 was $1.6 million. The 
+pre-tax effective portion of the gains reclassified to the consolidated 
+statements of operations in fiscal 2025 was not material.
+
+Income Taxes
+
+We use the asset and liability method, under which deferred income tax assets 
+and liabilities are determined based upon the difference between the financial 
+statement carrying amounts and the tax bases of assets and liabilities, and Net 
+Operating Loss ("NOL") carryforwards are measured using the enacted tax rate 
+expected to apply
+
+to taxable income in the years in which the differences are expected to be 
+reversed. In assessing the realizability of deferred tax assets, we consider 
+whether it is more likely than not that some portion or all of the deferred tax 
+assets will not be realized. The realization of deferred tax assets is 
+additionally dependent upon the generation of future taxable income during the 
+periods in which those temporary differences become deductible. We consider the 
+scheduled reversal of deferred tax liabilities and projected future taxable 
+income in making this assessment, and we record a valuation allowance to reduce 
+our deferred tax assets when it is more-likely-than-not that some portion or all
+of the deferred tax assets will not be realized.
+
+We record an unrecognized tax benefit from an uncertain tax position only if it 
+is more likely than not that the tax position will be sustained upon examination
+by the tax authorities. We include interest and penalties related to gross 
+unrecognized tax benefits within our provision for income taxes. To the extent 
+accrued interest and penalties do not ultimately become payable, amounts accrued
+are reversed in the period that such determination is made and are reflected as 
+a reduction of the overall income tax provision.
+
+Recently Issued Accounting Standards
+
+We continually assess any Accounting Standards Updates ("ASUs") or other new 
+accounting pronouncements issued by the Financial Accounting Standards Board 
+("FASB") to determine their applicability and impact on us. Where it is 
+determined that a new accounting pronouncement will result in a change to our 
+financial reporting, we take the appropriate steps to ensure that such changes 
+are properly reflected in our consolidated financial statements or notes 
+thereto.
+
+Adopted Standards
+
+Income Taxes. In December 2023, the FASB issued ASU 2023-09, Income Taxes (Topic
+740): Improvements to Income Tax Disclosures, which requires further enhancement
+of income tax disclosures, primarily through standardization and disaggregation 
+of rate reconciliation categories and income taxes paid by jurisdiction. We 
+adopted ASU 2023-09 prospectively beginning with our annual period beginning 
+September 27, 2025. Refer to Note 12 "Income Taxes" for enhanced income tax 
+disclosures. The standard’s adoption did not have a material impact on the 
+consolidated financial statements.
+
+Standards Not Yet Effective
+
+Income Statement. In November 2024, the FASB issued ASU 2024-03, Income 
+Statement - Reporting Comprehensive Income - Expense Disaggregation Disclosures 
+(Subtopic 220-40): Disaggregation of Income Statement Expenses, which requires 
+public companies to disclose, in interim and annual reporting periods, 
+additional information about certain expenses in notes to financial statements, 
+including purchases of inventory, employee compensation, depreciation, 
+amortization of intangible assets, and selling expenses. In January 2025, the 
+FASB issued ASU 2025-01, Income Statement - Reporting Comprehensive Income - 
+Expense Disaggregation Disclosures (Subtopic 220-40): Clarifying the Effective 
+Date, which clarified the effective date of ASU 2024-03. This standard will be 
+effective for Dolby's annual period beginning September 25, 2027 and interim 
+periods beginning September 30, 2028, with early adoption permitted. We are 
+currently in the process of evaluating the impact of the standard's adoption on 
+our consolidated financial statements and related disclosures.
+
+Intangibles. In September 2025, the FASB issued ASU 2025-06, Intangibles - 
+Goodwill and Other - Internal-Use Software (Subtopic 350-40): Targeted 
+Improvements to the Accounting for Internal-Use Software, which eliminates 
+references to the previous stage-based model, and requires capitalization of 
+software costs when management has committed to the software project and it is 
+probable the software will be completed and perform its intended use. This 
+standard is effective for Dolby beginning September 30, 2028, and may be applied
+prospectively, retrospectively, or using a modified transition approach, with 
+early adoption permitted. We are currently in the process of evaluating the 
+impact of the standard's adoption on our consolidated financial statements and 
+related disclosures.
+
+Environmental Credits and Environmental Credit Obligations. In May 2026, the 
+FASB issued ASU 2026-02, Environmental Credits and Environmental Credit 
+Obligations (Topic 818), which establishes guidance for the recognition, 
+measurement, presentation, and disclosure of environmental credits and 
+environmental credit obligations. This standard will be effective for Dolby's 
+annual period beginning September 30, 2028, including interim periods within 
+that annual period, and required to be adopted retrospectively through a 
+cumulative-effect adjustment to the opening balance of retained earnings as of 
+the beginning of the annual reporting period of adoption, with early adoption 
+permitted. We do not expect the adoption of this standard to have a material 
+impact on our consolidated financial statements.

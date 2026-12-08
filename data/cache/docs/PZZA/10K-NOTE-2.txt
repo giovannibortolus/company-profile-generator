@@ -1,0 +1,581 @@
+2. Significant Accounting Policies
+
+Principles of Consolidation
+
+The accompanying Consolidated Financial Statements include the accounts of Papa 
+John’s International, Inc. and its subsidiaries. All intercompany balances and 
+transactions have been eliminated. Certain prior year amounts herein have been 
+reclassified to conform to the current year presentation.
+
+Variable Interest Entity
+
+Papa Johns Domestic restaurants, both Company-owned and franchised, participate 
+in Papa John’s Marketing Fund, Inc. (“PJMF”), a consolidated nonstock 
+corporation designed to operate at break-even as it spends all annual 
+contributions received from the system. PJMF collects a percentage of revenues 
+from Company-owned and franchised restaurants in the United States for the 
+purpose of designing and administering advertising and promotional programs. 
+PJMF is a variable interest entity (“VIE”) that funds its operations with 
+ongoing financial support and contributions from the Domestic restaurants, of 
+which approximately 86 percent are franchised, and does not have sufficient 
+equity to fund its operations without these ongoing financial contributions. 
+Based on an assessment of the governance structure and operating procedures of 
+PJMF, the Company determined it has the power to control certain significant 
+activities of PJMF, and therefore, is the primary beneficiary.
+
+Fiscal Year
+
+Our fiscal year ends on the last Sunday in December of each year. All fiscal 
+years presented consist of 52 weeks except for the 2023 fiscal year, which 
+consists of 53 weeks.
+
+Use of Estimates
+
+The preparation of Consolidated Financial Statements in conformity with 
+accounting principles generally accepted in the United States (“GAAP” or “U.S. 
+GAAP”) requires management to make estimates and assumptions that affect the 
+amounts reported in the Consolidated Financial Statements and accompanying 
+notes. Significant items that are subject to such estimates and assumptions 
+include the allowance for credit losses on accounts and notes receivable, 
+property and equipment, net and impairment of long-lived assets, insurance 
+reserves and tax reserves. Although management bases its estimates on historical
+experience and assumptions that are believed to be reasonable under the 
+circumstances, actual results could significantly differ from these estimates.
+
+Revenue Recognition
+
+Revenue is measured based on consideration received from customers and excludes 
+waivers or incentives and amounts collected on behalf of third parties, 
+primarily sales tax. The Company recognizes revenue when it satisfies a 
+performance obligation by transferring control over a product or service to a 
+customer. Taxes assessed by a governmental authority that are both imposed on 
+and concurrent with a specific revenue-producing transaction, that are collected
+by the Company from a customer, are excluded from revenue. Delivery costs, 
+including freight associated with our Domestic commissaries and other sales, are
+accounted for as fulfillment costs and are included in operating costs.
+
+The following describes principal activities, separated by major product or 
+service, from which the Company generates its revenues:
+
+Company-owned Restaurant Sales
+
+Our Company-owned restaurants principally generate revenues from retail sales of
+pizza and other food and beverage products. Revenues from Company-owned 
+restaurants are recognized when the products are delivered to or carried out by 
+customers, which is the point in time the performance obligation is satisfied.
+
+Our North American customer loyalty program, Papa Rewards, is a spend-based 
+program that rewards customers with points for each purchase. Papa Rewards 
+points are accumulated and redeemed for dollar off discounts (“Papa Dough”), and
+points expire after a year of inactivity. Once points are redeemed, Papa Dough 
+may be used on future purchases within a six-month expiration window. Effective 
+in January 2026, Papa Dough earned on new orders may be used on future purchases
+within a 60-day expiration window. The accrued liability in the Consolidated 
+Balance Sheets, and corresponding reduction of Company-owned restaurant sales in
+the Consolidated Statements of Operations, is for the estimated reward 
+redemptions at Domestic Company-owned restaurants based upon estimated 
+redemption patterns. The liability related to Papa Rewards is calculated using 
+the estimated redemption value for which the points and accumulated rewards are 
+expected to be redeemed. Revenue is recognized when the customer redeems the 
+Papa Dough reward and when the points or Papa Dough reward expires.
+
+Franchise Royalties and Fees
+
+Franchise royalties, which are based on a percentage of franchise restaurant 
+sales, are recognized as those restaurant sales occur. Franchise royalties are 
+contractually based and require the franchisee to remit continuing fees to the 
+Company as a percentage of the applicable restaurant’s sales in exchange for the
+right to use certain intellectual property. Our current standard franchise 
+agreement requires the franchisee to pay a royalty fee of 5% of sales for 
+franchised units and 3% of sales for sub-franchised units, with the majority of 
+our existing franchised restaurants having a 5% contractual royalty rate in 
+effect. Franchise royalties are billed on a monthly basis. Incentives offered 
+from time to time, including new restaurant incentives, will reduce the 
+contractual royalty rate paid. Any royalty reductions, including waivers or 
+those offered as part of a new restaurant development incentive or as incentive 
+for other behaviors, including acceleration of restaurant remodels or equipment 
+upgrades, are recognized at the same time as the related royalty, as they are 
+not separately distinguishable from the full royalty rate.
+
+The majority of initial franchise license fees and area development exclusivity 
+fees are from International locations. Initial franchise license fees are billed
+at the restaurant opening date. The pre-opening services provided to franchisees
+do not contain separate and distinct performance obligations from the franchise 
+right; thus, the fees collected will be deferred and amortized on a 
+straight-line basis beginning at the restaurant opening date through the term of
+the franchise agreement, which is typically 10 years. Franchise license renewal 
+fees for both Domestic and International locations, which generally occur every 
+10 years, are billed before the renewal date. Fees received for future license 
+renewal periods are deferred and amortized over the life of the renewal period. 
+Area development exclusivity fees are billed upon execution of the development 
+agreements which grant the right to develop franchised restaurants in future 
+periods in specific geographic areas. Area development exclusivity fees are 
+allocated on a pro rata basis to all restaurants opened under that specific 
+development agreement. These fees are deferred and amortized over the term of 
+the related franchise agreements, which is typically 10 years.
+
+Commissary Revenues
+
+Commissary revenues are comprised of food and supplies sold to franchised 
+restaurants at a fixed markup and are recognized as revenue upon shipment of the
+related products to the franchisees, which is the point in time the performance 
+obligation is satisfied. Payments are generally due within 30 days. Franchisees 
+have the opportunity to earn incentive-based rebates as they increase volume and
+open new restaurants, which are recorded as a reduction to Commissary revenues. 
+Other incentive programs are offered to franchisees related to new restaurant 
+openings, such as new restaurant equipment incentives. New restaurant equipment 
+incentives are recorded as a reduction of Commissary revenues over the term of 
+the related incentive agreement, which is generally three to five years.
+
+Other Revenues
+
+Other revenues primarily includes revenues derived from our online and mobile 
+ordering business and fees for information services. Fees for information 
+services, including software maintenance fees, help desk fees, centralized call 
+center fees, and online ordering fees are recognized as revenue as such services
+are provided and are included in Other revenues.
+
+Our gift cards do not have expiration dates and we do not deduct non-usage fees.
+While the Company and the franchisees continue to honor all gift cards presented
+for payment, the likelihood of redemption may be determined to be remote for 
+certain cards due to long periods of inactivity. In these circumstances, the 
+Company recognizes breakage revenue for amounts not subject to unclaimed 
+property laws. Based upon our analysis of historical gift card redemption 
+patterns, we can reasonably estimate the amount of gift cards for which 
+redemption is remote. Breakage revenue is recognized over time in proportion to 
+estimated redemption patterns as Other revenues. Commissions on gift cards sold 
+by third parties are recorded as a reduction to Deferred revenue and a reduction
+to Other revenues based upon estimated redemption patterns.
+
+Rental income, primarily derived from properties leased by the Company and 
+subleased to franchisees in the United Kingdom, is recognized on a straight-line
+basis over the respective operating lease terms.
+
+Advertising Funds Revenue
+
+Advertising funds revenue primarily represents contributions made to PJMF, our 
+national marketing fund, via a required established percentage of monthly 
+restaurant sales (subject, in certain instances, to lower rates based on certain
+incentives). Advertising funds revenue also contains contributions made to a 
+marketing fund designated for Canada, Alaska, and Hawaii, other Domestic local 
+marketing funds (“Co-op” or “Co-operative” funds), and our international 
+marketing funds. When we are determined to be the principal in these 
+arrangements, advertising fund contributions and expenditures are reported on a 
+gross basis in the Consolidated Statements of Operations. Our obligation related
+to these funds is to develop and conduct advertising activities in a specific 
+country, region, or market, including the placement of electronic and print 
+materials.
+
+Advertising Funds Expense
+
+Advertising funds expense includes the costs of developing and administering our
+advertising and promotional activities, which are administered through PJMF, our
+marketing fund for Canada, Alaska, and Hawaii, various local market Co-operative
+advertising funds for the Domestic Papa Johns system, and through our 
+international marketing funds to support our International business. This 
+includes the cost of advertising via television, print, digital, mobile 
+marketing and social media channels as well as local restaurant activities such 
+as mail coupons, door hangers and promotional items. The Co-op funds are 
+responsible for developing and conducting advertising activities in a specific 
+market, including the placement of electronic and print materials developed by 
+PJMF. Marketing expenses incurred by PJMF are accrued and expensed when the 
+franchise advertising revenues are recognized, as PJMF is designed to operate at
+break-even.
+
+Leases
+
+Lease expense is recognized on a straight-line basis over the expected life of 
+the lease term for operating leases, whereas lease expense follows an 
+accelerated expense recognition for finance leases. A lease term often includes 
+option periods, available at the inception of the lease. Lease expense is 
+comprised of operating and finance lease costs, short-term lease costs, and 
+variable lease costs, which primarily include common area maintenance, real 
+estate taxes, and insurance for the Company’s real estate leases. Lease costs 
+also include variable rent, which is primarily related to the Company’s supply 
+chain tractor and trailer leases that are based on a rate per mile.
+
+Stock-Based Compensation
+
+Compensation expense for equity grants is estimated at fair value on the grant 
+date, net of projected forfeitures, and is recognized over the requisite service
+period. We have elected a policy to estimate forfeitures in determining the 
+amount of stock-based employee compensation expense. Management evaluates its 
+award grants and modifications and will adjust the fair value if any are 
+determined to be spring-loaded. See “Note 19. Equity Compensation” for 
+additional information.
+
+Cash Equivalents and Restricted Cash
+
+Cash equivalents consist of highly liquid investments with maturity of three 
+months or less at date of purchase. These investments are carried at cost, which
+approximates fair value. As further described in “Note 21. Divestitures,” 
+restricted cash as of December 28, 2025 includes amount held in escrow in 
+connection with the refranchising of 85 Domestic Company-owned restaurants to a 
+third party. The escrowed funds are contractually restricted pending the final 
+settlement of certain post-closing adjustments and the assignment of certain 
+remaining lease assignments to the buyer, which we expect to take place in early
+2026. Because the Company does not have the ability to access these funds for 
+general corporate purposes until the specified conditions are satisfied, the 
+amounts are classified as restricted cash on the Consolidated Balance Sheets. 
+Below is a reconciliation of cash, cash equivalents, and restricted cash to the 
+Consolidated Balance Sheets:
+
+ (In thousands) December 28, 2025 
+December 29, 2024
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────
+ Cash and cash equivalents $34,591 
+$37,955
+ Restricted cash 2,359 
+—
+ Total cash, cash equivalents, and restricted cash $36,950 
+$37,955
+
+Accounts Receivable
+
+Substantially all accounts receivable is due from franchisees for purchases of 
+food, paper products, point of sale equipment, information systems and related 
+services, marketing and royalties. Credit is extended based on an evaluation of 
+the franchisee’s financial condition and collateral is generally not required. 
+An allowance for credit losses is an estimate of lifetime losses, even if 
+remote, based upon historical account write-off trends, facts about the current 
+financial condition of the debtor, forecasts of future operating results based 
+upon current trends of select operating metrics and macroeconomic factors. 
+Account balances are charged off against the allowance after recovery efforts 
+have ceased.
+
+Notes Receivable
+
+The Company has provided financing to select Domestic and International 
+franchisees principally for use in the construction and development of their 
+restaurants and for the purchase of restaurants from the Company or other 
+franchisees. Most notes receivable bear interest at fixed or floating rates and 
+are generally secured by the assets of each restaurant and the ownership 
+interests in the franchise. We establish an allowance for credit losses for 
+franchisee notes receivables to reduce the outstanding notes receivable to their
+net realizable values based on estimated lifetime losses derived from a review 
+of each franchisee’s economic performance and market conditions after 
+consideration of the fair value of our underlying collateral rights (e.g., 
+underlying franchisee business, property and equipment) and any guarantees. Note
+balances are charged off against the allowance after recovery efforts have 
+ceased.
+
+Interest income recorded on franchisee loans was approximately $0.6 million in 
+2025 and $1.1 million in each of 2024 and 2023 and is reported in Net interest 
+expense in the accompanying Consolidated Statements of Operations.
+
+Inventories
+
+Inventories, which consist of food products, paper goods, supplies and 
+smallwares are stated at the lower of cost, determined under the first-in, 
+first-out (FIFO) method, or net realizable value.
+
+Property and Equipment
+
+Property and equipment are stated at cost. Depreciation is recorded using the 
+straight-line method over the estimated useful lives of the assets (generally 
+five to ten years for restaurant, commissary and other equipment, twenty to 
+forty years for buildings and improvements, and five years for technology and 
+communication assets). The useful life estimate for an asset is re-assessed when
+facts and circumstances indicate the period over which the asset is expected to 
+provide economic benefit has changed, which can occur for various reasons 
+including technological advancements, a demonstrable change in usage patterns, 
+market demand, or legal or regulatory changes. Leasehold improvements are 
+amortized over the shorter of their estimated useful lives or the terms of the 
+respective leases, including the first renewal period (generally five to ten 
+years).
+
+Depreciation expense was $80.8 million in 2025, $59.6 million in 2024 and $54.3 
+million in 2023. The increase in 2025 was due mainly to $18.4 million of 
+accelerated depreciation expense related to investments in technology platforms,
+primarily our new omnichannel experience.
+
+Deferred Costs
+
+We capitalize certain information systems development and related costs that 
+meet established criteria. Amounts capitalized, which are included in property 
+and equipment, are amortized principally over periods not exceeding five years 
+upon completion of the related information systems project. Total costs 
+capitalized were approximately $5.2 million in 2025 and $4.4 million in 2024 and
+$4.1 million 2023. The unamortized information systems development costs 
+approximated $10.4 million and $10.3 million as of December 28, 2025 and 
+December 29, 2024, respectively.
+
+Acquisitions
+
+During 2023, as part of our investment to reposition our UK business, the 
+Company acquired a portfolio of 118 previously franchised Papa Johns restaurants
+in the UK market. During the year ended December 31, 2023, the Company incurred 
+$2.1 million of acquisition and transition costs related to these acquisitions, 
+which were recorded within General and administrative expenses and within the 
+International segment in the Consolidated Statements of Operations. Total 
+consideration was approximately $15.2 million, of which $13.7 million was 
+pre-existing accounts receivable and notes receivable and is classified as a 
+noncash investing transaction within the Consolidated Statements of Cash Flows 
+for the year ended December 31, 2023. The effect of the acquisitions was not 
+material to the Company’s Consolidated Financial Statements.
+
+We also acquired one Domestic restaurant during the year ended December 29, 2024
+and ten Domestic restaurants during the year ended December 31, 2023. Cash 
+payments, net of cash acquired related to these acquisitions were $0.1 million 
+and $4.1 million during the years ended December 29, 2024 and December 31, 2023,
+respectively, which were classified as cash used in investing activities within 
+the Consolidated Statements of Cash Flows. The effect of the acquisitions was 
+not material to the Company’s Consolidated Financial Statements.
+
+Intangible Assets - Goodwill
+
+We evaluate goodwill annually as of the first day of the fourth quarter or 
+whenever we identify certain triggering events or circumstances that would 
+more-likely-than-not reduce the fair value of a reporting unit below its 
+carrying amount. Such tests are completed separately with respect to the 
+goodwill of each of our reporting units, which includes our Domestic 
+Company-owned restaurants, United Kingdom, and China operations. We may perform 
+a qualitative assessment or move directly to the quantitative assessment for any
+reporting unit in any period if we believe that it is more efficient or if 
+impairment indicators exist.
+
+We performed our annual goodwill impairment testing as of the first day of the 
+fourth quarter of 2025. We elected to perform a quantitative assessment for our 
+Domestic Company-owned restaurants, United Kingdom, and China reporting units 
+with the assistance of a third-party valuation specialist. Our fair value 
+calculations for each reporting unit considered both an income approach and a 
+market approach. The income approach used discounted projected net cash flows, 
+for which the most sensitive inputs requiring management estimation are future 
+revenue growth rates and operating margins. In determining a weighted-average 
+cost of capital for the income approach, the selected discount rate considered 
+the risk and nature of each reporting unit’s cash flow and the rates of return 
+market participants would require to invest their capital in the reporting unit.
+Our market approach, which includes the guideline public company method, 
+utilized pricing multiples derived from an analysis of comparable publicly 
+traded companies. We believe the comparable companies we evaluate as market 
+participants serve as an appropriate reference because those companies have 
+similar risks, participate in similar markets, provide similar products and 
+services for their customers and compete with us directly.
+
+Based on our quantitative assessment, the fair value of the three reporting 
+units substantially exceeded their respective carrying values, and thus there 
+was no impairment to goodwill. Subsequent to completing our goodwill impairment 
+tests and through the year ended December 28, 2025, no indicators of impairment 
+were identified. See “Note 11. Goodwill” for additional information.
+
+Deferred Income Tax Accounts and Tax Reserves
+
+We are subject to income taxes in the United States and several foreign 
+jurisdictions. Management judgment is required in determining the provision for 
+income taxes and the related assets and liabilities. The provision for income 
+taxes includes income taxes paid, currently payable or receivable and those 
+deferred. The effective income tax rate includes the estimated domestic state 
+effective income tax rate and applicable foreign income tax rates. The effective
+income tax rate is also impacted by various permanent items and credits, net of 
+any related valuation allowances, and can vary based on changes in estimated 
+annual income. Our effective income tax rates were 33.6% and 26.2% for the years
+ended December 28, 2025 and December 29, 2024, respectively. The higher 
+effective tax rates during 2025 were primarily due to lower pretax book income 
+and larger tax shortfall generated by vesting of restricted shares.
+
+Deferred tax assets and liabilities are determined based on differences between 
+financial reporting and tax basis of assets and liabilities and are measured 
+using enacted tax rates and laws that are expected to be in effect when the 
+differences reverse. Deferred tax assets and liabilities are netted by tax 
+jurisdiction. Deferred tax assets are also recognized for the estimated future 
+effects of tax attribute carryforwards (e.g., net operating losses, capital 
+losses, and foreign tax credits). The effect on deferred taxes due to changes in
+tax rates is recognized in the period in which the new tax rate is enacted. 
+Valuation allowances are established when necessary on a jurisdictional basis to
+reduce deferred tax assets to the amounts
+
+we expect to realize. Deferred tax assets and liabilities are recorded within 
+Other assets and Other long-term liabilities on the Consolidated Balance Sheets.
+
+Tax authorities periodically audit the Company. We record reserves and related 
+interest and penalties for identified exposures as income tax expense. We 
+evaluate these issues and adjust for events, such as statute of limitations 
+expirations, court rulings or audit settlements, which may impact our ultimate 
+payment for such exposures. See “Note 17. Income Taxes” for additional 
+information.
+
+Insurance Reserves
+
+Our insurance programs for workers’ compensation, owned and non-owned 
+automobiles, general liability and property insurance coverage provided to our 
+employees are funded by the Company up to certain retention limits which range 
+up to $0.8 million.
+
+Losses are accrued based upon undiscounted estimates of the liability for claims
+incurred and for events that have occurred but have not been reported using 
+certain third-party actuarial projections and our claims loss experience. The 
+determination of the recorded insurance reserves is complex due to the actuarial
+valuation methods utilized in determining the reserve and the assumptions 
+related to the loss development factors and loss trends. The estimated insurance
+claims losses could be significantly affected should the frequency or ultimate 
+cost of claims differ significantly from historical trends used to estimate the 
+insurance reserves recorded by the Company. The Company records estimated losses
+above retention within its reserve with a corresponding receivable for expected 
+amounts due from insurance carriers.
+
+As of December 28, 2025, our insurance reserve was $61.8 million as compared to 
+$65.7 million as of December 29, 2024 and was primarily related to auto 
+liability and workers’ compensation claims. Of these amounts, approximately 
+$30.7 million and $32.0 million were recorded in Accrued expenses and other 
+current liabilities and $31.1 million and $33.7 million were recorded in Other 
+long-term liabilities on the Consolidated Balance Sheets as of December 28, 2025
+and December 29, 2024, respectively. Our reserves include claim costs above our 
+retention that have a corresponding receivable. Our insurance receivable for 
+claims above retention totaled $42.8 million and $45.2 million as of December 
+28, 2025 and December 29, 2024, respectively. Of these amounts, approximately 
+$21.4 million and $22.3 million were recorded in Prepaid expenses and other 
+current assets, and $21.3 million and $22.9 million were recorded in Other 
+assets on the Consolidated Balance Sheets as of December 28, 2025 and December 
+29, 2024, respectively.
+
+Derivative Financial Instruments
+
+We recognize all derivatives on the balance sheet at fair value. At inception 
+and on an ongoing basis, we assess whether each derivative that qualifies for 
+hedge accounting continues to be highly effective in offsetting changes in the 
+cash flows of the hedged item. If the derivative meets the hedge criteria as 
+defined by certain accounting standards, depending on the nature of the hedge, 
+changes in the fair value of the derivative are either offset against the change
+in fair value of assets, liabilities or firm commitments through earnings or 
+recognized in Accumulated other comprehensive loss (“AOCL”) until the hedged 
+item is recognized in earnings. Refer to “Note 12. Debt” for additional details 
+related to derivative financial instruments.
+
+Noncontrolling Interests
+
+Papa Johns has joint venture arrangements in which there are noncontrolling 
+interests held by third parties that included 13 and 98 restaurants at December 
+28, 2025 and December 29, 2024, respectively. As further described in “Note 21. 
+Divestitures,” on November 24, 2025, the Company completed the refranchising of 
+85 Domestic Company-owned restaurants previously owned and operated by Colonel’s
+Limited, LLC, a 70% owned consolidated joint venture. Consolidated net income is
+required to be reported separately at amounts attributable to both the Company 
+and the noncontrolling interests held by third parties. Additionally, 
+disclosures are required to clearly identify and distinguish between the 
+interests of the Company and the interests of the noncontrolling owners, 
+including a disclosure on the face of the Consolidated Statements of Operations 
+of income attributable to the noncontrolling interest holder.
+
+The following summarizes the redemption feature, location and related accounting
+within the Consolidated Balance Sheets for these joint venture arrangements:
+
+ Type of Joint Venture Arrangement 
+Location within the Consolidated Balance Sheets Recorded Value
+ Joint ventures with no redemption feature 
+Permanent equity Carrying value
+ Joint venture with option to require the Company to purchase the 
+noncontrolling interest - not currently redeemable or redemption not probable 
+Temporary equity Carrying value
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────
+
+See “Note 9. Noncontrolling Interests” for additional information regarding 
+noncontrolling interests.
+
+Foreign Currency Translation
+
+The local currency is the functional currency for each of our foreign 
+subsidiaries. Revenues and expenses are translated into United States (“U.S.”) 
+dollars using monthly average exchange rates, while assets and liabilities are 
+translated using year-end exchange rates. The resulting translation adjustments 
+are included as a component of AOCL, net of income taxes. Foreign currency 
+remeasurement gains and losses are included in determining net income.
+
+Impairment of Long-lived Assets
+
+The Company evaluates its property and equipment and other long-lived assets for
+potential indicators of impairment at least annually, or as facts and 
+circumstances arise that indicate the carrying value of the asset group may not 
+be recoverable. For Domestic Company-owned restaurants, the evaluation is 
+performed at the operating market level while International Company-owned 
+restaurants are evaluated at the restaurant level as these respective levels 
+represent the lowest level for which identifiable cash flows are largely 
+independent of the cash flows of other assets and liabilities. If the carrying 
+amount of the long-lived asset group exceeds the amount of estimated future 
+undiscounted cash flows, the fair value of the asset group is estimated and an 
+impairment loss is recorded if the carrying value exceeds the estimated fair 
+value. The assumptions used in the undiscounted cash flow calculation related to
+future growth are subjective and may be negatively impacted by future changes in
+operating performance or economic conditions.
+
+Tornado Impact
+
+During the year ended December 28, 2025, a tornado caused real and personal 
+property damage to the Company’s leased QC Center in Grand Prairie, Texas. The 
+Company recorded pre-tax expenses of $0.9 million during the year related to 
+these damages, which primarily reflect operating lease right-of-use asset 
+impairment charges related to the leased property offset by expected 
+property-related insurance proceeds. Expenses incurred and the related 
+anticipated insurance proceeds were recorded within General and administrative 
+expenses in the Consolidated Statements of Operations.
+
+Also during the year ended December 28, 2025, a tornado caused real and personal
+property damage to the Company’s restaurant support center and QC Center in 
+Louisville, Kentucky. The Company recorded asset impairment charges of $2.7 
+million and incurred additional operating expenses of $1.7 million during the 
+year ended December 28, 2025, for which we recorded an anticipated insurance 
+recovery as we believe such losses are probable of recovery under our insurance 
+policy.
+
+The Company received $7.8 million of insurance proceeds related to the two 
+incidents during the year ended December 28, 2025, of which $6.3 million were 
+classified as cash inflows from investing activities and $1.5 million were 
+classified as cash inflows from operating activities based on the nature of the 
+underlying losses and expected usage of the proceeds. As of December 28, 2025, 
+the remaining amount receivable from our insurer to recover losses recognized in
+the financial statements was approximately $1.5 million, which is within 
+Accounts receivable on the Consolidated Balance Sheets. To the extent that 
+proceeds received from our insurer in future periods exceed losses recognized in
+the financial statements, the Company may record income within our Consolidated 
+Statements of Operations once such insurance proceeds are realized
+
+or realizable. Neither tornado had a significant impact on the Company’s 
+operations, as other QC Centers were able to ensure that restaurants were 
+adequately supplied.
+
+Recent Accounting Pronouncements
+
+Recently Adopted Accounting Standards
+
+In December 2023, the FASB issued ASU 2023-09, “Income Taxes (Topic 740): 
+Improvements to Income Tax Disclosures.” The ASU provides for additional levels 
+of details within the required rate reconciliation table to include additional 
+categories of information about federal, state, and foreign income taxes and 
+requires entities to further disaggregate information about income taxes paid, 
+net of refunds. The ASU is effective for fiscal years beginning after December 
+15, 2024 and shall be applied prospectively. The Company has expanded its annual
+tax disclosures in compliance with ASU 2023-09; see “Note 17. Income Taxes”.
+
+Accounting Standards Not Yet Adopted
+
+In November 2024, the FASB issued ASU No. 2024-03, “Income Statement-Reporting 
+Comprehensive Income-Expense Disaggregation Disclosures (Subtopic 220-40): 
+Disaggregation of Income Statement Expenses.” The ASU includes required 
+disclosures in the notes to the consolidated financial statements of specific 
+information about certain costs and expenses. The amendments are effective for 
+fiscal years beginning after December 15, 2026, and interim periods within 
+fiscal years beginning after December 15, 2027. Early adoption is permitted and 
+the standard may be applied either prospectively or retrospectively. The Company
+is in the process of assessing the impact of the new standard, including an 
+evaluation of the Company’s financial systems and availability of data to meet 
+the requirements.
+
+In September 2025, the FASB issued ASU 2025-06,
+
+“Intangibles-Goodwill and Other-Internal-Use Software (Subtopic 350-40): 
+Targeted Improvements to the Accounting for Internal-Use Software”.
+
+The ASU modernizes the accounting guidance for costs incurred to develop 
+software for internal use by removing references to project stages of a software
+development project, which better aligns with current software development 
+methods. Under the new standard, entities will commence capitalizing eligible 
+costs when management has authorized and committed to funding the software 
+project, and when it is probable that the project will be completed and the 
+software will be used to perform the function intended. The amendments are 
+effective for annual periods beginning after December 15, 2027, and interim 
+periods within those fiscal years. The guidance can be applied using a 
+prospective, retrospective, or modified transition approach. The Company is 
+currently evaluating the impact of this accounting standard to its consolidated 
+financial statements.

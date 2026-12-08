@@ -1,0 +1,101 @@
+REVENUE RECOGNITION
+
+Revenue is recognized when the Company satisfies the performance obligations as 
+evidenced by the transfer of control of the promised goods or services to the 
+Company’s customers, in an amount that reflects the consideration the Company 
+expects to be entitled to in exchange for those goods or services.
+
+The Company sells its products and services primarily to customers in the 
+semiconductor capital equipment industry. The Company’s revenues are highly 
+concentrated and therefore highly dependent upon a small number of customers. 
+Typical payment terms with our customers range from thirty to sixty days.
+
+The Company’s products are manufactured and services provided at the Company's 
+locations throughout the Americas, Asia Pacific and Europe and the Middle East 
+(“EMEA”). Sales to customers are initiated through a purchase order and are 
+governed by our standard terms and conditions, written agreements, or both. 
+Revenue is recognized when performance obligations under the terms of an 
+agreement with a customer are satisfied; generally, this occurs with the 
+transfer of control of the products or when the Company provides the services. 
+Based on the enforceable rights included in our agreements or prevailing terms 
+and conditions, products produced by the Company without an alternative use are 
+not protected by an enforceable right of payment that includes a reasonable 
+profit throughout the duration of the agreement. Consignment sales are 
+recognized in revenue at the earlier of the period that the goods are consumed 
+or after a period of time subsequent to receipt by the customer as specified by 
+terms of the agreement, provided control of the promised goods or services has 
+transferred.
+
+Revenue is measured as the amount of consideration we expect to receive in 
+exchange for transferring goods or providing services. Sales, value-added, and 
+other taxes we collect concurrent with revenue-producing activities are excluded
+from revenue. Certain of our customers may receive cash-based incentives, such 
+as rebates or credits, which are accounted for as variable consideration. We 
+estimate these amounts based on the expected amount to be provided to customers 
+and reduce revenues recognized. Accruals for unpaid customer rebates of $1.9 
+million and $2.3 million as of December 26, 2025 and December 27, 2024, 
+respectively, were netted against accounts receivable. The Company's 
+disaggregated revenues are apportioned by segments within the Company's 
+Consolidated Statement of Operations. Certain services performed by the Company 
+related to products sold to customers are included in Products revenue in the 
+Consolidated Statement of Operations. These services are not material for any of
+the years presented.
+
+The Company’s principal markets include Americas, Asia Pacific and EMEA. The 
+Company’s foreign operations are conducted primarily through its subsidiaries in
+China, Czechia, Israel, Malaysia, Singapore, South Korea, Taiwan, and the
+
+United Kingdom. Revenues by geographic area are categorized based on the 
+customer’s location to which the products were shipped or services were 
+performed. The following table sets forth revenue by geographic area (in 
+millions):
+
+ Year Ended
+ December 26, December 27, 
+December 29,
+
+ 2025 2024 
+2023
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────────────────
+ Singapore $ 754.0 $ 711.5 
+$ 608.7
+ United States 495.4 566.5 
+526.8
+ Austria 221.5 178.4 
+124.9
+ China 143.1 214.7 
+118.1
+ South Korea 112.6 103.0 
+94.2
+ Malaysia 78.2 50.4 
+21.8
+ Taiwan 58.7 82.4 
+71.3
+ Others 190.5 190.7 
+168.7
+ Total $ 2,054.0 $ 2,097.6 
+$ 1,734.5
+
+The Company’s most significant customers (having individually accounted for 10% 
+or more of revenues) are from Products segment and their related revenues as a 
+percentage of total revenues were as follows:
+
+ Year Ended
+ December 26, December 27, December 29,
+
+ 2025 2024 2023
+ ───────────────────────────────────────────────────────────────────────────────
+───
+ Lam Research Corporation 37.0% 31.9% 34.0%
+ Applied Materials, Inc. 21.7 22.6 23.4
+ Total 58.7% 54.5% 57.4%
+
+As of December 26, 2025, gross accounts receivable from Lam Research Corporation
+exceeded 10% of the Company's total gross accounts receivable, representing 
+approximately 17.1% of the total.
+
+Three customers’ gross accounts receivable balances, Applied Materials, Inc., 
+Lam Research Corporation and ASML Holding NV were individually greater than 
+10.0% of gross accounts receivable as of December 27, 2024, in the aggregate 
+approximately 41.9% of accounts receivable.

@@ -1,0 +1,65 @@
+DISCONTINUED OPERATIONS
+
+On October 31, 2024, the Company completed the sale of 100% of the issued and 
+outstanding shares of common stock of Electrochem Solutions, Inc. 
+(“Electrochem”), a wholly owned subsidiary of the Company, collecting cash 
+proceeds of $48.7 million, which is net of transaction costs and adjustments set
+forth in the stock purchase agreement. The Electrochem business focused on 
+non-medical applications for the energy, military and environmental sectors. 
+Upon the signing of the stock purchase agreement on September 27, 2024, the 
+Electrochem business qualified as a discontinued operation.
+
+In connection with the closing of the transaction, the Company recognized a 
+pre-tax gain on sale of discontinued operations of $0.9 million, of which $0.8 
+million was recorded during the year ended December 31, 2024. During 2025, the 
+Company paid $1.0 million to the purchaser related to a final working capital 
+adjustment.
+
+Income (loss) from discontinued operations, net of tax, were as follows (in 
+thousands):
+
+ 2025 
+2024 2023
+ Sales $ — 
+$ 27,227 $ 41,017
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────
+ Cost of sales 68 
+22,123 32,617
+ Gross profit (68) 
+5,104 8,400
+ SG&A expenses — 
+2,239 2,448
+ Research, development and engineering costs — 
+1,485 1,804
+ Restructuring and other charges — 
+678 141
+ Interest expense — 
+2,340 2,095
+ Gain on sale of discontinued operations (46) 
+(822) —
+ Income (loss) from discontinued operations before taxes (22) 
+(816) 1,912
+ Provision for income taxes — 
+341 405
+ Income (loss) from discontinued operations, net of tax $ (22) 
+$ (1,157) $ 1,507
+
+The Company elected to allocate interest expense to discontinued operations for 
+the Company's debt that is not directly attributed to the Electrochem business 
+based on a ratio of net assets of discontinued operations to the sum of 
+consolidated net assets and consolidated debt.
+
+Cash flow information from discontinued operations was as follows (in 
+thousands):
+
+ 2024 
+2023
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────────────────
+ Cash provided by operating activities $ 
+3,138 $ 6,993
+ Cash used in investing activities (all capital expenditures) (783) 
+(514)
+ Depreciation and amortization 974 
+1,211

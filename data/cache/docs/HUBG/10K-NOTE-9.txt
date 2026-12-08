@@ -1,0 +1,145 @@
+NOTE 5. Segment Reporting
+
+Our CEO has been identified as our Chief Operating Decision Maker (“CODM”). We 
+have two reportable segments: Intermodal and Transportation Solutions (“ITS”) 
+and Logistics which are based primarily on the services each segment provides. 
+Our ITS segment includes our asset-light business lines: intermodal and 
+dedicated trucking. Our Logistics segment includes our non-asset business lines:
+managed transportation, truck brokerage, final mile and consolidated fulfillment
+services. Our CODM uses operating income by segment to make decisions over the 
+allocation of capital and resources and assess the performance of our segments.
+
+Intermodal and Transportation Solutions. Our ITS segment offers high service, 
+nationwide door-to-door intermodal transportation, providing value, visibility 
+and reliability in both transcontinental and local lanes by combining rail 
+transportation with local trucking. This segment includes our trucking 
+operations which provides our customers with local pickup and delivery (referred
+to as “drayage”) as well as high service local and regional trucking 
+transportation using equipment dedicated to their needs. We arrange for the 
+movement of our customers’ freight in one of our approximately 50,000 
+containers. As of December 31, 2024, we operated trucking terminals at 32 
+locations throughout the United States and Mexico, with locations in many large 
+metropolitan areas. We also contract for services with independent 
+owner-operators who supply their own equipment and operate under our regulatory 
+authority. These assets and contractual services are used to support drayage for
+our intermodal service offering and to serve our customers who require high 
+service local and regional trucking transportation using equipment dedicated to 
+their needs. We contract with railroads to provide transportation for the 
+long-haul portion of the shipment between rail terminals. Drayage between origin
+or destination and rail terminals are provided by our own trucking operations 
+and third parties with whom we contract. Our dedicated service operation offers 
+fleets of equipment and drivers to each customer on a contract basis, as well as
+the management and infrastructure to operate according to the customer’s high 
+service expectations. As of December 31, 2024, our trucking transportation 
+operation consisted of approximately 2,300 tractors, 3,200 employee drivers and 
+4,700 trailers. We also contract for services with approximately 500 independent
+owner-operators.
+
+Logistics. Our Logistics segment offers a wide range of services including 
+transportation management, freight brokerage services, shipment optimization, 
+load consolidation, mode selection, carrier management, load planning and 
+execution, warehousing, fulfillment, cross-docking, consolidation services and 
+final mile delivery. These services include a full range of trucking 
+transportation services, including dry van, expedited, less-than-truckload, 
+refrigerated and flatbed, all of which is provided by third party carriers with 
+whom we contract. We also leverage proprietary technology along with 
+collaborative relationships with third party service providers to deliver cost 
+savings and performance-enhancing supply chain services to our clients. Our 
+transportation management offering also serves as a source of volume for our ITS
+segment. Many of the customers for these solutions are consumer goods companies 
+who sell into the retail channel. Our final mile delivery offering provides 
+residential final mile delivery and installation of appliances and big and bulky
+goods. Final mile operates through a network of independent service providers in
+company, customer and third-party facilities throughout the continental United 
+States. Our business operates or has access to approximately 7 million square 
+feet of warehousing and cross-dock space across North America, to which our 
+customers ship their goods to be stored and distributed to destinations 
+including residences, retail stores and other commercial locations. These 
+services offer our customers shipment visibility, transportation cost savings, 
+high service and compliance with retailers’ increasingly stringent supply chain 
+requirements. Logistics also includes our brokerage business which provides 
+third-party truckload, less-than-truckload (“LTL”), flatbed and 
+temperature-controlled needs.
+
+The following tables summarize our financial data by segment (in thousands):
+
+ 
+ Inter-Segment
+ Year Ended December 31, 2024 ITS 
+Logistics Eliminations Total
+ Operating revenue $ 2,243,440 $ 
+1,829,450 $ (126,500) $3,946,390
+ Operating expenses
+ Purchased transportation and warehousing 1,590,609 
+1,465,323 (125,219)
+ Salaries and benefits 344,019 
+139,119 -
+ Depreciation and amortization 84,365 
+33,995 -
+ Insurance and claims 34,787 
+6,259 (1,281)
+ General and administrative 29,914 
+21,741 -
+ Corporate allocations 103,883 
+79,492 -
+ (Gain) / loss on sale of assets, net (1,089) 
+182 -
+ Total operating expenses 2,186,488 
+1,746,111 (126,500) 3,806,099
+ Operating income $ 56,952 $ 
+83,339 $ - $140,291
+
+ 
+ Inter-Segment
+ Year Ended December 31, 2023 ITS 
+Logistics Eliminations Total
+ Operating revenue $ 2,495,663 $ 
+1,820,856 $ (113,934) $4,202,585
+ Operating expenses
+ Purchased transportation and warehousing 1,770,734 
+1,488,038 (113,120)
+ Salaries and benefits 359,552 
+109,850 -
+ Depreciation and amortization 96,869 
+26,270 -
+ Insurance and claims 39,073 
+5,719 (814)
+ General and administrative 29,667 
+16,993 -
+ Corporate allocations 99,517 
+68,872 -
+ Gain on sale of assets, net (6,866) 
+- -
+ Total operating expenses 2,388,546 
+1,715,742 (113,934) 3,990,354
+ Operating income $ 107,117 $ 
+105,114 $ - $212,231
+
+ 
+ Inter-Segment
+ Year Ended December 31, 2022 ITS 
+Logistics Eliminations Total
+ Operating revenue $ 3,312,431 $ 
+2,121,818 $ (93,759) $5,340,490
+ Operating expenses
+ Purchased transportation and warehousing 2,354,414 
+1,775,365 (93,276)
+ Salaries and benefits 320,259 
+113,682 -
+ Depreciation and amortization 90,227 
+24,061 -
+ Insurance and claims 51,056 
+3,622 (485)
+ General and administrative 44,214 
+20,595 2
+ Corporate allocations 128,041 
+58,309 -
+ Gain on sale of assets, net (24,317) 
+- -
+ Total operating expenses 2,963,894 
+1,995,634 (93,759) 4,865,769
+ Operating income $ 348,537 $ 
+126,184 $ - $474,721
+
+Separate balance sheets are not presented by segment to our CODM. Our CODM uses 
+consolidated asset information to make capital decisions.

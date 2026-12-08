@@ -1,0 +1,510 @@
+ORGANIZATION AND SIGNIFICANT ACCOUNTING POLICIES
+
+Organization and Business
+
+Headquartered in Austin, Texas, YETI Holdings, Inc. is a global designer, 
+retailer, and distributor of innovative outdoor products. From coolers and 
+drinkware to bags and apparel, YETI products are built to meet the unique and 
+varying needs of diverse outdoor pursuits, whether in the remote wilderness, at 
+the beach, or anywhere life takes you. We sell our products through our 
+wholesale channel, including independent retailers, national, and regional 
+accounts across a wide variety of end user markets, as well as through our 
+direct-to-consumer (“DTC”) channel, which includes our websites, YETI Authorized
+on the Amazon Marketplace, our corporate sales program, and our retail stores. 
+We operate in the U.S., Canada, Australia, New Zealand, the United Kingdom, 
+Europe, and Asia.
+
+The terms “we,” “us,” “our,” “YETI” and “the Company” as used herein and unless 
+otherwise stated or indicated by context, refer to YETI Holdings, Inc. and its 
+subsidiaries.
+
+Basis of Presentation and Principles of Consolidation
+
+The consolidated financial statements and accompanying notes are prepared in 
+accordance with accounting principles generally accepted in the United States of
+America (“GAAP”) and the rules of the U.S. Securities and Exchange Commission 
+(“SEC”). The consolidated financial statements include our accounts and those of
+our wholly-owned subsidiaries. Intercompany balances and transactions are 
+eliminated in consolidation.
+
+Use of Estimates
+
+The preparation of consolidated financial statements in conformity with GAAP 
+requires our management to make estimates and assumptions that affect the 
+reported amounts of assets, liabilities, revenue and expenses during the 
+reporting period and disclosure of contingent assets and liabilities at the date
+of the consolidated financial statements. Estimates and assumptions about future
+events and their effects cannot be made with certainty. Estimates may change as 
+new events occur, when additional information becomes available and if our 
+operating environment changes. Actual results could differ from our estimates.
+
+Fiscal Year End
+
+We have a 52- or 53-week fiscal year that ends on the Saturday closest in 
+proximity to December 31, such that each quarterly period will be 13 weeks in 
+length, except during a 53-week year when the fourth quarter will be 14 weeks. 
+Fiscal year 2025 was a 53-week period. Fiscal years 2024 and 2023 were 52-week 
+periods. The consolidated financial results presented herein represent the 
+fiscal years ended January 3, 2026 (“2025”), December 28, 2024 (“2024”), and 
+December 30, 2023 (“2023”).
+
+Accounts Receivable
+
+Accounts receivable are carried at original invoice amount less estimated credit
+losses. Upon initial recognition of a receivable, we estimate credit losses over
+the contractual term of the receivable and establish an allowance for credit 
+losses based on historical experience, current available information, and 
+expectations of future economic conditions. We mitigate credit loss risk from 
+accounts receivable by assessing customers for credit worthiness, including 
+ongoing credit evaluations and their payment trends. Credit risk is limited due 
+to ongoing monitoring, high geographic customer distribution, and low 
+concentration of risk. As the risk of loss is determined to be similar based on 
+the credit risk factors, we aggregate receivables on a collective basis when 
+assessing credit losses. Accounts receivable are uncollateralized customer 
+obligations due under normal trade terms typically requiring payment within 30 
+to 60 days of sale. Receivables are written off when deemed uncollectible. 
+Recoveries of trade receivables previously written off are recorded to income 
+when received. As of January 3, 2026 and December 28, 2024, one customer 
+accounted for 19% and 12% of our total accounts receivable, net, respectively. 
+Our allowance for credit losses was $0.8 million as of January 3, 2026 and $1.4 
+million as of December 28, 2024.
+
+Advertising and Marketing Costs
+
+Marketing expenses, including advertising costs, are expensed as incurred and 
+included in selling, general and administrative expenses in our consolidated 
+statements of operations. Marketing expenses were $145.4 million, $141.5 
+million, and $126.9 million for 2025, 2024, and 2023, respectively. As of 
+January 3, 2026 and December 28, 2024, prepaid advertising costs were $0.5 
+million and $2.5 million, respectively.
+
+Benefit Plan
+
+We provide a 401(k)-defined contribution plan covering substantially all our 
+employees, which allows for employee contributions and provides for an employer 
+match. Our contributions totaled approximately $2.6 million, $2.4 million, and 
+$2.0 million for 2025, 2024, and 2023, respectively.
+
+Business Combinations
+
+We account for business combinations using the acquisition method of accounting.
+We allocate the purchase consideration to the identifiable assets acquired and 
+liabilities assumed in a business combination based on their acquisition-date 
+fair values. We use our best estimates and assumptions to determine the fair 
+value of tangible and intangible assets acquired and liabilities assumed, as 
+well as the uncertain tax positions and tax-related valuation allowances that 
+are initially recorded in connection with a business combination. These 
+estimates are reevaluated and adjusted, if needed, during the measurement period
+of up to one year from the acquisition date, and are recorded as adjustments to 
+goodwill. Any adjustments to the acquired assets and liabilities assumed that 
+are identified subsequent to the measurement period are recorded in earnings.
+
+Cash
+
+We maintain our cash in bank deposit accounts which, at times, may exceed 
+federally insured limits. We have not historically experienced any losses in 
+such accounts.
+
+Comprehensive Income
+
+Our comprehensive income is determined based on net income adjusted for gains 
+and losses on foreign currency translation adjustments.
+
+Deferred Financing Fees
+
+Costs incurred upon the issuance of our debt instruments are capitalized and 
+amortized over the life of the associated debt instrument on a straight-line 
+basis, in a manner that approximates the effective interest method. If the debt 
+instrument is retired before its scheduled maturity date, any remaining issuance
+costs associated with that debt instrument are expensed in the same period. 
+Deferred financing fees related to our Credit Facility (as defined in Note 9) 
+are reported in “Long-term debt, net of current portion” as a direct reduction 
+of the carrying amount of our outstanding long-term debt. At January 3, 2026 and
+December 28, 2024, the amortization of deferred financing fees included in 
+interest expense was $0.7 million and $0.6 million, respectively.
+
+Fair Value of Financial Instruments
+
+For financial assets and liabilities recorded at fair value on a recurring or 
+non-recurring basis, fair value is the price we would receive to sell an asset, 
+or pay to transfer a liability, in an orderly transaction with a market 
+participant at the measurement date. In the absence of such data, fair value is 
+estimated using internal information consistent with what market participants 
+would use in a hypothetical transaction. In determining fair value, observable 
+inputs reflect market data obtained from independent sources, while unobservable
+inputs reflect our market assumptions; preference is given to observable inputs.
+These two types of inputs create the following fair value hierarchy:
+
+Level 1: Quoted prices for identical instruments in active markets.
+
+Level 2: Quoted prices for similar instruments in active markets; quoted prices 
+for identical or similar instruments in markets that are not active; and 
+model-derived valuations whose inputs are observable or whose significant value 
+drivers are observable.
+
+Level 3: Significant inputs to the valuation model are unobservable.
+
+Our financial instruments consist principally of cash, accounts receivable, 
+accounts payable, and bank indebtedness. The carrying amount of cash, accounts 
+receivable, and accounts payable approximates fair value due to the short-term 
+maturity of these instruments. The carrying amount of our long-term bank 
+indebtedness approximates fair value based on Level 2 inputs since the Credit 
+Facility carries a variable interest rate that is based on the Secured Overnight
+Financing Rate (“SOFR”).
+
+Foreign Currency Translation and Foreign Currency Transactions
+
+Adjustments resulting from translating foreign functional currency financial 
+statements into U.S. dollars are included in the foreign currency translation 
+adjustment, a component of accumulated other comprehensive income.
+
+For consolidation purposes, the assets and liabilities of our subsidiaries whose
+functional currency is not the U.S. dollar are translated into U.S. dollars 
+using the exchange rate on the balance sheet date. Revenues and expenses are 
+translated at average rates prevailing during the period. The gains and losses 
+resulting from translation of financial statements of foreign subsidiaries are 
+recorded as a separate component of accumulated other comprehensive income.
+
+Goodwill and Intangible Assets
+
+Goodwill and intangible assets are recorded at cost, or at their estimated fair 
+values at the date of acquisition. We review goodwill and indefinite-lived 
+intangible assets for impairment annually in the fourth quarter of each fiscal 
+year or on an interim basis whenever events or changes in circumstances indicate
+the fair value of such assets may be below their carrying amount. In conducting 
+our annual impairment test, we first review qualitative factors to determine 
+whether it is more likely than not that the fair value of the asset is less than
+its carrying amount. If factors indicate that the fair value of the asset is 
+less than its carrying amount, we perform a quantitative assessment of the 
+asset, analyzing the expected present value of future cash flows to quantify the
+amount of impairment, if any. We perform our annual impairment tests in the 
+fourth quarter of each fiscal year.
+
+For our annual goodwill impairment tests in the fourth quarters of 2025 and 
+2024, we performed a qualitative assessment to determine whether the fair value 
+of goodwill was more likely than not less than the carrying value. Based on 
+economic conditions and industry and market considerations, we determined that 
+it was more likely than not that the fair value of goodwill was greater than its
+carrying value; therefore, the quantitative impairment test was not performed. 
+Therefore, we did not record any goodwill impairment for the years 2025 and 
+2024.
+
+Our intangible assets consist of indefinite-lived intangible assets, including 
+tradename, trademarks, trade dress, and definite-lived intangible assets such as
+tradename, customer relationships, trademarks, patents, and other intangibles 
+assets, such as copyrights and domain name. We also capitalize the costs of 
+acquired trademarks, trade dress, patents, other intangibles, such as copyrights
+and domain name assets, and patent and trademark defense costs. Definite-lived 
+intangible assets are amortized on a straight-line basis over their estimated 
+useful lives. See Note 7 for the estimated useful lives of our definite-lived 
+intangible assets.
+
+External legal costs incurred in the defense of our patents and trademarks are 
+capitalized when we believe that the future economic benefit of the intangible 
+asset will be increased, and a successful defense is probable. In the event of a
+successful defense, the settlements received are netted against the external 
+legal costs that were capitalized. Where the defense of the patent and trademark
+maintains rather than increases the expected future economic benefits from the 
+asset, the costs are expensed as incurred. The external legal costs incurred and
+settlements received may not occur in the same period. Capitalized costs 
+incurred during 2025, 2024, and 2023 primarily relate to external legal costs 
+incurred in the defense of our patents and trademarks, net of settlements 
+received. During 2025, we recorded additions to intangible assets in connection 
+with the acquisition of the Helimix branded shaker bottle intellectual property.
+During 2024, we recorded additions to goodwill and intangible assets in 
+connection with the acquisition of Mystery Ranch, LLC (“Mystery Ranch”), and 
+recorded additions to intangible assets in connection with the acquisition of 
+powered cooling technology patents. See Note 2 for additional information.
+
+Income Taxes
+
+We provide for income taxes at the enacted rate applicable for the appropriate 
+tax jurisdictions. Deferred taxes are provided on an asset and liability method,
+which requires the recognition of deferred tax assets and liabilities for 
+expected future consequences of temporary differences between the financial 
+reporting and income tax bases of assets and liabilities using enacted tax 
+rates. Deferred tax assets are reduced by a valuation allowance when, in the 
+opinion of management, it is more likely than not that some portion or all of 
+the deferred tax assets will not be realized.
+
+Tax filing positions are evaluated, and we recognize the largest amount of tax 
+benefit that is more likely than not to be sustained upon examination by the 
+taxing authorities based on the technical merits of the tax position. 
+Settlements with tax authorities, the expiration of statutes of limitations for 
+particular tax positions, or obtaining new information on particular tax 
+positions may cause a change to the effective tax rate. We recognize interest 
+and penalties related to unrecognized tax benefits in the provision for income 
+taxes in the consolidated statements of operations.
+
+Inventories
+
+Inventories, consisting primarily of finished goods and an immaterial level of 
+component parts, are valued at the lower of cost or net realizable value. Cost 
+is determined using weighted-average costs, including all costs incurred to 
+deliver inventory to our distribution facilities, such as inbound freight, 
+import duties and tariffs. Net realizable value is defined as the estimated 
+selling price in the ordinary course of business, less reasonably predictable 
+costs of completion, disposal, and transportation. We make ongoing estimates 
+relating to the net realizable value of inventories based upon our assumptions 
+about future demand and market conditions. At January 3, 2026 and December 28, 
+2024, inventory reserves were $2.8 million and $6.1 million, respectively.
+
+Property and Equipment
+
+We record property and equipment at their original acquisition costs and we 
+depreciate them based on a straight-line method over their estimated useful 
+lives. We capitalize direct internal and external costs related to software used
+for internal purposes. Expenditures for repairs and maintenance are expensed as 
+incurred, while asset improvements that extend the useful life are capitalized. 
+The useful lives for property and equipment are as follows:
+
+ Leasehold improvements lesser of 10 years, remaining lease term, or 
+estimated useful life of the asset
+ Molds and tooling 
+3 - 5 years
+ Furniture and equipment 
+3 - 7 years
+ Computers and software 
+3 - 7 years
+
+Research and Development Costs
+
+Research and development costs are expensed as incurred and primarily consist of
+employee-related expenses, including non-cash stock-based compensation expense, 
+as well as tooling and prototype materials, facilities-related expenses, and 
+depreciation and amortization expenses related to assets used in research and 
+development activities. Research and development costs are related to developing
+new products and improving existing products. Research and development costs are
+included in selling, general, and administrative expenses and were $25.2 
+million, $21.1 million, and $15.5 million, for 2025, 2024, and 2023, 
+respectively.
+
+Revenue Recognition
+
+Revenue transactions associated with the sale of our products comprise a single 
+performance obligation, which consists of the sale of products to customers 
+either through wholesale or DTC channels. Revenue is recognized when performance
+obligations are satisfied through the transfer of control of promised goods to 
+the customers, based on the terms of sale. The transfer of control typically 
+occurs at a point in time based on consideration of when the customer has an 
+obligation to pay for the goods, and physical possession of, legal title to, and
+the risks and rewards of ownership of the goods has been transferred, and the 
+customer has accepted the goods. Revenue from wholesale transactions is 
+generally recognized at the time products are shipped based on contractual terms
+with the customer. Revenue from our DTC channel is generally recognized at the 
+point of sale in our retail stores and at the time products are shipped for 
+e-commerce transactions and corporate sales based on contractual terms with the 
+customer.
+
+Revenue is recognized net of estimates of variable consideration, including 
+product returns, customer discounts and allowances, sales incentive programs, 
+and miscellaneous claims from customers. We determine these estimates based on 
+contract terms, evaluations of historical experience, anticipated trends, and 
+other factors. The actual amount of customer returns and customer allowances, 
+which is inherently uncertain, may differ from our estimates.
+
+The duration of contractual arrangements with our customers is typically less 
+than 1 year. Payment terms with wholesale customers vary depending on 
+creditworthiness and other considerations, with the most common being net 30 
+days. Payment is due at the time of sale for retail store transactions and at 
+the time of shipment for e-commerce transactions.
+
+Certain products that we sell include a limited warranty which does not meet the
+definition of a performance obligation within the context of the contract. 
+Product warranty costs are estimated based on historical and anticipated trends 
+and are recorded as cost of goods sold at the time revenue is recognized.
+
+We elected to account for shipping and handling as fulfillment activities, and 
+not as separate performance obligations. Shipping and handling fees billed to 
+customers are included in net sales. All shipping and handling activity costs 
+are recognized as selling, general and administrative expenses at the time the 
+related revenue is recognized. Sales taxes collected from customers and remitted
+directly to government authorities are excluded from net sales and cost of goods
+sold.
+
+Our terms of sale provide limited return rights. We may accept, and have at 
+times accepted, returns outside our terms of sale at our sole discretion. From 
+time to time, we also, at our sole discretion, provide our retail partners with 
+sales discounts and allowances. We record estimated sales returns, discounts, 
+and miscellaneous customer claims as reductions to net sales at the time 
+revenues are recorded. We base our estimates upon historical experience and 
+trends, and upon approval of specific returns or discounts. Actual returns and 
+discounts in any future period are inherently uncertain and thus may differ from
+our estimates. If actual or expected future returns and discounts were 
+significantly greater or lower than the reserves we had established, we would 
+record a reduction or increase to net sales in the period in which we made such 
+determination.
+
+Segment Information
+
+We report operations as a single reportable segment. See Note 15 for further 
+discussion on segment information.
+
+Shipping and Handling Costs
+
+Shipping and handling fees charged to our customers are included in net sales in
+our consolidated statements of operations. The cost of shipping products to our 
+customers, costs to operate our third-party logistics and warehousing 
+operations, outbound freight costs, costs of operating on third-party DTC 
+marketplaces, and credit card processing fees, which we refer to collectively as
+distribution and fulfillment expenses, are included in selling, general and 
+administrative expenses in our consolidated statements of operations. 
+Distribution and fulfillment expenses were $321.9 million, $323.0 million, and 
+$310.1 million for 2025, 2024, and 2023, respectively.
+
+Inbound freight charges for product delivery from our third-party contract 
+manufacturers are included in our cost of goods sold.
+
+Stock-Based Compensation
+
+Stock-based compensation awards granted to employees and non-employee directors 
+are measured at fair value. Stock-based compensation expense is recognized on a 
+straight-line basis over the requisite service period. Stock-based compensation 
+expense equal to the fair value of performance-based awards that are expected to
+vest is estimated and recognized on a straight-line basis over the performance 
+period of the awards. Compensation expense estimates are updated periodically. 
+The vesting of the performance-based awards is also contingent upon the 
+attainment of predetermined performance goals. Depending on the estimated 
+probability of attainment of those performance goals, the compensation expense 
+recognized related to the awards could increase or decrease over the remaining 
+vesting period.
+
+The grant date fair value of restricted stock units, restricted stock awards, 
+and deferred stock units is based on the closing price of our common stock on 
+the award date. The grant date fair value of performance-based awards is 
+estimated on the award date using a Monte Carlo simulation model. For certain of
+the awards granted, the grant date fair value was calculated using the Finnerty 
+model, as the after-tax portion of these awards is subject to a holding period 
+of one year after the vesting date. The grant date fair value of each stock 
+option granted is estimated on the award date using the Black-Scholes model. The
+Monte Carlo simulation model, Finnerty model, and Black-Scholes model require 
+various judgmental assumptions including volatility, forfeiture rates and 
+expected option life. No stock options were granted in 2025, 2024, or 2023.
+
+Costs relating to stock-based compensation are recognized in selling, general, 
+and administrative expenses in our consolidated statements of operations, and 
+forfeitures are recognized as they occur. See Note 10 for further discussion.
+
+Supplier Finance Program Obligations
+
+During 2018, we entered into an agreement with a financial institution to 
+facilitate a supplier finance program (“SFP”) which provides certain suppliers 
+the option, at their sole discretion, to participate in the program and sell 
+their receivables due from us for early payment. Participating eligible 
+suppliers negotiate the terms directly with the financial institution and we 
+have no involvement in establishing those terms nor are we a party to these 
+agreements. Our payments associated with the invoices from the suppliers 
+participating in the SFP are made to the financial institution according to the 
+original invoice. The outstanding payment obligations under the SFP recorded 
+within accounts payable in our consolidated balance sheets at January 3, 2026 
+and December 28, 2024 were $54.0 million and $63.1 million, respectively. See 
+Note 12 for further discussion.
+
+Valuation of Long-Lived Assets
+
+We assess the recoverability of our long-lived assets, which include property 
+and equipment, operating lease right-of-use-assets, and definite-lived 
+intangible assets, for impairment whenever events or changes in circumstances 
+indicate the carrying amount of such assets may not be recoverable. An 
+impairment loss on our long-lived assets exists when the estimated undiscounted 
+cash flows expected to result from the use of the asset and its eventual 
+disposition are less than its carrying amount. If the carrying amount exceeds 
+the sum of the undiscounted cash flows, an impairment charge is recognized based
+on the amount by which the carrying amount of the assets exceeds the estimated 
+fair value of the assets. Assets to be disposed of are reported at the lower of 
+the carrying amount or estimated fair value less costs to sell.
+
+Warranty and Product Recall Reserve
+
+Warranty liabilities are recorded at the time of sale for the estimated costs 
+that may be incurred under the terms of our limited warranty. We make and revise
+these estimates primarily based on the number of units under warranty, 
+historical experience of warranty claims, and an estimated per unit replacement 
+cost. The liability for warranties is included in accrued expenses and other 
+current liabilities in our consolidated balance sheets. The specific warranty 
+terms and conditions vary depending upon the product sold, but are generally 
+warranted against defects in material and workmanship ranging from three to five
+years. Our warranty only applies to the original owner. If actual product 
+failure rates or repair costs differ from estimates, revisions to the estimated 
+warranty liabilities would be required and could materially affect our financial
+condition and operating results. Warranty reserves were $7.5 million and $9.4 
+million as of January 3, 2026 and December 28, 2024, respectively. Warranty 
+costs included in costs of goods sold were $5.3 million, $5.3 million, and $6.3 
+million for 2025, 2024, and 2023, respectively.
+
+We establish reserves for the estimated costs of a product recall when 
+circumstances giving rise to the recall become known and when such costs are 
+probable and estimable. The reserves for the estimated product recall expenses 
+are included within accrued expenses and other current liabilities on our 
+consolidated balance sheets. Estimating the cost of recall remedies required 
+significant judgment and is primarily based on (i) expected consumer 
+participation rates; and (ii) the estimated costs of the consumer’s elected 
+remedy in the recalls, including the estimated cost of either product 
+replacements or gift card elections, logistics costs, and other recall-related 
+costs. We reevaluate these assumptions each period, and the related reserves are
+adjusted when factors indicate that the reserve is either not sufficient to 
+cover or exceeds the estimated product recall costs. The reserve for the 
+estimated product recall expenses was $5.4 million and $12.1 million as of 
+January 3, 2026 and December 28, 2024, respectively. See Note 12 for further 
+discussion.
+
+Recently Adopted Accounting Pronouncements
+
+In December 2023, Financial Accounting Standards Board (“FASB”) issued ASU 
+2023-09, Income Taxes (Topic 740): Improvements to Income Tax Disclosures. The 
+amendments in this update are intended to enhance the transparency and decision 
+usefulness of income tax disclosures primarily through changes to the rate 
+reconciliation and income taxes paid information. This update is effective for 
+annual periods beginning after December 15, 2024, and may be applied 
+prospectively or retrospectively. We have retrospectively adopted this ASU for 
+our Annual Report for fiscal year 2025. For additional information, see Note 13.
+Income Taxes.
+
+Recent Accounting Guidance Not Yet Adopted
+
+In November 2024, the FASB issued ASU 2024-03, Income Statement - Reporting 
+Comprehensive Income - Expense Disaggregation Disclosures (Subtopic 220-40): 
+Disaggregation of Income Statement Expenses. The amendments in this update are 
+intended to improve disclosures about an entity’s expenses and provide detailed 
+information about the types of expenses, including purchases of inventory, 
+employee compensation, depreciation, amortization, and depletion in commonly 
+presented expense captions on the face of financial statements. This update is 
+effective for annual periods beginning after December 15, 2026, and interim 
+reporting periods beginning after December 15, 2027, with early adoption 
+permitted. We are currently evaluating the ASU to determine its impact on our 
+related disclosures.
+
+In July 2025, the FASB issued ASU 2025-05, Financial Instruments - Credit Losses
+(Topic 326): Measurement of Credit Losses for Accounts Receivable and Contract 
+Assets. The amendments in this update provide entities with a practical 
+expedient when estimating expected credit losses for current accounts receivable
+and current contract assets accounted for under Accounting Standards 
+Codification (“ASC”) 606, Revenue from Contracts with Customers. This update is 
+effective for annual periods beginning after December 15, 2025, and interim 
+reporting periods within those annual reporting periods, with early adoption 
+permitted. We are currently evaluating the ASU to determine the impact of 
+adoption on our consolidated financial statements and related disclosures.
+
+In September 2025, the FASB issued ASU 2025-06, Intangibles - Goodwill and Other
+- Internal-Use Software (Subtopic 350-40): Targeted Improvements to the 
+Accounting for Internal-Use Software. The amendments in this update are intended
+to modernize the accounting for internal-use software costs accounted for under 
+ASC Subtopic 350-40. The amendment removes all references to software 
+development project stages and requires entities to start capitalizing software 
+costs when both of the following occur: (i) funding has been committed and 
+management authorization has been granted, and (ii) it is probable the project 
+will be completed. This update is effective for annual periods beginning after 
+December 15, 2027, and interim reporting periods within those annual reporting 
+periods, with early adoption permitted. We are currently evaluating the ASU to 
+determine its impact on our consolidated financial statements and related 
+disclosures.
+
+In November 2025, the FASB issued ASU 2025-11, Interim Reporting (Topic 270): 
+Narrow-Scope Improvements. The amendments in this update clarify interim 
+disclosure requirements and the applicability of Topic 270. The objective of the
+amendments is to provide further clarity about the current interim disclosure 
+requirements. This update is effective for annual periods beginning after 
+December 15, 2027, and interim reporting periods within those annual reporting 
+periods, with early adoption permitted. We are currently evaluating the ASU to 
+determine its impact on our consolidated financial statements and related 
+disclosures.

@@ -1,0 +1,36 @@
+6. SUPPLEMENTAL CASH FLOW INFORMATION
+
+All cash flows from receivables related to sales are included in operating 
+activities. This includes all changes in trade accounts and notes receivables, 
+as well as some financing receivables (see Note 11). Financing receivables that 
+are related to loans on equipment sold by independent dealers are included in 
+investing activities.
+
+During 2025, we issued $2.6 billion and retired $4.4 billion of retail note 
+securitization borrowings, which are presented in “Net proceeds (payments) in 
+short-term borrowings (original maturities three months or less).”
+
+Our noncash transactions as a result of the BJD deconsolidation in February 2025
+(see Note 3) include the derecognition of total assets (excluding cash and cash 
+equivalents) of $2,897 and total liabilities of $1,861, and the recognition of 
+the investments in unconsolidated affiliates of $362 and receivables from 
+unconsolidated affiliates (BJD intercompany payables) of $781. The decrease in 
+cash and cash equivalents resulting from the deconsolidation of BJD was recorded
+in other investing activities in the statements of consolidated cash flows. We 
+also had noncash consideration of a loan forgiven related to a 2025 acquisition 
+of the remaining ownership interest of an equity method investment (see Note 3).
+
+Supplemental cash flow information follows:
+
+ 2025 
+2024 2023
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────────────────────────────────────
+ Cash paid for interest $ 
+3,080 $ 3,298 $ 2,227
+ Cash paid for income taxes 
+1,647 2,518 3,578
+ Inventory transferred to equipment on operating leases 
+137 223 195
+ Accounts payable related to purchases of property and equipment 
+167 208 211

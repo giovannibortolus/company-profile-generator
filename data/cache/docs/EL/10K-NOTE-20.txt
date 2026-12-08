@@ -1,0 +1,60 @@
+NET EARNINGS (LOSS) ATTRIBUTABLE TO THE ESTÉE LAUDER COMPANIES INC. PER COMMON 
+SHARE
+
+Net earnings (loss) attributable to The Estée Lauder Companies Inc. per common 
+share (“basic EPS”) is computed by dividing net earnings (loss) attributable to 
+The Estée Lauder Companies Inc. by the weighted-average number of common shares 
+outstanding and shares underlying PSUs and RSUs where the vesting conditions 
+have been met. Net earnings (loss) attributable to The Estée Lauder Companies 
+Inc. per common share assuming dilution (“diluted EPS”) is computed by 
+reflecting potential dilution from stock-based awards using the treasury stock 
+method. For the year ended June 30, 2025, the effects of potentially dilutive 
+stock options, PSUs and RSUs were excluded from the computation of diluted EPS 
+as they were anti-dilutive due to the net loss incurred during the period.
+
+A reconciliation between the numerator and denominator of the basic and diluted 
+EPS computations is as follows:
+
+ 
+ Year Ended June 30,
+ (In millions, except per share data) 
+2026 2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+──────────
+ Numerator:
+ Net earnings (loss) attributable to The Estée Lauder Companies Inc. 
+$ 182 $ (1,133) $ 390
+ Denominator:
+ Weighted-average common shares outstanding – Basic 
+362.3 360.1 359.0
+ Effect of dilutive stock options 
+0.1 — 0.9
+ Effect of PSUs 
+— — 0.2
+ Effect of RSUs 
+2.4 — 0.7
+ Weighted-average common shares outstanding – Diluted 
+364.8 360.1 360.8
+ Net earnings (loss) attributable to The Estée Lauder Companies Inc. per common
+share:
+ Basic 
+$ 0.50 $ (3.15) $ 1.09
+ Diluted 
+$ 0.50 $ (3.15) $ 1.08
+
+The shares of Class A Common Stock underlying stock options, RSUs and PSUs that 
+were excluded in the computation of diluted EPS because their inclusion would be
+anti-dilutive were as follows:
+
+ Year Ended June 30,
+ (In millions) 2026 2025 2024
+ ──────────────────────────────────────────────────────────────
+ Stock options 8.0 8.5 5.9
+ RSUs and PSUs 0.2 1.7 0.4
+
+As of June 30, 2026, 2025 and 2024, 0.5 million shares, 0.6 million shares and 
+0.4 million shares, respectively, of Class A Common Stock underlying PSUs have 
+been excluded from the computation of diluted EPS as the number of shares 
+ultimately issued is contingent on the achievement of applicable performance 
+targets of the Company, as discussed in Note 18 - Stock Programs.

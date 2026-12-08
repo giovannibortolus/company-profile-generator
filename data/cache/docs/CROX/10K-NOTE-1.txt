@@ -1,0 +1,562 @@
+BASIS OF PRESENTATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES
+
+Unless otherwise noted in this report, any description of the “Company,” “we,” 
+“us,” or “our” includes Crocs, Inc. and its consolidated subsidiaries within our
+reportable operating segments and corporate operations. We are engaged in the 
+design, development, worldwide marketing, distribution, and sale of casual 
+lifestyle footwear and accessories for all. We strive to be the global leader in
+the sale of casual footwear characterized by functionality, comfort, color, and 
+lightweight design.
+
+We have two reportable operating segments: the Crocs Brand and the HEYDUDE 
+Brand. See Note 16 - Operating Segments and Geographic Information for 
+additional information.
+
+Basis of Presentation and Consolidation
+
+Our consolidated financial statements include our accounts and those of our 
+wholly-owned subsidiaries, and they reflect all adjustments which are necessary 
+for a fair statement of results of operations, financial position, and cash 
+flows for the periods presented in accordance with accounting principles 
+generally accepted in the United States of America (“U.S. GAAP”). All 
+intercompany balances and transactions have been eliminated in consolidation.
+
+Use of Estimates
+
+Our consolidated financial statements are prepared in accordance with U.S. GAAP.
+These accounting principles require us to make certain estimates, judgments, and
+assumptions. We believe that the estimates, judgments, and assumptions used to 
+determine certain amounts that affect the financial statements are reasonable, 
+based on information available at the time they are made. Management believes 
+that the estimates, judgments, and assumptions made when accounting for items 
+and matters such as, but not limited to, the allowance for doubtful accounts, 
+customer rebates, sales returns and allowances, impairment assessments and 
+charges, recoverability of long-lived assets, deferred tax assets, valuation 
+allowances, uncertain tax positions, income tax expense, share-based 
+compensation expense, the assessment of lower of cost or net realizable value on
+inventory, goodwill, indefinite-lived intangible assets, and useful lives 
+assigned to long-lived assets.
+
+Additionally, we are periodically exposed to various contingencies in the 
+ordinary course of conducting our business, including certain litigation, 
+contractual disputes, employee relations matters, various tax or other 
+governmental audits, and trademark and intellectual property matters and 
+disputes. We record a liability for such contingencies to the extent that we 
+conclude their occurrence is probable and the related losses are estimable. If 
+it is reasonably possible that an unfavorable settlement of a contingency could 
+exceed the established liability, we disclose the estimated impact on our 
+liquidity, financial condition, and results of operations, if practicable. As 
+the ultimate resolution of contingencies is inherently unpredictable, these 
+assessments can involve a series of complex judgments about future events 
+including, but not limited to, court rulings, negotiations between affected 
+parties, and governmental actions. As a result, the accounting for loss 
+contingencies relies heavily on management’s judgment in developing the related 
+estimates and assumptions. See Note 15 - Commitments and Contingencies and Note 
+17 - Legal Proceedings for additional information regarding our contingencies 
+and legal proceedings.
+
+To the extent there are differences between these estimates and actual results, 
+our consolidated financial statements may be materially affected.
+
+Reclassifications
+
+We have reclassified certain amounts on the consolidated statements of 
+operations, consolidated statements of cash flows, Note 8 - Derivative Financial
+Instruments, and in Note 13 - Income Taxes to conform to current period 
+presentation.
+
+Cash and Cash Equivalents
+
+Cash and cash equivalents represent cash and short-term, highly-liquid 
+investments with maturities of three months or less at the date of purchase. We 
+report receivables from credit card companies in cash and cash equivalents.
+
+Accounts Receivable, Net
+
+Accounts receivable are recorded at invoiced amounts, net of reserves and 
+allowances. We reduce the carrying value for estimated uncollectible accounts 
+based on a variety of factors including the length of time receivables are past 
+due, economic
+
+trends and conditions affecting our customer base, and historical collection 
+experience. Specific provisions are recorded for individual receivables when we 
+become aware of a customer’s inability to meet its financial obligations. We 
+write off accounts receivable to the reserves when they are deemed uncollectible
+or, in certain jurisdictions, when legally able to do so.
+
+The following table summarizes the changes in allowance doubtful accounts for 
+the periods presented:
+
+ 2025 
+2024 2023
+ (in thousands)
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────
+ Beginning balance - January 1 $ 
+12,649 $ 13,627 $ 10,513
+ Provision for (recovery of) doubtful accounts, net (190) 
+1,352 3,568
+ Deductions (1) 
+(1,282) (2,330) (454)
+ Ending balance - December 31 $ 
+11,177 $ 12,649 $ 13,627
+
+(1) Deductions for allowance for doubtful accounts primarily include accounts 
+written off.
+
+Inventories
+
+Inventories are comprised of finished goods, are stated at the lower of cost or 
+net realizable value, and are recognized using the first-in-first-out method of 
+inventory costing. We estimate the market value of inventory based on an 
+analysis of historical sales trends of our individual product lines, the impact 
+of market trends and economic conditions, and a forecast of future demand, 
+giving consideration to the value of current orders in-house for future sales of
+inventory, as well as plans to sell discontinued or end-of-life inventory 
+through our outlet stores, among other off-price channels. Estimates may differ 
+from actual results due to the quantity, quality, and mix of products in 
+inventory, consumer and retailer preferences, and market conditions. If the 
+estimated net realizable value is less than its carrying value, the carrying 
+value is adjusted to the net realizable value, and the difference is recorded in
+‘Cost of sales’ in our consolidated statements of operations.
+
+Reserves for the risk of physical loss of inventory at retail stores are 
+estimated based on historical experience and are adjusted based upon physical 
+inventory counts, and they are recorded within ‘Cost of sales’ in our 
+consolidated statements of operations.
+
+Property and Equipment, Net
+
+Property, equipment, furniture, and fixtures are stated at original cost, less 
+accumulated depreciation. Depreciation is provided using the straight-line 
+method over the estimated useful asset lives. The useful lives are reviewed 
+periodically and typically range from 2 to 10 years for machinery and equipment 
+and furniture, fixtures and others. Leasehold improvements are stated at cost 
+and amortized on a straight-line basis over their estimated economic useful 
+lives or the lease term, whichever is shorter. Costs of enhancements or 
+modifications that substantially extend the capacity or useful life of an asset 
+are capitalized and depreciated accordingly. Ordinary repairs and maintenance 
+are expensed as incurred. Depreciation of warehouse- and distribution-related 
+assets is included in ‘Cost of sales’ in our consolidated statements of 
+operations. Depreciation related to retail store, corporate, and non-product 
+assets is included in ‘Selling, general and administrative expenses’ in our 
+consolidated statements of operations. When property is retired or otherwise 
+disposed of, the cost and accumulated depreciation are removed from our 
+consolidated balance sheets, and the resulting gain or loss, if any, is 
+reflected in ‘Income from operations’ in the consolidated statements of 
+operations.
+
+Goodwill and Other Intangible Assets, Net
+
+We evaluate the carrying value of our goodwill and indefinite-lived intangible 
+assets for impairment at the reporting unit level at least annually or when an 
+interim triggering event has occurred indicating potential impairment. Any 
+impairment recorded is reflected as a non-cash adjustment to net income (loss) 
+within cash flows from operating activities in the consolidated statements of 
+cash flows.
+
+When performing our annual test for impairment, we may assess goodwill and 
+indefinite-lived intangible assets for potential impairment using either a 
+qualitative or quantitative assessment. Significant judgments and assumptions 
+are required in such impairment evaluations. For the quantitative assessments, 
+we compare the estimated fair values of the trademark and reporting unit with 
+their respective carrying values. If the carrying value of the trademark or 
+reporting unit exceeds its estimated fair value, an impairment charge is 
+recorded.
+
+We continuously monitor the performance of our definite-lived intangible assets,
+which includes software, customer relationships, patents, copyrights, and 
+certain trademarks, and evaluate for impairment when evidence exists that 
+certain events or changes in circumstances indicate that the carrying amount of 
+these assets may not be recoverable. Significant judgments and assumptions are 
+required in such impairment evaluations. Definite-lived intangible assets are 
+stated at cost, less accumulated amortization. Amortization is recorded using 
+the straight-line method over the estimated lives of the assets.
+
+We amortize our customer relationships on a straight-line basis over a useful 
+life of 15 years. Amortization for patents, copyrights, and trademarks is 
+provided using the straight-line method over the estimated useful asset lives, 
+which are reviewed periodically and typically range from 7 to 25 years.
+
+Internal-Use Software and Cloud Computing Arrangements
+
+We capitalize direct costs of materials and services used in the development and
+purchase of internal-use software. Amounts capitalized are amortized on a 
+straight-line basis over a period of 2 to 8 years and are reported as a 
+component of ‘Intangible assets, net’ in the consolidated balance sheets.
+
+We also capitalize certain costs incurred during the application development 
+stage of implementation of internal-use software in cloud computing 
+arrangements. Amounts capitalized are amortized on a straight-line basis over 
+the expected length of the related contract and are reported as a component of 
+‘Other assets’ in the consolidated balance sheets.
+
+Amortization of capitalized software used in warehouse- and distribution-related
+activities is included in ‘Cost of sales’ in the consolidated statements of 
+operations. Amortization related to corporate and non-product, assets, such as 
+our global information systems, is included in ‘Selling, general, and 
+administrative expenses’ in the consolidated statements of operations.
+
+Restricted Cash
+
+Restricted cash primarily consists of funds to secure certain retail store 
+leases, certain customs requirements, and other contractual arrangements.
+
+Leases
+
+Our lease portfolio consists primarily of real estate assets, which includes 
+retail, warehouse, distribution center, and office spaces, under operating 
+leases expiring at various dates through 2037. Leases with an original term of 
+twelve months or less are not reported in the consolidated balance sheets; 
+expense for these short-term leases is recognized on a straight-line basis over 
+the lease term.
+
+Many leases include one or more options to renew, with renewal terms that, if 
+exercised by us, may extend the lease term. The exercise of these renewal 
+options is at our discretion. When assessing the likelihood of a renewal or 
+termination, we consider the significance of leasehold improvements, 
+availability of alternative locations, and the cost of relocation or 
+replacement, among other factors. The depreciable lives of leasehold 
+improvements are the shorter of the useful lives of the improvements or the 
+expected lease term. We determine the lease term for each lease based on the 
+terms of each contract and factor in renewal and early termination options if 
+such options are reasonably certain to be exercised. We do not generally believe
+such options are reasonably certain, and therefore, we have excluded them from 
+the recorded right-of-use assets and operating lease liabilities.
+
+Due to our centralized treasury function, we utilize a portfolio approach to 
+discount our lease obligations. We assess the expected lease term at lease 
+inception and discount the lease using a fully-secured annual incremental 
+borrowing rate, adjusted for time value corresponding with the expected lease 
+term.
+
+Certain of our retail store leases include rental payments based upon a 
+percentage of retail sales in excess of a minimum fixed rental. In some cases, 
+there is no fixed minimum rental, and the entire rental payment is based upon a 
+percentage of sales. In addition, certain leases include rental payments 
+adjusted periodically for changes in price level indices. We recognize expense 
+for these types of payments as incurred and report them as variable lease 
+expense. See Note 6 - Leases for additional information.
+
+Derivative Financial Instruments
+
+We transact business in various foreign entities and are therefore exposed to 
+foreign currency exchange rate risk that impacts the reported U.S. Dollar 
+(“USD”) amounts of revenues, expenses, and certain foreign currency monetary 
+assets and liabilities.
+
+In order to manage exposure to fluctuations in foreign currency and to reduce 
+the volatility in earnings caused by fluctuations in foreign exchange rates, we 
+may enter into forward contracts to buy and sell foreign currency. By policy, we
+do not enter into these contracts for trading purposes or speculation.
+
+Counterparty default risk is considered low because the forward contracts we 
+enter into are over-the-counter instruments transacted with highly-rated 
+financial institutions. We were not required to and did not post collateral as 
+of December 31, 2025, or 2024.
+
+Our derivative instruments are recorded at fair value as a derivative asset or 
+liability in the consolidated balance sheets within either ‘Prepaid expenses and
+other assets’ or ‘Accrued expenses and other liabilities’ at December 31, 2025, 
+and 2024. The accounting for changes in the fair value of derivatives depends on
+the intended use of the derivative, whether we have elected to designate a 
+derivative in a hedging relationship and apply hedge accounting and whether the 
+hedging relationship has satisfied the criteria necessary to apply hedge 
+accounting. Derivatives designated and qualifying as a hedge of the exposure to 
+variability in expected future cash flows, or other types of forecasted 
+transactions, are considered cash flow hedges. Hedge accounting generally 
+provides for the matching of the timing of gain or loss recognition on the 
+hedging instrument with the recognition of the changes in the fair value of the 
+hedged asset or liability that are attributable to the hedged risk in a fair 
+value hedge or the earnings effect of the hedged transactions in a cash flow 
+hedge. We may enter into derivative contracts that are intended to economically 
+hedge certain components of its risk, even though hedge accounting does not 
+apply, or we elect not to apply hedge accounting.
+
+We report derivative instruments with the same counterparty on a net basis when 
+a master netting arrangement is in place. For the consolidated statements of 
+cash flows, we classify cash flows from derivative instruments at settlement in 
+the same category as the cash flows from the related hedged items within ‘Cash 
+provided by operating activities.’
+
+As of December 31, 2025, we have derivatives not designated as hedging 
+instruments (“non-hedged derivatives”), which consist of foreign currency 
+forward contracts primarily used to hedge monetary assets and liabilities 
+denominated in non-functional currencies. For our non-hedged derivatives, 
+changes in fair value are recognized within ‘Foreign currency gains (losses), 
+net’ in the consolidated statements of operations.
+
+We also have cash flow hedges (“hedged derivatives”) as of December 31, 2025. We
+are exposed to fluctuations in various foreign currencies against our functional
+currency, the USD. Specifically, we have subsidiaries that transact in 
+currencies other than their functional currency. We use cash flow hedges to 
+minimize the variability in cash flows caused by fluctuations in foreign 
+currency exchange rates related to our external sales and external purchases of 
+inventory. Currency forward agreements involve fixing the exchange rates for 
+delivery of a specified amount of foreign currency on a specified date. The 
+currency forward agreements are typically cash settled in USD for their fair 
+value at or close to their settlement date. We may also use currency option 
+contracts under which we will pay a premium for the right to sell a specified 
+amount of a foreign currency prior to the maturity date of the option.
+
+For derivatives designated and that qualify as cash flow hedges of foreign 
+exchange risk, the gain or loss on the derivative is recorded in ‘Accumulated 
+other comprehensive loss’ in the consolidated balance sheets. In the period 
+during which the hedged transaction affects earnings, the related gain or loss 
+is subsequently reclassified to ‘Revenues’ or ‘Cost of sales’ in the 
+consolidated statement of operations, which is consistent with the nature of the
+hedged transaction.
+
+See Note 8 - Derivative Financial Instruments for further information on 
+derivative financial instruments.
+
+Other Comprehensive Income (Loss)
+
+Our foreign subsidiaries generally use their foreign currency as their 
+functional currency. Functional currency assets and liabilities are translated 
+into USD using exchange rates in effect at the balance sheet date, and revenues 
+and expenses are translated at average exchange rates during the period. 
+Resulting translation gains and losses are reported in other comprehensive 
+income (loss), until the substantial liquidation of a subsidiary, at which time 
+accumulated translation gains or losses are reclassified into net income.
+
+Revenues
+
+Revenues are recognized in the amount expected to be received in exchange for 
+when control of the products transfers to customers and excludes various forms 
+of promotions, which range from contractually-fixed percentage price reductions 
+to sales returns, discounts, rebates, and other incentives that may vary in 
+amount, must be estimated, and are reported as a reduction in revenues. Variable
+amounts are estimated based on an analysis of historical experience and adjusted
+as better estimates become
+
+available. During the years ended December 31, 2025, 2024, and 2023, we 
+recognized no changes to estimates for wholesale or direct-to-consumer revenues.
+
+We have also elected to expense incremental costs to obtain customer contracts, 
+consisting primarily of commission incentives, when incurred because the related
+amortization period is less than one year. These costs are reported within 
+‘Selling, general and administrative expenses’ in our consolidated statements of
+operations.
+
+The following is a description of our principal revenue-generating activities by
+distribution channel. We have two reportable operating segments and sell our 
+products using two primary distribution channels. For more detailed information 
+about reportable operating segments, see Note 16 - Operating Segments and 
+Geographic Information.
+
+Wholesale Channel
+
+For the majority of wholesale customers, control transfers and revenues are 
+recognized when the product is shipped or delivered from a manufacturing 
+facility or distribution center to the wholesale customer. In certain cases, 
+control of the product transfers and revenues are recognized when the customer 
+receives the product at the designated delivery point. For certain customers, 
+primarily in international markets, cash payment is required in advance of 
+delivery and revenues continue to be recognized upon the transfer of control to 
+the customer. We may accept returns from our wholesale customers, on an 
+exception basis, to ensure that our products are merchandised in the proper 
+assortments and may provide markdown allowances at our sole discretion to key 
+wholesalers and distributors to facilitate sales of slower moving products. 
+Wholesale revenues are reduced by estimates of returns and allowances based on 
+historical experience, and adjustments to our estimates are made when the 
+expected value changes.
+
+We have arrangements that grant certain wholesale customers exclusive licenses, 
+concurrent with the terms of the related distribution agreements, to use our 
+intellectual property in exchange for a sales-based royalty. Sales-based royalty
+revenues are recognized over the terms of the related license agreements as 
+sales are made by the wholesalers.
+
+Direct-to-Consumer Channel
+
+Direct-to-consumer revenues consist of sales generated through our 
+company-operated retail stores and company-operated e-commerce websites and 
+third-party e-commerce marketplaces. We transfer control of products and 
+recognize revenues at company-operated retail stores at the point of sale, in 
+exchange for cash or other payment. For sales made through company-operated 
+e-commerce websites and third-party e-commerce marketplaces, we transfer control
+and recognize revenues when the product is shipped from the distribution 
+centers, the point at which payment, primarily through debit and credit card and
+other e-payment methods, is made. A portion of the transaction price charged to 
+our customers is variable, primarily due to returns. When recognizing revenues, 
+the amount of revenues associated with expected sales returns is estimated based
+on historical experience, and adjustments to our estimates are made when the 
+most likely amount of consideration we expect to receive changes.
+
+For additional information about revenues, see Note 11 - Revenues.
+
+Shipping and Handling Costs and Fees
+
+Shipping and handling costs are expensed as incurred and are included in ‘Cost 
+of sales’ in the consolidated statements of operations. Shipping and handling 
+fees billed to customers are included in revenues.
+
+Taxes Assessed by Governmental Authorities
+
+Taxes assessed by governmental authorities that are directly imposed on a 
+revenue transaction, including value added tax, are recorded on a net basis and 
+are therefore excluded from revenues.
+
+Cost of Sales
+
+Our cost of sales includes costs incurred to design, produce, procure, and ship 
+our footwear. These costs include our raw materials, both direct and indirect 
+labor, shipping and handling including freight costs, utilities, maintenance 
+costs, licensing fees, depreciation, amortization, packaging, and other 
+warehouse and distribution overhead and costs.
+
+Selling, General and Administrative Expenses
+
+Selling, general and administrative expenses consist primarily of labor and 
+outside services, rent expense, bad debt expense, legal costs, amortization of 
+intangible assets, as well as certain depreciation costs related to corporate 
+and non-product assets and share-based compensation. Selling, general and 
+administrative expenses also include costs for our marketing and sales 
+organizations, and other functions including finance, legal, human resources, 
+and information technology.
+
+Our selling, general and administrative expenses include media advertising 
+(television, radio, print, social, digital), tactical advertising (signs, 
+banners, point-of-sale materials), and promotional costs. Advertising production
+costs are expensed when the advertising is first run. Advertising communication 
+costs are expensed in the periods that the communications occur. Certain of our 
+promotional expenses result from payments under endorsement contracts. 
+Endorsement-related expenses are recognized as performance is received over the 
+term of each endorsement agreement.
+
+Total marketing expenses, inclusive of advertising, production, promotion, and 
+agency expenses, including variable marketing expenses, were $393.7 million, 
+$377.5 million, and $317.4 million for the years ended December 31, 2025, 2024, 
+and 2023, respectively.
+
+Research, Design and Development Expenses
+
+We continue to dedicate resources to product design and development based on 
+opportunities we identify in the marketplace. We incurred expenses of $29.6 
+million, $25.6 million, and $21.4 million in research, design, and development 
+activities for the years ended December 31, 2025, 2024, and 2023, respectively, 
+which are expensed as incurred and are reported in ‘Selling, general and 
+administrative expenses’ in the consolidated statements of operations.
+
+Share-Based Compensation
+
+Restricted Stock Awards (“RSAs”) and Restricted Stock Units (“RSUs”)
+
+We grant RSAs, service-condition RSUs, performance-condition RSUs, and 
+market-condition RSUs. The grant date fair values of RSAs, service-condition 
+RSUs, and performance-condition RSUs are based on the closing market price of 
+our common stock on the grant date; the grant date fair value and derived 
+service period of market-condition RSUs are estimated using a Monte Carlo 
+simulation valuation model. Our service-condition RSUs vest based on continued 
+service; our performance-condition RSUs vest based on achievement of the 
+performance goals, certification of performance achievement by the Compensation 
+Committee of the Board of Directors, and continued service; and our 
+market-condition RSUs vest based on the achievement of weighted performance 
+goals, to which a relative total shareholder return modifier will be applied, 
+and continued service. Compensation expense, net of forfeitures, is recognized 
+on a straight-line basis over the requisite service period. For 
+performance-condition RSUs, compensation expense is updated for our expected 
+performance level against performance goals at the end of each reporting period,
+which involves judgment as to the achievement of certain performance metrics.
+
+See Note 12 - Share-Based Compensation for additional information related to 
+share-based compensation.
+
+Impairment of Long-Lived Assets
+
+Long-lived assets to be held and used are evaluated for impairment when events 
+or circumstances indicate the carrying value of a long-lived asset or asset 
+group is less than the undiscounted cash flows from its use and eventual 
+disposition over its remaining economic life. We assess recoverability by 
+comparing the sum of projected undiscounted cash flows from the use and eventual
+disposition over the remaining economic life of a long-lived asset or asset 
+group to its carrying value, and record a loss from impairment if the carrying 
+value is more than its undiscounted cash flows. For customer relationships, 
+impairment testing is performed at the HEYDUDE Brand asset group level. For 
+assets involved in our retail businesses, the asset group is at the retail store
+level. As retail store performance will vary in new and existing markets due to 
+many factors, including maturity of the market and brand recognition, we 
+periodically evaluate the fixed assets, leasehold improvements, and right-of-use
+assets related to our retail locations for impairment. For all other long-lived 
+assets, we perform impairment testing at the asset group level for which 
+separately identifiable cash flows are available. Assets or asset groups to be 
+abandoned are written down to zero in the period it is determined they will no 
+longer be used and are removed entirely from service. See Note 3 - Property and 
+Equipment, Net, Note 4 - Goodwill and Intangible Assets, Net, and Note 6 - 
+Leases for a discussion of impairment losses recorded during the periods 
+presented.
+
+Foreign Currency Gains (Losses), Net
+
+Foreign currency gains (losses), net includes realized and unrealized foreign 
+exchange gains and losses resulting from remeasurement and settlement of 
+foreign-currency transactions denominated in a currency other than the 
+functional currency of an entity and realized and unrealized gains and losses on
+forward foreign currency exchange derivative contracts that do not qualify for 
+hedge accounting.
+
+Other Income (Expense), Net
+
+Other income (expense), net primarily includes gains and losses associated with 
+activities not directly related to making and selling footwear.
+
+Income Taxes
+
+Income taxes are accounted for using the asset and liability method, which 
+requires the recognition of deferred tax assets and liabilities for the expected
+future tax consequences of temporary differences between the carrying amounts 
+and the tax basis of other assets and liabilities. We provide for income taxes 
+at the current and future enacted tax rates and laws applicable in each taxing 
+jurisdiction. We account for the tax effects of global intangible low-taxed 
+income (“GILTI”) as a component of income tax expense in the period the tax 
+arises, to the extent applicable. We use a two-step approach for recognizing and
+measuring tax benefits taken or expected to be taken in a tax return and 
+disclosures regarding uncertainties in income tax positions. We recognize 
+interest and penalties related to income tax matters in income tax expense in 
+the consolidated statements of operations. See Note 13 - Income Taxes for 
+further discussion.
+
+Earnings per Share
+
+Basic and diluted earnings per common share (“EPS”) is presented using the 
+treasury stock method. Diluted EPS reflects the potential dilution to common 
+shareholders from securities that could share in our earnings and is calculated 
+by adjusting weighted average outstanding shares, assuming conversion of all 
+potentially dilutive stock options and awards. Anti-dilutive securities are 
+excluded from diluted EPS. See Note 14 - Earnings per Share for additional 
+information.
+
+Fair Value
+
+U.S. GAAP for fair value establishes a hierarchy that prioritizes fair value 
+measurements based on the types of inputs used for the various valuation 
+techniques (market approach, income approach, and cost approach). We utilize a 
+combination of market and income approaches to value derivative instruments. Our
+financial assets and liabilities are measured using inputs from the three levels
+of the fair value hierarchy. The three levels of the hierarchy and the related 
+inputs are as follows:
+
+ Level Inputs
+ 1 Unadjusted quoted prices in active markets for identical assets and
+liabilities.
+ 2 Unadjusted quoted prices in active markets for similar assets and 
+liabilities;
+ Unadjusted quoted prices for identical or similar assets or 
+liabilities in markets that are not active; or
+ Inputs other than quoted prices that are observable for the asset 
+or liability.
+ 3 Unobservable inputs for the asset or liability.
+
+We categorize fair value measurements within the fair value hierarchy based upon
+the lowest level of the most significant inputs used to determine fair value.
+
+Our non-financial assets, which primarily consist of property and equipment, 
+right-of-use assets, goodwill, and other intangible assets, are not required to 
+be carried at fair value on a recurring basis and are reported at carrying 
+value. However, on a periodic basis or whenever events or changes in 
+circumstances indicate that their carrying value may not be fully recoverable 
+(and at least annually for goodwill and indefinite-lived intangible assets), 
+non-financial instruments are assessed for impairment and, if applicable, 
+written down to and recorded at fair value. See Note 7 - Fair Value Measurements
+for further discussion related to estimated fair value measurements.

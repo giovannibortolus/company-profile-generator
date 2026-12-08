@@ -1,0 +1,187 @@
+BORROWINGS
+
+Our long-term borrowings were as follows:
+
+ Stated Interest 
+Rate Effective Interest Rate December 31,
+ Maturity 
+2025 2024
+ 
+ (in thousands)
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+──────────────
+ Notes issuance of $350.0 million 2029 
+4.250% 4.64% $ 350,000 $ 
+350,000
+ Notes issuance of $350.0 million 2031 
+4.125% 4.35% 350,000 
+350,000
+ Term Loan B Facility 2029 
+500,000 500,000
+ Revolving Facility 2027 
+62,000 190,000
+ Total face value of long-term borrowings 
+1,262,000 1,390,000
+ Less:
+ Unamortized issuance costs 
+31,115 40,661
+ Total long-term borrowings 
+$ 1,230,885 $ 1,349,339
+
+At both December 31, 2025, and 2024, $10.2 million of accrued interest related 
+to our borrowings was reported in ‘Accounts payable’ in the consolidated balance
+sheets.
+
+Senior Revolving Credit Facility
+
+In July 2019, the Company and certain of its subsidiaries (the “Borrowers”) 
+entered into a Second Amended and Restated Credit Agreement (as amended, the 
+“Credit Agreement”), with the lenders named therein and PNC Bank, National 
+Association, as a lender and administrative agent for the lenders. Since that 
+time, we have amended the Credit Agreement, which, as amended to date, provides 
+for a revolving credit facility of $1.0 billion, which can be increased by an 
+additional $400.0 million, subject to certain conditions (the “Revolving 
+Facility”). Borrowings under the Credit Agreement bear interest at a variable 
+interest rate based on (A) a Base Rate (defined as the highest of (i) the 
+Overnight Bank Funding Rate (as defined in the Credit Agreement), plus 0.25%, 
+(ii) the Prime Rate (as defined in the Credit Agreement), and (iii) the Daily 
+Simple SOFR (as defined in the Credit Agreement), plus 1.00%), plus an 
+applicable margin ranging from 0.25% to 0.875% based on our leverage ratio or 
+1.35% to 1.975% for the Daily Simple SOFR based on the leverage ratio, inclusive
+of a 0.10% SOFR adjustment, or (B) the Term SOFR Rate (as defined in the Credit 
+Agreement), plus an applicable margin ranging from 1.35% to 1.975% based on our 
+leverage ratio for one-month interest periods and three-month interest periods, 
+inclusive of a 0.10% SOFR adjustment. Borrowings under the Credit Agreement are 
+secured by all of the assets of the Borrowers and guaranteed by certain other 
+subsidiaries of the Borrowers.
+
+The Credit Agreement requires us to maintain a minimum interest coverage ratio 
+of 3.00 to 1.00, and a maximum leverage ratio of 3.25 to 1.00 (subject to 
+adjustment in certain circumstances). The Credit Agreement permits, among other 
+things, (i) stock repurchases subject to certain restrictions, including after 
+giving effect to such stock repurchases, the maximum leverage ratio does not 
+exceed certain levels; and (ii) certain acquisitions so long as there is 
+borrowing availability under the Credit Agreement of at least $40.0 million. As 
+of December 31, 2025, we were in compliance with all financial covenants under 
+the Credit Agreement.
+
+As of December 31, 2025, the total commitments available from the lenders under 
+the Revolving Facility were $1.0 billion. At December 31, 2025, we had $62.0 
+million in outstanding borrowings and $0.6 million in outstanding letters of 
+credit under the Revolving Facility, which reduces amounts available for 
+borrowing under the Revolving Facility. As of December 31, 2025, and 2024, we 
+had $937.4 million and $809.4 million, respectively, of available borrowing 
+capacity under the Revolving Facility, which matures in November 2027.
+
+Term Loan B Facility
+
+On February 17, 2022, the Company entered into a credit agreement (the “Original
+Term Loan B Credit Agreement”) with Citibank, N.A., as administrative agent and 
+lender, which was amended on August 8, 2023, (the “August 2023 Amendment”) and 
+on February 13, 2024 (the “February 2024 Amendment”). The Original Term Loan B 
+Credit Agreement, as amended by the August 2023 Amendment and the February 2024 
+Amendment is referred to herein as the “Term Loan B Credit Agreement.”
+
+The Original Term Loan B Credit Agreement provided for an aggregate term loan B 
+facility in the principal amount of $2.0 billion. Prior to the February 2024 
+Amendment, the outstanding balance was $820.0 million. Among other things, the 
+February 2024 Amendment provided for a new $820.0 million tranche of term loans 
+(the “2024 Refinancing Term Loans” and, such facility, the “Term Loan B 
+Facility”), to refinance the then-outstanding principal balance. The 2024 
+Refinancing Term Loans are secured by substantially all of the Company’s and 
+each subsidiary guarantor’s assets on a pari passu basis with their obligations 
+arising from the Term Loan B Credit Agreement and is scheduled to mature on 
+February 17, 2029, though we have the ability to request extensions as set forth
+in the Term Loan B Credit Agreement. Additionally, subject to certain 
+conditions, including, without limitation, satisfying certain leverage ratios, 
+the Company may, at any time, on one or more occasions, add one or more new 
+classes of term facilities and/or increase the principal amount of the loans of 
+any existing class by requesting one or more incremental term facilities.
+
+Pursuant to the reduced interest rate margins applicable to the 2024 Refinancing
+Term Loans, each term loan borrowing which is an alternate base rate borrowing 
+bears interest at a rate per annum equal to the Alternate Base Rate (as defined 
+in the Term Loan B Credit Agreement), plus 1.25%. Each term loan borrowing which
+is a term SOFR borrowing bears interest at a rate per annum equal to the 
+Adjusted Term SOFR Rate (as defined in the Term Loan B Credit Agreement) plus 
+2.25%.
+
+As of December 31, 2025, the Term Loan B Facility was fully drawn with no 
+remaining borrowing capacity, and we had $500.0 million in outstanding principal
+on the Term Loan B Facility.
+
+The Term Loan B Credit Agreement also contains customary affirmative and 
+negative covenants, incurrence financial covenants, representations and 
+warranties, events of default and other provisions. As of December 31, 2025, we 
+were in compliance with all financial covenants under the Term Loan B Credit 
+Agreement.
+
+Asia Revolving Credit Facility
+
+During the year ended December 31, 2025, we had one revolving credit facility in
+Asia with Citibank (China) Company Limited, Shanghai Branch (the “Citibank 
+Facility”), which, as amended, provides up to an equivalent of $15.0 million.
+
+As of December 31, 2025, and 2024, we had no borrowings outstanding on the 
+Citibank Facility.
+
+Senior Notes Issuances
+
+In March 2021, the Company completed the issuance and sale of $350.0 million 
+aggregate principal amount of 4.250% Senior Notes due March 15, 2029 (the “2029 
+Notes”), pursuant to the indenture related thereto (as amended and/or 
+supplemented to date, the “2029 Notes Indenture”). Additionally, in August 2021,
+the Company completed the issuance and sale of $350.0 million aggregate 
+principal amount of 4.125% Senior Notes due August 15, 2031 (the “2031 Notes”), 
+pursuant to the indenture related thereto (as amended and/or supplemented to 
+date, “the 2031 Notes Indenture” and, together with the 2029 Notes Indenture, 
+the “Indentures” and, each, an “Indenture”). Interest on each of the 2029 Notes 
+and the 2031 Notes (collectively, the “Notes”) is payable semi-annually.
+
+The Company has the option to redeem all or any portion of the 2029 Notes, at 
+once or over time, at any time on or after March 15, 2024, at a redemption price
+equal to 100% of the principal amount thereof, plus a premium declining ratably 
+on an annual basis to par and accrued and unpaid interest, if any, to, but 
+excluding, the date of redemption. The Company also had the option to redeem 
+some or all of the 2029 Notes at any time before March 15, 2024 at a redemption 
+price of 100% of the principal amount to be redeemed, plus a “make-whole” 
+premium and accrued and unpaid interest, if any, to, but excluding, the date of 
+redemption. In addition, at any time before March 15, 2024, the Company could 
+have redeemed up to 40% of the aggregate principal amount of the 2029 Notes at a
+redemption price of 104.250% of the principal amount with the proceeds from 
+certain equity issuances, plus accrued and unpaid interest, if any, to, but 
+excluding, the date of redemption.
+
+The Company will have the option to redeem all or any portion of the 2031 Notes,
+at once or over time, at any time on or after August 15, 2026, at a redemption 
+price equal to 100% of the principal amount thereof, plus a premium declining 
+ratably on an annual basis to par and accrued and unpaid interest, if any, to, 
+but excluding, the date of redemption. The Company will also have the option to 
+redeem some or all of the 2031 Notes at any time before August 15, 2026, at a 
+redemption price of 100% of the principal amount to be redeemed, plus a 
+“make-whole” premium and accrued and unpaid interest, if any, to, but excluding,
+the date of redemption. In addition, at any time before August 15, 2024, the 
+Company could have redeemed up to 40% of the aggregate principal amount of the 
+2031 Notes at a redemption price of 104.125% of the principal amount with the 
+proceeds from certain equity issuances, plus accrued and unpaid interest, if 
+any, to, but excluding, the date of redemption.
+
+The Notes rank pari passu in right of payment with all of the Company’s existing
+and future senior debt, including the Credit Agreement, and are senior in right 
+of payment to any of the Company’s future debt that is, by its term, expressly 
+subordinated in right of payment to the Notes. The Notes are unconditionally 
+guaranteed by each of the Company’s restricted subsidiaries that is a borrower 
+or guarantor under the Credit Agreement and by each of the Company’s 
+wholly-owned restricted subsidiaries that guarantees any debt of the Company or 
+any guarantor under any syndicated credit facility or capital markets debt in an
+aggregate principal amount in excess of $25.0 million.
+
+The Indentures contain covenants that, among other things, limit the ability of 
+the Company and its restricted subsidiaries to incur additional debt or issue 
+certain preferred stock; pay dividends or repurchase or redeem capital stock or 
+make other restricted payments; declare or pay dividends or other payments; 
+incur liens; enter into certain types of transactions with the Company’s 
+affiliates; and consolidate or merge with or into other companies. As of 
+December 31, 2025, we were in compliance with all financial covenants under the 
+Notes.

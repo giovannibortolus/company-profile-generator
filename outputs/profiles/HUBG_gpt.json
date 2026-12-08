@@ -1,0 +1,1470 @@
+{
+ "ticker": "HUBG",
+ "provider": "openai",
+ "model": "gpt-6.2-sol",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "Hub Group, Inc.",
+   "ticker": "HUBG",
+   "sector": "Industrials",
+   "one_liner": "North American intermodal freight, dedicated trucking and outsourced logistics provider"
+  },
+  "fingerprint": {
+   "business_model": "Combines owned containers and local trucking with contracted rail capacity and third-party logistics providers.",
+   "revenue_model": "mixed",
+   "customer_type": "B2B",
+   "customer_scale": "hundreds",
+   "major_customers": [
+    {
+     "name": "Customer A",
+     "pct_revenue": 15
+    }
+   ],
+   "reportable_segments": 2,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Intermodal volume",
+    "Intermodal revenue per load",
+    "Own-fleet drayage share",
+    "On-time performance",
+    "Cost per load",
+    "Daily sales outstanding"
+   ],
+   "ownership_type": "dual-class",
+   "recent_mna": null
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Hub Group provides North American freight and logistics services with owned and contracted capacity.",
+   "description_source": {
+    "doc_id": "10K-ITEM7",
+    "quote": "Our service offerings include a full range of freight transportation and logistics services, some of which are provided using assets we own and operate, and some of which are provided by third parties with whom we contract."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "ITS",
+       "text": "Pairs contracted long-haul rail with local trucking; runs dedicated customer fleets.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We contract with railroads to provide transportation for the long-haul portion of the shipment between rail terminals."
+       }
+      },
+      {
+       "lead": "Logistics",
+       "text": "Offers managed transport, brokerage, fulfillment and final-mile delivery and installation.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our final mile delivery offering provides residential final mile delivery and installation of appliances and big and bulky goods."
+       }
+      },
+      {
+       "lead": "End markets",
+       "text": "Retail, consumer goods, automotive and durables; demand builds ahead of December holidays.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We service a large and diversified customer base in a broad range of industries, including retail, consumer products, automotive and durable goods."
+       }
+      },
+      {
+       "lead": "Mexico expansion",
+       "text": "Bought 51% of EASO for ~$55m in October 2024, extending cross-border reach.",
+       "source": {
+        "doc_id": "10K-NOTE-8",
+        "quote": "The estimated fair value of total consideration transferred was approximately \n$55 million for a 51% equity stake in EASO."
+       }
+      },
+      {
+       "lead": "Operating pressure",
+       "text": "Hub expects an H1 FY2026 operating loss before one-time charges, given higher transport costs and excess fulfillment capacity.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "The Company is not providing a range of operating income or loss due to ongoing financial closing procedures but does anticipate reporting an operating loss for the first half of 2026 before the impact of one-time charges."
+       }
+      },
+      {
+       "lead": "Nasdaq listing",
+       "text": "Hub plans to appeal the 16-Sep-2026 staff delisting determination over late filings during the restatement.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "today announced that on September 16, 2026, it received a Staff Delisting Determination (the \u201cStaff Determination\u201d) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "USD millions unless noted; FY2023 and FY2024 as originally reported, subject to restatement",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "net_income"
+    },
+    {
+     "data": "fcf_margin"
+    },
+    {
+     "data": "capex"
+    },
+    {
+     "data": "shareholder_returns"
+    },
+    {
+     "label": "Intermodal revenue/load decline, YoY",
+     "unit": "%",
+     "values": {
+      "FY2023": "14%",
+      "FY2024": "15%"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "15% decline in intermodal revenue per load (primarily due to lower prices, lower fuel surcharges, accessorial revenue and mix)"
+     }
+    },
+    {
+     "label": "Drayage by own fleet",
+     "unit": "%",
+     "values": {
+      "FY2022": "55%",
+      "FY2023": "78%",
+      "FY2024": "73%"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "lower drayage costs as we increased the portion of drayage handled on our own fleet to 78% in 2023 as compared to 55% in the prior year"
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Intermodal loads YoY",
+     "value": "+5%",
+     "sub": "FY2024, as originally reported",
+     "basis": "filing",
+     "why": "Separates volume recovery from weaker yield per load.",
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "partially offset by a 5% increase in intermodal volumes and a 1% growth in dedicated revenues due to customers onboarded in late 2023."
+     }
+    },
+    {
+     "label": "Trucking terminals",
+     "value": "32",
+     "sub": "U.S. and Mexico at 31-Dec-2024",
+     "basis": "filing",
+     "why": "Shows the reach of the local trucking network that supports rail and dedicated service.",
+     "source": {
+      "doc_id": "10K-ITEM1",
+      "quote": "As of December 31, 2024, we operated trucking terminals at 32 locations throughout the United States and Mexico, with locations in many large metropolitan areas."
+     }
+    },
+    {
+     "label": "FY2026 revenue ($bn)",
+     "value": "3.6-3.8",
+     "sub": "September 2026 management outlook",
+     "basis": "filing",
+     "why": "Revenue growth is the sector model's most stable valuation driver alongside size.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "For full year 2026, the Company estimates consolidated operating revenue of approximately $3.6 to $3.8 billion and capital expenditures of approximately $40 million to $50 million."
+     }
+    },
+    {
+     "label": "FY2026 capex",
+     "value": "$40-50m",
+     "sub": "September 2026 management outlook",
+     "basis": "filing",
+     "why": "Frames near-term reinvestment needs and cash conversion.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "For full year 2026, the Company estimates consolidated operating revenue of approximately $3.6 to $3.8 billion and capital expenditures of approximately $40 million to $50 million."
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "customer_concentration",
+   "title": "Customer exposure and segment profit",
+   "subtitle": "FY2024 as originally reported",
+   "rationale": "Customer retention matters across both segments, which generated $140.291m of combined operating income.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "15%",
+     "label": "of revenue from Customer A; no other material customer disclosed",
+     "source": {
+      "doc_id": "10K-NOTE-5",
+      "quote": "Total operating revenue 15% 13% 13%"
+     }
+    },
+    {
+     "type": "bar100",
+     "title": "Share of segment operating income, not sales",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "ITS",
+       "value": 40.6,
+       "raw_value": 56.952
+      },
+      {
+       "label": "Logistics",
+       "value": 59.4,
+       "raw_value": 83.339
+      }
+     ],
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "Intermodal and Transportation Solutions $ 56,952 $107,117\nLogistics 83,339 105,114\nTotal operating income $ 140,291 $212,231"
+     }
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Customer loss",
+       "text": "Top 10: 44% of revenue; dedicated and logistics contracts can be cancellable.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "A significant portion of our revenue is derived from Intermodal and Transportation Solutions and from our significant customers."
+       }
+      },
+      {
+       "lead": "Integration",
+       "text": "EASO integration could delay benefits from the larger Mexico network.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our growth could be adversely affected if we are not able to pursue our acquisition strategy, to successfully integrate acquired businesses or to achieve the anticipated benefit from acquired companies."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "ownership_management",
+   "title": "Control and leadership",
+   "subtitle": "Ownership: March 2025 proxy | CEO succession: confirm plan",
+   "rationale": "The Yeagers control a shareholder vote despite a small disclosed economic stake, estimated from disclosed family Class A holdings plus all Class B shares over 61,266,275 shares outstanding.",
+   "components": [
+    {
+     "type": "table",
+     "title": "Voting control and proxy holders above 5%",
+     "columns": [
+      "Holder",
+      "Stake / votes"
+     ],
+     "rows": [
+      [
+       "Yeager family (all Class B)",
+       "61.7% votes; ~2.5% economic"
+      ],
+      [
+       "BlackRock / Vanguard Group",
+       "15.6% / 11.4% of Class A"
+      ],
+      [
+       "Dimensional / Victory Capital",
+       "8.2% / 5.2% of Class A"
+      ]
+     ],
+     "source": {
+      "doc_id": "PROXY",
+      "quote": "BlackRock, Inc.(3) 9,469,241 15.6% \u2014 \u2014\n The Vanguard Group(4) 6,913,766 11.4% \u2014 \u2014\n Dimensional Fund Advisors LP(5) 4,951,516 8.2% \u2014 \u2014\n Victory Capital Management, Inc.(6) 3,171,502 5.2% \u2014 \u2014"
+     }
+    },
+    {
+     "type": "table",
+     "title": "Key executives",
+     "columns": [
+      "Executive",
+      "Role",
+      "Age"
+     ],
+     "rows": [
+      [
+       "David P. Yeager",
+       "Chairman and CEO",
+       "72"
+      ],
+      [
+       "Phillip D. Yeager",
+       "President and Vice Chairman",
+       "37"
+      ],
+      [
+       "Todd Heeter",
+       "Interim CFO and Treasurer",
+       "52"
+      ]
+     ],
+     "source": {
+      "doc_id": "ER",
+      "quote": "said Phil Yeager, Hub Group\u2019s President and Vice Chairman."
+     }
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Preliminary net debt was $66m at 30-Jun-2026, before a $75m August revolver draw; no current EBITDA was disclosed.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "Debt at June 30, 2026 totaled approximately $198 million, which after giving effect to cash and cash equivalents of approximately $132 million, resulted in net debt of approximately $66 million."
+    }
+   },
+   {
+    "text": "The September 2026 credit amendment extended the financial reporting deadline to 30-Nov-2026 and permitted restatement-cost addbacks to covenant EBITDA.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "The amendment also provides that costs and expenses incurred on or prior to December 31, 2026 in connection with the accounting review and restatement process may be added back in the calculation of EBITDA for purposes of the Company\u2019s financial covenants."
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 24,
+  "n_verified": 24,
+  "verified_share": 1.0,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "Hub Group provides North American freight and logistics services with owned and contracted capacity.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "ITS Pairs contracted long-haul rail with local trucking; runs dedicated customer fleets.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Logistics Offers managed transport, brokerage, fulfillment and final-mile delivery and installation.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "End markets Retail, consumer goods, automotive and durables; demand builds ahead of December holidays.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Mexico expansion Bought 51% of EASO for ~$55m in October 2024, extending cross-border reach.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "Operating pressure Hub expects an H1 FY2026 operating loss before one-time charges, given higher transport costs and excess fulfillment capacity.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Nasdaq listing Hub plans to appeal the 16-Sep-2026 staff delisting determination over late filings during the restatement.",
+    "verified": true
+   },
+   {
+    "where": "q2.row7.row1",
+    "text": "Intermodal revenue/load decline, YoY | 14% | 15%",
+    "verified": true
+   },
+   {
+    "where": "q2.row8.row1",
+    "text": "Drayage by own fleet | 55% | 78% | 73%",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "+5% FY2024, as originally reported",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "32 U.S. and Mexico at 31-Dec-2024",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "3.6-3.8 September 2026 management outlook",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "$40-50m September 2026 management outlook",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "15% of revenue from Customer A; no other material customer disclosed",
+    "verified": true
+   },
+   {
+    "where": "q3.c2",
+    "text": "ITS: 40.6",
+    "verified": true
+   },
+   {
+    "where": "q3.c2",
+    "text": "Logistics: 59.4",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.row1",
+    "text": "Yeager family (all Class B) | 61.7% votes; ~2.5% economic",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.row2",
+    "text": "BlackRock / Vanguard Group | 15.6% / 11.4% of Class A",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.row3",
+    "text": "Dimensional / Victory Capital | 8.2% / 5.2% of Class A",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.row1",
+    "text": "David P. Yeager | Chairman and CEO | 72",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.row2",
+    "text": "Phillip D. Yeager | President and Vice Chairman | 37",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.row3",
+    "text": "Todd Heeter | Interim CFO and Treasurer | 52",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "Preliminary net debt was $66m at 30-Jun-2026, before a $75m August revolver draw; no current EBITDA was disclosed.",
+    "verified": true
+   },
+   {
+    "where": "also.b2",
+    "text": "The September 2026 credit amendment extended the financial reporting deadline to 30-Nov-2026 and permitted restatement-cost addbacks to covenant EBITDA.",
+    "verified": true
+   }
+  ],
+  "problems": [],
+  "rule_violations": [],
+  "duplicates": [],
+  "style": []
+ },
+ "profile": {
+  "company": {
+   "name": "Hub Group, Inc.",
+   "ticker": "HUBG",
+   "sector": "Industrials",
+   "one_liner": "North American intermodal freight, dedicated trucking and outsourced logistics provider"
+  },
+  "fingerprint": {
+   "business_model": "Combines owned containers and local trucking with contracted rail capacity and third-party logistics providers.",
+   "revenue_model": "mixed",
+   "customer_type": "B2B",
+   "customer_scale": "hundreds",
+   "major_customers": [
+    {
+     "name": "Customer A",
+     "pct_revenue": 15
+    }
+   ],
+   "reportable_segments": 2,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Intermodal volume",
+    "Intermodal revenue per load",
+    "Own-fleet drayage share",
+    "On-time performance",
+    "Cost per load",
+    "Daily sales outstanding"
+   ],
+   "ownership_type": "dual-class",
+   "recent_mna": null
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Hub Group provides North American freight and logistics services with owned and contracted capacity.",
+   "description_source": {
+    "doc_id": "10K-ITEM7",
+    "quote": "Our service offerings include a full range of freight transportation and logistics services, some of which are provided using assets we own and operate, and some of which are provided by third parties with whom we contract."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "ITS",
+       "text": "Pairs contracted long-haul rail with local trucking; runs dedicated customer fleets.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We contract with railroads to provide transportation for the long-haul portion of the shipment between rail terminals."
+       }
+      },
+      {
+       "lead": "Logistics",
+       "text": "Offers managed transport, brokerage, fulfillment and final-mile delivery and installation.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our final mile delivery offering provides residential final mile delivery and installation of appliances and big and bulky goods."
+       }
+      },
+      {
+       "lead": "End markets",
+       "text": "Retail, consumer goods, automotive and durables; demand builds ahead of December holidays.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We service a large and diversified customer base in a broad range of industries, including retail, consumer products, automotive and durable goods."
+       }
+      },
+      {
+       "lead": "Mexico expansion",
+       "text": "Bought 51% of EASO for ~$55m in October 2024, extending cross-border reach.",
+       "source": {
+        "doc_id": "10K-NOTE-8",
+        "quote": "The estimated fair value of total consideration transferred was approximately \n$55 million for a 51% equity stake in EASO."
+       }
+      },
+      {
+       "lead": "Operating pressure",
+       "text": "Hub expects an H1 FY2026 operating loss before one-time charges, given higher transport costs and excess fulfillment capacity.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "The Company is not providing a range of operating income or loss due to ongoing financial closing procedures but does anticipate reporting an operating loss for the first half of 2026 before the impact of one-time charges."
+       }
+      },
+      {
+       "lead": "Nasdaq listing",
+       "text": "Hub plans to appeal the 16-Sep-2026 staff delisting determination over late filings during the restatement.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "today announced that on September 16, 2026, it received a Staff Delisting Determination (the \u201cStaff Determination\u201d) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "USD millions unless noted; FY2023 and FY2024 as originally reported, subject to restatement",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "net_income"
+    },
+    {
+     "data": "fcf_margin"
+    },
+    {
+     "data": "capex"
+    },
+    {
+     "data": "shareholder_returns"
+    },
+    {
+     "label": "Intermodal revenue/load decline, YoY",
+     "unit": "%",
+     "values": {
+      "FY2023": "14%",
+      "FY2024": "15%"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "15% decline in intermodal revenue per load (primarily due to lower prices, lower fuel surcharges, accessorial revenue and mix)"
+     }
+    },
+    {
+     "label": "Drayage by own fleet",
+     "unit": "%",
+     "values": {
+      "FY2022": "55%",
+      "FY2023": "78%",
+      "FY2024": "73%"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "lower drayage costs as we increased the portion of drayage handled on our own fleet to 78% in 2023 as compared to 55% in the prior year"
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Intermodal loads YoY",
+     "value": "+5%",
+     "sub": "FY2024, as originally reported",
+     "basis": "filing",
+     "why": "Separates volume recovery from weaker yield per load.",
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "partially offset by a 5% increase in intermodal volumes and a 1% growth in dedicated revenues due to customers onboarded in late 2023."
+     }
+    },
+    {
+     "label": "Trucking terminals",
+     "value": "32",
+     "sub": "U.S. and Mexico at 31-Dec-2024",
+     "basis": "filing",
+     "why": "Shows the reach of the local trucking network that supports rail and dedicated service.",
+     "source": {
+      "doc_id": "10K-ITEM1",
+      "quote": "As of December 31, 2024, we operated trucking terminals at 32 locations throughout the United States and Mexico, with locations in many large metropolitan areas."
+     }
+    },
+    {
+     "label": "FY2026 revenue ($bn)",
+     "value": "3.6-3.8",
+     "sub": "September 2026 management outlook",
+     "basis": "filing",
+     "why": "Revenue growth is the sector model's most stable valuation driver alongside size.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "For full year 2026, the Company estimates consolidated operating revenue of approximately $3.6 to $3.8 billion and capital expenditures of approximately $40 million to $50 million."
+     }
+    },
+    {
+     "label": "FY2026 capex",
+     "value": "$40-50m",
+     "sub": "September 2026 management outlook",
+     "basis": "filing",
+     "why": "Frames near-term reinvestment needs and cash conversion.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "For full year 2026, the Company estimates consolidated operating revenue of approximately $3.6 to $3.8 billion and capital expenditures of approximately $40 million to $50 million."
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "customer_concentration",
+   "title": "Customer exposure and segment profit",
+   "subtitle": "FY2024 as originally reported",
+   "rationale": "Customer retention matters across both segments, which generated $140.291m of combined operating income.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "15%",
+     "label": "of revenue from Customer A; no other material customer disclosed",
+     "source": {
+      "doc_id": "10K-NOTE-5",
+      "quote": "Total operating revenue 15% 13% 13%"
+     }
+    },
+    {
+     "type": "bar100",
+     "title": "Share of segment operating income, not sales",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "ITS",
+       "value": 40.6,
+       "raw_value": 56.952
+      },
+      {
+       "label": "Logistics",
+       "value": 59.4,
+       "raw_value": 83.339
+      }
+     ],
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "Intermodal and Transportation Solutions $ 56,952 $107,117\nLogistics 83,339 105,114\nTotal operating income $ 140,291 $212,231"
+     }
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Customer loss",
+       "text": "Top 10: 44% of revenue; dedicated and logistics contracts can be cancellable.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "A significant portion of our revenue is derived from Intermodal and Transportation Solutions and from our significant customers."
+       }
+      },
+      {
+       "lead": "Integration",
+       "text": "EASO integration could delay benefits from the larger Mexico network.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our growth could be adversely affected if we are not able to pursue our acquisition strategy, to successfully integrate acquired businesses or to achieve the anticipated benefit from acquired companies."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "ownership_management",
+   "title": "Control and leadership",
+   "subtitle": "Ownership: March 2025 proxy | CEO succession: confirm plan",
+   "rationale": "The Yeagers control a shareholder vote despite a small disclosed economic stake, estimated from disclosed family Class A holdings plus all Class B shares over 61,266,275 shares outstanding.",
+   "components": [
+    {
+     "type": "table",
+     "title": "Voting control and proxy holders above 5%",
+     "columns": [
+      "Holder",
+      "Stake / votes"
+     ],
+     "rows": [
+      [
+       "Yeager family (all Class B)",
+       "61.7% votes; ~2.5% economic"
+      ],
+      [
+       "BlackRock / Vanguard Group",
+       "15.6% / 11.4% of Class A"
+      ],
+      [
+       "Dimensional / Victory Capital",
+       "8.2% / 5.2% of Class A"
+      ]
+     ],
+     "source": {
+      "doc_id": "PROXY",
+      "quote": "BlackRock, Inc.(3) 9,469,241 15.6% \u2014 \u2014\n The Vanguard Group(4) 6,913,766 11.4% \u2014 \u2014\n Dimensional Fund Advisors LP(5) 4,951,516 8.2% \u2014 \u2014\n Victory Capital Management, Inc.(6) 3,171,502 5.2% \u2014 \u2014"
+     }
+    },
+    {
+     "type": "table",
+     "title": "Key executives",
+     "columns": [
+      "Executive",
+      "Role",
+      "Age"
+     ],
+     "rows": [
+      [
+       "David P. Yeager",
+       "Chairman and CEO",
+       "72"
+      ],
+      [
+       "Phillip D. Yeager",
+       "President and Vice Chairman",
+       "37"
+      ],
+      [
+       "Todd Heeter",
+       "Interim CFO and Treasurer",
+       "52"
+      ]
+     ],
+     "source": {
+      "doc_id": "ER",
+      "quote": "said Phil Yeager, Hub Group\u2019s President and Vice Chairman."
+     }
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Preliminary net debt was $66m at 30-Jun-2026, before a $75m August revolver draw; no current EBITDA was disclosed.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "Debt at June 30, 2026 totaled approximately $198 million, which after giving effect to cash and cash equivalents of approximately $132 million, resulted in net debt of approximately $66 million."
+    }
+   },
+   {
+    "text": "The September 2026 credit amendment extended the financial reporting deadline to 30-Nov-2026 and permitted restatement-cost addbacks to covenant EBITDA.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "The amendment also provides that costs and expenses incurred on or prior to December 31, 2026 in connection with the accounting review and restatement process may be added back in the calculation of EBITDA for purposes of the Company\u2019s financial covenants."
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-06",
+  "history": [
+   {
+    "fiscal_year": "FY2021",
+    "period_end": "2021-12-31",
+    "revenue_musd": 4232.4,
+    "ebitda_musd": 369.1,
+    "gross_profit_musd": 599.6,
+    "net_income_musd": 171.5,
+    "fcf_musd": 119.9,
+    "net_debt_musd": 212.2,
+    "revenue_growth_pct": 21.1,
+    "gross_margin_pct": 14.2,
+    "ebitda_margin_pct": 8.7,
+    "fcf_margin_pct": 2.8,
+    "operating_income_musd": 238.5,
+    "cfo_musd": 252.8,
+    "capex_musd": 133.0,
+    "capex_pct_revenue": 3.1,
+    "dividends_musd": null,
+    "buybacks_musd": 0.0,
+    "shareholder_returns_musd": 0.0,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 0.58
+   },
+   {
+    "fiscal_year": "FY2022",
+    "period_end": "2022-12-31",
+    "revenue_musd": 5340.5,
+    "ebitda_musd": 628.4,
+    "gross_profit_musd": 889.5,
+    "net_income_musd": 356.9,
+    "fcf_musd": 239.0,
+    "net_debt_musd": 157.6,
+    "revenue_growth_pct": 26.2,
+    "gross_margin_pct": 16.7,
+    "ebitda_margin_pct": 11.8,
+    "fcf_margin_pct": 4.5,
+    "operating_income_musd": 474.7,
+    "cfo_musd": 458.2,
+    "capex_musd": 219.1,
+    "capex_pct_revenue": 4.1,
+    "dividends_musd": 0.0,
+    "buybacks_musd": 75.0,
+    "shareholder_returns_musd": 75.0,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 0.25
+   },
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-12-31",
+    "revenue_musd": 4202.6,
+    "ebitda_musd": 396.7,
+    "gross_profit_musd": null,
+    "net_income_musd": 167.5,
+    "fcf_musd": 282.1,
+    "net_debt_musd": 268.5,
+    "revenue_growth_pct": -21.3,
+    "gross_margin_pct": null,
+    "ebitda_margin_pct": 9.4,
+    "fcf_margin_pct": 6.7,
+    "operating_income_musd": 212.2,
+    "cfo_musd": 422.2,
+    "capex_musd": 140.1,
+    "capex_pct_revenue": 3.3,
+    "dividends_musd": 0.0,
+    "buybacks_musd": 143.8,
+    "shareholder_returns_musd": 143.8,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 0.68
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-12-31",
+    "revenue_musd": 3946.4,
+    "ebitda_musd": 332.9,
+    "gross_profit_musd": null,
+    "net_income_musd": 104.0,
+    "fcf_musd": 143.6,
+    "net_debt_musd": 266.1,
+    "revenue_growth_pct": -6.1,
+    "gross_margin_pct": null,
+    "ebitda_margin_pct": 8.4,
+    "fcf_margin_pct": 3.6,
+    "operating_income_musd": 140.3,
+    "cfo_musd": 194.4,
+    "capex_musd": 50.8,
+    "capex_pct_revenue": 1.3,
+    "dividends_musd": 30.2,
+    "buybacks_musd": 68.3,
+    "shareholder_returns_musd": 98.5,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 0.8
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 3675.4,
+    "growth_pct": -6.9,
+    "n_analysts": 8
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 3735.2,
+    "growth_pct": 1.6,
+    "n_analysts": 8
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": -2.3,
+   "latest_ebitda_margin_pct": 8.4,
+   "net_debt_to_ebitda_x": 1.14
+  },
+  "market": {
+   "name": "Hub Group, Inc.",
+   "market_cap_musd": 1317.9,
+   "enterprise_value_musd": 1750.1,
+   "ev_to_ebitda_x": 5.256,
+   "ev_to_revenue_x": 0.469,
+   "trailing_pe_x": 12.3850565,
+   "employees": 6604,
+   "hq": "Oak Brook, IL, United States",
+   "sector": "Industrials",
+   "industry": "Integrated Freight & Logistics",
+   "website": "https://www.hubgroup.com",
+   "pct_held_insiders": 0.02869,
+   "pct_held_institutions": 1.0419201
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-06",
+  "officers": [
+   {
+    "name": "Mr. David P. Yeager",
+    "title": "Chairman & CEO",
+    "age": 72,
+    "yearBorn": 1953
+   },
+   {
+    "name": "Mr. Phillip D. Yeager",
+    "title": "President & Vice Chairman of the Board",
+    "age": 37,
+    "yearBorn": 1988
+   },
+   {
+    "name": "Mr. Todd  Heeter",
+    "title": "Interim CFO & Interim Treasurer",
+    "age": 52,
+    "yearBorn": 1973
+   },
+   {
+    "name": "Mr. Dennis  Mathews",
+    "title": "Chief Accounting Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Dhruv  Bansal",
+    "title": "Executive VP & Chief Information Officer",
+    "age": 49,
+    "yearBorn": 1976
+   },
+   {
+    "name": "Mr. Garrett Anthony Holland CFA",
+    "title": "Senior VP of Investor Relations",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Michael  Daly",
+    "title": "Senior Vice President of Corporate Development & Strategy",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Mike  Taylor",
+    "title": "Executive Vice President of Sales & Marketing",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Carmen  Smith",
+    "title": "Executive VP & Chief Human Resources Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Matthew  Yeager",
+    "title": "Executive Vice President of Procurement",
+    "age": null,
+    "yearBorn": null
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.1527,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Dimensional Fund Advisors LP",
+    "pct_held": 0.0686,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.0582,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Sachem Head Capital Management, LP",
+    "pct_held": 0.0493,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "UBS Group AG",
+    "pct_held": 0.048899997,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0442,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.0419,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Broad Bay Capital Management, LP",
+    "pct_held": 0.0399,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Wellington Management Group, LLP",
+    "pct_held": 0.0398,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "T. Rowe Price Investment Management, Inc.",
+    "pct_held": 0.0292,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.02869,
+  "pct_held_institutions": 1.0419201,
+  "business_summary": "Hub Group, Inc., a supply chain solutions provider, offers transportation and logistics management services in North America. It operates in two segments, Intermodal and Transportation Solutions (ITS), and Logistics. The ITS segment offers intermodal and dedicated trucking services, including freight transportation, truckload, less-than-truckload, flatbed, temperature-controlled, and dedicated and regional trucking services. The Logistics segment provides transportation management, freight brokerage, shipment optimization, load consolidation, mode selection, carrier management, load planning and execution, warehousing, fulfillment, cross-docking, and consolidation and final mile delivery services. It also provides trucking transportation services, including dry van, expedited, less-than-truckload, and refrigerated and flatbed services. As of December 31, 2024, the company operated a fleet of approximately 2,300 tractors, 3,200 employee drivers, 500 independent owner-operators, and 4,700 trailers; and owned approximately 50,000 dry and 53-foot containers, as well as 900 refrigerated 53-foot containers. It serves a range of industries, including retail, consumer products, automotive, and durable goods. The company was founded in 1971 and is headquartered in Oak Brook, Illinois."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 4 - Cybersecurity Risk Management, Strategy and Governance"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 5 - Description of Business and Summary of Significant Accounting Policies"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 6 - Capital Structure"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 7 - Earnings Per Share"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 8 - Business Combinations"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 9 - Segment Reporting"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 10 - Goodwill and Other Intangible Assets"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 11 - Income Taxes"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 12 - Fair Value Measurement"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 13 - Property and Equipment"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 14 - Long-Term Debt and Financing Arrangements"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 15 - Leases"
+  },
+  "10K-NOTE-16": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 16 - Internal-Use Software"
+  },
+  "10K-NOTE-17": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 17 - Stock-Based Compensation Plans"
+  },
+  "10K-NOTE-18": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 18 - Employee Benefit Plans"
+  },
+  "10K-NOTE-19": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 19 - Legal Matters"
+  },
+  "10K-NOTE-20": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 20 - Stock Repurchase Plans"
+  },
+  "10K-NOTE-21": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 21 - Related Party Transactions"
+  },
+  "10K-NOTE-22": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 22 - VALUATION AND QUALIFYING ACCOUNTS"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-09-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000119312526391228/d137221d8k.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2025-04-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000114036125012045/ny20037326x1_def14a.htm",
+   "title": "Proxy statement (DEF 14A)"
+  },
+  "NEWS-1": {
+   "form": "8-K EX-99.1 (press release)",
+   "date": "2026-09-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000119312526394408/d574815d8k.htm",
+   "title": "News: Hub Group Receives Expected Nasdaq Staff Delisting Determination Related to Delayed Filing of Periodic Reports OAK BROOK, Ill., September 17, 2026 - Hub Group, Inc. (Nasdaq: HUBG) today announced that on September 16, 20"
+  }
+ },
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "voting power",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 3104
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "customer accounted",
+    "doc_ids": [
+     "10K-ITEM1A",
+     "10K-ITEM1",
+     "10K-NOTE-5",
+     "10K-ITEM7"
+    ]
+   },
+   "result_chars": 7948
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "revenue per load",
+    "doc_ids": [
+     "10K-ITEM7"
+    ]
+   },
+   "result_chars": 3035
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "represented 10%",
+    "doc_ids": [
+     "10K-NOTE-5"
+    ]
+   },
+   "result_chars": 1426
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "total shares outstanding",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 2019
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "100 votes",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "beneficially owned",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 2040
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "David P. Yeager  ",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 3035
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "intermodal volumes",
+    "doc_ids": [
+     "10K-ITEM7"
+    ]
+   },
+   "result_chars": 3062
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "shares 5%",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 3026
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "NEWS-1",
+    "page": 1
+   },
+   "result_chars": 4823
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "6,913,766",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 1160
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "own fleet to 78%",
+    "doc_ids": [
+     "10K-ITEM7"
+    ]
+   },
+   "result_chars": 995
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Our growth could be adversely affected",
+    "doc_ids": [
+     "10K-ITEM1A"
+    ]
+   },
+   "result_chars": 3013
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "David P. Yeager(1)",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 1113
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Includes shares held by the",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 6408
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 7,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b7: number '16' not found in source or data\n- q2.row7.row1: number '-14%' not found\n- q2.row7.row1: number '-15%' not found\n- q2.tile3: number '14' not found in source or data\n- q2.tile4: number '14' not found in source or data\n- also.b1: number '$66m' not found in source or data\n- also.b2: number '11' not found in source or data\n- RULE segments (warning): 2+ reportable segments not shown\n- DUPLICATE: '5%' appears in q2.tile1, q3.c3.b1; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q1.c1.b5: 22 words (max 20); tighten it\n- STYLE: q3.c4.b2: 21 words (max 20); tighten it"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q1 (business overview) overflows by 29px: shorten bullets or remove the least important element.\n- Q3 overflows by 39px: shorten bullets or remove the least important element.\n- Q4 overflows by 38px: shorten bullets or remove the least important element.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- RULE recent_developments (mandatory): recent material transactions are not on the page (cite the NEWS documents): Hub Group Receives Expected Nasdaq Staff Delisting Determination Related to Delayed Filing of Periodic Reports"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 0,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 20,
+ "submissions": 4,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 29,
+   "shrink": 0.94,
+   "fill": 0.8970618770764119,
+   "natural_fill": 1.074
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9678588403041825,
+   "natural_fill": 0.968
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 39,
+   "shrink": 0.94,
+   "fill": 0.817327657807309,
+   "natural_fill": 0.989
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 38,
+   "shrink": 0.9,
+   "fill": 0.7844347133757962,
+   "natural_fill": 0.984
+  }
+ ],
+ "usage": {
+  "input_tokens": 314091,
+  "output_tokens": 11976,
+  "calls": 10,
+  "cached_calls": 0,
+  "cache_read_tokens": 240126
+ },
+ "seconds": 156.8
+}

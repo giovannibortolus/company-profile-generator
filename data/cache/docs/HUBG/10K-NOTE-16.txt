@@ -1,0 +1,44 @@
+NOTE 12. Internal-Use Software
+
+We capitalize internal and external costs, which include costs related to the 
+development of our cloud computing or hosting arrangements, incurred to develop 
+internal use software per ASC Subtopic 350-40. Refer to Note 1 "Description of 
+Business and Summary of Significant Accounting Policies" for information 
+regarding accounting policy.
+
+We had total capitalized internal use software costs, which include costs 
+related to the development of our cloud computing or hosting arrangements, net 
+of accumulated amortization, of $56.0 million and $56.4 million as of December 
+31, 2024 and 2023, respectively. The 2024 balance consists of capitalized 
+implementation costs of $13.2 million, net of accumulated amortization, related 
+to our cloud hosting arrangements, which are classified in other assets in our 
+consolidated balance sheet and capitalized internal-use software costs of $42.7 
+million, net of accumulated amortization, which are classified in property and 
+equipment in our consolidated balance sheet. The 2023 balance consists of 
+capitalized implementation costs of $12.0 million, net of accumulated 
+amortization, related our cloud hosting arrangements, which are classified in 
+other assets in our consolidated balance sheet and capitalized internal-use 
+software costs of $44.4 million, net of accumulated amortization, which are 
+classified in property and equipment in our consolidated balance sheet.
+
+We capitalized total implementation and internal-use software costs of
+
+$
+
+20.9
+
+million and
+
+$
+
+16.7
+
+million in 2024 and 2023
+
+, respectively. Implementation and internal-use software costs are amortized, 
+once ready for intended use, over its expected useful life or the term of the 
+associated hosting arrangements of generally up to
+
+10
+
+years.

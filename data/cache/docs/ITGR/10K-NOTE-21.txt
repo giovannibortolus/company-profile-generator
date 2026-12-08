@@ -1,0 +1,50 @@
+Schedule II—Valuation and Qualifying Accounts
+
+ 
+ Col. C—Additions
+ Column A Col. B Balance at Beginning 
+Charged to Costs & Charged to Other Accounts- Describe 
+Col. D Deductions Col. E Balance at End of
+
+ Description of Period 
+Expenses 
+- Describe Period
+ December 31, 2025
+ Provision for credit losses $310 
+$164 $ 117 (1) $
+— $591
+ Valuation allowance for deferred tax assets $13,387 
+$93 (2) $ 559 (3) $ 
+(2,612) (2) $11,427
+ December 31, 2024
+ Provision for credit losses $371 
+$163 $ — $
+(224) (4) $310
+ Valuation allowance for deferred tax assets $15,741 
+$1,534 (2) $ (28) (3) 
+$ (3,860) (2) $13,387
+ December 31, 2023
+ Provision for credit losses $338 
+$74 $ 1 $ 
+(42) (4) $371
+ Valuation allowance for deferred tax assets $16,649 
+$3,267 (2) $ (14) (3) 
+$ (4,161) (2) $15,741
+
+(1) Amount relates to 2025 acquisitions.
+
+(2) Valuation allowance recorded in the provision for income taxes for certain 
+net operating losses and tax credits. Deductions include the expiration of 
+certain net operating losses and tax credits. The 2024 amount includes a 
+deduction of $0.6 million from the divestiture of Electrochem.
+
+(3) Includes foreign currency translation effect.
+
+(4) Accounts written off and reductions to allowances existing at the beginning 
+of the year.
+
+Schedules not listed above have been omitted because the information required to
+be set forth therein is not applicable or is shown in the financial statements 
+or notes thereto.
+
+(3) See exhibits listed under Part (b) below.

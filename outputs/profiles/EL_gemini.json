@@ -1,0 +1,1222 @@
+{
+ "ticker": "EL",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "The Est\u00e9e Lauder Companies Inc.",
+   "ticker": "EL",
+   "sector": "Consumer Defensive",
+   "one_liner": "Global manufacturer and marketer of prestige skin care, makeup, fragrance, and hair care products."
+  },
+  "fingerprint": {
+   "business_model": "Branded prestige beauty manufacturer and omni-channel distributor",
+   "revenue_model": "transactional",
+   "customer_type": "mixed",
+   "customer_scale": "thousands",
+   "major_customers": [],
+   "reportable_segments": 4,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Organic Net Sales Growth",
+    "Adjusted Gross Margin",
+    "Adjusted Operating Margin",
+    "Free Cash Flow"
+   ],
+   "ownership_type": "founder/family",
+   "recent_mna": "Acquisition of remaining equity interest in Mountain Valley Springs India Private Limited (Forest Essentials) in October 2026."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "The Est\u00e9e Lauder Companies Inc., founded in 1946, is a leading global manufacturer and marketer of prestige skin care, makeup, fragrance, and hair care products, operating across approximately 150 countries and territories.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "The Est\u00e9e Lauder Companies Inc., founded in 1946 by Est\u00e9e and Joseph Lauder, is one of the world\u2019s leading manufacturers, marketers and sellers of quality skin care, makeup, fragrance and hair care products. We are a steward of over 20 luxury and prestige brands globally. Since the initial launch of the Est\u00e9e Lauder brand in the United States, we have significantly expanded our consumer reach to approximately 150 countries and territories."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Brand Portfolio",
+       "text": "Steward of over 20 prestige brands including Est\u00e9e Lauder, Clinique, M\u00b7A\u00b7C, La Mer, and TOM FORD.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The Est\u00e9e Lauder Companies Inc., founded in 1946 by Est\u00e9e and Joseph Lauder, is one of the world\u2019s leading manufacturers, marketers and sellers of quality skin care, makeup, fragrance and hair care products. We are a steward of over 20 luxury and prestige brands globally."
+       }
+      },
+      {
+       "lead": "Product Segments",
+       "text": "Operates across four major reportable segments: Skin Care, Makeup, Fragrance, and Hair Care.",
+       "source": {
+        "doc_id": "10K-NOTE-23",
+        "quote": "Although the Company operates in one business segment, beauty products, the CEO evaluates performance based on its four major product categories: skin care, makeup, fragrance and hair care. These product categories meet the definition of operating and reportable segments and, accordingly, additional financial data is provided below."
+       }
+      },
+      {
+       "lead": "Omni-Channel Distribution",
+       "text": "Products sold via department stores, specialty-multi retailers, duty-free, online pure players, freestanding stores, and brand websites globally.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We operate as a wholesaler, with our products sold in brick-and-mortar locations and on various e-commerce platforms, including those operated by department stores, duty-free retailers, specialty-multi retailers, online pure players, upscale perfumeries and pharmacies, and top-tier salons and spas."
+       }
+      },
+      {
+       "lead": "Beauty Reimagined",
+       "text": "Vision launched in February 2025 focusing on innovation, investments, and efficiencies.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "In February 2025, we embarked on \u201cBeauty Reimagined,\u201d a strategic vision which focuses on accelerating best-in-class consumer coverage, creating transformative innovation, boosting consumer-facing investments, fueling sustainable growth through bold efficiencies and reimagining the way we work."
+       }
+      },
+      {
+       "lead": "Global Footprint",
+       "text": "Wholly owned operations in over 50 countries, with travel retail business included in the Asia/Pacific geographic region.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We maintain dedicated sales teams that manage our retail accounts. We have wholly-owned operations in over 50 countries through which we market, sell and distribute our products."
+       }
+      },
+      {
+       "lead": "Lauder Family Control",
+       "text": "Lauder family members hold approximately 82% of total voting power as of August 12, 2026.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Members of the Lauder family, some of whom are directors, executive officers and/or employees, beneficially own, directly or indirectly, as of August 12, 2026, shares of our Company's Class A Common Stock and Class B Common Stock having approximately 82% of the outstanding voting power of the Common Stock."
+       }
+      },
+      {
+       "lead": "Freestanding Stores",
+       "text": "Operated approximately 1,600 freestanding stores globally as of June 30, 2026.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "As of June 30, 2026, we operated approximately 1,600 freestanding stores, which reflects the closure of freestanding stores in unproductive areas of our business and the opening of new freestanding stores during the fiscal year, as we continue to evolve our strategic focus on accelerating best-in-class consumer coverage."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "kpi_tiles": [
+    {
+     "label": "Organic Sales Growth",
+     "value": "6%",
+     "sub": "Q1 FY2027 YoY growth",
+     "basis": "filing",
+     "why": "Demonstrates underlying top-line momentum excluding FX and brand closures.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Organic Net Sales, Non-GAAP1,2 $3,696 $3,480 6%"
+     }
+    },
+    {
+     "label": "Adjusted Operating Margin",
+     "value": "12.1%",
+     "sub": "vs 7.3% in Q1 FY2026",
+     "basis": "filing",
+     "why": "Shows significant profitability expansion and operating leverage.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Adjusted Operating Margin, Non-GAAP1,3 12.1% 7.3%"
+     }
+    },
+    {
+     "label": "Free Cash Flow",
+     "value": "$(235)m",
+     "sub": "vs $(436)m in Q1 FY2026",
+     "basis": "filing",
+     "why": "Highlights seasonal cash flow improvement and capex optimization.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Free Cash Flow5 improved to negative $235 million from negative $436 million in the prior year, reflecting the improvement in cash flows used for operations as well as the timing of capital expenditures."
+     }
+    },
+    {
+     "label": "Cash & Equivalents",
+     "value": "$3.20bn",
+     "sub": "as of Sep 30, 2026",
+     "basis": "filing",
+     "why": "Indicates strong liquidity position at the end of the quarter.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "For the three months ended September 30, 2026, Cash and cash equivalents increased to $3.20 billion compared with $2.22 billion in the prior year."
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Revenue by Product Segment",
+   "subtitle": "FY2026; USD in millions",
+   "rationale": "Skin care is the largest profit and revenue driver, while makeup and fragrance represent key growth and turnaround areas.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2026 Segment Net Sales Breakdown",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Skin Care",
+       "value": 48.7,
+       "raw_value": 7338.0
+      },
+      {
+       "label": "Makeup",
+       "value": 28.4,
+       "raw_value": 4276.0
+      },
+      {
+       "label": "Fragrance",
+       "value": 18.5,
+       "raw_value": 2779.0
+      },
+      {
+       "label": "Hair Care",
+       "value": 3.8,
+       "raw_value": 565.0
+      }
+     ],
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "Skin Care $ 7,338 $ 6,962 $ 7,908\nMakeup 4,276 4,205 4,470\nFragrance 2,779 2,491 2,487\nHair Care 565 565 629"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Skin Care Operating Income",
+       "text": "Skin Care generated segment operating income of $1,416 million in FY2026.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Skin Care $ 1,416 $ 574 $ 735"
+       }
+      },
+      {
+       "lead": "Fragrance Growth",
+       "text": "Fragrance net sales expanded to $2,779m in FY2026 from $2,491m in FY2025, demonstrating strong luxury demand.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Fragrance 2,779 2,491 2,487"
+       }
+      },
+      {
+       "lead": "Makeup Operating Performance",
+       "text": "Makeup segment operating loss was $70 million in FY2026 compared to a loss of $441 million in FY2025.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Makeup (70) (441) 93"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "custom",
+   "title": "Watchouts & Risks",
+   "subtitle": "Key risk factors from 10-K Item 1A",
+   "rationale": "Identifies primary operational, macro, and technological risks facing the business as disclosed in SEC filings.",
+   "components": [
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Consumer Preferences",
+       "text": "Inability to respond to market trends and preference changes could adversely affect our business.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our inability to anticipate and respond to market trends and changes in consumer preferences could adversely affect our business."
+       }
+      },
+      {
+       "lead": "Economic Downturn",
+       "text": "Economic downturns may adversely affect discretionary purchases and retailer financial strength.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "A general economic downturn, or disruption in business conditions may adversely affect our business including consumer purchases of discretionary items and/or the financial strength of our customers that are retailers."
+       }
+      },
+      {
+       "lead": "Artificial Intelligence",
+       "text": "We use AI, and challenges with managing its use could have an adverse impact.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We use AI, and challenges with properly managing its use could have an adverse impact on our business."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Supply Chain Disruption",
+       "text": "A disruption in our operations, including supply chain, could adversely affect our business.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "A disruption in our operations, including supply chain, could adversely affect our business."
+       }
+      },
+      {
+       "lead": "Key Personnel Dependence",
+       "text": "Our success depends, in part, on our key personnel.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our success depends, in part, on our key personnel."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Net sales from mainland China were $3,058 million in FY2026.",
+    "source": {
+     "doc_id": "10K-NOTE-14",
+     "quote": "Mainland China 3,058 2,741 2,904"
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 22,
+  "n_verified": 22,
+  "verified_share": 1.0,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "The Est\u00e9e Lauder Companies Inc., founded in 1946, is a leading global manufacturer and marketer of prestige skin care, makeup, fragrance, and hair care products, operating across approximately 150 countries and territories.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Brand Portfolio Steward of over 20 prestige brands including Est\u00e9e Lauder, Clinique, M\u00b7A\u00b7C, La Mer, and TOM FORD.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Product Segments Operates across four major reportable segments: Skin Care, Makeup, Fragrance, and Hair Care.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Omni-Channel Distribution Products sold via department stores, specialty-multi retailers, duty-free, online pure players, freestanding stores, and brand websites globally.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Beauty Reimagined Vision launched in February 2025 focusing on innovation, investments, and efficiencies.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "Global Footprint Wholly owned operations in over 50 countries, with travel retail business included in the Asia/Pacific geographic region.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Lauder Family Control Lauder family members hold approximately 82% of total voting power as of August 12, 2026.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b7",
+    "text": "Freestanding Stores Operated approximately 1,600 freestanding stores globally as of June 30, 2026.",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "6% Q1 FY2027 YoY growth",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "12.1% vs 7.3% in Q1 FY2026",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "$(235)m vs $(436)m in Q1 FY2026",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "$3.20bn as of Sep 30, 2026",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Skin Care: 48.7",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Makeup: 28.4",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Fragrance: 18.5",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Hair Care: 3.8",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b1",
+    "text": "Skin Care Operating Income Skin Care generated segment operating income of $1,416 million in FY2026.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b2",
+    "text": "Fragrance Growth Fragrance net sales expanded to $2,779m in FY2026 from $2,491m in FY2025, demonstrating strong luxury demand.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b3",
+    "text": "Makeup Operating Performance Makeup segment operating loss was $70 million in FY2026 compared to a loss of $441 million in FY2025.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b1",
+    "text": "Supply Chain Disruption A disruption in our operations, including supply chain, could adversely affect our business.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b2",
+    "text": "Key Personnel Dependence Our success depends, in part, on our key personnel.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "Net sales from mainland China were $3,058 million in FY2026.",
+    "verified": true
+   }
+  ],
+  "problems": [],
+  "rule_violations": [],
+  "duplicates": [],
+  "style": [
+   "q3.c2.b3: 21 words (max 20); tighten it"
+  ]
+ },
+ "profile": {
+  "company": {
+   "name": "The Est\u00e9e Lauder Companies Inc.",
+   "ticker": "EL",
+   "sector": "Consumer Defensive",
+   "one_liner": "Global manufacturer and marketer of prestige skin care, makeup, fragrance, and hair care products."
+  },
+  "fingerprint": {
+   "business_model": "Branded prestige beauty manufacturer and omni-channel distributor",
+   "revenue_model": "transactional",
+   "customer_type": "mixed",
+   "customer_scale": "thousands",
+   "major_customers": [],
+   "reportable_segments": 4,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Organic Net Sales Growth",
+    "Adjusted Gross Margin",
+    "Adjusted Operating Margin",
+    "Free Cash Flow"
+   ],
+   "ownership_type": "founder/family",
+   "recent_mna": "Acquisition of remaining equity interest in Mountain Valley Springs India Private Limited (Forest Essentials) in October 2026."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "The Est\u00e9e Lauder Companies Inc., founded in 1946, is a leading global manufacturer and marketer of prestige skin care, makeup, fragrance, and hair care products, operating across approximately 150 countries and territories.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "The Est\u00e9e Lauder Companies Inc., founded in 1946 by Est\u00e9e and Joseph Lauder, is one of the world\u2019s leading manufacturers, marketers and sellers of quality skin care, makeup, fragrance and hair care products. We are a steward of over 20 luxury and prestige brands globally. Since the initial launch of the Est\u00e9e Lauder brand in the United States, we have significantly expanded our consumer reach to approximately 150 countries and territories."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Brand Portfolio",
+       "text": "Steward of over 20 prestige brands including Est\u00e9e Lauder, Clinique, M\u00b7A\u00b7C, La Mer, and TOM FORD.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The Est\u00e9e Lauder Companies Inc., founded in 1946 by Est\u00e9e and Joseph Lauder, is one of the world\u2019s leading manufacturers, marketers and sellers of quality skin care, makeup, fragrance and hair care products. We are a steward of over 20 luxury and prestige brands globally."
+       }
+      },
+      {
+       "lead": "Product Segments",
+       "text": "Operates across four major reportable segments: Skin Care, Makeup, Fragrance, and Hair Care.",
+       "source": {
+        "doc_id": "10K-NOTE-23",
+        "quote": "Although the Company operates in one business segment, beauty products, the CEO evaluates performance based on its four major product categories: skin care, makeup, fragrance and hair care. These product categories meet the definition of operating and reportable segments and, accordingly, additional financial data is provided below."
+       }
+      },
+      {
+       "lead": "Omni-Channel Distribution",
+       "text": "Products sold via department stores, specialty-multi retailers, duty-free, online pure players, freestanding stores, and brand websites globally.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We operate as a wholesaler, with our products sold in brick-and-mortar locations and on various e-commerce platforms, including those operated by department stores, duty-free retailers, specialty-multi retailers, online pure players, upscale perfumeries and pharmacies, and top-tier salons and spas."
+       }
+      },
+      {
+       "lead": "Beauty Reimagined",
+       "text": "Vision launched in February 2025 focusing on innovation, investments, and efficiencies.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "In February 2025, we embarked on \u201cBeauty Reimagined,\u201d a strategic vision which focuses on accelerating best-in-class consumer coverage, creating transformative innovation, boosting consumer-facing investments, fueling sustainable growth through bold efficiencies and reimagining the way we work."
+       }
+      },
+      {
+       "lead": "Global Footprint",
+       "text": "Wholly owned operations in over 50 countries, with travel retail business included in the Asia/Pacific geographic region.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We maintain dedicated sales teams that manage our retail accounts. We have wholly-owned operations in over 50 countries through which we market, sell and distribute our products."
+       }
+      },
+      {
+       "lead": "Lauder Family Control",
+       "text": "Lauder family members hold approximately 82% of total voting power as of August 12, 2026.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Members of the Lauder family, some of whom are directors, executive officers and/or employees, beneficially own, directly or indirectly, as of August 12, 2026, shares of our Company's Class A Common Stock and Class B Common Stock having approximately 82% of the outstanding voting power of the Common Stock."
+       }
+      },
+      {
+       "lead": "Freestanding Stores",
+       "text": "Operated approximately 1,600 freestanding stores globally as of June 30, 2026.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "As of June 30, 2026, we operated approximately 1,600 freestanding stores, which reflects the closure of freestanding stores in unproductive areas of our business and the opening of new freestanding stores during the fiscal year, as we continue to evolve our strategic focus on accelerating best-in-class consumer coverage."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "kpi_tiles": [
+    {
+     "label": "Organic Sales Growth",
+     "value": "6%",
+     "sub": "Q1 FY2027 YoY growth",
+     "basis": "filing",
+     "why": "Demonstrates underlying top-line momentum excluding FX and brand closures.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Organic Net Sales, Non-GAAP1,2 $3,696 $3,480 6%"
+     }
+    },
+    {
+     "label": "Adjusted Operating Margin",
+     "value": "12.1%",
+     "sub": "vs 7.3% in Q1 FY2026",
+     "basis": "filing",
+     "why": "Shows significant profitability expansion and operating leverage.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Adjusted Operating Margin, Non-GAAP1,3 12.1% 7.3%"
+     }
+    },
+    {
+     "label": "Free Cash Flow",
+     "value": "$(235)m",
+     "sub": "vs $(436)m in Q1 FY2026",
+     "basis": "filing",
+     "why": "Highlights seasonal cash flow improvement and capex optimization.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Free Cash Flow5 improved to negative $235 million from negative $436 million in the prior year, reflecting the improvement in cash flows used for operations as well as the timing of capital expenditures."
+     }
+    },
+    {
+     "label": "Cash & Equivalents",
+     "value": "$3.20bn",
+     "sub": "as of Sep 30, 2026",
+     "basis": "filing",
+     "why": "Indicates strong liquidity position at the end of the quarter.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "For the three months ended September 30, 2026, Cash and cash equivalents increased to $3.20 billion compared with $2.22 billion in the prior year."
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Revenue by Product Segment",
+   "subtitle": "FY2026; USD in millions",
+   "rationale": "Skin care is the largest profit and revenue driver, while makeup and fragrance represent key growth and turnaround areas.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2026 Segment Net Sales Breakdown",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Skin Care",
+       "value": 48.7,
+       "raw_value": 7338.0
+      },
+      {
+       "label": "Makeup",
+       "value": 28.4,
+       "raw_value": 4276.0
+      },
+      {
+       "label": "Fragrance",
+       "value": 18.5,
+       "raw_value": 2779.0
+      },
+      {
+       "label": "Hair Care",
+       "value": 3.8,
+       "raw_value": 565.0
+      }
+     ],
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "Skin Care $ 7,338 $ 6,962 $ 7,908\nMakeup 4,276 4,205 4,470\nFragrance 2,779 2,491 2,487\nHair Care 565 565 629"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Skin Care Operating Income",
+       "text": "Skin Care generated segment operating income of $1,416 million in FY2026.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Skin Care $ 1,416 $ 574 $ 735"
+       }
+      },
+      {
+       "lead": "Fragrance Growth",
+       "text": "Fragrance net sales expanded to $2,779m in FY2026 from $2,491m in FY2025, demonstrating strong luxury demand.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Fragrance 2,779 2,491 2,487"
+       }
+      },
+      {
+       "lead": "Makeup Operating Performance",
+       "text": "Makeup segment operating loss was $70 million in FY2026 compared to a loss of $441 million in FY2025.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Makeup (70) (441) 93"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "custom",
+   "title": "Watchouts & Risks",
+   "subtitle": "Key risk factors from 10-K Item 1A",
+   "rationale": "Identifies primary operational, macro, and technological risks facing the business as disclosed in SEC filings.",
+   "components": [
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Consumer Preferences",
+       "text": "Inability to respond to market trends and preference changes could adversely affect our business.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our inability to anticipate and respond to market trends and changes in consumer preferences could adversely affect our business."
+       }
+      },
+      {
+       "lead": "Economic Downturn",
+       "text": "Economic downturns may adversely affect discretionary purchases and retailer financial strength.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "A general economic downturn, or disruption in business conditions may adversely affect our business including consumer purchases of discretionary items and/or the financial strength of our customers that are retailers."
+       }
+      },
+      {
+       "lead": "Artificial Intelligence",
+       "text": "We use AI, and challenges with managing its use could have an adverse impact.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We use AI, and challenges with properly managing its use could have an adverse impact on our business."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Supply Chain Disruption",
+       "text": "A disruption in our operations, including supply chain, could adversely affect our business.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "A disruption in our operations, including supply chain, could adversely affect our business."
+       }
+      },
+      {
+       "lead": "Key Personnel Dependence",
+       "text": "Our success depends, in part, on our key personnel.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our success depends, in part, on our key personnel."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Net sales from mainland China were $3,058 million in FY2026.",
+    "source": {
+     "doc_id": "10K-NOTE-14",
+     "quote": "Mainland China 3,058 2,741 2,904"
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-05",
+  "history": [
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-06-30",
+    "revenue_musd": 15910.0,
+    "ebitda_musd": 2253.0,
+    "gross_profit_musd": 11346.0,
+    "net_income_musd": 1010.0,
+    "fcf_musd": 728.0,
+    "net_debt_musd": -3032.0,
+    "revenue_growth_pct": -10.3,
+    "gross_margin_pct": 71.3,
+    "ebitda_margin_pct": 14.2,
+    "fcf_margin_pct": 4.6
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-06-30",
+    "revenue_musd": 15608.0,
+    "ebitda_musd": 1795.0,
+    "gross_profit_musd": 11184.0,
+    "net_income_musd": 409.0,
+    "fcf_musd": 1441.0,
+    "net_debt_musd": -2891.0,
+    "revenue_growth_pct": -1.9,
+    "gross_margin_pct": 71.7,
+    "ebitda_margin_pct": 11.5,
+    "fcf_margin_pct": 9.2
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-06-30",
+    "revenue_musd": 14326.0,
+    "ebitda_musd": 44.0,
+    "gross_profit_musd": 10597.0,
+    "net_income_musd": -1133.0,
+    "fcf_musd": 670.0,
+    "net_debt_musd": -2918.0,
+    "revenue_growth_pct": -8.2,
+    "gross_margin_pct": 74.0,
+    "ebitda_margin_pct": 0.3,
+    "fcf_margin_pct": 4.7
+   },
+   {
+    "fiscal_year": "FY2026",
+    "period_end": "2026-06-30",
+    "revenue_musd": 15049.0,
+    "ebitda_musd": 1576.0,
+    "gross_profit_musd": 11362.0,
+    "net_income_musd": 182.0,
+    "fcf_musd": 1316.0,
+    "net_debt_musd": -2995.0,
+    "revenue_growth_pct": 5.0,
+    "gross_margin_pct": 75.5,
+    "ebitda_margin_pct": 10.5,
+    "fcf_margin_pct": 8.7
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 15873.5,
+    "growth_pct": 5.5,
+    "n_analysts": 28
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 16567.8,
+    "growth_pct": 4.4,
+    "n_analysts": 28
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": -1.8,
+   "latest_ebitda_margin_pct": 10.5,
+   "net_debt_to_ebitda_x": 2.31
+  },
+  "market": {
+   "name": "The Est\u00e9e Lauder Companies Inc.",
+   "market_cap_musd": 41316.5,
+   "enterprise_value_musd": 47318.5,
+   "ev_to_ebitda_x": 18.199,
+   "ev_to_revenue_x": 3.096,
+   "trailing_pe_x": 114.03,
+   "employees": 37950,
+   "hq": "New York, NY, United States",
+   "sector": "Consumer Defensive",
+   "industry": "Household & Personal Products",
+   "website": "https://www.elcompanies.com",
+   "pct_held_insiders": 0.00328,
+   "pct_held_institutions": 0.96095
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-05",
+  "officers": [
+   {
+    "name": "Mr. Stephane  de la Faverie",
+    "title": "CEO, President & Director",
+    "age": 51,
+    "yearBorn": 1974
+   },
+   {
+    "name": "Mr. Akhil  Shrivastava",
+    "title": "Executive VP & CFO",
+    "age": 52,
+    "yearBorn": 1973
+   },
+   {
+    "name": "Ms. Rashida K. La Lande",
+    "title": "Executive Vice President & Chief Legal Officer",
+    "age": 51,
+    "yearBorn": 1974
+   },
+   {
+    "name": "Ms. Jane Hertzmark Hudis",
+    "title": "Executive VP & Chief Brand Officer",
+    "age": 65,
+    "yearBorn": 1960
+   },
+   {
+    "name": "Mr. Roberto  Canevari",
+    "title": "Executive VP & Chief Value Chain Officer",
+    "age": 59,
+    "yearBorn": 1966
+   },
+   {
+    "name": "Mr. Brian J. Franz",
+    "title": "Chief Technology & Transformation, Data and Analytics Officer",
+    "age": 60,
+    "yearBorn": 1965
+   },
+   {
+    "name": "Ms. Deborah  Krulewitch",
+    "title": "Senior Vice President of Corporate Administration",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Laraine A. Mancini",
+    "title": "Senior Vice President Finance & Strategy & Head of Investor Relations",
+    "age": 55,
+    "yearBorn": 1970
+   },
+   {
+    "name": "Ms. Aude  Gandon",
+    "title": "Chief Digital & Marketing Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Michael  Bowes",
+    "title": "Executive VP & Chief People Officer",
+    "age": 54,
+    "yearBorn": 1971
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.082200006,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Bank of America Corporation",
+    "pct_held": 0.0773,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.0653,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.0495,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.047399998,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "FMR, LLC",
+    "pct_held": 0.035,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Eagle Capital Management LLC",
+    "pct_held": 0.032899998,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Geode Capital Management, LLC",
+    "pct_held": 0.0272,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Bank Of New York Mellon Corporation",
+    "pct_held": 0.021,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Invesco Ltd.",
+    "pct_held": 0.0207,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.00328,
+  "pct_held_institutions": 0.96095,
+  "business_summary": "The Est\u00e9e Lauder Companies Inc. manufactures, markets, and sells skin care, makeup, fragrance, and hair care products worldwide. The company provides skin care products, including moisturizers, serums, cleansers, toners, eye care, body care, exfoliators, acne care and oil correctors, facial masks, and sun care products; and makeup products, such as foundations, powders, concealers and setting sprays, lipsticks, lip liners and lip glosses, mascaras, and eyeshadows and eyeliners, as well as compacts, brushes, and other makeup tools. It also offers fragrance products in various forms comprising parfum, eau de parfum, eau de toilette, eau de cologne, and body spray, as well as lotions, creams, powders, candles and soaps; and hair care products, including shampoos, conditioners, styling products, treatment, finishing sprays, and hair color products, as well as sells ancillary products and services. The company provides its products under the La Mer, Jo Malone London, TOM FORD, AERIN Beauty, Le Labo, Editions de Parfums Fr\u00e9d\u00e9ric Malle, KILIAN PARIS, BALMAIN Beauty, Est\u00e9e Lauder, Clinique, M\u00b7A\u00b7C, The Ordinary, Aveda, Bobbi Brown Cosmetics, Too Faced, Dr.Jart+, Bumble and bumble, Smashbox, Darphin Paris, Lab Series, Avestan, Loopha, Origins, NIOD, Aramis, and GLAMGLOW brands. It sells its products through department stores, duty-free retailers, specialty multi retailers, online pure players, upscale perfumeries and pharmacies, and top-tier salons and spas, as well as direct-to-consumer businesses across freestanding stores, and brand websites and third-party online platforms. The Est\u00e9e Lauder Companies Inc. was founded in 1946 and is based in New York, New York."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-2": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 2 - SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES"
+  },
+  "10K-NOTE-3": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 3 - INVENTORY AND PROMOTIONAL MERCHANDISE"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 4 - PROPERTY, PLANT AND EQUIPMENT"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 5 - GOODWILL AND OTHER INTANGIBLE ASSETS"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 6 - LEASES"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 7 - CHARGES ASSOCIATED WITH RESTRUCTURING AND OTHER ACTIVITIES"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 8 - INCOME TAXES"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 9 - SUPPLIER FINANCE PROGRAMS"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 10 - OTHER ACCRUED LIABILITIES"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 11 - DEBT"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 12 - DERIVATIVE FINANCIAL INSTRUMENTS"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 13 - FAIR VALUE MEASUREMENTS"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 14 - REVENUE RECOGNITION"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 15 - PENSION AND POST-RETIREMENT BENEFIT PLANS"
+  },
+  "10K-NOTE-16": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 16 - COMMITMENTS AND CONTINGENCIES"
+  },
+  "10K-NOTE-17": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 17 - COMMON STOCK"
+  },
+  "10K-NOTE-18": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 18 - STOCK PROGRAMS"
+  },
+  "10K-NOTE-19": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 19 - CHANGES IN OWNERSHIP INTEREST ON NET (LOSS) EARNINGS ATTRIBUTABLE TO THE ESTEE LAUDER COMPANIES INC."
+  },
+  "10K-NOTE-20": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 20 - NET EARNINGS (LOSS) ATTRIBUTABLE TO THE ESTEE LAUDER COMPANIES INC. PER COMMON SHARE"
+  },
+  "10K-NOTE-21": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 21 - ACCUMULATED OTHER COMPREHENSIVE LOSS"
+  },
+  "10K-NOTE-22": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 22 - STATEMENT OF CASH FLOWS"
+  },
+  "10K-NOTE-23": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 23 - SEGMENT DATA AND RELATED INFORMATION"
+  },
+  "10K-NOTE-24": {
+   "form": "10-K",
+   "date": "2026-08-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+   "period": "2026-06-30",
+   "title": "10-K Note 24 - SCHEDULE II - VALUATION AND QUALIFYING ACCOUNTS"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000057/el-20261102.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000110465926112176/tm2623505-1_def14a.htm",
+   "title": "Proxy statement (DEF 14A)"
+  }
+ },
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "10K-ITEM1A"
+    ],
+    "query": "cybersecurity"
+   },
+   "result_chars": 3047
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "approximate percentage",
+    "doc_ids": [
+     "10K-ITEM1"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "10K-ITEM1"
+    ],
+    "query": "percent"
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "10K-ITEM1"
+    ],
+    "query": "countries"
+   },
+   "result_chars": 3061
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 2,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q3.c2.b1: number '$1,416m' not found in source or data\n- q1: only 0 bullets; the business overview needs 6-7 factual bullets\n- DUPLICATE: '75.7%' appears in q2.tile2, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q4.c1.b1: 21 words (max 20); tighten it"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "1,416",
+    "doc_ids": [
+     "10K-ITEM7"
+    ]
+   },
+   "result_chars": 3067
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 1,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1: only 0 bullets; the business overview needs 6-7 factual bullets\n- STYLE: q4.c1.b1: 21 words (max 20); tighten it"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- STYLE: q1.c1.b1: 25 words (max 20); tighten it\n- STYLE: q1.c1.b4: 23 words (max 20); tighten it\n- STYLE: q1.c1.b6: 26 words (max 20); tighten it\n- STYLE: q4.c1.b1: 21 words (max 20); tighten it"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q3 uses only 47% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\n- Q4 uses only 44% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 0,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 10,
+ "submissions": 5,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "fill": 0.8893551236749117,
+   "natural_fill": 0.783
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "fill": 0.9707928445229682,
+   "natural_fill": 0.971
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "fill": 0.7089774734982333,
+   "natural_fill": 0.472
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "fill": 0.6704394876325088,
+   "natural_fill": 0.443
+  }
+ ],
+ "usage": {
+  "input_tokens": 271741,
+  "output_tokens": 16007,
+  "calls": 10,
+  "cached_calls": 0
+ },
+ "seconds": 94.1
+}

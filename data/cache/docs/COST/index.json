@@ -1,0 +1,112 @@
+{
+ "10K-ITEM1": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Item 1 - Business"
+ },
+ "10K-ITEM1A": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Item 1A - Risk factors"
+ },
+ "10K-ITEM7": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Item 7 - MD&A"
+ },
+ "10K-NOTE-1": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Note 1 - Summary of Significant Accounting Policies"
+ },
+ "10K-NOTE-2": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Note 2 - Investments"
+ },
+ "10K-NOTE-3": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Note 3 - Fair Value Measurement"
+ },
+ "10K-NOTE-4": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Note 4 - Debt"
+ },
+ "10K-NOTE-5": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Note 5 - Leases"
+ },
+ "10K-NOTE-6": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Note 6 - Stockholders' Equity"
+ },
+ "10K-NOTE-7": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Note 7 - Stock-Based Compensation Plans"
+ },
+ "10K-NOTE-8": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Note 8 - Income Taxes"
+ },
+ "10K-NOTE-9": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Note 9 - Net Income per Common and Common Equivalent Share"
+ },
+ "10K-NOTE-10": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Note 10 - Commitment and Contingencies"
+ },
+ "10K-NOTE-11": {
+  "form": "10-K",
+  "date": "2026-10-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+  "period": "2026-08-30",
+  "title": "10-K Note 11 - Segment Reporting"
+ },
+ "ER": {
+  "form": "8-K Item 2.02 (Ex. 99.1)",
+  "date": "2026-09-24",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000084/cost-20260924.htm",
+  "title": "Latest earnings release (8-K Ex. 99.1)"
+ },
+ "PROXY": {
+  "form": "DEF 14A",
+  "date": "2025-12-04",
+  "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000159/cost-20251204.htm",
+  "title": "Proxy statement (DEF 14A)"
+ }
+}

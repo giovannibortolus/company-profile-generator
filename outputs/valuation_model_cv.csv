@@ -1,0 +1,6 @@
+,R2 (log),R2 (log),MAE (log),MAE (log),Median abs. error (x),Median abs. error (x),Median APE (%),Median APE (%)
+,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,
+B0 sector median,-0.016,0.082,0.344,0.035,4.312,1.219,26.323,4.917
+B1 Ridge,0.061,0.054,0.322,0.024,4.282,0.812,25.145,2.384
+M XGBoost,0.206,0.096,0.296,0.023,3.613,0.603,21.299,3.964

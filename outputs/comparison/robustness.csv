@@ -1,0 +1,4 @@
+ticker,runs,supported_mean,supported_min,kpi_recall_mean,kpi_recall_range,module_agreement,kpi_agreement,modules
+CROX,3,98.8,96.3,100.0,0.0,0.56,1.0,"custom,revenue_by_segment | ownership_management,revenue_by_segment | custom,revenue_by_segment"
+PZZA,3,98.8,96.3,85.7,0.0,0.56,0.81,"leverage_debt,revenue_by_segment | ownership_management,revenue_by_segment | ownership_management,revenue_by_segment"
+TTE,3,100.0,100.0,71.4,0.0,1.0,0.83,"recent_mna,revenue_by_segment | recent_mna,revenue_by_segment | recent_mna,revenue_by_segment"

@@ -1,0 +1,1624 @@
+{
+ "ticker": "PZZA",
+ "provider": "openai",
+ "model": "gpt-6.2-sol",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "Papa John's International, Inc.",
+   "ticker": "PZZA",
+   "sector": "Consumer Cyclical",
+   "one_liner": "Global pizza franchisor and operator with an integrated commissary network."
+  },
+  "fingerprint": {
+   "business_model": "Franchise royalties and fees, commissary supply, and sales at company-operated pizza restaurants",
+   "revenue_model": "mixed",
+   "customer_type": "mixed",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 4,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Comparable sales growth",
+    "Global system-wide restaurant sales",
+    "Restaurant openings and closures",
+    "Adjusted EBITDA",
+    "Free cash flow"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Completed refranchising of 28 Orlando-area restaurants to two Wade Oney-led entities on August 25, 2026; consideration not disclosed."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Papa Johns operates and franchises pizza delivery and carryout restaurants, with dine-in service in some international markets.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "operates and franchises pizza delivery and carryout restaurants and, in certain international markets, dine-in and delivery restaurants under the trademark \u201cPapa Johns.\u201d"
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Footprint",
+       "text": "At FY2025 year-end, 5,608 franchised and 475 company-owned restaurants operated in 50 countries and territories.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "At December 28, 2025, there were 6,083 Papa Johns restaurants in operation, consisting of 475 Company-owned and 5,608 franchised restaurants operating in 50 countries and territories."
+       }
+      },
+      {
+       "lead": "Royalties",
+       "text": "Standard North America franchise royalty is 5% of gross revenue net of specified taxes, discounts and refunds.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our current standard franchise agreement requires the franchisee to pay a royalty fee of 5% of gross revenue, net of certain taxes, discounts, and refunds, and the majority of our existing franchised restaurants have a 5% contractual royalty rate in effect."
+       }
+      },
+      {
+       "lead": "Commissaries",
+       "text": "Domestic franchisees must buy dough and sauce from company QC Centers; other supplies can come from approved vendors.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "To ensure consistent food quality, each Domestic franchisee is required to purchase dough and pizza sauce from our QC Centers and to purchase all other supplies from our QC Centers or other approved suppliers."
+       }
+      },
+      {
+       "lead": "Digital ordering",
+       "text": "In FY2025 Papa Johns launched new Android and iOS apps and refreshed its website.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "In 2025, we introduced our new omnichannel platform, releasing new mobile apps across both Android and iOS platforms as well as our refreshed website and mobile web experience."
+       }
+      },
+      {
+       "lead": "Franchise unit sales",
+       "text": "Comparable North American franchise restaurants averaged $1.1m in annual sales in FY2025.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our North American franchised restaurants, which included 2,664 restaurants in the full year\u2019s comparable base for 2025, generated average annual unit sales of $1.1 million."
+       }
+      },
+      {
+       "lead": "Brand reset",
+       "text": "Unbox Better strengthens local marketing through increased franchisee investment alongside national campaigns.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "supported by a new marketing framework led by increased local marketing investment by our franchisees to complement our national marketing initiatives."
+       }
+      },
+      {
+       "lead": "Orlando refranchising",
+       "text": "Closed Aug. 25, 2026: 28 stores transferred to Wade Oney-led PZZA Group and Magic City Pizzerias; price undisclosed.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "it has refranchised 28 formerly corporate-owned restaurants in the Orlando area, which are now owned and operated by PZZA Group, LLC and Magic City Pizzerias, LLC, both led by Wade Oney, a leading franchisee operator."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "USD millions except where noted; comparable sales exclude FX",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "net_income"
+    },
+    {
+     "data": "fcf"
+    },
+    {
+     "label": "North America comparable sales",
+     "unit": "%",
+     "values": {
+      "FY2024": "(3.8)%",
+      "FY2025": "(2.5)%"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "North America restaurants (2.5)% (3.8)%"
+     }
+    },
+    {
+     "label": "System restaurants at year-end",
+     "unit": "units",
+     "values": {
+      "FY2024": "6,030",
+      "FY2025": "6,083"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "Total restaurants \u2013 end of period 6,083 6,030"
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Q3 openings",
+     "value": "47",
+     "sub": "36 international",
+     "basis": "filing",
+     "why": "Shows where the franchise system is still expanding.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Opened 47 new restaurants system-wide, comprised of 11 restaurant openings in North America and 36 restaurant openings in International markets."
+     }
+    },
+    {
+     "label": "Q3 North America comps",
+     "value": "8.3%",
+     "sub": "Q3 FY2026 YoY decline",
+     "basis": "filing",
+     "why": "North America same-store demand drives royalties and commissary volumes.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "North America comparable sales decreased 8.3% from a year ago as comparable sales from Domestic Company-owned restaurants were down 7.5% and North America franchised restaurants were down 8.5%; International comparable sales decreased 1.8% compared with the prior year third quarter."
+     }
+    },
+    {
+     "label": "FY2026 adj. EBITDA guide",
+     "value": "~$175m",
+     "sub": "Cut from $180m to $190m",
+     "basis": "filing",
+     "why": "Updated November 5 earnings baseline for underwriting.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Adjusted EBITDA (as defined below) $180 million to $190 million Approximately $175 million"
+     }
+    },
+    {
+     "label": "FY2025 capex intensity",
+     "value": "3.2%",
+     "sub": "Capex as a share of sales",
+     "basis": "data",
+     "why": "Capital intensity helps explain free cash flow conversion as stores are refranchised."
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Franchising leads segment profit",
+   "subtitle": "FY2025 share of reportable-segment adjusted EBITDA",
+   "rationale": "Use each segment's share of the disclosed $235.135m segment adjusted EBITDA total because commissaries also sell internally.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2025 segment adjusted EBITDA contribution",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "North America franchising",
+       "value": 44.8,
+       "raw_value": 105364
+      },
+      {
+       "label": "North America commissaries",
+       "value": 33.5,
+       "raw_value": 78819
+      },
+      {
+       "label": "Domestic company-owned",
+       "value": 12.1,
+       "raw_value": 28371
+      },
+      {
+       "label": "International",
+       "value": 9.6,
+       "raw_value": 22581
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-22",
+      "quote": "Segment adjusted EBITDA $ \n28,371 $ 105,364 \n$ 78,819 $ \n22,581 $ 235,135"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Refranchising impact",
+       "text": "Transfers of 113 stores since Q3 FY2025 reduced Q3 FY2026 company-store revenue by approximately $26m.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "approximately $26 million of lower revenues compared with the comparable prior period related to 113 restaurants that were refranchised subsequent to the third quarter of 2025"
+       }
+      },
+      {
+       "lead": "Volume sensitivity",
+       "text": "In Q3 FY2026, North America commissary revenue fell $15m as lower volumes outweighed higher pricing.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "North America Commissary revenues decreased $15 million, primarily due to lower volumes, partially offset by higher pricing."
+       }
+      },
+      {
+       "lead": "Franchise revenue",
+       "text": "Q3 FY2026 North America franchising revenue fell $5m, mainly on weaker franchisee comparable sales.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "North America Franchising revenues decreased $5 million primarily due to lower comparable sales at franchised restaurants."
+       }
+      },
+      {
+       "lead": "International system sales",
+       "text": "Q3 FY2026 international system sales rose 2.8% ex-FX to $343.7m, even as international comparable sales declined.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "International system-wide sales increased 2.8%(b) to $343.7 million in the third quarter of 2026, both as compared with the third quarter of 2025."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "leverage_debt",
+   "title": "Debt maturities and cash conversion",
+   "subtitle": "Q3 FY2026 results released November 5, 2026",
+   "rationale": "Cash conversion and the maturity schedule are key to sizing acquisition debt during the turnaround.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "$19.2m",
+     "label": "Nine-month FY2026 FCF vs $59.2m prior year",
+     "source": {
+      "doc_id": "ER",
+      "quote": "was $19.2 million for the nine months ended September 27, 2026, compared with $59.2 million in the comparable prior year period."
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Senior notes",
+       "text": "$400m of 3.875% fixed-rate notes mature Sep. 15, 2029.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "On September 14, 2021, the Company issued $400.0 million of 3.875% senior notes \n(the \u201cNotes\u201d) which will mature on September 15, 2029."
+       }
+      },
+      {
+       "lead": "Secured facilities",
+       "text": "Term loan and revolver mature Mar. 26, 2030, with quarterly term loan amortization from June 2026.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "The PJI Credit Facilities will mature on March 26,\n2030 (the \u201cMaturity Date\u201d) with term loans amortizing in quarterly installments \ncommencing on June 30, 2026 in amounts as set forth in the Credit Agreement and \nthe unpaid balance maturing on the Maturity Date."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Commissary disruption",
+       "text": "Franchisee purchasing shifts or prolonged QC Center outages could impair supply profits.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Changes in purchasing practices by our Domestic franchisees, or prolonged disruptions in our QC Center operations, could harm our commissary business."
+       }
+      },
+      {
+       "lead": "Floating-rate exposure",
+       "text": "Higher rates on variable-rate credit borrowings would raise debt service during the turnaround.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We are exposed to variable interest rates under our Credit Agreement, and increases in interest rates would also increase our debt service costs and could have a material negative impact our profitability."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "No single external customer accounted for 10% or more of revenue.",
+    "source": {
+     "doc_id": "10K-NOTE-22",
+     "quote": "No single \nexternal customer accounted for 10% or more of our total revenues."
+    }
+   },
+   {
+    "text": "The proxy's 75% figure is a charter approval threshold for certain actions, not a holder's voting stake.",
+    "source": {
+     "doc_id": "PROXY",
+     "quote": "the Charter requires the affirmative vote of the holders of at least 75% of the voting power of all shares entitled to vote generally in the election of directors"
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 27,
+  "n_verified": 26,
+  "verified_share": 0.963,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "Papa Johns operates and franchises pizza delivery and carryout restaurants, with dine-in service in some international markets.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Footprint At FY2025 year-end, 5,608 franchised and 475 company-owned restaurants operated in 50 countries and territories.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Royalties Standard North America franchise royalty is 5% of gross revenue net of specified taxes, discounts and refunds.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Commissaries Domestic franchisees must buy dough and sauce from company QC Centers; other supplies can come from approved vendors.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Digital ordering In FY2025 Papa Johns launched new Android and iOS apps and refreshed its website.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "Franchise unit sales Comparable North American franchise restaurants averaged $1.1m in annual sales in FY2025.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Brand reset Unbox Better strengthens local marketing through increased franchisee investment alongside national campaigns.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b7",
+    "text": "Orlando refranchising Closed Aug. 25, 2026: 28 stores transferred to Wade Oney-led PZZA Group and Magic City Pizzerias; price undisclosed.",
+    "verified": true
+   },
+   {
+    "where": "q2.row6.row1",
+    "text": "North America comparable sales | (3.8)% | (2.5)%",
+    "verified": true
+   },
+   {
+    "where": "q2.row7.row1",
+    "text": "System restaurants at year-end | 6,030 | 6,083",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "47 36 international",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "8.3% Q3 FY2026 YoY decline",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "~$175m Cut from $180m to $190m",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "FY2025 capex intensity: 3.2% Capex as a share of sales",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "North America franchising: 44.8",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "North America commissaries: 33.5",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Domestic company-owned: 12.1",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "International: 9.6",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b1",
+    "text": "Refranchising impact Transfers of 113 stores since Q3 FY2025 reduced Q3 FY2026 company-store revenue by approximately $26m.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b2",
+    "text": "Volume sensitivity In Q3 FY2026, North America commissary revenue fell $15m as lower volumes outweighed higher pricing.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b3",
+    "text": "Franchise revenue Q3 FY2026 North America franchising revenue fell $5m, mainly on weaker franchisee comparable sales.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b4",
+    "text": "International system sales Q3 FY2026 international system sales rose 2.8% ex-FX to $343.7m, even as international comparable sales declined.",
+    "verified": false
+   },
+   {
+    "where": "q4.c1",
+    "text": "$19.2m Nine-month FY2026 FCF vs $59.2m prior year",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b1",
+    "text": "Senior notes $400m of 3.875% fixed-rate notes mature Sep. 15, 2029.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b2",
+    "text": "Secured facilities Term loan and revolver mature Mar. 26, 2030, with quarterly term loan amortization from June 2026.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "No single external customer accounted for 10% or more of revenue.",
+    "verified": true
+   },
+   {
+    "where": "also.b2",
+    "text": "The proxy's 75% figure is a charter approval threshold for certain actions, not a holder's voting stake.",
+    "verified": true
+   }
+  ],
+  "problems": [
+   "q3.c2.b4: quote not found in ER: 'International system-wide sales increased 2.8%(b) to $343.7 million in the third'",
+   "q3.c2.b4: number '2.8%' not found in source or data",
+   "q3.c2.b4: number '$343.7m' not found in source or data"
+  ],
+  "rule_violations": [
+   {
+    "rule": "controlling_holder",
+    "severity": "mandatory",
+    "detail": "a holder group controls about 75% of voting power (PROXY): use the ownership_management module (who controls, share classes, management ages)"
+   }
+  ],
+  "duplicates": [],
+  "style": []
+ },
+ "profile": {
+  "company": {
+   "name": "Papa John's International, Inc.",
+   "ticker": "PZZA",
+   "sector": "Consumer Cyclical",
+   "one_liner": "Global pizza franchisor and operator with an integrated commissary network."
+  },
+  "fingerprint": {
+   "business_model": "Franchise royalties and fees, commissary supply, and sales at company-operated pizza restaurants",
+   "revenue_model": "mixed",
+   "customer_type": "mixed",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 4,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Comparable sales growth",
+    "Global system-wide restaurant sales",
+    "Restaurant openings and closures",
+    "Adjusted EBITDA",
+    "Free cash flow"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Completed refranchising of 28 Orlando-area restaurants to two Wade Oney-led entities on August 25, 2026; consideration not disclosed."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Papa Johns operates and franchises pizza delivery and carryout restaurants, with dine-in service in some international markets.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "operates and franchises pizza delivery and carryout restaurants and, in certain international markets, dine-in and delivery restaurants under the trademark \u201cPapa Johns.\u201d"
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Footprint",
+       "text": "At FY2025 year-end, 5,608 franchised and 475 company-owned restaurants operated in 50 countries and territories.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "At December 28, 2025, there were 6,083 Papa Johns restaurants in operation, consisting of 475 Company-owned and 5,608 franchised restaurants operating in 50 countries and territories."
+       }
+      },
+      {
+       "lead": "Royalties",
+       "text": "Standard North America franchise royalty is 5% of gross revenue net of specified taxes, discounts and refunds.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our current standard franchise agreement requires the franchisee to pay a royalty fee of 5% of gross revenue, net of certain taxes, discounts, and refunds, and the majority of our existing franchised restaurants have a 5% contractual royalty rate in effect."
+       }
+      },
+      {
+       "lead": "Commissaries",
+       "text": "Domestic franchisees must buy dough and sauce from company QC Centers; other supplies can come from approved vendors.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "To ensure consistent food quality, each Domestic franchisee is required to purchase dough and pizza sauce from our QC Centers and to purchase all other supplies from our QC Centers or other approved suppliers."
+       }
+      },
+      {
+       "lead": "Digital ordering",
+       "text": "In FY2025 Papa Johns launched new Android and iOS apps and refreshed its website.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "In 2025, we introduced our new omnichannel platform, releasing new mobile apps across both Android and iOS platforms as well as our refreshed website and mobile web experience."
+       }
+      },
+      {
+       "lead": "Franchise unit sales",
+       "text": "Comparable North American franchise restaurants averaged $1.1m in annual sales in FY2025.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our North American franchised restaurants, which included 2,664 restaurants in the full year\u2019s comparable base for 2025, generated average annual unit sales of $1.1 million."
+       }
+      },
+      {
+       "lead": "Brand reset",
+       "text": "Unbox Better strengthens local marketing through increased franchisee investment alongside national campaigns.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "supported by a new marketing framework led by increased local marketing investment by our franchisees to complement our national marketing initiatives."
+       }
+      },
+      {
+       "lead": "Orlando refranchising",
+       "text": "Closed Aug. 25, 2026: 28 stores transferred to Wade Oney-led PZZA Group and Magic City Pizzerias; price undisclosed.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "it has refranchised 28 formerly corporate-owned restaurants in the Orlando area, which are now owned and operated by PZZA Group, LLC and Magic City Pizzerias, LLC, both led by Wade Oney, a leading franchisee operator."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "USD millions except where noted; comparable sales exclude FX",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "net_income"
+    },
+    {
+     "data": "fcf"
+    },
+    {
+     "label": "North America comparable sales",
+     "unit": "%",
+     "values": {
+      "FY2024": "(3.8)%",
+      "FY2025": "(2.5)%"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "North America restaurants (2.5)% (3.8)%"
+     }
+    },
+    {
+     "label": "System restaurants at year-end",
+     "unit": "units",
+     "values": {
+      "FY2024": "6,030",
+      "FY2025": "6,083"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "Total restaurants \u2013 end of period 6,083 6,030"
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Q3 openings",
+     "value": "47",
+     "sub": "36 international",
+     "basis": "filing",
+     "why": "Shows where the franchise system is still expanding.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Opened 47 new restaurants system-wide, comprised of 11 restaurant openings in North America and 36 restaurant openings in International markets."
+     }
+    },
+    {
+     "label": "Q3 North America comps",
+     "value": "8.3%",
+     "sub": "Q3 FY2026 YoY decline",
+     "basis": "filing",
+     "why": "North America same-store demand drives royalties and commissary volumes.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "North America comparable sales decreased 8.3% from a year ago as comparable sales from Domestic Company-owned restaurants were down 7.5% and North America franchised restaurants were down 8.5%; International comparable sales decreased 1.8% compared with the prior year third quarter."
+     }
+    },
+    {
+     "label": "FY2026 adj. EBITDA guide",
+     "value": "~$175m",
+     "sub": "Cut from $180m to $190m",
+     "basis": "filing",
+     "why": "Updated November 5 earnings baseline for underwriting.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Adjusted EBITDA (as defined below) $180 million to $190 million Approximately $175 million"
+     }
+    },
+    {
+     "label": "FY2025 capex intensity",
+     "value": "3.2%",
+     "sub": "Capex as a share of sales",
+     "basis": "data",
+     "why": "Capital intensity helps explain free cash flow conversion as stores are refranchised."
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Franchising leads segment profit",
+   "subtitle": "FY2025 share of reportable-segment adjusted EBITDA",
+   "rationale": "Use each segment's share of the disclosed $235.135m segment adjusted EBITDA total because commissaries also sell internally.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2025 segment adjusted EBITDA contribution",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "North America franchising",
+       "value": 44.8,
+       "raw_value": 105364
+      },
+      {
+       "label": "North America commissaries",
+       "value": 33.5,
+       "raw_value": 78819
+      },
+      {
+       "label": "Domestic company-owned",
+       "value": 12.1,
+       "raw_value": 28371
+      },
+      {
+       "label": "International",
+       "value": 9.6,
+       "raw_value": 22581
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-22",
+      "quote": "Segment adjusted EBITDA $ \n28,371 $ 105,364 \n$ 78,819 $ \n22,581 $ 235,135"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Refranchising impact",
+       "text": "Transfers of 113 stores since Q3 FY2025 reduced Q3 FY2026 company-store revenue by approximately $26m.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "approximately $26 million of lower revenues compared with the comparable prior period related to 113 restaurants that were refranchised subsequent to the third quarter of 2025"
+       }
+      },
+      {
+       "lead": "Volume sensitivity",
+       "text": "In Q3 FY2026, North America commissary revenue fell $15m as lower volumes outweighed higher pricing.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "North America Commissary revenues decreased $15 million, primarily due to lower volumes, partially offset by higher pricing."
+       }
+      },
+      {
+       "lead": "Franchise revenue",
+       "text": "Q3 FY2026 North America franchising revenue fell $5m, mainly on weaker franchisee comparable sales.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "North America Franchising revenues decreased $5 million primarily due to lower comparable sales at franchised restaurants."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "leverage_debt",
+   "title": "Debt maturities and cash conversion",
+   "subtitle": "Q3 FY2026 results released November 5, 2026",
+   "rationale": "Cash conversion and the maturity schedule are key to sizing acquisition debt during the turnaround.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "$19.2m",
+     "label": "Nine-month FY2026 FCF vs $59.2m prior year",
+     "source": {
+      "doc_id": "ER",
+      "quote": "was $19.2 million for the nine months ended September 27, 2026, compared with $59.2 million in the comparable prior year period."
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Senior notes",
+       "text": "$400m of 3.875% fixed-rate notes mature Sep. 15, 2029.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "On September 14, 2021, the Company issued $400.0 million of 3.875% senior notes \n(the \u201cNotes\u201d) which will mature on September 15, 2029."
+       }
+      },
+      {
+       "lead": "Secured facilities",
+       "text": "Term loan and revolver mature Mar. 26, 2030, with quarterly term loan amortization from June 2026.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "The PJI Credit Facilities will mature on March 26,\n2030 (the \u201cMaturity Date\u201d) with term loans amortizing in quarterly installments \ncommencing on June 30, 2026 in amounts as set forth in the Credit Agreement and \nthe unpaid balance maturing on the Maturity Date."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Commissary disruption",
+       "text": "Franchisee purchasing shifts or prolonged QC Center outages could impair supply profits.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Changes in purchasing practices by our Domestic franchisees, or prolonged disruptions in our QC Center operations, could harm our commissary business."
+       }
+      },
+      {
+       "lead": "Floating-rate exposure",
+       "text": "Higher rates on variable-rate credit borrowings would raise debt service during the turnaround.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We are exposed to variable interest rates under our Credit Agreement, and increases in interest rates would also increase our debt service costs and could have a material negative impact our profitability."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "No single external customer accounted for 10% or more of revenue.",
+    "source": {
+     "doc_id": "10K-NOTE-22",
+     "quote": "No single \nexternal customer accounted for 10% or more of our total revenues."
+    }
+   },
+   {
+    "text": "The proxy's 75% figure is a charter approval threshold for certain actions, not a holder's voting stake.",
+    "source": {
+     "doc_id": "PROXY",
+     "quote": "the Charter requires the affirmative vote of the holders of at least 75% of the voting power of all shares entitled to vote generally in the election of directors"
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-06",
+  "history": [
+   {
+    "fiscal_year": "FY2022",
+    "period_end": "2022-12-25",
+    "revenue_musd": 2102.1,
+    "ebitda_musd": 173.1,
+    "gross_profit_musd": 544.4,
+    "net_income_musd": 67.8,
+    "fcf_musd": 39.4,
+    "net_debt_musd": 549.7,
+    "revenue_growth_pct": 1.6,
+    "gross_margin_pct": 25.9,
+    "ebitda_margin_pct": 8.2,
+    "fcf_margin_pct": 1.9,
+    "operating_income_musd": 109.0,
+    "cfo_musd": 117.8,
+    "capex_musd": 78.4,
+    "capex_pct_revenue": 3.7,
+    "dividends_musd": 54.8,
+    "buybacks_musd": 125.0,
+    "shareholder_returns_musd": 179.8,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 3.18
+   },
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-12-31",
+    "revenue_musd": 2135.7,
+    "ebitda_musd": 211.2,
+    "gross_profit_musd": 577.3,
+    "net_income_musd": 82.1,
+    "fcf_musd": 116.4,
+    "net_debt_musd": 716.8,
+    "revenue_growth_pct": 1.6,
+    "gross_margin_pct": 27.0,
+    "ebitda_margin_pct": 9.9,
+    "fcf_margin_pct": 5.5,
+    "operating_income_musd": 147.1,
+    "cfo_musd": 193.1,
+    "capex_musd": 76.6,
+    "capex_pct_revenue": 3.6,
+    "dividends_musd": 58.5,
+    "buybacks_musd": 210.3,
+    "shareholder_returns_musd": 268.8,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 3.39
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-12-29",
+    "revenue_musd": 2059.4,
+    "ebitda_musd": 244.5,
+    "gross_profit_musd": 581.0,
+    "net_income_musd": 83.5,
+    "fcf_musd": 34.1,
+    "net_debt_musd": 703.7,
+    "revenue_growth_pct": -3.6,
+    "gross_margin_pct": 28.2,
+    "ebitda_margin_pct": 11.9,
+    "fcf_margin_pct": 1.7,
+    "operating_income_musd": 156.7,
+    "cfo_musd": 106.6,
+    "capex_musd": 72.5,
+    "capex_pct_revenue": 3.5,
+    "dividends_musd": 60.6,
+    "buybacks_musd": 2.1,
+    "shareholder_returns_musd": 62.6,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 2.88
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-12-28",
+    "revenue_musd": 2053.8,
+    "ebitda_musd": 165.6,
+    "gross_profit_musd": 593.3,
+    "net_income_musd": 30.5,
+    "fcf_musd": 61.3,
+    "net_debt_musd": 692.7,
+    "revenue_growth_pct": -0.3,
+    "gross_margin_pct": 28.9,
+    "ebitda_margin_pct": 8.1,
+    "fcf_margin_pct": 3.0,
+    "operating_income_musd": 89.1,
+    "cfo_musd": 126.0,
+    "capex_musd": 64.7,
+    "capex_pct_revenue": 3.2,
+    "dividends_musd": 61.1,
+    "buybacks_musd": 0.0,
+    "shareholder_returns_musd": 61.1,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 4.18
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 1864.0,
+    "growth_pct": -9.2,
+    "n_analysts": 13
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 1798.1,
+    "growth_pct": -3.5,
+    "n_analysts": 13
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": -0.8,
+   "latest_ebitda_margin_pct": 8.1,
+   "net_debt_to_ebitda_x": 4.33
+  },
+  "market": {
+   "name": "Papa John's International, Inc.",
+   "market_cap_musd": 620.5,
+   "enterprise_value_musd": 1514.9,
+   "ev_to_ebitda_x": 7.408,
+   "ev_to_revenue_x": 0.791,
+   "trailing_pe_x": 24.782894,
+   "employees": 9400,
+   "hq": "Louisville, KY, United States",
+   "sector": "Consumer Cyclical",
+   "industry": "Restaurants",
+   "website": "https://www.papajohns.com",
+   "pct_held_insiders": 0.0674,
+   "pct_held_institutions": 1.1549
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-06",
+  "officers": [
+   {
+    "name": "Mr. Todd Allan Penegor",
+    "title": "President, CEO & Director",
+    "age": 60,
+    "yearBorn": 1965
+   },
+   {
+    "name": "Mr. John Kevin Vasconi",
+    "title": "Chief Digital & Technology officer",
+    "age": 64,
+    "yearBorn": 1961
+   },
+   {
+    "name": "Ms. Caroline Miller Oyler",
+    "title": "Chief Legal & Administrative Officer",
+    "age": 59,
+    "yearBorn": 1966
+   },
+   {
+    "name": "Mr. Christopher K. Collins",
+    "title": "Interim CFO, Senior VP of Corporate Finance & Principal Accounting Officer",
+    "age": 55,
+    "yearBorn": 1970
+   },
+   {
+    "name": "Chris  Lyn-Sue",
+    "title": "Global Chief Marketing Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. James  Furnell",
+    "title": "Senior Vice President of Global People Experience",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Patrick  Coelho",
+    "title": "Senior Vice President of Development",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Kurt  Milburn",
+    "title": "Chief Supply Chain Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. John  Matter",
+    "title": "Global Chief Development Officer & Assistant Corporate Secretary",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Marc  Richard",
+    "title": "Senior Vice President of North America Operations",
+    "age": null,
+    "yearBorn": null
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.1598,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Brandes Investment Partners L.P.",
+    "pct_held": 0.1016,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Earnest Partners LLC",
+    "pct_held": 0.0837,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Bank of America Corporation",
+    "pct_held": 0.057800002,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "SEI Investments Co",
+    "pct_held": 0.0496,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Irth Capital Management LP                          ",
+    "pct_held": 0.0494,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.0436,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0398,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.0345,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Quinn Opportunity Partners, LLC",
+    "pct_held": 0.033800002,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.0674,
+  "pct_held_institutions": 1.1549,
+  "business_summary": "Papa John's International, Inc. operates and franchises pizza delivery and carryout restaurants under the Papa Johns trademark in the United States, Canada, and internationally. It operates through four segments: Domestic Company-Owned Restaurants, North America Franchising, North America Commissaries, and International. The company operates dine-in and delivery restaurants. It also offers pizza and other food and beverage products. In addition, the company supplies pizza sauce, dough, food products, paper products, smallware, and cleaning supplies to restaurants. Papa John's International, Inc. was founded in 1984 and is based in Louisville, Kentucky."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-2": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 2 - Significant Accounting Policies"
+  },
+  "10K-NOTE-3": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 3 - Leases"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 4 - Papa John's Marketing Fund, Inc."
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 5 - Revenue Recognition"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 6 - Stockholders??? Deficit"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 7 - Earnings per Share"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 8 - Fair Value Measurements and Disclosures"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 9 - Noncontrolling Interests"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 10 - Allowance for Credit Losses"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 11 - Goodwill"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 12 - Debt"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 13 - Property and Equipment, Net"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 14 - Accrued Expenses and Other Current Liabilities"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 15 - Other Long-term Liabilities"
+  },
+  "10K-NOTE-16": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 16 - Restructuring"
+  },
+  "10K-NOTE-17": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 17 - Income Taxes"
+  },
+  "10K-NOTE-18": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 18 - Litigation, Commitments and Contingencies"
+  },
+  "10K-NOTE-19": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 19 - Equity Compensation"
+  },
+  "10K-NOTE-20": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 20 - Employee Benefit Plans"
+  },
+  "10K-NOTE-21": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 21 - Divestitures"
+  },
+  "10K-NOTE-22": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 22 - Segment Information"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-11-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026070538/pzza-20261105.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2026-03-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026021204/pzza-20260325.htm",
+   "title": "Proxy statement (DEF 14A)"
+  },
+  "NEWS-1": {
+   "form": "8-K EX-99.1 (press release)",
+   "date": "2026-08-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026058907/pzza-20260825.htm",
+   "title": "News: Papa Johns Completes Strategic Refranchising of Orlando-area Restaurants with Franchisee Wade Oney Successful longtime franchisee partner has assumed ownership and operation of 28 restaurants formerly owned and operated "
+  }
+ },
+ "trace": [
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "ER",
+    "page": 4
+   },
+   "result_chars": 6141
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "ER",
+    "page": 5
+   },
+   "result_chars": 7357
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "accounted for",
+    "doc_ids": [
+     "10K-ITEM1",
+     "10K-ITEM7",
+     "10K-NOTE-22"
+    ]
+   },
+   "result_chars": 1033
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "outlook adjusted",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 3599
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "ER",
+    "page": 6
+   },
+   "result_chars": 8939
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "leverage",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "cash equivalents restricted",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 5874
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "28,371 105,364",
+    "doc_ids": [
+     "10K-NOTE-22"
+    ]
+   },
+   "result_chars": 1102
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "North America restaurants (2.5)%",
+    "doc_ids": [
+     "10K-ITEM7"
+    ]
+   },
+   "result_chars": 3059
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "6,083 6,030",
+    "doc_ids": [
+     "10K-ITEM7"
+    ]
+   },
+   "result_chars": 1053
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "first phase charges optimize",
+    "doc_ids": [
+     "10K-ITEM7"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "105.4 78.8",
+    "doc_ids": [
+     "10K-ITEM7",
+     "10K-NOTE-22"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "NEWS-1",
+    "page": 1
+   },
+   "result_chars": 4525
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "external customers 662,523",
+    "doc_ids": [
+     "10K-NOTE-22"
+    ]
+   },
+   "result_chars": 2581
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "122 150 close",
+    "doc_ids": [
+     "ER",
+     "10K-ITEM7"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "5.25 1.00",
+    "doc_ids": [
+     "10K-NOTE-12"
+    ]
+   },
+   "result_chars": 1012
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 2,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b5: number '$1.3m' not found in source or data\n- q2.tile2: number '-8.3%' not found in source or data\n- RULE controlling_holder (mandatory): a holder group controls about 75% of voting power (PROXY): use the ownership_management module (who controls, share classes, management ages)\n- DUPLICATE: '5%' appears in also.b2, q1.c1.b2; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q4.c2.b2: 21 words (max 20); tighten it"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "voting power",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 3855
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "75% control",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "class voting rights share",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "8.3%",
+    "doc_ids": [
+     "ER"
+    ]
+   },
+   "result_chars": 1065
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "one vote",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 3368
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "penegor age 60",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 5077
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "vasconi age 64",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "75%",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 3965
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "66 2/3%",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 996
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- RULE controlling_holder (mandatory): a holder group controls about 75% of voting power (PROXY): use the ownership_management module (who controls, share classes, management ages)"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "outstanding Voting Stock Related Person",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 2018
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "75% business combinations",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 1007
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- RULE controlling_holder (mandatory): a holder group controls about 75% of voting power (PROXY): use the ownership_management module (who controls, share classes, management ages)"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q3 uses only 52% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 3,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 32,
+ "submissions": 5,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8775862068965518,
+   "natural_fill": 0.878
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9708512931034483,
+   "natural_fill": 0.971
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.7627155172413793,
+   "natural_fill": 0.517
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.7766702586206896,
+   "natural_fill": 0.688
+  }
+ ],
+ "usage": {
+  "input_tokens": 730867,
+  "output_tokens": 15530,
+  "calls": 17,
+  "cached_calls": 0,
+  "cache_read_tokens": 618763
+ },
+ "seconds": 204.8
+}

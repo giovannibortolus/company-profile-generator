@@ -1,0 +1,133 @@
+{
+ "10K-ITEM1": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Item 1 - Business"
+ },
+ "10K-ITEM1A": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Item 1A - Risk factors"
+ },
+ "10K-ITEM7": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Item 7 - MD&A"
+ },
+ "10K-NOTE-1": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 1 - Summary Of Significant Accounting Policies"
+ },
+ "10K-NOTE-2": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 2 - Financial Instruments"
+ },
+ "10K-NOTE-3": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 3 - Consolidated Financial Statement Details"
+ },
+ "10K-NOTE-4": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 4 - Revenue"
+ },
+ "10K-NOTE-5": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 5 - Leases"
+ },
+ "10K-NOTE-6": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 6 - Intangible Assets"
+ },
+ "10K-NOTE-7": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 7 - Commitments and Contingencies"
+ },
+ "10K-NOTE-8": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 8 - Stockholders' Equity"
+ },
+ "10K-NOTE-9": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 9 - Share-Based Compensation"
+ },
+ "10K-NOTE-10": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 10 - Income Taxes"
+ },
+ "10K-NOTE-11": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 11 - Net Income Per Share"
+ },
+ "10K-NOTE-12": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 12 - SEGMENT INFORMATION"
+ },
+ "10K-NOTE-13": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 13 - Employee Benefit Plans"
+ },
+ "10K-NOTE-14": {
+  "form": "10-K",
+  "date": "2026-02-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 14 - Insider Trading Arrangements"
+ },
+ "ER": {
+  "form": "8-K Item 2.02 (Ex. 99.1)",
+  "date": "2026-10-20",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000067/isrg-20261020.htm",
+  "title": "Latest earnings release (8-K Ex. 99.1)"
+ },
+ "PROXY": {
+  "form": "DEF 14A",
+  "date": "2026-03-13",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000023/isrg-20260313.htm",
+  "title": "Proxy statement (DEF 14A)"
+ }
+}

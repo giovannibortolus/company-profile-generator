@@ -1,0 +1,159 @@
+GOODWILL AND INTANGIBLE ASSETS
+
+Goodwill
+
+The Company’s methodology for allocating the purchase price relating to an 
+acquisition is determined through established and generally accepted valuation 
+techniques. Goodwill is measured as the excess of the consideration transferred 
+over the sum of the amounts assigned to tangible and identifiable intangible 
+assets acquired less liabilities assumed.
+
+To test goodwill for impairment, the Company may first perform a qualitative 
+assessment to determine whether it is more likely than not that the fair value 
+of a reporting unit is less than its carrying value. The Company may elect to 
+bypass the qualitative assessment and proceed directly to a quantitative 
+impairment test. If, based on the qualitative assessment, the Company concludes 
+it is more likely than not that the fair value of a reporting unit exceeds its 
+carrying amount, the Company does not proceed to perform a quantitative 
+impairment test. If the Company concludes it is more likely than not that the 
+fair value of the reporting unit is less than its carrying value, a quantitative
+goodwill impairment test will be performed by comparing the fair value of each 
+reporting unit to its carrying value. A quantitative impairment analysis, if 
+necessary, considers the income approach, which requires estimates of the 
+present value of expected future cash flows to determine a reporting unit’s fair
+value. Significant estimates include revenue growth rates and gross margins used
+to calculate projected future cash flows, discount rates, and future economic 
+and market conditions. A goodwill impairment charge is recognized for the amount
+by which the reporting unit’s fair value is less than its carrying value. Any 
+loss
+
+recognized should not exceed the total amount of goodwill allocated to that 
+reporting unit. The process of evaluating the potential impairment of goodwill 
+and intangible assets requires significant judgment. The Company regularly 
+monitors current business conditions and other factors including, but not 
+limited to, adverse industry or economic trends and lower projections of 
+profitability that may impact future operating results.
+
+During the second quarter of 2025, the Company experienced a sustained decline 
+in the market price of its common stock. As a result, the Company’s market 
+capitalization became much closer to, and at times fell below, the carrying 
+value of its net assets. The decline in market capitalization, combined with 
+other factors specific to each reporting unit, such as changes in market 
+conditions and financial performance, was identified as a triggering event under
+ASC 350, Intangibles - Goodwill and Other, requiring the Company to perform an 
+interim goodwill impairment test.
+
+The Company performed a quantitative goodwill impairment test for each of its 
+four reporting units by comparing the estimated fair value of each reporting 
+unit to its respective carrying value. Based on the results of this assessment 
+performed in the second quarter of 2025, the Company recorded a total goodwill 
+impairment charge of $151.1 million, of which $77.6 million was attributable to 
+the Fluid Solutions reporting unit and $73.5 million was attributable to the 
+Services reporting unit. As a result, there is no remaining goodwill in the 
+Fluid Solutions reporting unit or in the Services reporting unit. No impairments
+were identified in the Core Products or Fluid Delivery Systems reporting units, 
+whose fair values remained substantially in excess of their respective carrying 
+values.
+
+In the fourth quarters of 2025 and 2024, the Company performed qualitative 
+impairment assessments for each of the Company's reporting units. The 
+qualitative assessments indicated that it was more likely than not that the fair
+values of its reporting units exceeded its carrying value and, therefore, did 
+not result in an impairment.
+
+Details of aggregate goodwill of the Company are as follows:
+
+ (In millions) Products Services 
+Total
+ ───────────────────────────────────────────────────────────────────────────────
+────
+ Balance at December 29, 2023 $191.7 $ 73.5 
+$265.2
+ HIS fair value adjustment 0.1 — 
+0.1
+ Balance at December 27, 2024 $191.8 $ 73.5 
+$265.3
+ Impairment of goodwill (77.6) (73.5) 
+(151.1)
+ Balance at December 26, 2025 $114.2 $ — 
+$114.2
+
+Intangible Assets
+
+Intangible assets are generally recorded in connection with a business 
+acquisition. The Company evaluates the useful lives of its intangible assets 
+each reporting period to determine whether events and circumstances require 
+revising the remaining period of amortization. In addition, the Company reviews 
+finite-lived intangible assets for impairment whenever events or changes in 
+circumstances indicate the carrying value may not be recoverable and evaluates 
+indefinite-lived intangible asset for impairment annually, or more frequently if
+indicators of potential impairment exist. Management considers such indicators 
+as significant differences in product demand from the estimates, changes in the 
+competitive and economic environment, technological advances, and changes in 
+cost structure.
+
+Details of intangible assets were as follows:
+
+ As of December 26, 2025 
+As of December 27, 2024
+ (Dollars in millions) Useful Life Gross 
+Accumulated Carrying Gross 
+Accumulated Carrying
+
+ (In years) Carrying 
+Amortization Value Carrying 
+Amortization Value
+
+ Amount 
+Amount
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────
+ Customer relationships 6 - 10 $ 
+207.2 $ (135.6) $ 71.6 $ 
+207.2 $ (117.4) $ 89.8
+ Recipes 20 73.2 
+(26.8) 46.4 73.2 
+(23.2) 50.0
+ Intellectual property/knowhow 7 - 15 48.9 
+(27.2) 21.7 48.9 
+(22.8) 26.1
+ Tradename 4 - 6* 32.5 
+(23.4) 9.1 32.5 
+(22.9) 9.6
+ Standard operating procedures 20 8.6 
+(3.2) 5.4 8.6 
+(2.7) 5.9
+ Developed technology 5 4.6 
+(2.0) 2.6 4.6 
+(1.1) 3.5
+ Total $ 
+375.0 $ (218.2) $ 156.8 $ 
+375.0 $ (190.1) $ 184.9
+
+* The Company concluded that the asset life of UCT tradename of $9.0 million is 
+indefinite and is therefore not amortized but is reviewed for impairment at 
+least annually and whenever events or changes in circumstances indicate that the
+carrying value of an asset may not be recoverable.
+
+The Company amortizes its intangible assets on a straight-line or accelerated 
+basis over the estimated economic life of the assets. Amortization expense was 
+approximately $28.1 million for the fiscal year ended December 26, 2025, $30.4 
+million for the fiscal year ended December 27, 2024, and $24.1 million for the 
+fiscal year ended December 29, 2023. Amortization expense related to recipes, 
+standard operating procedures, developed technology and certain intellectual 
+property/know-how is charged to cost of revenues, with the remainder charged to 
+general and administrative expense. As of December 26, 2025, future estimated 
+amortization expense is expected to be as follows:
+
+ (In millions) Amortization
+
+ Expense
+ ──────────────────────────────────────────────
+ 2026 $ 27.2
+ 2027 26.9
+ 2028 23.8
+ 2029 16.2
+ 2030 15.3
+ Thereafter 38.4
+ Total $ 147.8

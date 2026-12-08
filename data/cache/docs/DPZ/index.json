@@ -1,0 +1,133 @@
+{
+ "10K-ITEM1": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Item 1 - Business"
+ },
+ "10K-ITEM1A": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Item 1A - Risk factors"
+ },
+ "10K-ITEM7": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Item 7 - MD&A"
+ },
+ "10K-NOTE-4": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 4 - Cybersecurity Risk Management, Strategy, and Governance"
+ },
+ "10K-NOTE-5": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 5 - Description of Business and Summary of Significant Accounting Policies"
+ },
+ "10K-NOTE-6": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 6 - Earnings Per Share"
+ },
+ "10K-NOTE-7": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 7 - Financing Arrangements"
+ },
+ "10K-NOTE-8": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 8 - Fair Value Measurements"
+ },
+ "10K-NOTE-9": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 9 - Leases"
+ },
+ "10K-NOTE-10": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 10 - Commitments and Contingencies"
+ },
+ "10K-NOTE-11": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 11 - Income Taxes"
+ },
+ "10K-NOTE-12": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 12 - Employee Benefits"
+ },
+ "10K-NOTE-13": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 13 - Equity Incentive Plans"
+ },
+ "10K-NOTE-14": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 14 - Capital Structure"
+ },
+ "10K-NOTE-15": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 15 - Segment Information"
+ },
+ "10K-NOTE-16": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 16 - Company-owned Store Transactions"
+ },
+ "10K-NOTE-17": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+  "period": "2025-12-28",
+  "title": "10-K Note 17 - SCHEDULE I - CONDENSED FINANCIAL INFORMATION OF THE REGISTRANT"
+ },
+ "ER": {
+  "form": "8-K Item 2.02 (Ex. 99.1)",
+  "date": "2026-10-13",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000128668126000039/dpz-20261013.htm",
+  "title": "Latest earnings release (8-K Ex. 99.1)"
+ },
+ "PROXY": {
+  "form": "DEF 14A",
+  "date": "2026-03-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/1286681/000128668126000012/dpz-20260309.htm",
+  "title": "Proxy statement (DEF 14A)"
+ }
+}

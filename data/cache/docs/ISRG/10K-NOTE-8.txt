@@ -1,0 +1,155 @@
+STOCKHOLDERS’ EQUITY
+
+Stock Repurchase Program
+
+Through December 31, 2025, the Board has authorized an aggregate of $13.0 
+billion of funding for the Company’s common stock Repurchase Program since its 
+establishment in March 2009. The most recent authorization occurred in May 2025,
+when the Board increased the authorized amount available under the Repurchase 
+Program to $4.0 billion, including amounts remaining under previous 
+authorization. As of December 31, 2025, the remaining amount of share 
+repurchases authorized by the Board under the Repurchase Program was 
+approximately $1.7 billion.
+
+The following table summarizes stock repurchase activities (in millions, except 
+per share amounts):
+
+ Year Ended December 31,
+ 2025 
+2024 2023
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────
+ Shares repurchased 4.8 — 
+1.7
+ Average price per share $ 477.84 $ 
+$241.38
+ Value of shares repurchased $ 2,300.9 $ 
+$416.3
+
+The Company uses the par value method of accounting for its stock repurchases. 
+As a result of share repurchase activities during the years ended December 31, 
+2025, 2024, and 2023, the Company reduced common stock and additional paid-in 
+capital by an aggregate of $63 million, zero, and $19 million, respectively, and
+charged $2.2 billion, zero, and $0.4 billion, respectively, to retained 
+earnings.
+
+The Company is subject to an excise tax on corporate stock repurchases, which is
+assessed as one percent of the fair market value of net stock repurchases. As of
+December 31, 2025, excise tax of $5.6 million was accrued for shares repurchased
+in 2025.
+
+Accumulated Other Comprehensive Income (Loss), Net of Tax, Attributable to 
+Intuitive Surgical, Inc.
+
+The components of accumulated other comprehensive income (loss), net of tax, 
+attributable to Intuitive Surgical, Inc. are as follows (in millions):
+
+ Y
+ear Ended December 31, 2025
+ G
+ains (Losses) Unrealized 
+Foreign Employee Benefit Plan Losses 
+Total
+
+ o
+n Hedge Gains (Losses) on 
+Currency
+
+ I
+nstruments Available-for-Sale Securities 
+Translation
+
+ 
+ 
+ Gains
+
+ 
+ 
+ (Losses)
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+───────────────────────────────────
+ Beginning balance $
+11.0 $ (14.6) $ (33.1)
+$ (14.6) $ (51.3)
+ Other comprehensive income (loss) before reclassifications 
+(6.7) 44.8 
+62.6 (6.7) 
+94.0
+ Amounts reclassified from accumulated other comprehensive income (loss) 
+(0.3) 0.3 
+— 0.6 
+0.6
+ Net current-period other comprehensive income (loss) 
+(7.0) 45.1 
+62.6 (6.1) 
+94.6
+ Ending balance $
+4.0 $ 30.5 $ 29.5 
+$ (20.7) $ 43.3
+ Y
+ear Ended December 31, 2024
+ G
+ains (Losses) Unrealized 
+Foreign Employee Benefit Plan Gains (Losses) 
+Total
+ 
+ Losses on
+ 
+ Available-for-Sale Securities
+ o
+n Hedge 
+Currency
+
+ I
+nstruments 
+ Translation
+
+ 
+ 
+ Gains
+
+ 
+ 
+ (Losses)
+ Beginning balance $
+(2.5) $ (29.7) $ 
+19.4 $ 0.6 $ 
+(12.2)
+ Other comprehensive income (loss) before reclassifications 
+5.7 15.0 
+(52.5) (14.9) 
+(46.7)
+ Amounts reclassified from accumulated other comprehensive income (loss) 
+7.8 0.1 
+— (0.3) 
+7.6
+ Net current-period other comprehensive income (loss) 
+13.5 15.1 
+(52.5) (15.2) 
+(39.1)
+ Ending balance $
+11.0 $ (14.6) $ (33.1)
+$ (14.6) $ (51.3)
+
+The tax impacts for amounts recognized in other comprehensive income (loss) 
+before reclassifications were as follows (in millions):
+
+ 
+ Year Ended December 31,
+ Available-for-sale securities 
+2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────────────────────────────────────────────────────
+ Income tax expense for net gains recorded in other comprehensive income (loss)
+$ (13.3) $ (4.3)
+
+The tax impacts for amounts recognized in other comprehensive income (loss) 
+before reclassifications for hedge instruments, foreign currency translation 
+gains (losses), and employee benefit plans in 2025 and 2024 were not material to
+the Company’s Consolidated Financial Statements. The tax impacts for amounts 
+reclassified from accumulated other comprehensive loss relating to hedge 
+instruments, available-for-sale securities, foreign currency translation gains 
+(losses), and employee benefit plans in 2025 and 2024 were not material to the 
+Company’s Consolidated Financial Statements.

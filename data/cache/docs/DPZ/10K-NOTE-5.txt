@@ -1,0 +1,605 @@
+(1)
+
+Description of Business and Summary of Significant Accounting Policies
+
+Description of Business
+
+Domino’s Pizza, Inc. (“DPI”), a Delaware corporation, conducts its operations 
+and derives substantially all of its income from operations and cash provided by
+operating activities through its wholly-owned subsidiary, Domino’s, Inc. 
+(“Domino’s”) and Domino’s wholly-owned subsidiary, Domino’s Pizza LLC. DPI and 
+its wholly-owned subsidiaries (collectively, the “Company”) are primarily 
+engaged in the following business activities: (i) retail sales of food through 
+Company-owned Domino’s Pizza stores; (ii) sales of food and other products to 
+franchised Domino’s Pizza stores through Company-owned supply chain centers in 
+the U.S. and Canada; (iii) receipt of royalties, advertising contributions and 
+fees from U.S. Domino’s Pizza franchisees; and (iv) receipt of royalties and 
+fees from international Domino’s Pizza franchisees.
+
+Principles of Consolidation
+
+The accompanying consolidated financial statements include the accounts of DPI 
+and its subsidiaries. All significant intercompany accounts and transactions 
+have been eliminated.
+
+Fiscal Year
+
+The Company’s fiscal year ends on the Sunday closest to December 31. The 2025 
+fiscal year ended on December 28, 2025, the 2024 fiscal year ended on December 
+29, 2024 and the 2023 fiscal year ended on December 31, 2023. The 2025, 2024 and
+2023 fiscal years each consisted of fifty-two weeks.
+
+Cash and Cash Equivalents
+
+Cash equivalents consist of highly liquid investments with original maturities 
+of three months or less at the date of purchase. These investments are carried 
+at cost, which approximates fair value.
+
+Restricted Cash and Cash Equivalents
+
+Restricted cash and cash equivalents at December 28, 2025 included $165.8 
+million of restricted cash and cash equivalents held for future principal and 
+interest payments and other working capital requirements of the Company’s 
+asset-backed securitization structure, $50.1 million of restricted cash 
+equivalents held in a three-month interest reserve as required by the related 
+debt agreements and $0.2 million of other restricted cash. As of December 28, 
+2025, the Company also held $92.2 million of advertising fund restricted cash 
+and cash equivalents, which can only be used for activities that promote the 
+Domino’s Pizza brand.
+
+Restricted cash and cash equivalents at December 29, 2024 included $144.0 
+million of restricted cash and cash equivalents held for future principal and 
+interest payments and other working capital requirements of the Company’s 
+asset-backed securitization structure, $51.2 million of restricted cash 
+equivalents held in a three-month interest reserve as required by the related 
+debt agreements and $0.2 million of other restricted cash. As of December 29, 
+2024, the Company also held $80.9 million of advertising fund restricted cash 
+and cash equivalents, which can only be used for activities that promote the 
+Domino’s Pizza brand.
+
+Allowances for Credit Losses
+
+The Company closely monitors accounts and notes receivable balances and 
+estimates the allowance for credit losses. These estimates are based on 
+historical collection experience and other factors, including those related to 
+current market conditions and events. The Company’s allowances for accounts and 
+notes receivable have not historically been material.
+
+The Company also monitors its off-balance sheet exposures under its letters of 
+credit (Note 3), lease guarantees (Note 5) and surety bonds. Total conditional 
+commitments under surety bonds were $25.1 million at December 28, 2025 and $11.8
+million at December 29, 2024. None of these arrangements has had or is likely to
+have a material effect on the Company’s results of operations, financial 
+condition, revenues, expenses or liquidity.
+
+Inventories
+
+Inventories include food and other products and are valued at the lower of cost 
+(on a first-in, first-out basis) or net realizable value.
+
+Other Assets
+
+Current and long-term other assets primarily include prepaid expenses such as 
+insurance, taxes, deposits, notes receivable, software licenses, implementation 
+costs for cloud-based computing arrangements, covenants not-to-compete and other
+intangible assets primarily arising from franchise acquisitions.
+
+Other long-term assets included implementation costs for cloud-based computing 
+arrangements (primarily related to certain enterprise systems and other 
+infrastructure assets) of $16.2 million and $14.5 million, net of accumulated 
+amortization of $14.5 million and $9.7 million as of December 28, 2025 and 
+December 29, 2024, respectively. Amortization expense for implementation costs 
+for cloud-based computing arrangements was $4.8 million, $3.5 million and $2.7 
+million in 2025, 2024 and 2023, respectively.
+
+Property, Plant and Equipment
+
+Additions to property, plant and equipment are recorded at cost. Repair and 
+maintenance costs are expensed as incurred. Depreciation and amortization 
+expense are recorded using the straight-line method over the estimated useful 
+lives of the related assets.
+
+Estimated useful lives are generally as follows (in years):
+
+ Buildings 20
+ Leasehold and other improvements 5 – 15
+ Equipment 3 – 15
+
+Depreciation and amortization expense on property, plant and equipment was $54.2
+million, $55.8 million and $52.4 million in 2025, 2024 and 2023, respectively.
+
+Impairments of Long-Lived Assets
+
+The Company evaluates long-lived assets, including property, plant, equipment 
+and finite-lived intangible assets, for impairment whenever events or changes in
+circumstances indicate that the carrying amount of the assets may not be 
+recoverable. If the Company determines that the carrying amount of an asset (or 
+asset group) may not be recoverable, the Company compares the net carrying value
+of the asset group to the undiscounted net cash flows to be generated from the 
+use and eventual disposition of that asset group. For Company-owned stores, the 
+Company performs this evaluation on an operating market basis, which the Company
+has determined to be the lowest level for which identifiable cash flows are 
+largely independent of other cash flows. If the carrying amount of a long-lived 
+asset exceeds the amount of the expected future undiscounted cash flows of that 
+asset, the Company estimates the fair value of the assets. If the carrying 
+amount of the asset exceeds the estimated fair value of the asset, an impairment
+loss is recognized, and the asset is written down to its estimated fair value. 
+The Company did not record any impairment losses on long-lived assets in 2025, 
+2024 and 2023.
+
+Investments in Marketable Securities
+
+Investments in marketable securities consist of investments in various mutual 
+funds made by eligible individuals as part of the Company’s deferred 
+compensation plan (Note 8). These investments are stated at aggregate fair 
+value, are restricted and have been placed in a rabbi trust whereby the amounts 
+are irrevocably set aside to fund the Company’s obligations under the deferred 
+compensation plan. The Company classifies and accounts for these investments in 
+marketable securities as trading securities.
+
+Goodwill
+
+The Company’s goodwill amounts primarily relate to franchise store acquisitions.
+The Company performs its required impairment tests in the fourth quarter of each
+fiscal year and did not recognize any goodwill impairment charges in 2025, 2024 
+and 2023.
+
+Capitalized Software
+
+Capitalized software is recorded at cost and includes purchased, 
+internally-developed and externally-developed software used in the Company’s 
+operations. Amortization expense is provided using the straight-line method over
+the estimated useful lives of the software, which range from one to fifteen 
+years. Customer-facing software is typically amortized over a shorter useful 
+life, while back office and corporate systems may have a longer useful life. 
+Capitalized software and other intangible asset amortization expense was $34.6 
+million, $31.9 million and $28.2 million in 2025, 2024 and 2023, respectively.
+
+As of December 28, 2025, scheduled amortization for capitalized software that 
+had been placed in service as of December 28, 2025 is as follows in the table 
+below. As of December 28, 2025, the Company also had $32.7 million of 
+capitalized software that had not yet been placed in service.
+
+ 2026 $27,334
+ 2027 19,115
+ 2028 13,858
+ 2029 10,776
+ 2030 10,772
+ Thereafter 44,739
+ $126,594
+
+Investment in DPC Dash
+
+The Company holds a non-controlling interest in DPC Dash Ltd (“DPC Dash”), the 
+Company’s master franchisee in China that owns and operates Domino’s Pizza 
+stores in that market. DPC Dash is listed on the Hong Kong Exchange (HK: 1405) 
+and the Company accounts for its investment as a trading security and records it
+at fair value at the end of each reporting period, with gains and losses 
+recorded in other income or expense in its consolidated statements of income. 
+Refer to Note 4 for fair value disclosures related to the Company’s investment 
+in DPC Dash.
+
+Debt Issuance Costs
+
+Debt issuance costs are recorded as a reduction to the Company’s debt balance 
+and primarily include the expenses incurred by the Company as part of the 2025, 
+2021, 2019, 2018, and 2017 recapitalization and refinancing transactions (Note 
+3). Amortization is recorded on a straight-line basis (which is materially 
+consistent with the effective interest method) over the expected terms of the 
+respective debt instrument to which the costs relate and is included in interest
+expense. Debt issuance cost amortization expense was $5.7 million, $5.3 million 
+and $5.5 million in 2025, 2024 and 2023, respectively.
+
+Insurance Reserves
+
+The Company has retention programs for workers’ compensation, general liability 
+and owned and non-owned automobile liabilities for certain periods prior to 
+December 1998 and for periods after December 2001. The Company is generally 
+responsible for up to $1.0 million per occurrence under these retention programs
+for workers’ compensation and up to $2.0 million per occurrence under these 
+retention programs for general liability, depending on policy year and line of 
+coverage. The Company is also generally responsible for between $2.0 million and
+$5.5 million per occurrence under these retention programs for owned and 
+non-owned automobile liabilities depending on the year. Total insurance limits 
+under these retention programs vary depending on the year covered and range up 
+to $112.5 million per occurrence for general liability and owned and non-owned 
+automobile liabilities and up to the applicable statutory limits for workers’ 
+compensation.
+
+Casualty insurance reserves relating to the Company's retention programs are 
+based on undiscounted actuarial estimates. These estimates are based on 
+historical information and on certain assumptions about future events. Changes 
+in assumptions for such factors as medical costs and legal actions, as well as 
+changes in actual experience, could cause these estimates to change in the near 
+term. The Company generally receives estimates of outstanding casualty insurance
+exposures from its independent actuary twice per year and differences between 
+these estimated actuarial exposures and the Company’s recorded amounts are 
+adjusted accordingly. The Company had reserves for these programs of $51.2 
+million and $50.7 million as of December 28, 2025 and December 29, 2024, 
+respectively.
+
+In addition, the Company maintains reserves for its share of employee health 
+costs as part of the health care benefits offered to its employees. Reserves are
+based on undiscounted actuarial estimates based on underlying claims, including 
+estimated claims incurred that have not yet been paid.
+
+Contract Liabilities
+
+Contract liabilities consist primarily of deferred franchise fees and deferred 
+development fees. Deferred franchise fees and deferred development fees of $4.8 
+million and $5.1 million were included in current other accrued liabilities as 
+of December 28, 2025 and December 29, 2024, respectively. Deferred franchise 
+fees and deferred development fees of $12.5 million and $15.8 million were 
+included in long-term other accrued liabilities as of December 28, 2025 and 
+December 29, 2024, respectively.
+
+Changes in deferred franchise fees and deferred development fees in 2025 and 
+2024 were as follows:
+
+ 
+ Fiscal Year Ended
+ 
+ December 28, December 29,
+
+ 
+ 2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────
+ Deferred franchise fees and deferred development fees, beginning of period 
+$ 20,946 $ 25,195
+ Revenue recognized during the period 
+(6,121) (6,098)
+ New deferrals due to cash received and other 
+2,493 1,849
+ Deferred franchise fees and deferred development fees, end of period 
+$ 17,318 $ 20,946
+
+The Company expects to recognize revenue associated with deferred franchise fees
+and deferred development fees as follows in the table below. The Company has 
+applied the sales-based royalty exemption which permits exclusion of variable 
+consideration in the form of sales-based royalties from the disclosure of 
+remaining performance obligations.
+
+ 2026 $4,815
+ 2027 3,574
+ 2028 2,154
+ 2029 1,831
+ 2030 1,524
+ Thereafter 3,420
+ $17,318
+
+Other Accrued Liabilities
+
+Current and long-term other accrued liabilities primarily include accruals for 
+income, sales, property and other taxes, legal reserves, operating expenses, 
+dividends payable, deferred compensation, unredeemed gift cards and contract 
+liabilities. The Company had $44.3 million and $42.6 million included in other 
+current accrued liabilities related to unredeemed gift cards as of December 28, 
+2025 and December 29, 2024, respectively.
+
+Foreign Currency Translation
+
+The Company’s foreign entities use their local currency as the functional 
+currency. For these entities, the Company translates net assets into U.S. 
+dollars at year end exchange rates, while income and expense accounts are 
+translated at average annual exchange rates. Currency translation adjustments 
+are included in accumulated other comprehensive income (loss) and foreign 
+currency transaction gains and losses are included in determining net income.
+
+Revenue Recognition
+
+U.S. Company-owned stores revenues are comprised of retail sales of food through
+Company-owned Domino’s Pizza stores located in the U.S. and are recognized when 
+the items are delivered to or carried out by customers. Customer payments are 
+generally due at the time of sale. Sales taxes related to these sales are 
+collected from customers and remitted to the appropriate taxing authority and 
+are not reflected in the Company’s consolidated statements of income as revenue.
+
+U.S. franchise royalties and fees are primarily comprised of royalties and fees 
+from Domino’s Pizza franchisees with operations in the U.S. Each franchisee is 
+generally required to pay a 5.5% royalty fee on sales. In certain instances, the
+Company will collect lower rates based on area development agreements, sales 
+initiatives, store relocation incentives and new store incentives. Royalty 
+revenues are based on a percentage of franchise retail sales and are recognized 
+when the items are delivered to or carried out by franchisees’ customers. U.S. 
+franchise fee revenue primarily relates to per-transaction technology fees that 
+are recognized as the related sales occur and was $0.375 per digital transaction
+in fiscal 2025. Payments for U.S. royalties and fees are generally due within 
+seven days of the prior week end date.
+
+Supply chain revenues are primarily comprised of sales of food and other 
+products to franchised Domino’s Pizza stores located in the U.S. and Canada. 
+Revenues from the sale of food are recognized upon delivery of the food to 
+franchisees and payments for food purchases are generally due within 30 days of 
+the shipping date. The Company also offers profit sharing rebates and volume 
+discounts to its franchisees. Obligations for profit sharing rebates are 
+calculated based on actual results of its supply chain centers and are 
+recognized as a reduction to revenue. Volume discounts are based on annual 
+sales. The Company estimates the amount that will be earned and records a 
+reduction to revenue throughout the year.
+
+International franchise royalties and fees are primarily comprised of royalties 
+and fees from Domino’s Pizza franchisees outside of the U.S. Royalty revenues 
+are recognized when the items are delivered to or carried out by franchisees’ 
+customers. Royalty rates vary among international markets and may also differ 
+based on certain incentives and concessions and averaged approximately 3.0% in 
+2025. Franchise fees received from international franchisees are recognized as 
+revenue on a straight-line basis over the term of each respective franchise 
+store agreement, which is typically ten years. Development fees received from 
+international master franchisees are also deferred when amounts are received and
+are recognized as revenue on a straight-line basis over the term of the 
+respective master franchise agreement, which is typically ten years. 
+International franchise fee revenues primarily relate to per-transaction 
+technology fees that are recognized as the related sales occur. International 
+franchise royalties and fees are invoiced at least quarterly, and payments are 
+generally due within 60 days.
+
+U.S. franchise advertising revenues are comprised of contributions from Domino’s
+Pizza franchisees with operations in the U.S. to the Domino’s National 
+Advertising Fund Inc. (“DNAF”), the Company’s consolidated not-for-profit 
+subsidiary that administers the Domino’s Pizza system’s national and market 
+level advertising activities in the U.S. Each franchisee is generally required 
+to contribute 6.0% of their retail sales to fund national marketing and 
+advertising campaigns (subject, in certain instances, to lower rates based on 
+certain incentives and waivers). These revenues are recognized when items are 
+delivered to or carried out by franchisees’ customers. Payments for U.S. 
+franchise advertising revenues are generally due within seven days of the prior 
+week end date. Although these revenues are restricted to be used only for 
+advertising and promotional activities to benefit franchised stores, the Company
+has determined there are not performance obligations associated with the 
+franchise advertising contributions received by DNAF that are separate from the 
+U.S. royalty payment stream and as a result, these franchise contributions and 
+the related expenses are presented gross in the Company’s consolidated 
+statements of income.
+
+Disaggregation of Revenue
+
+Current accounting standards require that companies disaggregate revenue from 
+contracts with customers into categories that depict how the nature, amount, 
+timing, and uncertainty of revenue and cash flows are affected by economic 
+factors. The Company has included its revenues disaggregated in its consolidated
+statements of income to satisfy this requirement.
+
+Supply Chain Profit-Sharing Arrangements
+
+The Company enters into profit-sharing arrangements with U.S. and Canadian 
+franchisees that purchase all of their food from the Company’s supply chain 
+centers. These profit-sharing arrangements generally offer Company-owned stores 
+and participating franchisees 50% of the pre-tax profit from the Company’s 
+supply chain center operations. Profit-sharing obligations are recorded as a 
+reduction to supply chain revenues in the same period as the related revenues 
+and costs are recorded, and were $193.0 million, $164.0 million and $138.7 
+million in 2025, 2024 and 2023, respectively.
+
+Cost of Sales
+
+Cost of sales consists primarily of U.S. Company-owned store and supply chain 
+costs incurred to generate related revenues. Components of consolidated cost of 
+sales primarily include food and labor costs, as well as other costs including 
+delivery, occupancy costs (including rent, telephone, utilities and 
+depreciation), insurance expense and other.
+
+General and Administrative
+
+General and administrative expense consists primarily of labor cost (including 
+variable performance-based compensation expense and non-cash equity-based 
+compensation expense), depreciation and amortization, computer expenses, 
+professional fees, travel and entertainment, rent, insurance expense and other 
+corporate administrative costs.
+
+Advertising
+
+U.S. stores are generally required to contribute a percentage of retail sales to
+DNAF, as described in the revenue recognition section above. U.S. franchise 
+advertising costs are accrued and expensed when the related U.S. franchise 
+advertising revenues are recognized, as DNAF is obligated to expend such 
+revenues on advertising and other activities that promote the Domino’s brand. 
+U.S. franchise advertising costs expended by DNAF are included in U.S. franchise
+advertising expenses in the Company’s consolidated statements of income. 
+Advertising costs funded by Company-owned stores are generally expensed as 
+incurred and are included in general and administrative expense. Contributions 
+from Company-owned stores that have not yet been expended are included in 
+advertising fund assets, restricted on the Company’s consolidated balance 
+sheets.
+
+Advertising expense included $559.5 million, $509.9 million and $473.2 million 
+of U.S. franchise advertising expense in 2025, 2024 and 2023, respectively. 
+Advertising expense also included $32.3 million, $33.4 million and $33.5 million
+in 2025, 2024 and 2023, respectively, primarily related to advertising costs 
+funded by U.S. Company-owned stores and other general marketing expenses which 
+are included in general and administrative expense in the consolidated 
+statements of income.
+
+As of December 28, 2025, advertising fund assets, restricted of $117.5 million 
+consisted of $92.2 million of cash and cash equivalents, $18.4 million of 
+accounts receivable and $6.9 million of prepaid expenses. As of December 28, 
+2025, advertising fund cash and cash equivalents included $2.1 million of cash 
+contributed from U.S. Company-owned stores that had not yet been expended.
+
+As of December 29, 2024, advertising fund assets, restricted of $103.4 million 
+consisted of $80.9 million of cash and cash equivalents, $14.3 million of 
+accounts receivable and $8.2 million of prepaid expenses. As of December 29, 
+2024, advertising fund cash and cash equivalents included $1.8 million of cash 
+contributed from U.S. Company-owned stores that had not yet been expended.
+
+Leases
+
+The Company leases certain retail store and supply chain center locations, 
+vehicles, equipment and its corporate headquarters. The Company determines 
+whether an arrangement is or contains a lease at contract inception. The 
+majority of the Company’s leases are classified as operating leases, which are 
+included in operating lease right-of-use assets and operating lease liabilities 
+in the Company’s consolidated balance sheets. Finance leases are included in 
+property, plant and equipment, current portion of long-term debt and long-term 
+debt on the Company’s consolidated balance sheets.
+
+Right-of-use assets and lease liabilities are recognized based on the present 
+value of the future minimum lease payments over the lease term at the 
+commencement date for leases exceeding 12 months. Minimum lease payments include
+only the fixed lease component of the agreement, as well as any variable rate 
+payments that depend on an index, initially measured using the index at the 
+lease commencement date. Lease terms may include options to renew when it is 
+reasonably certain that the Company will exercise that option.
+
+The Company estimates its incremental borrowing rate for each lease using a 
+portfolio approach based on the respective weighted average term of the 
+agreements. This estimation considers the market rates of the Company’s 
+outstanding collateralized borrowings and interpolations of rates outside of the
+terms of the outstanding borrowings, including comparisons to comparable 
+borrowings of similarly rated companies with longer term borrowings.
+
+Operating lease expense is recognized on a straight-line basis over the lease 
+term and is included in cost of sales or general and administrative expense. 
+Amortization expense for finance leases is recognized on a straight-line basis 
+over the lease term and is included in cost of sales or general and 
+administrative expense. Interest expense for finance leases is recognized using 
+the effective interest method. Variable lease payments that do not depend on a 
+rate or index, payments associated with non-lease components and short-term 
+rentals (leases with terms less than 12 months) are expensed as incurred.
+
+Common Stock Dividends
+
+The Company declared dividends of $237.3 million (or $6.96 per share) in 2025, 
+$210.7 million (or $6.04 per share) in 2024 and $170.4 million (or $4.84 per 
+share) in 2023. The Company paid dividends of $236.9 million, $209.9 million, 
+and $169.8 million in 2025, 2024 and 2023, respectively.
+
+Subsequent to the end of fiscal 2025, on February 18, 2026, the Company’s Board 
+of Directors declared a quarterly dividend of $1.99 per common share payable on 
+March 30, 2026 to shareholders of record at the close of business on March 13, 
+2026.
+
+Stock Options and Other Equity-Based Compensation Arrangements
+
+The cost of all of the Company’s stock options, as well as other equity-based 
+compensation arrangements, is reflected in the consolidated financial statements
+based on the estimated fair value of the awards (Note 9).
+
+Earnings Per Share
+
+The Company discloses two calculations of earnings per share (“EPS”): basic EPS 
+and diluted EPS (Note 2). The numerator in calculating common stock basic and 
+diluted EPS is consolidated net income. The denominator in calculating common 
+stock basic EPS is the weighted average shares outstanding. The denominator in 
+calculating common stock diluted EPS includes the additional dilutive effect of 
+outstanding stock options, unvested restricted stock units and unvested 
+performance-based restricted stock units.
+
+Supplemental Disclosures of Cash Flow Information
+
+Cash payments for interest and income taxes in 2025, 2024 and 2023 were as 
+follows:
+
+ 2025 2024 
+2023
+ ───────────────────────────────────────────────────────────────────────────────
+─────────
+ Cash paid for interest on Notes (Note 3) $185,020 $184,996 
+$186,810
+ Cash paid for income taxes, net of refunds
+ Federal $103,500 $105,015 
+$89,017
+ Aggregated state and local jurisdictions 29,914 28,796 
+24,183
+ Foreign 28,479 27,228 
+23,090
+ Net cash paid for income taxes $161,893 $161,039 
+$136,290
+
+The Company had non-cash investing activities related to accruals for capital 
+expenditures of $2.4 million, $3.1 million and $6.7 million at December 28, 
+2025, December 29, 2024 and December 31, 2023, respectively. The Company had 
+non-cash financing activities related to accruals for excise taxes on share 
+repurchases of $3.3 million, $3.0 million and $2.6 million at December 28, 2025,
+December 29, 2024 and December 31, 2023, respectively. The Company paid $3.0 
+million and $2.6 million in excise taxes on share repurchases in 2025 and 2024, 
+respectively.
+
+New Accounting Pronouncements
+
+Recently Adopted Accounting Standards
+
+The Company has considered all new accounting standards issued by the Financial 
+Accounting Standards Board (“FASB”) and adopted the following accounting 
+standard.
+
+Accounting Standards Update (“ASU”) 2023-09, Income Taxes (Topic 740): 
+Improvements to Income Tax Disclosures
+
+In December 2023, the FASB issued ASU 2023-09, Income Taxes (Topic 740): 
+Improvements to Income Tax Disclosures (“ASU 2023-09”), which requires 
+disclosure on an annual basis, a tabular reconciliation, including both amount 
+and percentage of specific categories of the effective tax rate reconciliation, 
+including state and local income taxes (net of Federal taxes), foreign taxes, 
+effects of changes in tax laws, regulations or rates enacted in the current 
+period, effects of cross-border tax laws, tax credits, changes in valuation 
+allowances, nontaxable and nondeductible items and changes in unrecognized tax 
+benefits. Additional disclosures are required for certain items exceeding five 
+percent of pre-tax income from continuing operations multiplied by the statutory
+income tax rate. The standard also requires disclosure of income taxes paid, net
+of refunds received, between Federal, state and foreign jurisdictions, including
+further disaggregation of those payments exceeding five percent of the total 
+income taxes paid.
+
+On December 28, 2025, the end of the 2025 fiscal year, the Company adopted ASU 
+2023-09 and included the relevant rate reconciliation disclosures within Note 7,
+Income Taxes, and included the relevant disclosures of income taxes paid in the 
+table above. The Company has presented the disclosures on a retrospective basis 
+for all periods presented in the consolidated financial statements.
+
+Accounting Standards Not Yet Adopted
+
+The Company has considered all new accounting standards issued by the FASB. The 
+Company has not yet adopted the following standards:
+
+ASU 2024-03, Income Statement - Reporting Comprehensive Income - Expense 
+Disaggregation Disclosures (Subtopic 220-40)
+
+In November 2024, the FASB issued ASU 2024-03, Income Statement - Reporting 
+Comprehensive Income - Expense Disaggregation Disclosures (Subtopic 220-40) 
+(“ASU 2024-03”), which requires disclosure in the notes to the consolidated 
+financial statements on an annual and interim basis, amounts of purchases of 
+inventory, employee compensation, depreciation and intangible asset amortization
+for all expense captions presented on the face of the consolidated statements of
+income. The standard also requires a qualitative description of the amounts 
+remaining in those expense captions that are not separately disaggregated. The 
+standard also requires disclosure of the composition and amount of selling 
+expenses.
+
+ASU 2024-03 is effective for annual reporting fiscal years beginning after 
+December 15, 2026 and interim periods within fiscal years beginning after 
+December 15, 2027, and early adoption is permitted. The standard may be adopted 
+either prospectively or retrospectively. The Company is currently evaluating the
+impact of this accounting standard on its consolidated financial statements.
+
+ASU 2025-06, Intangibles - Goodwill and Other - Internal-Use Software (Subtopic 
+350-40): Targeted Improvements to the Accounting for Internal-Use Software
+
+In September 2025, the FASB issued ASU 2025-06, Intangibles - Goodwill and Other
+- Internal-Use Software (Subtopic 350-40): Targeted Improvements to the 
+Accounting for Internal-Use Software (“ASU 2025-06”), to modernize the 
+accounting guidance for the costs to develop software for internal use. The 
+standard applies to costs incurred to develop or obtain software for internal 
+use. ASU 2025-06 amends the existing standard that refers to various stages of a
+software development project to align better with current software development 
+methods, such as agile programming. Under the new standard, entities will 
+commence capitalizing eligible costs when (i) management has authorized and 
+committed to funding the software project, and (ii) it is probable that the 
+project will be completed and the software will be used to perform the function 
+intended. The new standard also supersedes the guidance related to costs 
+incurred to develop a website.
+
+ASU 2025-06 guidance is effective for annual periods beginning after December 
+15, 2027. The guidance can be applied on a prospective basis, a modified basis 
+for in-process projects or on a retrospective basis. The Company is currently 
+evaluating the impact of this accounting standard on its consolidated financial 
+statements.
+
+Use of Estimates
+
+The preparation of financial statements in conformity with accounting principles
+generally accepted in the U.S. requires management to make estimates and 
+assumptions that affect the reported amounts of assets and liabilities and 
+disclosures of contingent assets and liabilities at the date of the consolidated
+financial statements and the reported amounts of revenues and expenses during 
+the reporting period. Actual results could differ from those estimates.

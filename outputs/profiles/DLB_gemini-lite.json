@@ -1,0 +1,1427 @@
+{
+ "ticker": "DLB",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "Dolby Laboratories, Inc.",
+   "ticker": "DLB",
+   "sector": "Industrials",
+   "one_liner": "Pioneering audio and video imaging technologies, licensing Dolby Atmos and Dolby Vision globally."
+  },
+  "fingerprint": {
+   "business_model": "IP licensing and technology standards provider",
+   "revenue_model": "recurring",
+   "customer_type": "B2B",
+   "customer_scale": "thousands",
+   "major_customers": [],
+   "reportable_segments": 1,
+   "foreign_revenue_pct": 56.0,
+   "management_kpis": [
+    "Dolby Atmos screens installed or committed",
+    "theatrical titles announced or released"
+   ],
+   "ownership_type": "founder/family",
+   "recent_mna": "Acquired GE Licensing and THEO Technologies in fiscal 2024 to expand IP and cloud solutions."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Dolby Laboratories invents and licenses advanced audio and video technologies, including Dolby Atmos and Dolby Vision, enabling immersive entertainment experiences across consumer electronics, streaming, and cinema.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Founded in 1965, we are in the business of improving entertainment experiences by inventing and innovating technologies that advance audio and video capture, transmission, and playback."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Licensing revenue",
+       "text": "Licensing generated 93% of total revenue in fiscal 2026 across global device makers and licensees.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The following table presents a summary of the composition of our revenue for all periods presented. Refer to Note 2 \"Summary of Significant Accounting Policies\" and Note 3 \"Revenue Recognition\" to our consolidated financial statements for further detail. Fiscal Year Ended\nRevenue September 25, September 26, September 27,\n2026 2025 2024\nLicensing 93% 93% 93%"
+       }
+      },
+      {
+       "lead": "Branded technologies",
+       "text": "Core offerings include Dolby Atmos for 3D sound and Dolby Vision for high-dynamic-range imaging optimization.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Dolby Atmos and Dolby Vision include encoding technologies that artists use to create more compelling and immersive audio and video experiences, as well as a set of decoding technologies that device manufacturers include on their devices"
+       }
+      },
+      {
+       "lead": "Patent licensing",
+       "text": "Generates revenue by licensing essential patents for standardized codecs like AAC, AVC, and HEVC.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The majority of revenue from Dolby\u2019s patent licensing comes from licensing standard essential patents associated with standardized Advanced Audio Coding (\"AAC\"), AVC, and HEVC codecs"
+       }
+      },
+      {
+       "lead": "Cinema products",
+       "text": "Supplies digital cinema servers like the IMS3000 and audio processors like the CP950 to exhibitors globally.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "To help enable the playback of content in Dolby formats, we offer a range of servers, which include the IMS3000 (an integrated imaging and audio server with Dolby Atmos), and audio processors, such as the CP950, to cinema exhibitors globally."
+       }
+      },
+      {
+       "lead": "Ecosystem adoption",
+       "text": "Initial ecosystem adoption yields a virtuous cycle where creators and device makers drive sustained demand.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Initial ecosystem adoption of these technologies yields a virtuous cycle. The more content made available using our branded technologies, the higher the likelihood that more devices embed our technology to facilitate the playback of that content."
+       }
+      },
+      {
+       "lead": "New leadership",
+       "text": "Marc Whitten assumed the role of President, CEO, and Director in August 2026, succeeding Kevin Yeaman.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "I joined Dolby this August, inspired by our six decades of success as an industry pioneer and global leader."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "FY2023 - FY2026 financial performance and operating scale",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "gross_margin"
+    },
+    {
+     "data": "ebitda"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "r_and_d_pct_revenue"
+    },
+    {
+     "label": "Dolby Atmos screens (committed/installed)",
+     "unit": "screens",
+     "values": {
+      "FY2026": "8,700+"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "As of the end of fiscal 2026, there are over 8,700 Dolby Atmos screens installed or committed and over 5,900 Dolby Atmos theatrical titles have been announced or released."
+     }
+    },
+    {
+     "label": "Theatrical titles in Dolby Atmos",
+     "unit": "titles",
+     "values": {
+      "FY2026": "5,900+"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "As of the end of fiscal 2026, there are over 8,700 Dolby Atmos screens installed or committed and over 5,900 Dolby Atmos theatrical titles have been announced or released."
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "FY2026 Operating Margin",
+     "value": "21.4%",
+     "sub": "+180 bps YoY GAAP",
+     "basis": "filing",
+     "why": "GAAP operating margin expansion reported in FY2026 financial highlights.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "GAAP operating margin increased roughly 180 bps to 21.4% and non-GAAP operating margin increased roughly 130 bps to 34.5%."
+     }
+    },
+    {
+     "label": "Q4 FY2026 Revenue",
+     "value": "$374m",
+     "sub": "vs $307m in Q4 FY25",
+     "basis": "filing",
+     "why": "Q4 FY2026 total revenue performance reported in earnings release.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Total revenue was $374 million, compared to $307 million for the fourth quarter of fiscal 2025."
+     }
+    },
+    {
+     "label": "FY2026 Share Buybacks",
+     "value": "$265m",
+     "sub": "4.3m shares",
+     "basis": "filing",
+     "why": "Capital return through share repurchases in FY2026.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Dolby repurchased 4.3 million shares of its common stock for approximately $265 million."
+     }
+    },
+    {
+     "label": "FY2027 EPS Outlook",
+     "value": "$2.74",
+     "sub": "midpoint GAAP EPS",
+     "basis": "filing",
+     "why": "Full year fiscal 2027 GAAP diluted EPS guidance range.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Diluted earnings per share is anticipated to range from $2.67 to $2.82 on a GAAP basis and from $4.27 to $4.42 on a non-GAAP basis."
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "ownership_management",
+   "title": "Ownership and Governance",
+   "subtitle": "Family voting control and dual-class structure",
+   "rationale": "The Dolby family holds overwhelming voting power through dual-class common stock, making governance control a key consideration for strategic investors.",
+   "components": [
+    {
+     "type": "table",
+     "title": "Voting Control Summary",
+     "columns": [
+      "Beneficial Owner",
+      "Class B Shares",
+      "% Voting Power"
+     ],
+     "rows": [
+      [
+       "Dagmar Dolby",
+       "34,587,733",
+       "84.9%"
+      ],
+      [
+       "Marital Trust",
+       "24,108,162",
+       "59.2%"
+      ],
+      [
+       "Dagmar Dolby Trust",
+       "8,062,117",
+       "19.8%"
+      ]
+     ],
+     "source": {
+      "doc_id": "PROXY",
+      "quote": "Dagmar Dolby(10) 160,625 * 34,587,733 99.8% 84.9%"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Dual-class stock",
+       "text": "Class A shares have 1 vote, and Class B shares have 10 votes, giving family trusts dominant voting control.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Each holder of Class B Common Stock is entitled to ten votes per share of Class B Common Stock and each holder of Class A Common Stock is entitled to one vote per share of Class A Common Stock"
+       }
+      },
+      {
+       "lead": "Executive team",
+       "text": "Marc Whitten is CEO, supported by CFO Robert Park (55) and General Counsel Andy Sherman (58).",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Kevin Yeaman 59 2009 President and CEO"
+       }
+      },
+      {
+       "lead": "Board leadership",
+       "text": "The Board includes Chair Peter Gotcher (66) and Director David Dolby.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Peter Gotcher 66 2003 Chair of the Board"
+       }
+      },
+      {
+       "lead": "Family risks",
+       "text": "Moreover, the Dolby family and their affiliates may take actions in their own interests that our other stockholders do not view as beneficial.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Moreover, the Dolby family and their affiliates may take actions in their own interests that our other stockholders do not view as beneficial."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "recent_mna",
+   "title": "Recent M&A and Strategic Expansion",
+   "subtitle": "GE Licensing and THEO Technologies acquisitions",
+   "rationale": "Demonstrates Dolby's inorganic expansion into adjacent IP patent pools and cloud streaming infrastructure.",
+   "components": [
+    {
+     "type": "timeline",
+     "title": "M&A Timeline",
+     "events": [
+      {
+       "date": "Jul-2024",
+       "title": "THEO Acquisition",
+       "detail": "Acquired THEO for $58.7m total purchase consideration to expand cloud video streaming and synchronization solutions.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "On July 24, 2024, we completed the acquisition of all outstanding equity interests of THEO, a privately held company."
+       }
+      },
+      {
+       "date": "Aug-2024",
+       "title": "GE Licensing Acquisition",
+       "detail": "Acquired GE's consumer digital media IP licensing business for $434.2m consideration, adding HEVC patents.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "On August 19, 2024, we acquired 100% of the issued and outstanding equity interests of GE Intellectual Property Licensing, LLC and GE Technology Development, Inc."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Intangible assets",
+       "text": "Added $274.2m in identifiable intangibles from GE Licensing, primarily HEVC codec patents.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "Patents and technology \u2013 HEVC Codecs $ 261,697 11"
+       }
+      },
+      {
+       "lead": "Organic period",
+       "text": "No business combinations occurred in fiscal 2025 and 2026, focusing on integration and operational execution.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "There were no business combinations entered into during fiscal 2026 and fiscal 2025."
+       }
+      },
+      {
+       "lead": "FY2027 Outlook",
+       "text": "Dolby guides FY2027 total revenue to be roughly flat at approximately $1.42 billion.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Total revenue is expected to be roughly flat at approximately $1.42 billion."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "For 52 consecutive weeks through FY2026, every #1 domestic box office film played in Dolby Cinemas.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "For 52 consecutive weeks, every #1 domestic box office film has been playing in Dolby Cinemas."
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 26,
+  "n_verified": 25,
+  "verified_share": 0.962,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "Dolby Laboratories invents and licenses advanced audio and video technologies, including Dolby Atmos and Dolby Vision, enabling immersive entertainment experiences across consumer electronics, streaming, and cinema.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Licensing revenue Licensing generated 93% of total revenue in fiscal 2026 across global device makers and licensees.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Branded technologies Core offerings include Dolby Atmos for 3D sound and Dolby Vision for high-dynamic-range imaging optimization.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Patent licensing Generates revenue by licensing essential patents for standardized codecs like AAC, AVC, and HEVC.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Cinema products Supplies digital cinema servers like the IMS3000 and audio processors like the CP950 to exhibitors globally.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "Ecosystem adoption Initial ecosystem adoption yields a virtuous cycle where creators and device makers drive sustained demand.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "New leadership Marc Whitten assumed the role of President, CEO, and Director in August 2026, succeeding Kevin Yeaman.",
+    "verified": true
+   },
+   {
+    "where": "q2.row7.row1",
+    "text": "Dolby Atmos screens (committed/installed) | 8,700+",
+    "verified": true
+   },
+   {
+    "where": "q2.row8.row1",
+    "text": "Theatrical titles in Dolby Atmos | 5,900+",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "21.4% +180 bps YoY GAAP",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "$374m vs $307m in Q4 FY25",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "$265m 4.3m shares",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "$2.74 midpoint GAAP EPS",
+    "verified": false
+   },
+   {
+    "where": "q3.c1.row1",
+    "text": "Dagmar Dolby | 34,587,733 | 84.9%",
+    "verified": true
+   },
+   {
+    "where": "q3.c1.row2",
+    "text": "Marital Trust | 24,108,162 | 59.2%",
+    "verified": true
+   },
+   {
+    "where": "q3.c1.row3",
+    "text": "Dagmar Dolby Trust | 8,062,117 | 19.8%",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b1",
+    "text": "Dual-class stock Class A shares have 1 vote, and Class B shares have 10 votes, giving family trusts dominant voting control.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b2",
+    "text": "Executive team Marc Whitten is CEO, supported by CFO Robert Park (55) and General Counsel Andy Sherman (58).",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b3",
+    "text": "Board leadership The Board includes Chair Peter Gotcher (66) and Director David Dolby.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b4",
+    "text": "Family risks Moreover, the Dolby family and their affiliates may take actions in their own interests that our other stockholders do not view as beneficial.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e1",
+    "text": "THEO Acquisition. Acquired THEO for $58.7m total purchase consideration to expand cloud video streaming and synchronization solutions.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e2",
+    "text": "GE Licensing Acquisition. Acquired GE's consumer digital media IP licensing business for $434.2m consideration, adding HEVC patents.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b1",
+    "text": "Intangible assets Added $274.2m in identifiable intangibles from GE Licensing, primarily HEVC codec patents.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b2",
+    "text": "Organic period No business combinations occurred in fiscal 2025 and 2026, focusing on integration and operational execution.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b3",
+    "text": "FY2027 Outlook Dolby guides FY2027 total revenue to be roughly flat at approximately $1.42 billion.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "For 52 consecutive weeks through FY2026, every #1 domestic box office film played in Dolby Cinemas.",
+    "verified": true
+   }
+  ],
+  "problems": [
+   "q2.tile4: number '$2.74' not found in source or data"
+  ],
+  "rule_violations": [
+   {
+    "rule": "geography",
+    "severity": "warning",
+    "detail": "foreign revenue 56.0% not shown"
+   }
+  ],
+  "duplicates": [],
+  "style": [
+   "q3.c2.b1: 21 words (max 20); tighten it",
+   "q3.c2.b4: 25 words (max 20); tighten it"
+  ]
+ },
+ "profile": {
+  "company": {
+   "name": "Dolby Laboratories, Inc.",
+   "ticker": "DLB",
+   "sector": "Industrials",
+   "one_liner": "Pioneering audio and video imaging technologies, licensing Dolby Atmos and Dolby Vision globally."
+  },
+  "fingerprint": {
+   "business_model": "IP licensing and technology standards provider",
+   "revenue_model": "recurring",
+   "customer_type": "B2B",
+   "customer_scale": "thousands",
+   "major_customers": [],
+   "reportable_segments": 1,
+   "foreign_revenue_pct": 56.0,
+   "management_kpis": [
+    "Dolby Atmos screens installed or committed",
+    "theatrical titles announced or released"
+   ],
+   "ownership_type": "founder/family",
+   "recent_mna": "Acquired GE Licensing and THEO Technologies in fiscal 2024 to expand IP and cloud solutions."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Dolby Laboratories invents and licenses advanced audio and video technologies, including Dolby Atmos and Dolby Vision, enabling immersive entertainment experiences across consumer electronics, streaming, and cinema.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Founded in 1965, we are in the business of improving entertainment experiences by inventing and innovating technologies that advance audio and video capture, transmission, and playback."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Licensing revenue",
+       "text": "Licensing generated 93% of total revenue in fiscal 2026 across global device makers and licensees.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The following table presents a summary of the composition of our revenue for all periods presented. Refer to Note 2 \"Summary of Significant Accounting Policies\" and Note 3 \"Revenue Recognition\" to our consolidated financial statements for further detail. Fiscal Year Ended\nRevenue September 25, September 26, September 27,\n2026 2025 2024\nLicensing 93% 93% 93%"
+       }
+      },
+      {
+       "lead": "Branded technologies",
+       "text": "Core offerings include Dolby Atmos for 3D sound and Dolby Vision for high-dynamic-range imaging optimization.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Dolby Atmos and Dolby Vision include encoding technologies that artists use to create more compelling and immersive audio and video experiences, as well as a set of decoding technologies that device manufacturers include on their devices"
+       }
+      },
+      {
+       "lead": "Patent licensing",
+       "text": "Generates revenue by licensing essential patents for standardized codecs like AAC, AVC, and HEVC.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The majority of revenue from Dolby\u2019s patent licensing comes from licensing standard essential patents associated with standardized Advanced Audio Coding (\"AAC\"), AVC, and HEVC codecs"
+       }
+      },
+      {
+       "lead": "Cinema products",
+       "text": "Supplies digital cinema servers like the IMS3000 and audio processors like the CP950 to exhibitors globally.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "To help enable the playback of content in Dolby formats, we offer a range of servers, which include the IMS3000 (an integrated imaging and audio server with Dolby Atmos), and audio processors, such as the CP950, to cinema exhibitors globally."
+       }
+      },
+      {
+       "lead": "Ecosystem adoption",
+       "text": "Initial ecosystem adoption yields a virtuous cycle where creators and device makers drive sustained demand.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Initial ecosystem adoption of these technologies yields a virtuous cycle. The more content made available using our branded technologies, the higher the likelihood that more devices embed our technology to facilitate the playback of that content."
+       }
+      },
+      {
+       "lead": "New leadership",
+       "text": "Marc Whitten assumed the role of President, CEO, and Director in August 2026, succeeding Kevin Yeaman.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "I joined Dolby this August, inspired by our six decades of success as an industry pioneer and global leader."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "FY2023 - FY2026 financial performance and operating scale",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "gross_margin"
+    },
+    {
+     "data": "ebitda"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "r_and_d_pct_revenue"
+    },
+    {
+     "label": "Dolby Atmos screens (committed/installed)",
+     "unit": "screens",
+     "values": {
+      "FY2026": "8,700+"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "As of the end of fiscal 2026, there are over 8,700 Dolby Atmos screens installed or committed and over 5,900 Dolby Atmos theatrical titles have been announced or released."
+     }
+    },
+    {
+     "label": "Theatrical titles in Dolby Atmos",
+     "unit": "titles",
+     "values": {
+      "FY2026": "5,900+"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "As of the end of fiscal 2026, there are over 8,700 Dolby Atmos screens installed or committed and over 5,900 Dolby Atmos theatrical titles have been announced or released."
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "FY2026 Operating Margin",
+     "value": "21.4%",
+     "sub": "+180 bps YoY GAAP",
+     "basis": "filing",
+     "why": "GAAP operating margin expansion reported in FY2026 financial highlights.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "GAAP operating margin increased roughly 180 bps to 21.4% and non-GAAP operating margin increased roughly 130 bps to 34.5%."
+     }
+    },
+    {
+     "label": "Q4 FY2026 Revenue",
+     "value": "$374m",
+     "sub": "vs $307m in Q4 FY25",
+     "basis": "filing",
+     "why": "Q4 FY2026 total revenue performance reported in earnings release.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Total revenue was $374 million, compared to $307 million for the fourth quarter of fiscal 2025."
+     }
+    },
+    {
+     "label": "FY2026 Share Buybacks",
+     "value": "$265m",
+     "sub": "4.3m shares",
+     "basis": "filing",
+     "why": "Capital return through share repurchases in FY2026.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Dolby repurchased 4.3 million shares of its common stock for approximately $265 million."
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "ownership_management",
+   "title": "Ownership and Governance",
+   "subtitle": "Family voting control and dual-class structure",
+   "rationale": "The Dolby family holds overwhelming voting power through dual-class common stock, making governance control a key consideration for strategic investors.",
+   "components": [
+    {
+     "type": "table",
+     "title": "Voting Control Summary",
+     "columns": [
+      "Beneficial Owner",
+      "Class B Shares",
+      "% Voting Power"
+     ],
+     "rows": [
+      [
+       "Dagmar Dolby",
+       "34,587,733",
+       "84.9%"
+      ],
+      [
+       "Marital Trust",
+       "24,108,162",
+       "59.2%"
+      ],
+      [
+       "Dagmar Dolby Trust",
+       "8,062,117",
+       "19.8%"
+      ]
+     ],
+     "source": {
+      "doc_id": "PROXY",
+      "quote": "Dagmar Dolby(10) 160,625 * 34,587,733 99.8% 84.9%"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Dual-class stock",
+       "text": "Class A shares have 1 vote, and Class B shares have 10 votes, giving family trusts dominant voting control.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Each holder of Class B Common Stock is entitled to ten votes per share of Class B Common Stock and each holder of Class A Common Stock is entitled to one vote per share of Class A Common Stock"
+       }
+      },
+      {
+       "lead": "Executive team",
+       "text": "Marc Whitten is CEO, supported by CFO Robert Park (55) and General Counsel Andy Sherman (58).",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Kevin Yeaman 59 2009 President and CEO"
+       }
+      },
+      {
+       "lead": "Board leadership",
+       "text": "The Board includes Chair Peter Gotcher (66) and Director David Dolby.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Peter Gotcher 66 2003 Chair of the Board"
+       }
+      },
+      {
+       "lead": "Family risks",
+       "text": "Moreover, the Dolby family and their affiliates may take actions in their own interests that our other stockholders do not view as beneficial.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Moreover, the Dolby family and their affiliates may take actions in their own interests that our other stockholders do not view as beneficial."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "recent_mna",
+   "title": "Recent M&A and Strategic Expansion",
+   "subtitle": "GE Licensing and THEO Technologies acquisitions",
+   "rationale": "Demonstrates Dolby's inorganic expansion into adjacent IP patent pools and cloud streaming infrastructure.",
+   "components": [
+    {
+     "type": "timeline",
+     "title": "M&A Timeline",
+     "events": [
+      {
+       "date": "Jul-2024",
+       "title": "THEO Acquisition",
+       "detail": "Acquired THEO for $58.7m total purchase consideration to expand cloud video streaming and synchronization solutions.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "On July 24, 2024, we completed the acquisition of all outstanding equity interests of THEO, a privately held company."
+       }
+      },
+      {
+       "date": "Aug-2024",
+       "title": "GE Licensing Acquisition",
+       "detail": "Acquired GE's consumer digital media IP licensing business for $434.2m consideration, adding HEVC patents.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "On August 19, 2024, we acquired 100% of the issued and outstanding equity interests of GE Intellectual Property Licensing, LLC and GE Technology Development, Inc."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Intangible assets",
+       "text": "Added $274.2m in identifiable intangibles from GE Licensing, primarily HEVC codec patents.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "Patents and technology \u2013 HEVC Codecs $ 261,697 11"
+       }
+      },
+      {
+       "lead": "Organic period",
+       "text": "No business combinations occurred in fiscal 2025 and 2026, focusing on integration and operational execution.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "There were no business combinations entered into during fiscal 2026 and fiscal 2025."
+       }
+      },
+      {
+       "lead": "FY2027 Outlook",
+       "text": "Dolby guides FY2027 total revenue to be roughly flat at approximately $1.42 billion.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Total revenue is expected to be roughly flat at approximately $1.42 billion."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "For 52 consecutive weeks through FY2026, every #1 domestic box office film played in Dolby Cinemas.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "For 52 consecutive weeks, every #1 domestic box office film has been playing in Dolby Cinemas."
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-06",
+  "history": [
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-09-29",
+    "revenue_musd": 1299.7,
+    "ebitda_musd": 298.3,
+    "gross_profit_musd": 1147.2,
+    "net_income_musd": 200.7,
+    "fcf_musd": 336.7,
+    "net_debt_musd": null,
+    "revenue_growth_pct": 3.7,
+    "gross_margin_pct": 88.3,
+    "ebitda_margin_pct": 23.0,
+    "fcf_margin_pct": 25.9,
+    "operating_income_musd": 215.8,
+    "cfo_musd": 367.1,
+    "capex_musd": 30.3,
+    "capex_pct_revenue": 2.3,
+    "dividends_musd": 103.4,
+    "buybacks_musd": 149.3,
+    "shareholder_returns_musd": 252.7,
+    "r_and_d_musd": 271.5,
+    "r_and_d_pct_revenue": 20.9,
+    "net_debt_to_ebitda_x": null
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-09-27",
+    "revenue_musd": 1273.7,
+    "ebitda_musd": 333.9,
+    "gross_profit_musd": 1133.2,
+    "net_income_musd": 261.8,
+    "fcf_musd": 297.2,
+    "net_debt_musd": null,
+    "revenue_growth_pct": -2.0,
+    "gross_margin_pct": 89.0,
+    "ebitda_margin_pct": 26.2,
+    "fcf_margin_pct": 23.3,
+    "operating_income_musd": 258.3,
+    "cfo_musd": 327.3,
+    "capex_musd": 30.0,
+    "capex_pct_revenue": 2.4,
+    "dividends_musd": 114.6,
+    "buybacks_musd": 160.0,
+    "shareholder_returns_musd": 274.6,
+    "r_and_d_musd": 263.7,
+    "r_and_d_pct_revenue": 20.7,
+    "net_debt_to_ebitda_x": null
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-09-26",
+    "revenue_musd": 1349.1,
+    "ebitda_musd": 352.8,
+    "gross_profit_musd": 1189.0,
+    "net_income_musd": 255.0,
+    "fcf_musd": 435.9,
+    "net_debt_musd": null,
+    "revenue_growth_pct": 5.9,
+    "gross_margin_pct": 88.1,
+    "ebitda_margin_pct": 26.1,
+    "fcf_margin_pct": 32.3,
+    "operating_income_musd": 265.0,
+    "cfo_musd": 472.2,
+    "capex_musd": 36.3,
+    "capex_pct_revenue": 2.7,
+    "dividends_musd": 126.6,
+    "buybacks_musd": 125.0,
+    "shareholder_returns_musd": 251.6,
+    "r_and_d_musd": 261.8,
+    "r_and_d_pct_revenue": 19.4,
+    "net_debt_to_ebitda_x": null
+   },
+   {
+    "fiscal_year": "FY2026",
+    "period_end": "2026-09-25",
+    "revenue_musd": 1420.9,
+    "ebitda_musd": 399.0,
+    "gross_profit_musd": 1234.4,
+    "net_income_musd": 257.7,
+    "fcf_musd": 359.9,
+    "net_debt_musd": null,
+    "revenue_growth_pct": 5.3,
+    "gross_margin_pct": 86.9,
+    "ebitda_margin_pct": 28.1,
+    "fcf_margin_pct": 25.3,
+    "operating_income_musd": 304.0,
+    "cfo_musd": 399.5,
+    "capex_musd": 39.6,
+    "capex_pct_revenue": 2.8,
+    "dividends_musd": 136.3,
+    "buybacks_musd": 265.0,
+    "shareholder_returns_musd": 401.3,
+    "r_and_d_musd": 262.8,
+    "r_and_d_pct_revenue": 18.5,
+    "net_debt_to_ebitda_x": null
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 1415.9,
+    "growth_pct": -0.3,
+    "n_analysts": 4
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 1452.7,
+    "growth_pct": 2.6,
+    "n_analysts": 4
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": 3.0,
+   "latest_ebitda_margin_pct": 28.1,
+   "net_debt_to_ebitda_x": -1.39
+  },
+  "market": {
+   "name": "Dolby Laboratories, Inc.",
+   "market_cap_musd": 5178.0,
+   "enterprise_value_musd": 4557.1,
+   "ev_to_ebitda_x": 10.981,
+   "ev_to_revenue_x": 3.207,
+   "trailing_pe_x": 20.028986,
+   "employees": 2000,
+   "hq": "San Francisco, CA, United States",
+   "sector": "Industrials",
+   "industry": "Specialty Business Services",
+   "website": "https://www.dolby.com",
+   "pct_held_insiders": 0.01881,
+   "pct_held_institutions": 1.08909
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-06",
+  "officers": [
+   {
+    "name": "Mr. Robert J. Park",
+    "title": "Senior VP & CFO",
+    "age": 55,
+    "yearBorn": 1970
+   },
+   {
+    "name": "Mr. Andy  Sherman J.D.",
+    "title": "Executive VP, General Counsel & Corporate Secretary",
+    "age": 58,
+    "yearBorn": 1967
+   },
+   {
+    "name": "Mr. Kevin J. Yeaman",
+    "title": "Consultant",
+    "age": 59,
+    "yearBorn": 1966
+   },
+   {
+    "name": "Mr. John D. Couling",
+    "title": "Senior Vice President of Entertainment",
+    "age": 50,
+    "yearBorn": 1975
+   },
+   {
+    "name": "Dr. Shriram  Revankar",
+    "title": "Senior Vice President of Advanced Technology Group",
+    "age": 63,
+    "yearBorn": 1962
+   },
+   {
+    "name": "Mr. Marc  Whitten",
+    "title": "President, CEO & Director",
+    "age": 54,
+    "yearBorn": 1971
+   },
+   {
+    "name": "Mr. Ryan  Nicholson",
+    "title": "VP, Corporate Controller & Chief Accounting Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Edwin  Marin",
+    "title": "Senior VP & Chief Information Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Peter L. Goldmacher",
+    "title": "Vice President of Investor Relations",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Todd  Pendleton",
+    "title": "Senior VP & Chief Marketing Officer",
+    "age": 53,
+    "yearBorn": 1972
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.11399999,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Bank Of New York Mellon Corporation",
+    "pct_held": 0.0871,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.0828,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Morgan Stanley",
+    "pct_held": 0.0543,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "First Trust Advisors LP",
+    "pct_held": 0.048899997,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.0458,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0387,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Dimensional Fund Advisors LP",
+    "pct_held": 0.0334,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Geode Capital Management, LLC",
+    "pct_held": 0.031600002,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "FMR, LLC",
+    "pct_held": 0.0313,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.01881,
+  "pct_held_institutions": 1.08909,
+  "business_summary": "Dolby Laboratories, Inc. engages in the design and manufacture of audio, imaging, accessibility, and other hardware and software solutions for television, broadcast, and live entertainment industries in the United States and internationally. The company develops and licenses its audio technologies, such as AAC, HE-AAC, and extended HE-AAC, a digital audio codec solution; AVC, a digital video codec used in STBs, mobile devices, cameras, and broadcast television services and other products; and Dolby Atmos and Dolby Vision include encoding technologies that artists use to create more compelling and immersive audio and video experiences. It also provides DD+, an advanced surround sound audio codec technology; Dolby AC-4, an audio codec that uses cutting edge compression; and HEVC, a digital video codec that compresses video. In addition, the company offers Dolby Cinemas, a premium large format cinemas that deliver a Dolby branded premium cinema offering with Dolby Vision, Dolby Atmos, and a Dolby theater design; Dolby.io, a SaaS product of immersive, interactive, and social experiences with real-time engagement for live events, especially sports; and digital cinema servers, cinema processors, amplifiers, loudspeakers, and audio and imaging hardware and software products for the cinema, television, broadcast, communication, and entertainment industries. Further, it provides various services to support theatrical and television production for cinema exhibition, broadcast, and home entertainment. It serves film studios, content creators, post-production facilities, and broadcasters. Dolby Laboratories, Inc. was founded in 1965 and is headquartered in San Francisco, California."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-1": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 1 - Basis Of Presentation"
+  },
+  "10K-NOTE-2": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 2 - Summary Of Significant Accounting Policies"
+  },
+  "10K-NOTE-3": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 3 - Revenue Recognition"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 4 - Composition Of Certain Financial Statement Captions"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 5 - Fair Value Measurements"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 6 - Property, Plant & Equipment"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 7 - Leases"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 8 - Goodwill & Intangible Assets"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 9 - Stockholders' Equity And Stock-Based Compensation"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 10 - Accumulated Other Comprehensive Income"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 11 - Earnings Per Share"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 12 - Income Taxes"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 13 - Restructuring"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 14 - Commitments And Contingencies"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 15 - Business Combinations"
+  },
+  "10K-NOTE-16": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 16 - Operating Segments and Geographic Data"
+  },
+  "10K-NOTE-17": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 17 - Legal Matters"
+  },
+  "10K-NOTE-18": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 18 - Related Party Transactions"
+  },
+  "10K-NOTE-19": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 19 - Retirement Plans"
+  },
+  "10K-NOTE-20": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 20 - Insider Trading Arrangements"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000119312526465542/d144812d8k.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2025-12-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000119312525320032/d32653ddef14a.htm",
+   "title": "Proxy statement (DEF 14A)"
+  }
+ },
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "PROXY"
+    ],
+    "query": "beneficial owner David Dolby"
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "PROXY"
+    ],
+    "query": "Security Ownership of Certain Beneficial Owners"
+   },
+   "result_chars": 2051
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "page": 37,
+    "doc_id": "PROXY"
+   },
+   "result_chars": 6679
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "page": 38,
+    "doc_id": "PROXY"
+   },
+   "result_chars": 6526
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 11,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b1: quote not found in 10K-ITEM1: 'We generated 93% of total revenue in fiscal 2026 primarily from agreements to li'\n- q1.c1.b1: number '93%' not found in source or data\n- q1.c1.b1: number '1,000' not found in source or data\n- q1.c1.b6: number '56%' not found in source or data\n- q1.c1.b6: number '22%' not found in source or data\n- q2.tile3: number '+21.8%' not found in source or data\n- q3.c1.b2: quote not found in PROXY: 'Dagmar Dolby 160,625 * 34,587,733 99.8% 84.9%'\n- q3.c1.b2: number '34,587,733' not found in source or data\n- q3.c1.b2: number '84.9%' not found in source or data\n- q3.c1.b4: number '48' not found in source or data\n- q3: module ownership_management needs a visual component (bar100, donut, timeline, callout or table), not only bullets\n- DUPLICATE: '$1.42bn' appears in q2.tile1, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q1.c1.b3: 21 words (max 20); tighten it\n- STYLE: q1.c1.b4: 22 words (max 20); tighten it\n- STYLE: q1.c1.b5: 21 words (max 20); tighten it\n- STYLE: q1.c1.b7: 21 words (max 20); tighten it\n- STYLE: q3.c1.b1: 26 words (max 20); tighten it\n- STYLE: q3.c1.b2: 24 words (max 20); tighten it\n- STYLE: q3.c1.b2: express amounts in $m or $bn (e.g. $2.99bn), not thousands or 7+ digit figures\n- STYLE: q3.c1.b3: 21 words (max 20); tighten it\n- STYLE: q3.c1.b5: 26 words (max 20); tighten it\n- STYLE: q4.c2.b2: 22 words (max 20); tighten it"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "10K-ITEM1"
+    ],
+    "query": "93%"
+   },
+   "result_chars": 3033
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "China",
+    "doc_ids": [
+     "10K-NOTE-16"
+    ]
+   },
+   "result_chars": 2132
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "PROXY"
+    ],
+    "query": "Dagmar Dolby"
+   },
+   "result_chars": 3815
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 6,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b1: quote not found in 10K-ITEM1: 'We generated 93% of total revenue in fiscal 2026 primarily from agreements to li'\n- q1.c1.b1: number '93%' not found in source or data\n- q1.c1.b1: number '1,000' not found in source or data\n- q3.c1: quote not found in PROXY: 'Dagmar Dolby 160,625 * 34,587,733 99.8% 84.9%'\n- q3.c1: value 15.1 for 'Institutional / Public Float' not found in source or data\n- q3.c2.b3: number '48' not found in source or data\n- DUPLICATE: '$1,421m' appears in q2.tile1, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q3.c2.b1: 21 words (max 20); tighten it\n- STYLE: q3.c2.b4: 25 words (max 20); tighten it"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "10K-ITEM1"
+    ],
+    "query": "licensing and patents"
+   },
+   "result_chars": 3048
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "PROXY"
+    ],
+    "query": "Dagmar Dolby Trust under the Dolby Family Trust Instrument"
+   },
+   "result_chars": 3424
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "David Dolby 85,670",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 3316
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "David Dolby 48",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 5512
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 3,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q3.c1: quote not found in PROXY: 'Dagmar Dolby 160,625 * 34,587,733 99.8% 84.9%'\n- q3.c1: value 6138982 for 'Other Class B Holders' not found in source or data\n- q3.c2.b3: number '48' not found in source or data\n- DUPLICATE: '$1.42bn' appears in q2.tile4, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q3.c2.b1: 21 words (max 20); tighten it\n- STYLE: q3.c2.b4: 25 words (max 20); tighten it"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "PROXY"
+    ],
+    "query": "Dagmar Dolby 34,587,733"
+   },
+   "result_chars": 3424
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 1,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q1 (business overview) overflows by 22px: shorten bullets or remove the least important element.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 1,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 17,
+ "submissions": 5,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 22,
+   "shrink": 0.96,
+   "fill": 0.9131829470198676,
+   "natural_fill": 1.048
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9708512931034483,
+   "natural_fill": 0.971
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8137931034482758,
+   "natural_fill": 0.779
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8321120689655173,
+   "natural_fill": 0.635
+  }
+ ],
+ "usage": {
+  "input_tokens": 552735,
+  "output_tokens": 15456,
+  "calls": 17,
+  "cached_calls": 0
+ },
+ "seconds": 161.7
+}

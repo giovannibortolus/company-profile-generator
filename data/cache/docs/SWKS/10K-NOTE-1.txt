@@ -1,0 +1,8 @@
+1. DESCRIPTION OF BUSINESS
+
+Skyworks Solutions, Inc., together with its consolidated subsidiaries 
+(“Skyworks” or the “Company”), is a U.S.-based global leader in high-performance
+radio frequency (“RF”), power management, and analog and mixed-signal 
+semiconductor products and solutions, serving mobile and a broad range of 
+diversified markets, including physical AI and connected edge, defense and 
+aerospace, data center and networking, and automotive.

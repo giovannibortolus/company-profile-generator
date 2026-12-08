@@ -1,0 +1,36 @@
+STATEMENT OF CASH FLOWS
+
+Supplemental cash flow information is as follows:
+
+ Year 
+Ended June 30,
+ (In millions) 2026 
+2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────
+ Cash:
+ Cash paid during the year for interest $ 
+331 $ 353 $ 395
+ Cash paid during the year for income taxes, net of refunds received
+ Federal $ 
+90 $ 48 $ 29
+ State and Local 5 
+5 4
+ Foreign
+ Belgium 28 
+74 27
+ Canada 52 
+80 27
+ China 169 
+161 198
+ Switzerland 34 
+49 56
+ UK 25 
+22 30
+ All Other Foreign Jurisdictions 132 
+191 179
+ Total $ 
+535 $ 630 $ 550
+ Non-cash investing and financing activities:
+ Property, plant and equipment accrued but unpaid $ 
+34 $ 32 $ 42

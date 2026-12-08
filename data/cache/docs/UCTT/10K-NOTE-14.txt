@@ -1,0 +1,37 @@
+NET INCOME (LOSS) PER SHARE
+
+The following is a reconciliation of the numerators and denominators used in 
+computing basic and diluted net income (loss) per share:
+
+ Year 
+Ended
+ (In millions, except share amounts) 
+December 26, December 27, December 29,
+
+ 2025 
+2024 2023
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+ Numerator:
+ Net income (loss) attributable to UCT $ 
+(181.2) $ 23.7 $ (31.1)
+ Denominator:
+ Shares used in computation — basic:
+ Weighted average common shares outstanding 45.3 
+44.9 44.7
+ Shares used in computation — diluted:
+ Weighted average common shares outstanding 45.3 
+44.9 44.7
+ Dilutive effect of common shares outstanding subject to repurchase — 
+0.4 —
+ Shares used in computing diluted net income (loss) per share 45.3 
+45.3 44.7
+ Net income (loss) per share attributable to UCT — basic $ 
+(4.00) $ 0.53 $ (0.70)
+ Net income (loss) per share attributable to UCT — diluted $ 
+(4.00) $ 0.52 $ (0.70)
+
+Potential common shares from employee stock plans totaling 1.4 million, nominal,
+and 1.1 million for the fiscal years ended December 26, 2025, December 27, 2024 
+and December 29, 2023, respectively, were excluded from the computation of 
+diluted loss per share as their effect would have been antidilutive.

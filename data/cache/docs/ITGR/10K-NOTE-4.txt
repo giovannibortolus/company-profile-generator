@@ -1,0 +1,34 @@
+SUPPLEMENTAL CASH FLOW INFORMATION
+
+The following represents supplemental cash flow information, including 
+supplemental information related to discontinued operations, for the years ended
+December 31, 2025, 2024 and 2023 (in thousands):
+
+ 
+ 2025 2024 2023
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+─────────
+ Non-cash investing and financing activities:
+ Property, plant and equipment purchases included in accounts payable and 
+non-cash leases incurred $ 25,789 $ 15,345 $ 
+21,044
+ Common stock issued for conversion of debt 
+183,972 — —
+ Common stock received under capped call upon conversion of debt 
+26,858 — —
+ Write-off of unamortized deferred costs and original issued discount 
+5,124 — —
+
+ upon conversion of debt included in Additional paid in capital
+ Common stock issued for acquisition 
+3,989 — —
+ Cash paid for interest(a) 
+32,407 54,167 37,701
+
+__________
+
+(a)
+
+Excludes cash paid for interest on finance leases. See Note 15, “Leases,” for 
+cash paid for interest on finance leases.

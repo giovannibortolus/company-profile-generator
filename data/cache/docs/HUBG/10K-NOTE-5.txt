@@ -1,0 +1,381 @@
+NOTE 1. Description of Business and Summary of Significant Accounting Policies
+
+Business: Hub Group, Inc. (the “Company”, “Hub”, “we”, “us” or “our”) is a 
+leading supply chain solutions provider that offers comprehensive transportation
+and logistics management services focused on reliability, visibility and value 
+for our customers. Our service offerings include a full range of freight 
+transportation and logistics services, some of which are provided using assets 
+we own and operate, and some of which are provided by third parties with whom we
+contract. Our transportation services include intermodal, truckload, 
+less-than-truckload, flatbed, temperature-controlled, dedicated and regional 
+trucking. Our logistics services include full outsource logistics solutions, 
+transportation management services, consolidation and fulfillment services, 
+final mile delivery, parcel and international services.
+
+On October 23, 2024, we entered into an investment agreement with Corporación 
+Interamericana de Logística, S.A. de C.V. (“CIL”) and certain associated 
+entities (commonly known as “EASO”) whereby we acquired a 51% controlling 
+interest. On December 20, 2023, we acquired Forward Air Final Mile (“FAFM”). On 
+August 22, 2022, we acquired TAGG Logistics, LLC (“TAGG”). Refer to Note 4 
+“Business Combinations” for additional information.
+
+Principles of Consolidation: The consolidated financial statements include our 
+accounts and all entities in which we have a controlling financial interest, 
+including variable interest entities (“VIEs”) for which we are the primary 
+beneficiary. All significant intercompany balances and transactions have been 
+eliminated in consolidation, and net income are reduced by the portion of net 
+income attributable to non-controlling interests.
+
+Variable Interest Entities: We consolidate all variable interest entities where 
+we are the primary beneficiary. We identify the primary beneficiary of a VIE as 
+the enterprise that has both: (i) the power to direct the activities of the VIE 
+that most significantly impact the entity's economic performance; and (ii) the 
+obligation to absorb losses or the right to receive benefits of the VIE that 
+could be significant to the entity. In addition, we consider the nature of 
+relationships and activities of the parties involved and, where necessary, 
+determine which party within a related-party group is most closely associated 
+with the VIE and would therefore be considered the primary beneficiary. We 
+determine primary beneficiary status of a VIE at the time of investment and 
+perform ongoing reassessments to evaluate whether changes in the entity’s 
+capital structure or changes in the nature of its involvement with the entity 
+result in a change to the VIE designation or a change to its consolidation 
+conclusion. Our economic interest in CIL includes an allocation of income or 
+loss proportional to our relative ownership interest.
+
+Non-controlling Interests: Non-controlling interests (“NCI”) reflect the portion
+of income or loss and the corresponding equity attributable to third-party 
+equity holders and employees in certain consolidated entities that are not 100% 
+owned by the Company. Non-controlling interests are presented as separate 
+components of stockholders’ equity on our Consolidated Balance Sheets to clearly
+distinguish between our interests and the economic interests of third parties 
+and employees in those entities. Net income attributable to Hub Group, Inc., as 
+reported in the Consolidated Statements of Income, is presented net of the 
+portion of net income attributable to holders of non-controlling interests.
+
+Cash and Cash Equivalents: We consider as cash equivalents all highly liquid 
+instruments with an original maturity of three months or less. As of December 
+31, 2024 and 2023, our cash and temporary investments were with high quality 
+financial institutions in demand deposit accounts (“DDAs”), savings accounts, 
+checking accounts and money market accounts.
+
+Restricted Cash: Restricted cash includes cash held in both deposit accounts and
+escrow accounts that are not subject to remeasurement on a recurring basis, 
+which are restricted under certain investment agreements as to future use.
+
+Foreign Currency: Assets and liabilities of non-U.S. dollar functional currency 
+operations are translated into U.S. dollars at end-of-period exchange rates 
+while revenues, expenses and cash flows are translated at average monthly 
+exchange rates over the period. Equity is translated primarily at historical 
+exchange rates and the resulting cumulative translation adjustments are included
+as a component of Accumulated other comprehensive loss in the Consolidated 
+Balance Sheets.
+
+Accounts Receivable and Allowance for Uncollectible Accounts: The allowance for 
+credit losses is a valuation account that is deducted from the trade 
+receivables’ amortized cost basis to present the net amount expected to be 
+collected on the receivables. Trade receivables are charged off against the 
+allowance when we believe the uncollectibility of a receivable balance is 
+confirmed, and the expected recoveries do not exceed the aggregate of amounts 
+previously charged-off and expected to be charged-off. Management continuously 
+reviews and assesses the environment and its potential impact on the credit 
+worthiness and collectability of our accounts receivable with customers most 
+affected by tighter financial conditions. Our allowance for credit losses is 
+presented in the allowance for uncollectible trade accounts and is immaterial as
+of December 31, 2024 and 2023. The allowance for uncollectible trade accounts 
+also includes estimated adjustments to revenue for items such as billing 
+disputes. Our reserve for uncollectible accounts was approximately $26.7 million
+and $34.7 million as of December 31, 2024 and 2023, respectively. Receivables 
+are written off once collection efforts have been exhausted. Recoveries of 
+receivables previously charged off are recorded when received.
+
+Property and Equipment: Property and equipment are stated at cost. Depreciation 
+of property and equipment is computed using the straight-line method at rates 
+adequate to depreciate the cost of the applicable assets over their expected 
+useful lives: building and improvements, up to 40 years; leasehold improvements,
+the shorter of useful life or lease term; computer equipment and software, up to
+10 years; furniture and equipment, up to 10 years; and transportation equipment 
+up to 20 years. Direct costs related to internally developed software projects 
+are capitalized and amortized over their expected useful life on a straight-line
+basis not to exceed 10 years. Interest is capitalized on qualifying assets under
+development for internal use. Maintenance and repairs are charged to operations 
+as incurred and major improvements are capitalized. The cost of assets retired 
+or otherwise disposed of and the accumulated depreciation thereon are removed 
+from the accounts with any gain or loss realized upon sale or disposal charged 
+or credited to operations.
+
+We routinely evaluate the useful life attributed to our assets. During the 
+quarter ended September 30, 2024, we determined that the useful lives of certain
+transportation equipment should be increased to 20 years based on historical 
+experience related to the use of this equipment and our expectation of its 
+future usability. In addition, we changed the estimated salvage values of the 
+transportation equipment to reflect current expectations at the end of the 
+revised useful life. We accounted for these items as changes in estimate that 
+were applied prospectively, effective as of July 1, 2024. These changes in 
+estimate resulted in a decrease in depreciation expense of $10.0 million, an 
+increase to net income of $7.9 million and an increase in both basic and diluted
+earnings per share of $0.13, during the six months ended December 31, 2024.
+
+We review long-lived assets for impairment when events or changes in 
+circumstances indicate the carrying amount of an asset may not be recoverable. 
+In the event that the undiscounted future cash flows resulting from the use of 
+the asset is less than the carrying amount, an impairment loss equal to the 
+excess of the assets carrying amount over its fair value, less cost to dispose, 
+is recorded.
+
+Capitalized Internal Use Software and Cloud Computing Costs: We capitalize 
+internal and external costs, which include costs related to the development of 
+our cloud computing or hosting arrangements, incurred to develop internal use 
+software per ASC Subtopic 350-40. Internal use software has both of the 
+following characteristics: the software is acquired, internally developed, or 
+modified solely to meet our needs and during the development or modification, no
+substantive plan exists or is being developed to market the software externally.
+Only costs incurred during the application development stage and costs to 
+develop or obtain software that allows for access to or conversion of old data 
+by new systems are capitalized. Capitalization of costs begins when the 
+preliminary project stage is complete, management has committed to funding the 
+project and it is probable the project will be completed, and the software will 
+be used to perform its intended function. The measurement of the costs to 
+capitalize include fees paid to third parties, costs incurred to obtain software
+from third parties, travel expenses incurred by employees in their duties 
+associated with developing software, payroll related costs for employees who 
+spend time directly on the project and interest costs incurred while developing 
+internal-use software or implementing a hosting arrangement. Capitalization 
+ceases no later than when the project is substantially complete and ready for 
+its intended use, after all substantial testing is complete.
+
+Goodwill and Other Intangibles: Goodwill represents the excess of purchase price
+over the fair market value of net assets acquired in connection with our 
+business combinations. Goodwill and intangible assets that have indefinite 
+useful lives are not amortized but are subject to annual impairment tests.
+
+We test goodwill for impairment annually in the fourth quarter or when events or
+changes in circumstances indicate the carrying value of this asset might exceed 
+the current fair value. We test goodwill for impairment at the reporting unit 
+level. We have two reportable segments and two reporting units: Intermodal and 
+Transportation Solutions (“ITS”) and Logistics which are based primarily on the 
+services each segment provides. We assess qualitative factors such as current 
+company performance and overall economic factors to determine if it is 
+more-likely-than-not that the fair value of our reporting units is less than 
+their carrying value and whether it is necessary to perform the quantitative 
+goodwill impairment test. In the quantitative goodwill test, a company compares 
+the carrying value of its reporting units to their fair value. If the fair value
+of a reporting unit is less than the carrying amount, then a goodwill impairment
+charge will be recognized in the amount by which carrying amount exceeds fair 
+value, limited to the total amount of goodwill allocated to that reporting unit.
+We performed our annual assessment in the fourth quarter of 2024 and 2023 as 
+required and determined it was not more-likely-than-not that the fair value of 
+our reporting units was less than its carrying value.
+
+We evaluate the potential impairment of finite-lived acquired intangible assets 
+when impairment indicators exist. If the carrying value is no longer recoverable
+based upon the undiscounted future cash flows of the asset, the amount of the 
+impairment is the difference between the carrying amount and the fair value of 
+the asset.
+
+Claims Accruals: We purchase insurance coverage for a portion of expenses 
+related to employee injuries, vehicular collisions, accidents, and cargo damage.
+Certain insurance arrangements include high self-insurance retention limits or 
+deductibles applicable to each claim. We have umbrella policies to limit our 
+exposure to large claim costs.
+
+Our claims accrual policy for all self-insured claims is to recognize a 
+liability at the time of the incident based on our analysis of the nature and 
+severity of the claims and analyses provided by third-party claims 
+administrators, as well as legal and regulatory factors. Our safety and claims 
+personnel work directly with representatives from the insurance companies to 
+continually update the estimated cost of each claim. The ultimate cost of a 
+claim develops over time as additional information regarding the nature, timing,
+and extent of damages claimed becomes available. Accordingly, we use an 
+actuarial method to develop current claim information to derive an estimate of 
+our ultimate claim liability. This process involves the use of loss-development 
+factors based on our historical claims experience. In doing so, the recorded 
+liability factors in future growth of claims and an allowance for 
+incurred-but-not-reported claims. We do not discount our estimated losses. In 
+addition, we record receivables for amounts expected to be reimbursed for 
+payments made in excess of self-insurance levels on covered claims related to 
+auto liability and workers’ compensation. At December 31, 2024 and 2023, we had 
+an accrual of approximately $38.5 million and $39.1 million, respectively for 
+estimated claims. We had no significant receivables recorded for payments in 
+excess of our self-insured levels. Our claims accruals are classified in accrued
+other and non-current liabilities in the consolidated balance sheets, based on 
+when the claim is estimated to be paid.
+
+Concentration of Credit Risk: Our financial instruments that are exposed to 
+concentrations of credit risk consist primarily of cash and cash equivalents and
+accounts receivable. We place our cash and temporary investments with high 
+quality financial institutions in DDAs, savings accounts, checking accounts and 
+money market accounts. We primarily serve customers located throughout the 
+United States with no significant concentration in any one region. In each of 
+the years ended December 31, 2024, 2023 and 2022, one customer accounted for 
+more than 10% of our annual revenue in both segments. We review a customer’s 
+credit history before extending credit. In addition, we routinely assess the 
+financial strength of our customers and, as a consequence, believe that our 
+trade accounts receivable risk is limited.
+
+The following table includes the one customer that represented 10% or more of 
+our annual revenue by segment during the last three fiscal years:
+
+ Years Ended
+ Customer A December 31,
+ 2024 2023 2022
+ ─────────────────────────────────────────────────────────────────
+ ITS 14% 13% 14%
+ Logistics 16% 11% 12%
+ Total operating revenue 15% 13% 13%
+
+Revenue Recognition: In accordance with the Accounting Standards Codification 
+(ASC) topic 606, “Revenue from Contracts with Customers” our significant 
+accounting policy for revenue is as follows:
+
+Revenue is recognized when we transfer services to our customer in an amount 
+that reflects the consideration we expect to receive. We account for a contract 
+when it has approval and commitment from both parties, the rights of the parties
+are identified, payment terms are identified, the contract has commercial 
+substance and collectability of consideration is probable. We generally 
+recognize revenue over time because of continuous transfer of control to the 
+customer. Since control is transferred over time, revenue and related 
+transportation costs are recognized based on relative transit time, which is 
+based on the extent of progress towards completion of the related performance 
+obligation. We enter into contracts that can include various combinations of 
+services, which are capable of being distinct and accounted for as separate 
+performance obligations. Taxes assessed by a governmental authority that are 
+both imposed on and concurrent with a specific revenue-producing transaction, 
+that are collected by us from a customer, are excluded from revenue. Further, in
+most cases, we report our revenue on a gross basis because we are the primary 
+obligor as we are responsible for providing the service desired by the customer.
+Our customers view us as responsible for fulfillment including the acceptability
+of the service. Service requirements may include, for example, on-time delivery,
+handling freight loss and damage claims, setting up appointments for pick-up and
+delivery and tracing shipments in transit. We have discretion in setting prices 
+to our customers and as a result, the amount we earn varies. In addition, we 
+have the discretion to select our vendors from multiple suppliers for the 
+services ordered by our customers. These factors, discretion in setting prices 
+and discretion in selecting vendors, further support reporting revenue on a 
+gross basis for most of our revenue.
+
+Provision for Income Taxes: Significant judgment is required in determining and 
+assessing the impact of complex tax laws and certain tax-related contingencies 
+on our provision for income taxes. As part of our calculation of the provision 
+for income taxes, we assess whether the benefits of our tax positions are at 
+least more likely than not to be sustained upon audit based on the technical 
+merits of the tax position. For tax positions that are not more likely than not 
+to be sustained upon audit, we accrue the largest amount of the benefit that is 
+not more likely than not to be sustained in our financial statements. Such 
+accruals require us to make estimates and judgments, whereby actual results 
+could vary materially from these estimates. Further, years may elapse before a 
+particular matter for which we have established an accrual is audited and 
+resolved or its statute of limitations expires. We recognize interest expense 
+and penalties related to income tax liabilities in our provision for income 
+taxes.
+
+Deferred income taxes are recognized for the future tax effects of temporary 
+differences between financial statement and income tax reporting using tax rates
+in effect for the years in which the differences are expected to reverse. We 
+believe that it is more likely than not that our deferred tax assets will be 
+realized based on future taxable income projections, with one exception. We have
+established a valuation allowance of $2.9 million related to certain federal and
+state tax credit carryforwards. In the event the probability of realizing the 
+remaining deferred tax assets does not meet the more likely than not threshold 
+in the future, a valuation allowance would be established for the deferred tax 
+assets deemed unrecoverable.
+
+Earnings Per Common Share : Basic earnings per common share are based on the 
+average quarterly weighted average number of Class A and Class B shares of 
+common stock outstanding. Diluted earnings per common share are adjusted for 
+restricted stock using the treasury stock method.
+
+Stock Based Compensation: Share-based compensation includes the restricted stock
+awards expected to vest based on the grant date fair value. Compensation expense
+is amortized straight-line over the vesting period and is included in salaries 
+and benefits.
+
+New Pronouncements: In November 2024, the FASB issued ASU 2024-03, Income 
+Statement - Reporting Comprehensive Income - Expense disaggregation disclosures 
+(Topic 220) - Disaggregation of Income Statement Expenses. ASU 2024-03 requires 
+additional disclosure of the nature of expenses included in the income statement
+in response to requests from investors for more information about an entity’s 
+expenses. The new standard requires disclosures about specific types of expenses
+included in the expense captions presented on the face of the income statement 
+as well as disclosures about selling expenses. For public business entities, ASU
+2024-03 is effective for annual periods beginning after December 15, 2026, and 
+interim reporting periods beginning after December 15, 2027. We are currently 
+assessing the impact of adopting this guidance on our disclosures; it will not 
+have an impact on our results of operations, cash flows, or financial condition.
+
+In December 2023, the FASB issued ASU 2023-09, Income Taxes (Topic 740): 
+Improvements to Income Tax Disclosures ("ASU 2023-09"). ASU 2023-09 enhanced 
+annual disclosures regarding the rate reconciliation and income taxes paid 
+information. For public business entities, ASU 2023-09 is effective for annual 
+periods beginning after December 15, 2024. We are assessing the impact of this 
+guidance on our disclosures; it will not have an impact on our results of 
+operations, cash flows, or financial condition.
+
+In November 2023, the Financial Accounting Standards Board (“FASB”) issued 
+Accounting Standard Update (“ASU”) No. 2023-07, Segment Reporting (Topic 280): 
+Improvements to Reportable Segment Disclosures, which requires retrospective 
+disclosure of significant segment expenses and other segment items on an annual 
+and interim basis. Additionally, it requires disclosure of the title and 
+position of the Chief Operating Decision Maker (“CODM”). We adopted this new 
+accounting standard effective for our fiscal December 31, 2024 year-end 
+disclosures. The adoption of this standard impacted our disclosures only and did
+not have an impact on our results of operations, cash flows or financial 
+condition. See Note 5 of the consolidated financial statements for details 
+related to “Segment Reporting.”
+
+Cash Dividends:
+
+The Board declared quarterly cash dividends throughout 2024 as follows:
+
+• On February 22, 2024, the Board declared a quarterly cash dividend of $0.125 
+per share on our Class A and Class B Common Stock. The dividend was paid on 
+March 27, 2024 to stockholders of record as of March 8, 2024.
+
+• On May 23, 2024, the Board declared a quarterly cash dividend of $0.125 per 
+share on our Class A and Class B Common Stock. The dividend was paid on June 26,
+2024 to stockholders of record as of June 7, 2024.
+
+• On August 27, 2024, the Board declared a quarterly cash dividend of $0.125 per
+share on our Class A and Class B Common Stock. The dividend was paid on 
+September 25, 2024 to stockholders of record as of September 6, 2024.
+
+• On November 25, 2024, the Board declared a quarterly cash dividend of $0.125 
+per share on our Class A and Class B Common Stock. The dividend was paid on 
+December 20, 2024 to stockholders of record as of December 6, 2024.
+
+The declarations and payments of the quarterly cash dividends were subject to 
+the approval of the Board at its sole discretion and in compliance with 
+applicable laws and regulations. Accordingly, there can be no assurance that the
+Board will declare or pay cash dividends on the shares of Common Stock in the 
+future. Our certificate of incorporation requires that any cash dividends must 
+be paid equally on each outstanding share of Class A Common Stock and Class B 
+Common Stock. Our credit facility prohibits us from paying dividends on the 
+Common Stock if there has been, or immediately following the payment of a 
+dividend there would be, a default or an event of default under the credit 
+facility.
+
+Stock Split: On January 4, 2024, we announced a two-for-one stock split of our 
+Class A and Class B Common Stock. The stock split was implemented in the form of
+a distribution of one additional share of Class A Common Stock for each share 
+outstanding. The record date for the stock split was as of the close of business
+on January 16, 2024. Our distribution date of the additional shares was January 
+26, 2024. As a result of the stock split, the number of authorized shares 
+remained unchanged. Additionally, the par value per share of the common stock 
+remains unchanged. All other share amounts in our consolidated balance sheets, 
+consolidated statements of income and comprehensive income, consolidated 
+statements of stockholders' equity and related footnote disclosures have been 
+adjusted and presented as though the stock split had occurred on January 1, 
+2021.
+
+Use of Estimates: The preparation of financial statements in conformity with 
+United States generally accepted accounting principles requires us to make 
+estimates and assumptions that affect the reported amounts of assets and 
+liabilities and disclosure of contingent assets and liabilities at the date of 
+the financial statements and the reported amounts of revenue and expense during 
+the reporting period. Significant estimates include the allowance for 
+uncollectible trade accounts, exposure for self-insured claims under our 
+insurance policies, valuation of acquired goodwill and intangible assets and 
+useful lives of assets. Actual results could differ from these estimates.
+
+Reclassifications: Due to presentation changes made in Note 7 to the 
+consolidated financial statements under “Income Taxes,” certain prior year 
+amounts have been reclassified to conform with the current year presentation.

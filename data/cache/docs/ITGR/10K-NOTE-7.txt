@@ -1,0 +1,105 @@
+GOODWILL AND OTHER INTANGIBLE ASSETS, NET
+
+See Note 2, “Business Acquisitions,” for a further description of the goodwill 
+and intangible assets resulting from the Company’s acquisitions.
+
+Goodwill
+
+The changes in the carrying amount of goodwill during the years ended December 
+31, 2025 and 2024 was as follows (in thousands):
+
+ Total
+ December 31, 2023 $ 
+994,007
+ Pulse acquisition (Note 2) 
+38,094
+ Pulse acquisition-related adjustments (Note 2) (36)
+ InNeuroCo acquisition-related adjustments (Note 2) 
+(1,547)
+ Foreign currency translation 
+(12,789)
+ December 31, 2024 
+1,017,729
+ 2025 acquisitions (Note 2) 
+67,096
+ Precision and VSi acquisition-related adjustments (Note 2) (664)
+ Foreign currency translation 
+26,747
+ December 31, 2025 $ 
+1,110,908
+
+As of December 31, 2025, no accumulated impairment loss has been recognized for 
+the Company’s goodwill.
+
+Intangible Assets
+
+Intangible assets comprise the following (in thousands):
+
+ Gross 
+Accumulated Net
+
+ Carrying 
+Amortization Carrying
+
+ Amount 
+Amount
+ December 31, 2025
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────────────────────
+ Definite-lived:
+ Purchased technology and patents $ 329,690 $ 
+(228,469) $101,221
+ Customer relationships 957,239 
+(334,989) 622,250
+ Amortizing tradenames and other 20,083 
+(8,407) 11,676
+ Total amortizing intangible assets $ 1,307,012 $ 
+(571,865) $735,147
+ Indefinite-lived:
+ Trademarks and tradenames 
+$90,288
+ December 31, 2024
+ Definite-lived:
+ Purchased technology and patents $ 293,164 $ 
+(204,591) $88,573
+ Customer relationships 870,692 
+(284,104) 586,588
+ Amortizing tradenames and other 20,002 
+(7,165) 12,837
+ Total amortizing intangible assets $ 1,183,858 $ 
+(495,860) $687,998
+ Indefinite-lived:
+ Trademarks and tradenames 
+$90,288
+
+Included in the Company’s indefinite-lived intangible assets are the Lake Region
+Medical and Greatbatch Medical tradenames with carrying values of $70.0 million 
+and $20.3 million, respectively.
+
+(7. ) GOODWILL AND OTHER INTANGIBLE ASSETS, NET (Continued)
+
+Aggregate intangible asset amortization expense comprises the following for the 
+years ended December 31, 2025, 2024 and 2023 (in thousands):
+
+ 2025 2024 
+2023
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────
+ Cost of sales $ 19,764 $ 
+17,451 $ 15,921
+ SG&A 44,584 
+37,163 36,270
+ Restructuring and other charges — — 
+638
+ Total intangible asset amortization expense $ 64,348 $ 
+54,614 $ 52,829
+
+Estimated future intangible asset amortization expense based upon the carrying 
+value as of December 31, 2025 is as follows (in thousands):
+
+ 2026 2027 2028 2029 
+2030 After 2030
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────────
+ Amortization expense $63,500 $60,573 $59,049 $56,780 
+$53,265 $441,980

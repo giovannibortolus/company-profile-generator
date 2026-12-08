@@ -1,0 +1,1322 @@
+{
+ "ticker": "TTE",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "TotalEnergies SE",
+   "ticker": "TTE",
+   "sector": "Energy",
+   "one_liner": "Global multi-energy major producing oil, natural gas, LNG, renewables, and electricity."
+  },
+  "fingerprint": {
+   "business_model": "Integrated oil, gas, LNG, and low-carbon power producer and marketer",
+   "revenue_model": "transactional",
+   "customer_type": "mixed",
+   "customer_scale": "thousands",
+   "major_customers": [],
+   "reportable_segments": 5,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Hydrocarbon production (Mboe/d)",
+    "Gearing ratio (%)",
+    "ROACE (%)",
+    "Production costs ($/boe)"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Malaysia offshore gas acquisition, Continental Resources partnership, and EPH flexgen acquisition."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "TotalEnergies SE is a broad energy company that produces and markets energies globally, structured around two main growth pillars: hydrocarbons and electricity.",
+   "description_source": {
+    "doc_id": "20F-ITEM5",
+    "quote": "In 2026, the Company intends to continue implementing its balanced and profitable transition strategy, anchored on its two growth pillars: hydrocarbons and electricity."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Diversified segments",
+       "text": "Operates across Exploration & Production, Integrated LNG, Integrated Power, Refining & Chemicals, and Marketing & Services.",
+       "source": {
+        "doc_id": "20F-ITEM5",
+        "quote": "TotalEnergies\u2019 results are affected by a variety of factors, including changes in crude oil and natural gas prices and refining and marketing margins, all generally expressed in dollars, as well as changes in exchange rates, particularly the value of the euro compared to the dollar."
+       }
+      },
+      {
+       "lead": "Upstream volume",
+       "text": "Oil and gas production reached 2.474 Mboe/d in Q3 2026 across global assets.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Oil & Gas production reached 2.474 Mboe/d in the third quarter, up more than 3% quarter-to-quarter, notably benefiting from a lower impact of the Middle East conflict, limited to only around 5% of the Company\u2019s overall production over the quarter on average."
+       }
+      },
+      {
+       "lead": "Low costs",
+       "text": "Upstream operating costs anchored below $5/boe ($4.7/boe in Q3 2026).",
+       "source": {
+        "doc_id": "ER",
+        "quote": "TotalEnergies once again demonstrates its leadership to control costs, with operating costs of $4.7/boe, anchored below $5/boe."
+       }
+      },
+      {
+       "lead": "Power growth",
+       "text": "Net electricity production reached 48 TWh in 2025, targeting over 60 TWh in 2026.",
+       "source": {
+        "doc_id": "20F-ITEM5",
+        "quote": "Net electricity production reached 48 TWh, up 17% year\u2011on\u2011year, helping reduce the average carbon intensity of all energy products sold to customers (\u201118.5% versus 2015)."
+       }
+      },
+      {
+       "lead": "Strong balance sheet",
+       "text": "Gearing ratio reached 9.1% at September 30, 2026.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Gearing(1) of 9.1% at September 30, 2026 vs. 13.1% at June 30, 2026"
+       }
+      },
+      {
+       "lead": "Payout policy",
+       "text": "Third interim dividend set at \u20ac0.90/share for fiscal year 2026.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "In line with the objective to return 40% of cash flow to shareholders, the Board confirmed a third interim dividend of \u20ac0.90/share for fiscal year 2026, up 5.9% compared to 2025, and it authorized share buybacks for cancellation of $2.5 billion for the fourth quarter as well as for the first quarter 2027.\u201d"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "Historical financial performance (FY2022 - FY2025) in USD millions",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "ebitda"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "fcf"
+    },
+    {
+     "data": "net_debt_to_ebitda"
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Adjusted Net Income",
+     "value": "$9,097m",
+     "basis": "filing",
+     "why": "3Q26 adjusted net income TotalEnergies share",
+     "source": {
+      "doc_id": "ER",
+      "quote": "9,097 6,027 .51% 3,980 Adjusted 20,518 11,750 .75% net income (TotalEnergies share) (1)"
+     }
+    },
+    {
+     "label": "Net Income",
+     "value": "$8,263m",
+     "basis": "filing",
+     "why": "3Q26 net income TotalEnergies share",
+     "source": {
+      "doc_id": "ER",
+      "quote": "8,263 5,438 .52% 3,683 Net 19,511 10,221 .91% income (TotalEnergies share)"
+     }
+    },
+    {
+     "label": "Adjusted EBITDA",
+     "value": "$17,809m",
+     "basis": "filing",
+     "why": "3Q26 adjusted EBITDA",
+     "source": {
+      "doc_id": "ER",
+      "quote": "17,809 13,179 .35% 10,295 Adjusted 43,540 30,489 .43% EBITDA (1)"
+     }
+    },
+    {
+     "label": "Operating CF",
+     "value": "$15,390m",
+     "basis": "filing",
+     "why": "3Q26 cash flow from operating activities",
+     "source": {
+      "doc_id": "ER",
+      "quote": "15,390 10,858 .42% 8,349 Cash 29,609 16,872 .75% flow from operating activities"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Adjusted net operating income by segment",
+   "subtitle": "FY2025 adjusted net operating income (USD millions)",
+   "rationale": "Shows profitability breakdown across upstream, LNG, power, and downstream segments.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2025 Adjusted Net Operating Income by Segment",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Exploration & Production",
+       "value": 45.5,
+       "raw_value": 8399
+      },
+      {
+       "label": "Refining & Chemicals",
+       "value": 12.9,
+       "raw_value": 2378
+      },
+      {
+       "label": "Integrated Power",
+       "value": 12.0,
+       "raw_value": 2215
+      },
+      {
+       "label": "Integrated LNG",
+       "value": 22.2,
+       "raw_value": 4109
+      },
+      {
+       "label": "Marketing & Services",
+       "value": 7.4,
+       "raw_value": 1373
+      }
+     ],
+     "source": {
+      "doc_id": "20F-NOTE-4",
+      "quote": "Adjusted net operating income 8,399 4,109 2,215 2,378 1,373"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "E&P contribution",
+       "text": "Exploration & Production generated adjusted net operating income of $8,399 million in 2025.",
+       "source": {
+        "doc_id": "20F-NOTE-4",
+        "quote": "Adjusted net operating income 8,399 4,109 2,215 2,378 1,373"
+       }
+      },
+      {
+       "lead": "Downstream resilience",
+       "text": "Refining & Chemicals and Marketing & Services contributed robust cash flows amid market volatility.",
+       "source": {
+        "doc_id": "20F-ITEM5",
+        "quote": "In 2025, Downstream adjusted net operating income reached $3.8\u202fbillion, cash flow from operating activities was $6.2 billion and cash flow from operations excluding working capital (CFFO) $6.2\u202fbillion"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "recent_mna",
+   "title": "Recent strategic transactions",
+   "subtitle": "Key M&A, asset sales, and pending agreements (2026)",
+   "rationale": "Highlights active portfolio management and recent expansion in upstream gas and power.",
+   "components": [
+    {
+     "type": "timeline",
+     "title": "2026 Strategic Transactions",
+     "events": [
+      {
+       "date": "Oct-2026",
+       "title": "Renaissance JV Divestment",
+       "detail": "Completed divestment of 10% non-operated interest in Nigerian Renaissance JV to Vaaris for $800 million.",
+       "source": {
+        "doc_id": "NEWS-4",
+        "quote": "TotalEnergies announces that its subsidiary TotalEnergies EP Nigeria (TEPNG) has completed the divestment of its 10% non-operated interest in the Renaissance JV licenses to Vaaris for an aggregate amount of US$ 800 million."
+       }
+      },
+      {
+       "date": "Oct-2026",
+       "title": "SAPETRO Partnership",
+       "detail": "Signed Farm-Out Agreement to sell participating interest in offshore block OPL257 to SAPETRO.",
+       "source": {
+        "doc_id": "NEWS-6",
+        "quote": "TotalEnergies has signed a Farm-Out Agreement to sell to South Atlantic Petroleum Limited (\u201cSAPETRO\u201d) a 40% participating interest in offshore block OPL257, Nigeria."
+       }
+      },
+      {
+       "date": "Nov-2026",
+       "title": "Malaysia Gas Acquisition",
+       "detail": "Signed agreements to acquire operated interest in Lang Lebah and B14 gas fields offshore Sarawak.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "Paris, November 2, 2026 - TotalEnergies announces the signing of agreements with PETRONAS Carigali Sdn Bhd (PCSB), PTTEP and KUFPEC to acquire a 30% operated interest in the Lang Lebah and B14 gas fields, located off the coast of Sarawak, Malaysia."
+       }
+      },
+      {
+       "date": "Nov-2026",
+       "title": "Continental Resources US Gas",
+       "detail": "Signed new agreement with Continental Resources acquiring upstream gas interests in the United States.",
+       "source": {
+        "doc_id": "NEWS-2",
+        "quote": "Paris, November 23, 2026 - TotalEnergies has signed a new agreement with Continental Resources, under which TotalEnergies acquires interests in natural gas upstream assets."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Portfolio optimization",
+       "text": "Active recycling of capital through targeted divestments and value-accretive acquisitions.",
+       "source": {
+        "doc_id": "20F-ITEM5",
+        "quote": "TotalEnergies pursued active management of its upstream portfolio, notably signing an agreement to merge its mature UK North Sea assets with NEO NEXT and selling interests in non\u2011operated projects in Nigeria and Brazil."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Patrick Pouyann\u00e9 serves as Chairman and CEO, leading TotalEnergies since 2014.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "The Board of Directors of TotalEnergies SE, chaired by CEO Patrick Pouyann\u00e9, met on October 28, 2026, to approve the 3rd quarter 2026 financial statements."
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 24,
+  "n_verified": 24,
+  "verified_share": 1.0,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "TotalEnergies SE is a broad energy company that produces and markets energies globally, structured around two main growth pillars: hydrocarbons and electricity.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Diversified segments Operates across Exploration & Production, Integrated LNG, Integrated Power, Refining & Chemicals, and Marketing & Services.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Upstream volume Oil and gas production reached 2.474 Mboe/d in Q3 2026 across global assets.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Low costs Upstream operating costs anchored below $5/boe ($4.7/boe in Q3 2026).",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Power growth Net electricity production reached 48 TWh in 2025, targeting over 60 TWh in 2026.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "Strong balance sheet Gearing ratio reached 9.1% at September 30, 2026.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Payout policy Third interim dividend set at \u20ac0.90/share for fiscal year 2026.",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "$9,097m",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "$8,263m",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "$17,809m",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "$15,390m",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Exploration & Production: 45.5",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Refining & Chemicals: 12.9",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Integrated Power: 12.0",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Integrated LNG: 22.2",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Marketing & Services: 7.4",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b1",
+    "text": "E&P contribution Exploration & Production generated adjusted net operating income of $8,399 million in 2025.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b2",
+    "text": "Downstream resilience Refining & Chemicals and Marketing & Services contributed robust cash flows amid market volatility.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e1",
+    "text": "Renaissance JV Divestment. Completed divestment of 10% non-operated interest in Nigerian Renaissance JV to Vaaris for $800 million.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e2",
+    "text": "SAPETRO Partnership. Signed Farm-Out Agreement to sell participating interest in offshore block OPL257 to SAPETRO.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e3",
+    "text": "Malaysia Gas Acquisition. Signed agreements to acquire operated interest in Lang Lebah and B14 gas fields offshore Sarawak.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e4",
+    "text": "Continental Resources US Gas. Signed new agreement with Continental Resources acquiring upstream gas interests in the United States.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b1",
+    "text": "Portfolio optimization Active recycling of capital through targeted divestments and value-accretive acquisitions.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "Patrick Pouyann\u00e9 serves as Chairman and CEO, leading TotalEnergies since 2014.",
+    "verified": true
+   }
+  ],
+  "problems": [],
+  "rule_violations": [
+   {
+    "rule": "latest_deals",
+    "severity": "warning",
+    "detail": "the most recent releases (last 60 days) are not on the page; a buyer asks about pending deals first: United States: TotalEnergies Expands its Joint Venture with KKR with the Addition of a 700 MW Renewables Portf | United States: TotalEnergies Enters 26 Chevron-Operated Offshore Exploration Blocks, Strengthening the Success"
+   }
+  ],
+  "duplicates": [
+   {
+    "fact": "$8,399 million",
+    "places": [
+     "q3.c2.b1",
+     "q3 chart (same value)"
+    ]
+   }
+  ],
+  "style": []
+ },
+ "profile": {
+  "company": {
+   "name": "TotalEnergies SE",
+   "ticker": "TTE",
+   "sector": "Energy",
+   "one_liner": "Global multi-energy major producing oil, natural gas, LNG, renewables, and electricity."
+  },
+  "fingerprint": {
+   "business_model": "Integrated oil, gas, LNG, and low-carbon power producer and marketer",
+   "revenue_model": "transactional",
+   "customer_type": "mixed",
+   "customer_scale": "thousands",
+   "major_customers": [],
+   "reportable_segments": 5,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Hydrocarbon production (Mboe/d)",
+    "Gearing ratio (%)",
+    "ROACE (%)",
+    "Production costs ($/boe)"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Malaysia offshore gas acquisition, Continental Resources partnership, and EPH flexgen acquisition."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "TotalEnergies SE is a broad energy company that produces and markets energies globally, structured around two main growth pillars: hydrocarbons and electricity.",
+   "description_source": {
+    "doc_id": "20F-ITEM5",
+    "quote": "In 2026, the Company intends to continue implementing its balanced and profitable transition strategy, anchored on its two growth pillars: hydrocarbons and electricity."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Diversified segments",
+       "text": "Operates across Exploration & Production, Integrated LNG, Integrated Power, Refining & Chemicals, and Marketing & Services.",
+       "source": {
+        "doc_id": "20F-ITEM5",
+        "quote": "TotalEnergies\u2019 results are affected by a variety of factors, including changes in crude oil and natural gas prices and refining and marketing margins, all generally expressed in dollars, as well as changes in exchange rates, particularly the value of the euro compared to the dollar."
+       }
+      },
+      {
+       "lead": "Upstream volume",
+       "text": "Oil and gas production reached 2.474 Mboe/d in Q3 2026 across global assets.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Oil & Gas production reached 2.474 Mboe/d in the third quarter, up more than 3% quarter-to-quarter, notably benefiting from a lower impact of the Middle East conflict, limited to only around 5% of the Company\u2019s overall production over the quarter on average."
+       }
+      },
+      {
+       "lead": "Low costs",
+       "text": "Upstream operating costs anchored below $5/boe ($4.7/boe in Q3 2026).",
+       "source": {
+        "doc_id": "ER",
+        "quote": "TotalEnergies once again demonstrates its leadership to control costs, with operating costs of $4.7/boe, anchored below $5/boe."
+       }
+      },
+      {
+       "lead": "Power growth",
+       "text": "Net electricity production reached 48 TWh in 2025, targeting over 60 TWh in 2026.",
+       "source": {
+        "doc_id": "20F-ITEM5",
+        "quote": "Net electricity production reached 48 TWh, up 17% year\u2011on\u2011year, helping reduce the average carbon intensity of all energy products sold to customers (\u201118.5% versus 2015)."
+       }
+      },
+      {
+       "lead": "Strong balance sheet",
+       "text": "Gearing ratio reached 9.1% at September 30, 2026.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Gearing(1) of 9.1% at September 30, 2026 vs. 13.1% at June 30, 2026"
+       }
+      },
+      {
+       "lead": "Payout policy",
+       "text": "Third interim dividend set at \u20ac0.90/share for fiscal year 2026.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "In line with the objective to return 40% of cash flow to shareholders, the Board confirmed a third interim dividend of \u20ac0.90/share for fiscal year 2026, up 5.9% compared to 2025, and it authorized share buybacks for cancellation of $2.5 billion for the fourth quarter as well as for the first quarter 2027.\u201d"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "Historical financial performance (FY2022 - FY2025) in USD millions",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "ebitda"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "fcf"
+    },
+    {
+     "data": "net_debt_to_ebitda"
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Adjusted Net Income",
+     "value": "$9,097m",
+     "basis": "filing",
+     "why": "3Q26 adjusted net income TotalEnergies share",
+     "source": {
+      "doc_id": "ER",
+      "quote": "9,097 6,027 .51% 3,980 Adjusted 20,518 11,750 .75% net income (TotalEnergies share) (1)"
+     }
+    },
+    {
+     "label": "Net Income",
+     "value": "$8,263m",
+     "basis": "filing",
+     "why": "3Q26 net income TotalEnergies share",
+     "source": {
+      "doc_id": "ER",
+      "quote": "8,263 5,438 .52% 3,683 Net 19,511 10,221 .91% income (TotalEnergies share)"
+     }
+    },
+    {
+     "label": "Adjusted EBITDA",
+     "value": "$17,809m",
+     "basis": "filing",
+     "why": "3Q26 adjusted EBITDA",
+     "source": {
+      "doc_id": "ER",
+      "quote": "17,809 13,179 .35% 10,295 Adjusted 43,540 30,489 .43% EBITDA (1)"
+     }
+    },
+    {
+     "label": "Operating CF",
+     "value": "$15,390m",
+     "basis": "filing",
+     "why": "3Q26 cash flow from operating activities",
+     "source": {
+      "doc_id": "ER",
+      "quote": "15,390 10,858 .42% 8,349 Cash 29,609 16,872 .75% flow from operating activities"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Adjusted net operating income by segment",
+   "subtitle": "FY2025 adjusted net operating income (USD millions)",
+   "rationale": "Shows profitability breakdown across upstream, LNG, power, and downstream segments.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2025 Adjusted Net Operating Income by Segment",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Exploration & Production",
+       "value": 45.5,
+       "raw_value": 8399
+      },
+      {
+       "label": "Refining & Chemicals",
+       "value": 12.9,
+       "raw_value": 2378
+      },
+      {
+       "label": "Integrated Power",
+       "value": 12.0,
+       "raw_value": 2215
+      },
+      {
+       "label": "Integrated LNG",
+       "value": 22.2,
+       "raw_value": 4109
+      },
+      {
+       "label": "Marketing & Services",
+       "value": 7.4,
+       "raw_value": 1373
+      }
+     ],
+     "source": {
+      "doc_id": "20F-NOTE-4",
+      "quote": "Adjusted net operating income 8,399 4,109 2,215 2,378 1,373"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "E&P contribution",
+       "text": "Exploration & Production generated adjusted net operating income of $8,399 million in 2025.",
+       "source": {
+        "doc_id": "20F-NOTE-4",
+        "quote": "Adjusted net operating income 8,399 4,109 2,215 2,378 1,373"
+       }
+      },
+      {
+       "lead": "Downstream resilience",
+       "text": "Refining & Chemicals and Marketing & Services contributed robust cash flows amid market volatility.",
+       "source": {
+        "doc_id": "20F-ITEM5",
+        "quote": "In 2025, Downstream adjusted net operating income reached $3.8\u202fbillion, cash flow from operating activities was $6.2 billion and cash flow from operations excluding working capital (CFFO) $6.2\u202fbillion"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "recent_mna",
+   "title": "Recent strategic transactions",
+   "subtitle": "Key M&A, asset sales, and pending agreements (2026)",
+   "rationale": "Highlights active portfolio management and recent expansion in upstream gas and power.",
+   "components": [
+    {
+     "type": "timeline",
+     "title": "2026 Strategic Transactions",
+     "events": [
+      {
+       "date": "Oct-2026",
+       "title": "Renaissance JV Divestment",
+       "detail": "Completed divestment of 10% non-operated interest in Nigerian Renaissance JV to Vaaris for $800 million.",
+       "source": {
+        "doc_id": "NEWS-4",
+        "quote": "TotalEnergies announces that its subsidiary TotalEnergies EP Nigeria (TEPNG) has completed the divestment of its 10% non-operated interest in the Renaissance JV licenses to Vaaris for an aggregate amount of US$ 800 million."
+       }
+      },
+      {
+       "date": "Oct-2026",
+       "title": "SAPETRO Partnership",
+       "detail": "Signed Farm-Out Agreement to sell participating interest in offshore block OPL257 to SAPETRO.",
+       "source": {
+        "doc_id": "NEWS-6",
+        "quote": "TotalEnergies has signed a Farm-Out Agreement to sell to South Atlantic Petroleum Limited (\u201cSAPETRO\u201d) a 40% participating interest in offshore block OPL257, Nigeria."
+       }
+      },
+      {
+       "date": "Nov-2026",
+       "title": "Malaysia Gas Acquisition",
+       "detail": "Signed agreements to acquire operated interest in Lang Lebah and B14 gas fields offshore Sarawak.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "Paris, November 2, 2026 - TotalEnergies announces the signing of agreements with PETRONAS Carigali Sdn Bhd (PCSB), PTTEP and KUFPEC to acquire a 30% operated interest in the Lang Lebah and B14 gas fields, located off the coast of Sarawak, Malaysia."
+       }
+      },
+      {
+       "date": "Nov-2026",
+       "title": "Continental Resources US Gas",
+       "detail": "Signed new agreement with Continental Resources acquiring upstream gas interests in the United States.",
+       "source": {
+        "doc_id": "NEWS-2",
+        "quote": "Paris, November 23, 2026 - TotalEnergies has signed a new agreement with Continental Resources, under which TotalEnergies acquires interests in natural gas upstream assets."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Portfolio optimization",
+       "text": "Active recycling of capital through targeted divestments and value-accretive acquisitions.",
+       "source": {
+        "doc_id": "20F-ITEM5",
+        "quote": "TotalEnergies pursued active management of its upstream portfolio, notably signing an agreement to merge its mature UK North Sea assets with NEO NEXT and selling interests in non\u2011operated projects in Nigeria and Brazil."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Patrick Pouyann\u00e9 serves as Chairman and CEO, leading TotalEnergies since 2014.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "The Board of Directors of TotalEnergies SE, chaired by CEO Patrick Pouyann\u00e9, met on October 28, 2026, to approve the 3rd quarter 2026 financial statements."
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-06",
+  "history": [
+   {
+    "fiscal_year": "FY2022",
+    "period_end": "2022-12-31",
+    "revenue_musd": 280999.0,
+    "ebitda_musd": null,
+    "gross_profit_musd": null,
+    "net_income_musd": 20526.0,
+    "fcf_musd": null,
+    "net_debt_musd": 21235.0,
+    "revenue_growth_pct": 36.5,
+    "gross_margin_pct": null,
+    "ebitda_margin_pct": null,
+    "fcf_margin_pct": null,
+    "operating_income_musd": 50553.0,
+    "cfo_musd": 47367.0,
+    "capex_musd": null,
+    "capex_pct_revenue": null,
+    "dividends_musd": 9986.0,
+    "buybacks_musd": 7711.0,
+    "shareholder_returns_musd": 17697.0,
+    "r_and_d_musd": 762.0,
+    "r_and_d_pct_revenue": 0.3,
+    "net_debt_to_ebitda_x": null
+   },
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-12-31",
+    "revenue_musd": 237128.0,
+    "ebitda_musd": null,
+    "gross_profit_musd": null,
+    "net_income_musd": 21384.0,
+    "fcf_musd": null,
+    "net_debt_musd": 15592.0,
+    "revenue_growth_pct": -15.6,
+    "gross_margin_pct": null,
+    "ebitda_margin_pct": null,
+    "fcf_margin_pct": null,
+    "operating_income_musd": null,
+    "cfo_musd": 40679.0,
+    "capex_musd": null,
+    "capex_pct_revenue": null,
+    "dividends_musd": 7517.0,
+    "buybacks_musd": 9167.0,
+    "shareholder_returns_musd": 16684.0,
+    "r_and_d_musd": 774.0,
+    "r_and_d_pct_revenue": 0.3,
+    "net_debt_to_ebitda_x": null
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-12-31",
+    "revenue_musd": 214550.0,
+    "ebitda_musd": null,
+    "gross_profit_musd": null,
+    "net_income_musd": 15758.0,
+    "fcf_musd": null,
+    "net_debt_musd": 22151.0,
+    "revenue_growth_pct": -9.5,
+    "gross_margin_pct": null,
+    "ebitda_margin_pct": null,
+    "fcf_margin_pct": null,
+    "operating_income_musd": null,
+    "cfo_musd": 30854.0,
+    "capex_musd": null,
+    "capex_pct_revenue": null,
+    "dividends_musd": 7717.0,
+    "buybacks_musd": 7995.0,
+    "shareholder_returns_musd": 15712.0,
+    "r_and_d_musd": 805.0,
+    "r_and_d_pct_revenue": 0.4,
+    "net_debt_to_ebitda_x": null
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-12-31",
+    "revenue_musd": 201196.0,
+    "ebitda_musd": null,
+    "gross_profit_musd": null,
+    "net_income_musd": 13127.0,
+    "fcf_musd": null,
+    "net_debt_musd": 30415.0,
+    "revenue_growth_pct": -6.2,
+    "gross_margin_pct": null,
+    "ebitda_margin_pct": null,
+    "fcf_margin_pct": null,
+    "operating_income_musd": null,
+    "cfo_musd": 27343.0,
+    "capex_musd": null,
+    "capex_pct_revenue": null,
+    "dividends_musd": 8121.0,
+    "buybacks_musd": 7714.0,
+    "shareholder_returns_musd": 15835.0,
+    "r_and_d_musd": 810.0,
+    "r_and_d_pct_revenue": 0.4,
+    "net_debt_to_ebitda_x": null
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 225527.8,
+    "growth_pct": 23.7,
+    "n_analysts": 14
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 210967.4,
+    "growth_pct": -6.5,
+    "n_analysts": 13
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": -10.5,
+   "latest_ebitda_margin_pct": null,
+   "net_debt_to_ebitda_x": 0.52
+  },
+  "market": {
+   "name": "TotalEnergies SE",
+   "market_cap_musd": 191283.3,
+   "enterprise_value_musd": 222544.1,
+   "ev_to_ebitda_x": 4.578,
+   "ev_to_revenue_x": 1.038,
+   "trailing_pe_x": 8.72455,
+   "employees": 94847,
+   "hq": "Courbevoie, France",
+   "sector": "Energy",
+   "industry": "Oil & Gas Integrated",
+   "website": "https://totalenergies.com",
+   "pct_held_insiders": 0.08854,
+   "pct_held_institutions": 0.57504004
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-06",
+  "officers": [
+   {
+    "name": "Mr. Patrick  Pouyanne",
+    "title": "Chairman & CEO",
+    "age": 62,
+    "yearBorn": 1963
+   },
+   {
+    "name": "Mr. Jean-Pierre  Sbraire",
+    "title": "Chief Financial Officer",
+    "age": 60,
+    "yearBorn": 1965
+   },
+   {
+    "name": "Ms. Marie-No\u00eblle  Semeria",
+    "title": "Senior VP & Group CTO",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Renaud  Lions",
+    "title": "Senior Vice President of Investor Relations",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Emmanuelle  Gu\u00e9gan",
+    "title": "President of Marketing & Services",
+    "age": 54,
+    "yearBorn": 1971
+   },
+   {
+    "name": "Ms. Catherine  Remy",
+    "title": "President of People & Social Engagement",
+    "age": 47,
+    "yearBorn": 1978
+   },
+   {
+    "name": "Mr. Martin  Deffontaines",
+    "title": "Senior Vice President of Talent Management",
+    "age": 60,
+    "yearBorn": 1965
+   },
+   {
+    "name": "Mr. Stephane  Michel",
+    "title": "President of Gas, Renewables & Power",
+    "age": 52,
+    "yearBorn": 1973
+   },
+   {
+    "name": "Mr. Laurent  Vivier",
+    "title": "Senior Vice President of Middle East & North Africa - Exploration and Production",
+    "age": 55,
+    "yearBorn": 1970
+   },
+   {
+    "name": "Ms. Namita  Shah",
+    "title": "President of Asia & One Tech",
+    "age": 57,
+    "yearBorn": 1968
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Amundi",
+    "pct_held": 0.0806,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.0252,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Capital International Investors",
+    "pct_held": 0.0195,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Capital World Investors",
+    "pct_held": 0.0189,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Deutsche Bank AG",
+    "pct_held": 0.0176,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "JPMORGAN CHASE & CO",
+    "pct_held": 0.016900001,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "NORGES BANK",
+    "pct_held": 0.0162,
+    "date_reported": "2026-06-30 00:00:00"
+   },
+   {
+    "holder": "Wellington Management Group, LLP",
+    "pct_held": 0.0135,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Price (T.Rowe) Associates Inc",
+    "pct_held": 0.012999999,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "LBP AM SA",
+    "pct_held": 0.012200001,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.08854,
+  "pct_held_institutions": 0.57504004,
+  "business_summary": "TotalEnergies SE, an integrated energy company, produces and markets oil and biofuels, natural gas, biogas and low-carbon hydrogen, renewables, and electricity in France, the United States, Europe, Africa, and internationally. It operates through Exploration & Production, Integrated LNG, Integrated Power, Refining & Chemicals, and Marketing & Services segments. The Exploration & Production segment engages in the activities of exploration and production of oil and natural gas, as well as carbon storage. The Integrated LNG segment is involved in the upstream and midstream LNG activities, as well as biogas and synthetic methane activities, as well as gas trading. The Integrated Power segment engages in the generation, storage, electricity trading, and B2B-B2C distribution of gas and electricity. The Refining & Chemicals segment is involved in the industrial hub activities comprising the activities of refining, petrochemicals and specialty chemicals. This segment also includes the activities of oil supply, trading and marine shipping, as well as hydrogen activities. The Marketing & Services segment engages in the marketing activities in the field of petroleum products, as well as corresponding supply and logistics activities. The company was formerly known as TOTAL SE and changed its name to TotalEnergies SE in June 2021. TotalEnergies SE was incorporated in 1924 and is headquartered in Courbevoie, France."
+ },
+ "documents": {
+  "20F-ITEM4": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Item 4 - Information on the company (cross-reference only)"
+  },
+  "20F-ITEM5": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Item 5 - Operating and financial review"
+  },
+  "20F-ITEM3": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Item 3 - Key information and risk factors (cross-reference only)"
+  },
+  "20F-ITEM7": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Item 7 - Major shareholders (cross-reference only)"
+  },
+  "20F-NOTE-3": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 3 - Changes in TotalEnergies' perimeter"
+  },
+  "20F-NOTE-4": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 4 - Business segment information"
+  },
+  "20F-NOTE-5": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 5 - Segment Information by geographical area"
+  },
+  "20F-NOTE-6": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 6 - Main items related to operating activities"
+  },
+  "20F-NOTE-7": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 7 - Other items from operating activities"
+  },
+  "20F-NOTE-8": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 8 - Intangible and tangible assets"
+  },
+  "20F-NOTE-9": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 9 - Equity affiliates, other investments and related parties"
+  },
+  "20F-NOTE-10": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 10 - Shareholders' equity and share-based payments"
+  },
+  "20F-NOTE-11": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 11 - Payroll, staff and employee benefits obligations"
+  },
+  "20F-NOTE-12": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 12 - Income taxes"
+  },
+  "20F-NOTE-13": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 13 - Provisions and other non-current liabilities"
+  },
+  "20F-NOTE-14": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 14 - Off balance sheet commitments and lease contracts"
+  },
+  "20F-NOTE-15": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 15 - Financial assets and liabilities analysis per instrument class and strategy"
+  },
+  "20F-NOTE-16": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 16 - Financial structure and financial costs"
+  },
+  "20F-NOTE-17": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 17 - Financial instruments related to commodity contracts"
+  },
+  "20F-NOTE-19": {
+   "form": "20-F",
+   "date": "2026-03-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+   "period": "2025-12-31",
+   "title": "20-F Note 19 - Consolidation scope"
+  },
+  "ER": {
+   "form": "6-K (Ex. 99)",
+   "date": "2026-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926120831/tm2628570d1_6k.htm",
+   "title": "Latest results release (6-K)"
+  },
+  "NEWS-1": {
+   "form": "6-K EX-99.2 (press release)",
+   "date": "2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926133120/tm2630845d1_6k.htm",
+   "title": "News: Malaysia: TotalEnergies Signs Agreements to Acquire Operated Interest in Two Major Offshore Gas Fields"
+  },
+  "NEWS-2": {
+   "form": "6-K EX-99.12 (press release)",
+   "date": "2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926133120/tm2630845d1_6k.htm",
+   "title": "News: United States: TotalEnergies Strengthens its Partnership with Continental Resources to Develop its Gas Production"
+  },
+  "NEWS-3": {
+   "form": "6-K EX-99.2 (press release)",
+   "date": "2026-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926120831/tm2628570d1_6k.htm",
+   "title": "News: United States: TotalEnergies Expands its Joint Venture with KKR with the Addition of a 700 MW Renewables Portfolio Paris, October 12, 2026 - TotalEnergies and KKR, a leading global investment firm, today announced the si"
+  },
+  "NEWS-4": {
+   "form": "6-K EX-99.5 (press release)",
+   "date": "2026-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926120831/tm2628570d1_6k.htm",
+   "title": "News: Nigeria: TotalEnergies Completes the Divestment of its Oil Interest in Renaissance JV (formerly SPDC) Paris, October 27, 2026 - TotalEnergies announces that its subsidiary TotalEnergies EP Nigeria (TEPNG) has completed t"
+  },
+  "NEWS-5": {
+   "form": "6-K EX-99.8 (press release)",
+   "date": "2026-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926120831/tm2628570d1_6k.htm",
+   "title": "News: United States: TotalEnergies Enters 26 Chevron-Operated Offshore Exploration Blocks, Strengthening the Successful U.S. Partnership Between Both Companies Paris, October 28, 2026 - TotalEnergies announces the acquisition "
+  },
+  "NEWS-6": {
+   "form": "6-K EX-99.11 (press release)",
+   "date": "2026-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926120831/tm2628570d1_6k.htm",
+   "title": "News: Nigeria: TotalEnergies Strengthens Its Partnership with SAPETRO to Support the Fast Development of OPL257 Paris, October 30, 2026 - TotalEnergies has signed a Farm-Out Agreement to sell to South Atlantic Petroleum Limite"
+  },
+  "NEWS-7": {
+   "form": "6-K EX-99.3 (press release)",
+   "date": "2026-10-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_6k.htm",
+   "title": "News: Namibia: TotalEnergies Completes its entry as Operator into PEL83 license, holding the giant Mopane discovery Paris, September 3, 2026 - TotalEnergies announces the completion of the transaction concluded with Galp in De"
+  },
+  "NEWS-8": {
+   "form": "6-K EX-99.4 (press release)",
+   "date": "2026-10-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_6k.htm",
+   "title": "News: Papua New Guinea: TotalEnergies Takes Decisive Steps Towards Final Investment Decision on Papua LNG Paris, September 7, 2026 - TotalEnergies announces that Papua LNG has achieved major contractual and commercial mileston"
+  },
+  "NEWS-9": {
+   "form": "6-K EX-99.7 (press release)",
+   "date": "2026-10-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_6k.htm",
+   "title": "News: Plastics Recycling: TotalEnergies Becomes the Sole Owner of the Grandpuits Advanced Plastics Recycling Plant Paris, September 11, 2026 - As part of the restructuring of Plastic Energy\u2019s shareholding, TotalEnergies agreed"
+  },
+  "NEWS-10": {
+   "form": "6-K EX-99.1 (press release)",
+   "date": "2026-09-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926104017/tm2624348d1_6k.htm",
+   "title": "News: Renewables in Europe: TotalEnergies Acquires Shell\u2019s Renewables Business"
+  },
+  "NEWS-11": {
+   "form": "6-K EX-99.1 (press release)",
+   "date": "2026-08-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926089374/tm2621809d1_6k.htm",
+   "title": "News: Malaysia: TotalEnergies Divests its Minority Non-Operated Interest in Marjoram Gas Field Paris, July 2 nd, 2026 - TotalEnergies announces the divestment to INPEX of its 85% interest in Block 2E offshore Malaysia, represe"
+  },
+  "NEWS-12": {
+   "form": "6-K EX-99.4 (press release)",
+   "date": "2026-08-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926089374/tm2621809d1_6k.htm",
+   "title": "News: Renewables: TotalEnergies Divests its Distributed Solar Generation Activities in Europe Paris, July 9, 2026 - In line with its strategy to refocus its renewable development on large utility-scale solar and wind farms in "
+  },
+  "NEWS-13": {
+   "form": "6-K EX-99.1 (press release)",
+   "date": "2026-05-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926054533/tm2613468d1_6k.htm",
+   "title": "News: TotalEnergies and Masdar to form $2.2 billion Joint Venture to Accelerate Renewable Energy Growth in Asia agreement to merge onshore renewable activities in nine countries across Asia"
+  },
+  "NEWS-14": {
+   "form": "6-K EX-99.9 (press release)",
+   "date": "2026-05-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926054533/tm2613468d1_6k.htm",
+   "title": "News: Europe: TotalEnergies finalizes the acquisition of 50% of a portfolio of flexible power generation assets from EPH Paris, April 29, 2026 - TotalEnergies announces the completion of the acquisition agreed on 16 November 2"
+  },
+  "NEWS-15": {
+   "form": "6-K EX-99.1 (press release)",
+   "date": "2026-04-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926038150/tm2610724d1_6k.htm",
+   "title": "News: Electricity: TotalEnergies partners with AllianzGI to develop 800 MW of battery storage projects in Germany is selling to Allianz 50% of its stake in 11 battery storage projects currently under construction"
+  },
+  "NEWS-16": {
+   "form": "6-K EX-99.3 (press release)",
+   "date": "2026-04-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926038150/tm2610724d1_6k.htm",
+   "title": "News: Tilenga Project: TotalEnergies Publishes Independent Assessment of the Land Acquisition Program in Uganda Paris, March 6, 2026 - TotalEnergies, operator of the Tilenga Project in Uganda through its affiliate TotalEnergie"
+  }
+ },
+ "kpi_mode": "sector",
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Mopane discovery"
+   },
+   "result_chars": 6301
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 2,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q3.c1: quote not found in 20F-NOTE-4: 'Adjusted net operating income: Exploration & Production 8,399; Integrated LNG 4,'\n- q4.c1.e3: number '15,000' not found in source or data\n- RULE latest_deals (warning): the most recent releases (last 60 days) are not on the page; a buyer asks about pending deals first: Malaysia: TotalEnergies Signs Agreements to Acquire Operated Interest in Two Major Offshore Gas Fields | United States: TotalEnergies Strengthens its Partnership with Continental Resources to Develop its Gas Product | United States: TotalEnergies Expands its Joint Venture with KKR with the Addition of a 700 MW Renewables Portf | United States: TotalEnergies Enters 26 Chevron-Operated Offshore Exploration Blocks, Strengthening the Success\n- DUPLICATE: '40%' appears in q1.c1.b6, q4.c1.e2; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '$191.3bn' appears in q2.tile1, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '$222.5bn' appears in q2.tile2, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '4.58x' appears in q2.tile3, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q1.c1.b2: 22 words (max 20); tighten it\n- STYLE: q1.c1.b4: 25 words (max 20); tighten it\n- STYLE: q1.c1.b5: 21 words (max 20); tighten it\n- STYLE: q1.c1.b6: 22 words (max 20); tighten it"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 7,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q2.tile1: quote not found in ER: 'Cash 30.6 20.671 .48% flow from operations excluding working capital (CFFO)(1)'\n- q2.tile1: number '$30.6bn' not found in source or data\n- q2.tile3: quote not found in ER: 'Adjusted 17.8 13.2 +35% EBITDA(1) (B$)'\n- q2.tile3: number '$17.8bn' not found in source or data\n- q2.tile4: quote not found in ER: 'Net 11.204 14.645 -23% investments (1)'\n- q2.tile4: number '$11.2bn' not found in source or data\n- q4.c1.e2: number '26' not found in source or data\n- RULE latest_deals (warning): the most recent releases (last 60 days) are not on the page; a buyer asks about pending deals first: Nigeria: TotalEnergies Completes the Divestment of its Oil Interest in Renaissance JV (formerly SPDC) Paris, O | Nigeria: TotalEnergies Strengthens Its Partnership with SAPETRO to Support the Fast Development of OPL257 Pari"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q3 uses only 29% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\n- Q4 uses only 44% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 0,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 5,
+ "submissions": 4,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9167025862068966,
+   "natural_fill": 0.64
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9708512931034483,
+   "natural_fill": 0.971
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.29310344827586204,
+   "natural_fill": 0.293
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.43550646551724137,
+   "natural_fill": 0.436
+  }
+ ],
+ "usage": {
+  "input_tokens": 163933,
+  "output_tokens": 12322,
+  "calls": 5,
+  "cached_calls": 0
+ },
+ "seconds": 46.5
+}

@@ -1,0 +1,89 @@
+11. COMMITMENTS AND CONTINGENCIES
+
+Legal Matters
+
+From time to time, various lawsuits, claims, and proceedings have been, and may 
+in the future be, instituted or asserted against the Company, including those 
+pertaining to patent infringement, intellectual property, securities litigation,
+environmental hazards, product liability and warranty, safety and health, 
+employment, and contractual matters.
+
+The semiconductor industry is characterized by vigorous protection and pursuit 
+of intellectual property rights. From time to time, third parties have asserted 
+and may in the future assert patent, copyright, trademark, and other 
+intellectual property rights to technologies that are important to the Company’s
+business and have demanded and may in the future demand that the Company license
+their technology. The outcome of any such litigation cannot be predicted with 
+certainty and some such lawsuits, claims, or proceedings may be disposed of 
+unfavorably to the Company. Generally speaking, intellectual property disputes 
+often have a risk of injunctive relief, which, if imposed against the Company, 
+could materially and adversely affect the
+
+Company’s financial condition or results of operations. From time to time the 
+Company may also be involved in legal proceedings in the ordinary course of 
+business.
+
+The Company monitors the status of legal proceedings and other contingencies on 
+an ongoing basis to assess whether loss contingencies should be recognized and 
+disclosed in its financial statements and footnotes. Other than as described 
+below, the Company does not believe there are any pending legal proceedings that
+are at least reasonably possible to result in a material loss.
+
+On March 4, 2025, the Company and certain former officers were named in a 
+putative class action lawsuit filed in the United States District Court for the 
+Central District of California (the “Court”). The complaint, as amended, alleges
+violations of federal securities laws arising out of alleged misstatements or 
+omissions by the Company during the alleged class period and seeks, among other 
+things, damages and attorneys’ fees and costs on behalf of the putative class. 
+On May 6, 2026, the Court denied the Company’s motion to dismiss the amended 
+complaint. In addition to the aforementioned putative class action lawsuit, in 
+April 2025, the Company and certain of its directors and former officers were 
+named in three derivative action lawsuits filed in the Court. Each of the 
+derivative actions was brought on behalf of the Company by a putative 
+stockholder alleging, among other things, breaches of fiduciary duties and 
+violations of federal securities laws. The complaints seek, among other things, 
+damages and attorneys’ fees and costs. While the Company is unable to determine 
+the ultimate outcome of these suits, the Company believes it has substantial 
+defenses and intends to vigorously oppose the suits.
+
+On June 20, 2025, Denso Corporation filed patent infringement litigation against
+the Company in the U.S. (United States District Court for the Central District 
+of California) and on June 20, 2025 and October 31, 2025, Denso Corporation 
+filed patent infringement litigation against the Company in Japan (Civil 
+Division of the Osaka District Court). Denso alleged that the Company had and 
+was willfully infringing Denso’s U.S. patent (7,758,979) and Japanese patents 
+(JP5190841 and JP5966199), each relating to piezoelectric thin film. During 
+fiscal 2026, the Company settled the Denso Corporation litigation and recorded 
+an immaterial charge to the Company’s financial statements.
+
+In addition to the above matter, the Company is engaged in various legal actions
+in the normal course of business and, while there can be no assurances, the 
+Company believes the outcome of such pending legal actions will not have, 
+individually or in the aggregate, a material adverse effect on its business or 
+financial statements. The Company’s aggregate accrual for legal contingencies 
+was not material as of October 2, 2026 and October 3, 2025.
+
+Purchase Commitments
+
+The Company purchases materials primarily pursuant to individual purchase 
+orders, some of which have underlying master purchase agreements. Some of these 
+purchase commitments are cancelable, and some are non-cancelable, depending on 
+the terms with each individual supplier. In the event of cancellation, the 
+Company may be required to pay costs incurred through the date of cancellation 
+or other fees. When cancellation would result in incurring costs or other fees, 
+the Company has historically sought to negotiate amended terms to the original 
+agreements and orders to limit such exposure. As such, the Company believes that
+purchase commitments as of any particular date may not be a reliable indicator 
+of future liabilities.
+
+The Company maintains certain minimum purchase commitments under long-term 
+capacity reservation agreements primarily with foundries for the purchase of 
+wafers. Under these agreements, the Company has agreed to pay a combination of 
+refundable deposits and prepayments to the suppliers in exchange for reserved 
+manufacturing production capacity over the term of the agreements. As of October
+2, 2026, deposits and prepayments under the long-term capacity reservation 
+agreements were $68.5 million, with $37.7 million recorded within other current 
+assets and $30.8 million recorded within other long-term assets. As of October 
+3, 2025, deposits and prepayments under the long-term capacity reservation 
+agreements were $26.4 million, with $7.7 million recorded within other current 
+assets and $18.7 million recorded within other long-term assets.

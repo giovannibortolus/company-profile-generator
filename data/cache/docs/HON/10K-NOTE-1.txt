@@ -1,0 +1,459 @@
+SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES
+
+ACCOUNTING PRINCIPLES
+
+The financial statements and accompanying notes are prepared in accordance with 
+accounting principles generally accepted in the United States of America. The 
+following is a description of Honeywell’s significant accounting policies.
+
+PRINCIPLES OF CONSOLIDATION
+
+The Consolidated Financial Statements include the accounts of Honeywell 
+International Inc. and all of its subsidiaries and entities in which a 
+controlling interest is maintained. The Company's consolidation policy requires 
+equity investments that the Company exercises significant influence over, but 
+does not control the investee and are not the primary beneficiary of the 
+investee’s activities, to be accounted for using the equity method. Investments 
+through which the Company is not able to exercise significant influence over the
+investee and which the Company does not have readily determinable fair values 
+are accounted for under the cost method. All intercompany transactions and 
+balances are eliminated in consolidation.
+
+USE OF ESTIMATES
+
+In preparation of the consolidated financial statements in accordance with 
+generally accepted accounting principles, the Company makes certain estimates 
+and assumptions in determining the amounts reflected in the financial statements
+and the related notes. Actual results could differ from those estimates.
+
+RECLASSIFICATIONS
+
+Certain prior year amounts are reclassified to conform to the current year 
+presentation. This includes the separate disclosure of changes in Income taxes 
+within operating activities on the Consolidated Statement of Cash Flows and the 
+reclassification of Insurance recoveries for asbestos-related liabilities into 
+Other assets on the Consolidated Balance Sheet.
+
+On October 30, 2025, the Company completed the spin-off of its Advanced 
+Materials business into an independent, publicly traded company named Solstice 
+Advanced Materials, Inc. (Solstice). Results of operations, financial position, 
+and cash flows for the Advanced Materials business are reported as discontinued 
+operations for all periods presented. Unless otherwise noted, information in 
+these notes to consolidated financial statements relates to continuing 
+operations.
+
+RECENT ACCOUNTING PRONOUNCEMENTS
+
+The Company considers the applicability and impact of all Accounting Standards 
+Updates (ASUs) issued by the Financial Accounting Standards Board (FASB). ASUs 
+not listed below were assessed and determined to be either not applicable or are
+expected to have minimal impact on the Company's Consolidated Financial 
+Statements.
+
+In September 2025, the FASB issued ASU 2025-06, Intangibles - Goodwill and Other
+- Internal-Use Software (Subtopic 350-40): Targeted Improvements to the 
+Accounting for Internal-Use Software, which modernizes the accounting for 
+internal-use software costs by removing all references to prescriptive and 
+sequential software development stages. The new standard requires entities to 
+consider whether significant development uncertainty has been resolved before 
+starting to capitalize software costs and aligns disclosure requirements with 
+Accounting Standard Codification (ASC) 360, Property, Plant, and Equipment. The 
+ASU is effective for annual and interim reporting periods beginning after 
+December 15, 2027, and can be applied prospectively, retrospectively, or using a
+modified transition method, with early adoption permitted. The Company is 
+currently evaluating the impacts of this guidance on the Company's Consolidated 
+Financial Statements.
+
+In November 2024, the FASB issued ASU 2024-03, Income Statement - Reporting 
+Comprehensive Income - Expense Disaggregation Disclosures (Subtopic 220-40): 
+Disaggregation of Income Statement Expenses, which requires companies to 
+disclose additional information about the types of expenses in commonly 
+presented expense captions. The new standard requires tabular disclosure of 
+specified natural expenses in certain expense captions, a qualitative 
+description of amounts that are not separately disaggregated, and disclosure of 
+the Company's definition and total amount of selling expenses. The ASU should be
+applied prospectively for annual reporting periods beginning after December 15, 
+2026, with retrospective application and early adoption permitted. The Company 
+is currently evaluating the impacts of this guidance on the Company's 
+Consolidated Financial Statements.
+
+In December 2023, the FASB issued ASU 2023-09, Income Taxes (Topic 740): 
+Improvements to Income Taxes Disclosures, which requires greater disaggregation 
+of income tax disclosures. The new standard requires additional information to 
+be disclosed annually with respect to the income tax rate reconciliation and 
+income taxes paid disaggregated by jurisdiction. This ASU should be
+
+applied prospectively for fiscal years beginning after December 15, 2024, with 
+retrospective application permitted. The Company adopted this guidance on a 
+prospective basis for annual disclosures for the year ended December 31, 2025. 
+The adoption of this standard did not have a material impact on the Company’s 
+Consolidated Financial Statements.
+
+RESEARCH AND DEVELOPMENT
+
+Research and development costs for projects are expensed as incurred, unless 
+these costs relate to contracts with customers where the Company receives 
+reimbursements. Costs related to contracts with customers for customer-sponsored
+research and development projects are included as a contract cost and included 
+in Cost of products and services sold when revenue from such contracts is 
+recognized, consistent with the Company's sales recognition policies.
+
+CASH AND CASH EQUIVALENTS
+
+Cash and cash equivalents include cash on hand and highly liquid investments 
+having an original maturity of three months or less.
+
+INVENTORIES
+
+Inventories are stated at the lower of cost or net realizable value, with cost 
+determined on a first-in, first-out basis. Carrying value adjustments for 
+inventory obsolescence is equal to the difference between the cost and net 
+realizable value. Net realizable value is the estimated selling price in the 
+ordinary course of business, less reasonably predictable costs of completion, 
+disposal, and transportation. Items capable of being sold, including as spare 
+parts, are classified as finished goods.
+
+PROPERTY, PLANT AND EQUIPMENT
+
+Property, plant and equipment are recorded at cost, including any asset 
+retirement obligations, less accumulated depreciation. For financial reporting, 
+the straight-line method of depreciation is used over the estimated useful lives
+of 10 to 50 years for buildings and improvements and three to 16 years for 
+machinery and equipment. Recognition of the fair value of obligations associated
+with the retirement of tangible long-lived assets is required when there is a 
+legal obligation to incur such costs. Upon initial recognition of a liability, 
+the cost is capitalized as part of the related long-lived asset and depreciated 
+over the corresponding asset’s useful life.
+
+GOODWILL AND INDEFINITE-LIVED INTANGIBLE ASSETS
+
+The Company recognizes goodwill and indefinite-lived intangible asset balances 
+in conjunction with business combinations, with amounts being recorded at their 
+respective fair values upon the closing of a transaction. Subsequent to the 
+closing of a business combination, the Company evaluates and books adjustments, 
+as applicable, to the preliminary amounts recorded over the relevant measurement
+period, which is not to exceed one year from the acquisition date.
+
+Goodwill and indefinite-lived intangible assets are subject to impairment 
+testing annually as of the first day of the fourth quarter, or if a triggering 
+event occurs or changes in circumstances indicate that the carrying amount may 
+not be fully recoverable. This testing compares carrying values to fair values 
+and, when appropriate, the carrying value of these assets is reduced to fair 
+value, not to exceed the carrying value of goodwill. The Company completed its 
+annual goodwill impairment test as of the first day of the fourth quarter and 
+determined there was no goodwill impairment and an indefinite-lived intangible 
+impairment of $44 million as of that date. As described in Note 2 Acquisitions, 
+Divestitures, and Discontinued Operations, the Company performed an additional 
+evaluation as of December 31, 2025 upon the Productivity Solutions and Services 
+and Warehouse and Workflow Solutions businesses classification to assets held 
+for sale which resulted in a goodwill impairment of $724 million.
+
+DEFINITE-LIVED INTANGIBLE ASSETS
+
+The Company recognizes definite-lived intangible asset balances in conjunction 
+with business combinations, with amounts being recorded at their respective fair
+values upon the closing of a transaction. Subsequent to the closing of a 
+business combination, the Company evaluates and books adjustments, as 
+applicable, to the preliminary amounts recorded over the relevant measurement 
+period, which is not to exceed one year from the acquisition date.
+
+Definite-lived intangible assets consist of customer relationships, patents and 
+technology, trademarks, and other intangibles and are amortized over their 
+estimated useful lives, ranging from one to 20 years.
+
+CAPITALIZED SOFTWARE
+
+The Company capitalizes costs of software developed or obtained for internal use
+during the application development stage of a project and amortizes those costs 
+using the straight-line method over the expected useful life of the software, 
+not to exceed seven years. Costs incurred during the preliminary and 
+post-implementation stages are expensed as incurred. Development costs for 
+software held for sale are capitalized once a project has reached the point of 
+technological feasibility. Completed projects are amortized after reaching the 
+point of general availability using the straight-line method based on the 
+expected useful life, not to exceed seven years. At each balance sheet date, or 
+earlier if an indicator of an impairment exists, the Company evaluates the 
+recoverability of unamortized capitalized software costs based on estimated 
+future undiscounted revenues net of estimated related costs over the remaining 
+amortization period. Capitalized software held for internal use and held for 
+sale is included in Other assets in the Consolidated Balance Sheet.
+
+FOREIGN CURRENCY TRANSLATION
+
+Assets and liabilities of subsidiaries operating outside the United States with 
+a functional currency other than the U.S. dollar are translated into U.S. 
+dollars using year-end exchange rates. Sales, costs, and expenses are translated
+at the average exchange rates in effect during the year. Foreign currency 
+translation gains and losses are included as a component of Accumulated other 
+comprehensive loss. For subsidiaries operating in highly inflationary 
+environments, inventories and property, plant and equipment, including related 
+expenses, are remeasured at the exchange rate in effect on the date the assets 
+were acquired, while monetary assets and liabilities are remeasured at year-end 
+exchange rates. Remeasurement adjustments for these subsidiaries are included in
+earnings.
+
+DERIVATIVE FINANCIAL INSTRUMENTS
+
+All derivative financial instruments are recorded on the balance sheet as assets
+or liabilities and measured at fair value. For derivatives designated as hedges 
+of the fair value of assets or liabilities, the changes in fair values of both 
+the derivatives and the hedged items are recorded in current earnings. For 
+derivatives designated as cash flow hedges, the changes in fair value of the 
+derivatives are recorded in Accumulated other comprehensive loss and 
+subsequently recognized in earnings when the hedged items impact earnings.
+
+Derivative financial instruments designated as hedges must be designated and 
+effective as a hedge of the identified risk exposure at the inception of the 
+contract. Changes in fair value of the derivative contract must be highly 
+correlated with changes in fair value of the underlying hedged item at inception
+and over the life of the hedge contract. Cash flows of such derivative financial
+instruments are classified consistent with the underlying hedged item. The 
+Company elected to exclude the time value of the derivatives (i.e., the forward 
+points) from the assessment of hedge effectiveness and to recognize the initial 
+value of the excluded component in earnings using the amortization approach. For
+derivative instruments that are designated and qualify as a net investment 
+hedge, the gain or loss is reported as a component of Other comprehensive income
+(loss) and recorded in Accumulated other comprehensive loss. The gain or loss 
+will be subsequently reclassified into earnings when the hedged net investment 
+is either sold or substantially liquidated.
+
+LEASES
+
+At the inception of a contract, the Company assesses whether the contract is, or
+contains, a lease. The assessment is based on (i) whether the contract involves 
+the use of a distinct identified asset, (ii) whether the Company obtains the 
+right to substantially all the economic benefit from the use of the asset 
+throughout the period, and (iii) whether the Company has the right to direct the
+use of the asset.
+
+All significant lease arrangements are generally recognized at lease 
+commencement. Operating lease right-of-use (ROU) assets and lease liabilities 
+are recognized at commencement. An ROU asset and corresponding lease liability 
+are not recorded for leases with an initial term of 12 months or less 
+(short-term leases); however, lease expense for these leases is recognized as 
+incurred over the lease term.
+
+ROU assets represent the Company's right to use an underlying asset during the 
+reasonably certain lease term, and lease liabilities represent the obligation to
+make lease payments arising from the lease. The Company's lease terms may 
+include options to extend or terminate the lease when it is reasonably certain 
+that the Company will exercise that option.
+
+Operating lease ROU assets and liabilities are recognized at commencement date 
+based on the present value of lease payments over the lease term. Lease payments
+may be fixed or variable, however, only fixed payments or in-substance fixed 
+payments are included in determining the lease liability. Variable lease 
+payments are recognized in operating expenses in the period in which the 
+obligation for those payments are incurred. The operating lease ROU asset also 
+includes any lease payments related to initial direct costs and prepayments and 
+excludes lease incentives. Lease expense is recognized on a straight-line basis 
+over the lease term. The Company has lease agreements with lease and non-lease 
+components, which are generally accounted for separately.
+
+The Company primarily uses its incremental borrowing rate, which is based on the
+information available at the lease commencement date, in determining the present
+value of the lease payments. In determining the borrowing rate, the Company 
+considers the lease term, secured incremental borrowing rate, and for leases 
+denominated in a currency different than the U.S. dollar, the collateralized 
+borrowing rate in the foreign currency using the U.S. dollar and foreign 
+currency swap spread, when available.
+
+PENSION BENEFITS
+
+The Company presents net periodic pension costs by disaggregating the service 
+cost component of such costs and reports those costs in the same line item or 
+items in the Consolidated Statement of Operations as other compensation costs 
+arising from services rendered by the pertinent employees during the period. The
+other non-service components of such costs are required to be presented 
+separately from the service cost component.
+
+The Company records the service cost component of Pension ongoing (income) 
+expense in Cost of products and services sold, Research and development 
+expenses, and Selling, general and administrative expenses. The remaining 
+components of costs within Pension ongoing (income) expense, primarily interest 
+costs and assumed return on plan assets, are recorded in Other (income) expense.
+The Company recognizes net actuarial gains or losses in excess of 10% of the 
+greater of the fair value of plan assets or the plan's projected benefit 
+obligation (the corridor) annually in the fourth quarter each year (MTM 
+Adjustment). The MTM Adjustment is also reported in Other (income) expense.
+
+SUPPLY CHAIN FINANCING
+
+The Company maintains agreements with third-party financial institutions that 
+offer voluntary supply chain financing (SCF) programs to suppliers. The SCF 
+programs enable suppliers, at their sole discretion, to sell their receivables 
+to third-party financial institutions in order to receive payment on receivables
+earlier than the negotiated commercial terms between suppliers and the Company. 
+Supplier sale of receivables to third-party financial institutions is on terms 
+negotiated between the supplier and the respective third-party financial 
+institution. The Company agrees on commercial terms for the goods and services 
+procured from suppliers, including prices, quantities, and payment terms, which 
+normally range between 60 and 120 days, regardless of whether the supplier 
+elects to participate in the SCF programs. A supplier's voluntary participation 
+in the SCF programs has no bearing on the Company's payment terms and the 
+Company has no economic interest in a supplier’s decision to participate in the 
+SCF programs. The Company agrees to pay participating third-party financial 
+institutions the stated amounts of confirmed invoices from suppliers on the 
+original maturity dates of the invoices.
+
+Amounts outstanding related to SCF programs are included in Accounts payable in 
+the Consolidated Balance Sheet. The impact of these programs is not material to 
+the Company's overall liquidity. The following table summarizes the Company's 
+outstanding obligations confirmed as valid related to the SCF programs for the 
+years ended December 31, 2025, and 2024:
+
+ 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────────────────
+ Confirmed obligations outstanding at the beginning of the year $ 
+1,150 $ 1,112
+ Invoices confirmed during the year 
+3,115 3,098
+ Less: Confirmed invoices paid during the year 
+3,124 3,060
+ Confirmed obligations outstanding at the end of the year $ 
+1,141 $ 1,150
+
+SALES RECOGNITION
+
+Product and service sales are recognized when or as the Company transfers 
+control of the promised products or services to its customers. Revenue is 
+measured as the amount of consideration the Company expects to receive in 
+exchange for transferring goods or providing services. Service sales, 
+principally representing repair, maintenance, and engineering activities, are 
+recognized over the contractual period or as services are rendered. Sales under 
+long-term contracts with performance obligations satisfied over time are 
+recognized using either an input or output method. The Company recognizes 
+revenue over time as the Company performs on these contracts because of the 
+continuous transfer of control to the customer. With control transferring over 
+time, revenue is recognized based on the extent of progress towards completion 
+of the performance obligation. The Company generally uses the cost-to-cost input
+method of progress for contracts because it best depicts the transfer of control
+to the customer that occurs as the Company incurs costs. Under the cost-to-cost 
+input method, the extent of progress towards completion is measured based on the
+proportion of costs incurred to date to the total estimated costs at completion 
+of the performance obligation. The Company reviews its cost estimates on 
+significant contracts on a periodic basis, or when circumstances change and 
+warrant a modification to a previous estimate. Cost estimates are largely based 
+on negotiated or estimated purchase contract terms, historical performance 
+trends, and other economic projections. Significant factors that influence these
+estimates include inflationary trends, technical and schedule risks, internal 
+and subcontractor performance trends, business volume assumptions, asset 
+utilization, and anticipated labor agreements. Provisions for anticipated losses
+on long-term contracts are recorded in full when such losses become evident, to 
+the extent required.
+
+The customer funding for costs incurred for nonrecurring engineering and 
+development activities of the Company's products under agreements with 
+commercial customers is deferred and subsequently recognized as revenue as 
+products are delivered to the customers. Additionally, expenses incurred, up to 
+the customer agreed funded amount, are deferred as an asset and recognized as 
+cost of sales when products are delivered to the customer. The deferred customer
+funding and costs result in recognition of deferred costs (asset) within Other 
+assets and deferred revenue (liability) within Accrued liabilities and Other 
+liabilities in the Consolidated Balance Sheet. Deferred contract fulfillment 
+costs were $1,193 million and $1,156 million as of December 31, 2025, and 2024, 
+respectively. The amounts recognized as Cost of products and services sold were 
+$116 million, $188 million, and $148 million for the years ended December 31, 
+2025, 2024, and 2023, respectively.
+
+Revenues for the Company's mechanical service programs are recognized as 
+performance obligations that are satisfied over time, with recognition 
+reflecting a series of distinct services using the output method.
+
+The terms of a contract or the historical business practice can give rise to 
+variable consideration due to, but not limited to, cash-based incentives, 
+rebates, performance awards, or credits. The Company estimates variable 
+consideration at the most likely amount the Company will receive from customers.
+The Company includes estimated amounts in the transaction price to the extent it
+is probable that a significant reversal of cumulative revenue recognized for 
+such transaction will not occur, or when the uncertainty associated with the 
+variable consideration is resolved. The Company's estimates of variable 
+consideration and determination of whether to include estimated amounts in the 
+transaction price are based largely on an assessment of the Company's 
+anticipated performance and all information (historical, current and forecasted)
+that is reasonably available to the Company.
+
+STOCK-BASED COMPENSATION PLANS
+
+The principal awards issued under the Company's stock-based compensation plans, 
+which are described in Note 15 Stock-Based Compensation Plans, are non-qualified
+stock options and restricted stock units. The cost for such awards is measured 
+at the grant date based on the fair value of the award. The value of the portion
+of the award that is ultimately expected to vest is recognized as expense over 
+the requisite service periods (generally the vesting period of the equity award)
+and is included in Selling, general and administrative expenses. Forfeitures are
+estimated at the time of grant to recognize expense for those awards expected to
+vest and are based on the Company's historical forfeiture rates.
+
+INCOME TAXES
+
+Significant judgment is required in evaluating tax positions. The Company 
+establishes reserves for income taxes when, despite the belief that tax 
+positions are fully supportable, certain positions remain that do not meet the 
+minimum recognition threshold. The approach for evaluating certain and uncertain
+tax positions is defined by the authoritative guidance which determines when a 
+tax position is more likely than not to be sustained upon examination by the 
+applicable taxing authority. In the normal course of business, the Company and 
+its subsidiaries are examined by various federal, state, and foreign tax 
+authorities. The Company regularly assesses the potential outcomes of these 
+examinations and any future examinations for the current or prior years in 
+determining the adequacy of the Company's provision for income taxes. The 
+Company continually assesses the likelihood and amount of potential adjustments 
+and adjusts the income tax provision, the current tax liability, and deferred 
+taxes in the period in which the facts that give rise to a change in estimate 
+become known. See Note 5 Income Taxes for additional information.
+
+On July 4, 2025, H.R.1, commonly referred to as the One Big Beautiful Bill Act 
+(OBBBA) was enacted. The OBBBA includes a broad range of tax reform provisions 
+affecting businesses, including extending and modifying certain key Tax Cuts & 
+Jobs Act provisions (both domestic and international), expanding certain 
+Inflation Reduction Act incentives, and accelerating the phase-out of or 
+repealing others.
+
+EARNINGS PER SHARE
+
+Basic earnings per share is based on the weighted average number of common 
+shares outstanding. Diluted earnings per share is based on the weighted average 
+number of common shares outstanding and all dilutive potential common shares 
+outstanding.
+
+ENVIRONMENTAL
+
+The Company accrues costs related to environmental matters when it is probable 
+that it has incurred a liability related to a contaminated site and the amount 
+can be reasonably estimated. See Note 19 Commitments and Contingencies for 
+additional information.
+
+REIMBURSEMENT RECEIVABLES
+
+In conjunction with the Resideo Technologies, Inc. (Resideo) spin-off, the 
+Company entered into a reimbursement agreement under which Honeywell received 
+cash payments as reimbursement primarily related to net spending for 
+environmental matters at certain sites as defined in the reimbursement 
+agreement. Accordingly, the Company recorded receivables based on estimates of 
+the underlying reimbursable Honeywell environmental spend, and the Company 
+monitored the recoverability of such receivables, which were subject to the 
+terms of applicable credit agreements and general ability to pay. In 2025, the 
+Company and Resideo entered into a termination agreement for the accelerated 
+monetization of the indemnification and reimbursement agreement. Upon closing of
+the transactions contemplated pursuant to the termination agreement, the Company
+received a one-time cash payment of $1,590 million in lieu of all future 
+payments to which the Company was entitled pursuant to the indemnification and 
+reimbursement agreement. As a result of the termination agreement, Resideo no 
+longer has any obligation to make cash payments to Honeywell in respect of 
+Honeywell's net spending for environmental matters. See Note 19 Commitments and 
+Contingencies for additional information.
+
+ASBESTOS-RELATED LIABILITIES AND INSURANCE RECOVERIES
+
+The Company recognizes a liability for any asbestos-related contingency that is 
+probable of occurrence and reasonably estimable. In connection with the 
+recognition of liabilities for asbestos-related matters, the Company records 
+asbestos-related insurance recoveries that are deemed probable. In 2025, the 
+Company permanently divested all of its legacy Bendix asbestos liabilities and 
+certain non-Bendix asbestos liabilities, contributing $1,428 million in cash and
+transferring asbestos liabilities to a third party entity. As part of the 
+agreement, the Company will be indemnified from future asbestos claims. See Note
+19 Commitments and Contingencies for additional information.

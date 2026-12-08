@@ -1,0 +1,219 @@
+{
+ "10K-ITEM1": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Item 1 - Business"
+ },
+ "10K-ITEM1A": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Item 1A - Risk factors"
+ },
+ "10K-ITEM7": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Item 7 - MD&A"
+ },
+ "10K-NOTE-1": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 1 - SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES"
+ },
+ "10K-NOTE-2": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 2 - BUSINESS ACQUISITIONS"
+ },
+ "10K-NOTE-3": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 3 - DISCONTINUED OPERATIONS"
+ },
+ "10K-NOTE-4": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 4 - SUPPLEMENTAL CASH FLOW INFORMATION"
+ },
+ "10K-NOTE-5": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 5 - INVENTORIES"
+ },
+ "10K-NOTE-6": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 6 - PROPERTY, PLANT AND EQUIPMENT, NET"
+ },
+ "10K-NOTE-7": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 7 - GOODWILL AND OTHER INTANGIBLE ASSETS, NET"
+ },
+ "10K-NOTE-8": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 8 - ACCRUED EXPENSES AND OTHER CURRENT LIABILITIES"
+ },
+ "10K-NOTE-9": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 9 - DEBT"
+ },
+ "10K-NOTE-10": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 10 - BENEFIT PLANS"
+ },
+ "10K-NOTE-11": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 11 - STOCK-BASED COMPENSATION"
+ },
+ "10K-NOTE-12": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 12 - RESTRUCTURING AND OTHER CHARGES"
+ },
+ "10K-NOTE-13": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 13 - INCOME TAXES"
+ },
+ "10K-NOTE-14": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 14 - COMMITMENTS AND CONTINGENCIES"
+ },
+ "10K-NOTE-15": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 15 - LEASES"
+ },
+ "10K-NOTE-16": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 16 - EARNINGS PER SHARE"
+ },
+ "10K-NOTE-17": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 17 - STOCKHOLDERS' EQUITY"
+ },
+ "10K-NOTE-18": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 18 - FINANCIAL INSTRUMENTS AND FAIR VALUE MEASUREMENTS"
+ },
+ "10K-NOTE-19": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 19 - SEGMENT AND GEOGRAPHIC INFORMATION"
+ },
+ "10K-NOTE-20": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 20 - REVENUE FROM CONTRACTS WITH CUSTOMERS"
+ },
+ "10K-NOTE-21": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 21 - Schedule II - Valuation and Qualifying Accounts"
+ },
+ "10K-NOTE-22": {
+  "form": "10-K",
+  "date": "2026-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000003/gb-20251231.htm",
+  "period": "2025-12-31",
+  "title": "10-K Note 22 - SUBSEQUENT EVENTS"
+ },
+ "ER": {
+  "form": "8-K Item 2.02 (Ex. 99.1)",
+  "date": "2026-10-29",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000117184326006960/f8k_102926.htm",
+  "title": "Latest earnings release (8-K Ex. 99.1)"
+ },
+ "PROXY": {
+  "form": "DEF 14A",
+  "date": "2026-04-06",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000111448326000009/itgr-20260406.htm",
+  "title": "Proxy statement (DEF 14A)"
+ },
+ "NEWS-1": {
+  "form": "8-K EX-99.1 (press release)",
+  "date": "2026-11-17",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000095010326017597/dp256691_8k.htm",
+  "title": "News: FOR IMMEDIATE RELEASE Integer Holdings Corporation Provides Notice of"
+ },
+ "NEWS-2": {
+  "form": "8-K EX-99.2 (press release)",
+  "date": "2026-11-17",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000095010326017597/dp256691_8k.htm",
+  "title": "News: Integer Announces Completion of Acquisition by KKR ~ Positioned to Advance Innovation and Growth in Support of Customers and Patients ~"
+ },
+ "NEWS-3": {
+  "form": "8-K EX-99.1 (press release)",
+  "date": "2026-10-21",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000095010326015975/dp255254_8k.htm",
+  "title": "News: Integer Holdings Corporation Stockholders Approve Proposals in Connection with KKR\u2019s Proposed Acquisition of Integer PLANO, Texas, October 21, 2026 (GLOBE NEWSWIRE) - Integer Holdings Corporation (NYSE: ITGR) (\u201cInteger\u201d "
+ },
+ "NEWS-4": {
+  "form": "8-K EX-99.1 (press release)",
+  "date": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000095010326014831/dp254070_8k.htm",
+  "title": "News: Integer Receives Early Termination of Hart-Scott-Rodino Waiting Period for Pending Acquisition by KKR PLANO, Texas, September 30, 2026 (GLOBE NEWSWIRE) -- Integer Holdings Corporation (NYSE: ITGR) (\u201cInteger\u201d or the \u201cComp"
+ },
+ "NEWS-5": {
+  "form": "8-K EX-99.1 (press release)",
+  "date": "2026-08-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114483/000095010326011683/dp251107_8k.htm",
+  "title": "News: Integer to Be Acquired by KKR in Transaction Valued at Approximately $5.7 Billion ~ Integer Stockholders to Receive $127 Per Share in Cash ~"
+ }
+}

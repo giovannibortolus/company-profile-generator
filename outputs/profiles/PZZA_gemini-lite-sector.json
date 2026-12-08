@@ -1,0 +1,1191 @@
+{
+ "ticker": "PZZA",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "Papa John's International, Inc.",
+   "ticker": "PZZA",
+   "sector": "Consumer Cyclical",
+   "one_liner": "Operates and franchises over 6,000 pizza restaurants globally."
+  },
+  "fingerprint": {
+   "business_model": "Franchisor, company-owned restaurants, and supply chain dough production",
+   "revenue_model": "mixed",
+   "customer_type": "B2C",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 4,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Global system-wide restaurant sales",
+    "Comparable sales growth",
+    "Net restaurant growth"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Completed refranchising of 28 Orlando-area restaurants to franchisee Wade Oney in August 2026."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Papa John's International, Inc. develops, operates, and franchises pizza delivery and carryout restaurants under the Papa Johns brand, supported by an integrated North American commissary and distribution network.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Papa John\u2019s International, Inc., a Delaware corporation (referred to as the \u201cCompany,\u201d \u201cPapa John\u2019s,\u201d \u201cPapa Johns\u201d or in the first person notations of \u201cwe,\u201d \u201cus\u201d and \u201cour\u201d), operates and franchises pizza delivery and carryout restaurants and, in certain international markets, dine-in and delivery restaurants under the trademark \u201cPapa Johns.\u201d"
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Global Footprint:",
+       "text": "Operates 6,083 restaurants across 50 countries and territories with 475 company-owned and 5,608 franchised units.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "At December 28, 2025, there were 6,083 Papa Johns restaurants in operation, consisting of 475 Company-owned and 5,608 franchised restaurants operating in 50 countries and territories."
+       }
+      },
+      {
+       "lead": "Reportable Segments:",
+       "text": "Comprises four segments: Domestic Company-owned, North America franchising, North America commissaries, and International.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Papa Johns has four defined reportable segments: Domestic Company-owned restaurants, North America franchising, North America commissaries, and International."
+       }
+      },
+      {
+       "lead": "Commissary Network:",
+       "text": "Operates 11 full-service regional dough centers in the U.S. and one in Canada supplying franchised and company stores.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The North America commissary segment comprises 11 full-service regional dough production and distribution centers (Quality Control Centers, or \u201cQC Centers\u201d) in the United States, which supply pizza sauce, dough, food products, paper products, smallwares and cleaning supplies twice weekly to each traditional restaurant served."
+       }
+      },
+      {
+       "lead": "Franchise Economics:",
+       "text": "Standard franchise agreements require a 5% royalty fee of gross revenue net of certain items.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our current standard franchise agreement requires the franchisee to pay a royalty fee of 5% of gross revenue, net of certain taxes, discounts, and refunds, and the majority of our existing franchised restaurants have a 5% contractual royalty rate in effect."
+       }
+      },
+      {
+       "lead": "Strategic Refranchising:",
+       "text": "Completed refranchising of 28 Orlando-area corporate restaurants to franchisee Wade Oney in August 2026.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "Papa Johns Completes Strategic Refranchising of Orlando-area Restaurants with Franchisee Wade Oney Successful longtime franchisee partner has assumed ownership and operation of 28 restaurants formerly owned and operated by Papa Johns USA, Inc."
+       }
+      },
+      {
+       "lead": "Enterprise Transformation:",
+       "text": "Initiated the Enterprise Transformation Plan in December 2025 to reduce overhead and improve profitability.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "In connection with this review, in December 2025 our Board of Directors approved the first phase of a new business transformation program (the \u201cEnterprise Transformation Plan\u201d), with the goal of creating capacity to invest in our next phase of growth by reducing non-consumer-facing spending and optimizing our restaurant portfolio to improve unit economics."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "FY2022 - FY2025 financial history under simplified sector KPI framework",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "net_debt_to_ebitda"
+    },
+    {
+     "data": "fcf_margin"
+    },
+    {
+     "data": "net_income"
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Net debt / EBITDA",
+     "value": "4.33x",
+     "basis": "data",
+     "why": "Core leverage driver in sector valuation."
+    },
+    {
+     "label": "FCF margin",
+     "value": "3.0%",
+     "basis": "data",
+     "why": "Key cash flow efficiency metric."
+    },
+    {
+     "label": "Employees",
+     "value": "9,400",
+     "basis": "data",
+     "why": "System scale metric."
+    },
+    {
+     "label": "Trailing P/E",
+     "value": "24.8x",
+     "basis": "data",
+     "why": "Valuation multiple."
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "ownership_management",
+   "title": "Institutional Ownership and Management",
+   "subtitle": "Top 13F holders and executive officers",
+   "rationale": "Widely held company with major institutional ownership by BlackRock and Vanguard, led by CEO Todd Penegor.",
+   "components": [
+    {
+     "type": "table",
+     "title": "Top Institutional Shareholders",
+     "columns": [
+      "Holder",
+      "Shares / Stake"
+     ],
+     "rows": [
+      [
+       "BlackRock, Inc.",
+       "14.3%"
+      ],
+      [
+       "The Vanguard Group",
+       "11.0%"
+      ],
+      [
+       "EARNEST Partners LLC",
+       "5.9%"
+      ],
+      [
+       "DePrince, Race & Zollo, Inc.",
+       "5.0%"
+      ]
+     ],
+     "source": {
+      "doc_id": "PROXY",
+      "quote": "BlackRock, Inc.(6) 4,702,444 14.3%"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Executive Leadership:",
+       "text": "Todd A. Penegor serves as President, CEO and Director (age 60).",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Papa John\u2019s International, Inc., a Delaware corporation"
+       }
+      },
+      {
+       "lead": "Insider Ownership:",
+       "text": "All 11 directors and current executive officers as a group beneficially own 576,217 shares (1.8%).",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "All 11 directors and current executive officers as a group 576,217 (5) 1.8%"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "recent_mna",
+   "title": "Recent Refranchising Transactions",
+   "subtitle": "Recent portfolio optimization activity",
+   "rationale": "Highlights the company's active refranchising strategy to transfer company-owned restaurants to experienced franchise operators.",
+   "components": [
+    {
+     "type": "timeline",
+     "title": "Refranchising Timeline",
+     "events": [
+      {
+       "date": "Aug-2026",
+       "title": "Orlando-area Refranchising",
+       "detail": "Completed refranchising of 28 corporate-owned restaurants in the Orlando area to franchisee Wade Oney.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "Papa Johns Completes Strategic Refranchising of Orlando-area Restaurants with Franchisee Wade Oney Successful longtime franchisee partner has assumed ownership and operation of 28 restaurants formerly owned and operated by Papa Johns USA, Inc."
+       }
+      },
+      {
+       "date": "FY-2025",
+       "title": "North America Refranchising",
+       "detail": "Refranchised 85 Domestic Company-owned restaurants during fiscal 2025 as part of network optimization.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Refranchised (85) 85 \u2014 \u2014 \u2014 \u2014 \u2014"
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Intense QSR Competition:",
+       "text": "Our profitability may suffer as a result of intense competition in the QSR industry.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our profitability may suffer as a result of intense competition in the QSR industry."
+       }
+      },
+      {
+       "lead": "Consumer Discretionary Spending:",
+       "text": "Changes in consumer preferences or discretionary consumer spending could adversely impact our results.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Changes in consumer preferences or discretionary consumer spending could adversely impact our results."
+       }
+      },
+      {
+       "lead": "Ingredient Cost Inflation:",
+       "text": "We may be adversely impacted by increases in the cost of food ingredients and other costs.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We may be adversely impacted by increases in the cost of food ingredients and other costs."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Todd A. Penegor serves as President, CEO and Director, leading the company's multi-phase business transformation initiatives.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "\u201cPapa Johns is entering the next phase of its transformation with Unbox Better, a plan built around two priorities: strengthening our brand by giving customers more compelling reasons to choose Papa Johns and strengthening our system to consistently deliver on the expectations we create,\u201d said Todd Penegor, President and CEO."
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 20,
+  "n_verified": 20,
+  "verified_share": 1.0,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "Papa John's International, Inc. develops, operates, and franchises pizza delivery and carryout restaurants under the Papa Johns brand, supported by an integrated North American commissary and distribution network.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Global Footprint: Operates 6,083 restaurants across 50 countries and territories with 475 company-owned and 5,608 franchised units.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Reportable Segments: Comprises four segments: Domestic Company-owned, North America franchising, North America commissaries, and International.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Commissary Network: Operates 11 full-service regional dough centers in the U.S. and one in Canada supplying franchised and company stores.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Franchise Economics: Standard franchise agreements require a 5% royalty fee of gross revenue net of certain items.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "Strategic Refranchising: Completed refranchising of 28 Orlando-area corporate restaurants to franchisee Wade Oney in August 2026.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Enterprise Transformation: Initiated the Enterprise Transformation Plan in December 2025 to reduce overhead and improve profitability.",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "Net debt / EBITDA: 4.33x",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "FCF margin: 3.0%",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "Employees: 9,400",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "Trailing P/E: 24.8x",
+    "verified": true
+   },
+   {
+    "where": "q3.c1.row1",
+    "text": "BlackRock, Inc. | 14.3%",
+    "verified": true
+   },
+   {
+    "where": "q3.c1.row2",
+    "text": "The Vanguard Group | 11.0%",
+    "verified": true
+   },
+   {
+    "where": "q3.c1.row3",
+    "text": "EARNEST Partners LLC | 5.9%",
+    "verified": true
+   },
+   {
+    "where": "q3.c1.row4",
+    "text": "DePrince, Race & Zollo, Inc. | 5.0%",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b1",
+    "text": "Executive Leadership: Todd A. Penegor serves as President, CEO and Director (age 60).",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b2",
+    "text": "Insider Ownership: All 11 directors and current executive officers as a group beneficially own 576,217 shares (1.8%).",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e1",
+    "text": "Orlando-area Refranchising. Completed refranchising of 28 corporate-owned restaurants in the Orlando area to franchisee Wade Oney.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e2",
+    "text": "North America Refranchising. Refranchised 85 Domestic Company-owned restaurants during fiscal 2025 as part of network optimization.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "Todd A. Penegor serves as President, CEO and Director, leading the company's multi-phase business transformation initiatives.",
+    "verified": true
+   }
+  ],
+  "problems": [],
+  "rule_violations": [],
+  "duplicates": [],
+  "style": []
+ },
+ "profile": {
+  "company": {
+   "name": "Papa John's International, Inc.",
+   "ticker": "PZZA",
+   "sector": "Consumer Cyclical",
+   "one_liner": "Operates and franchises over 6,000 pizza restaurants globally."
+  },
+  "fingerprint": {
+   "business_model": "Franchisor, company-owned restaurants, and supply chain dough production",
+   "revenue_model": "mixed",
+   "customer_type": "B2C",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 4,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Global system-wide restaurant sales",
+    "Comparable sales growth",
+    "Net restaurant growth"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Completed refranchising of 28 Orlando-area restaurants to franchisee Wade Oney in August 2026."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Papa John's International, Inc. develops, operates, and franchises pizza delivery and carryout restaurants under the Papa Johns brand, supported by an integrated North American commissary and distribution network.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Papa John\u2019s International, Inc., a Delaware corporation (referred to as the \u201cCompany,\u201d \u201cPapa John\u2019s,\u201d \u201cPapa Johns\u201d or in the first person notations of \u201cwe,\u201d \u201cus\u201d and \u201cour\u201d), operates and franchises pizza delivery and carryout restaurants and, in certain international markets, dine-in and delivery restaurants under the trademark \u201cPapa Johns.\u201d"
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Global Footprint:",
+       "text": "Operates 6,083 restaurants across 50 countries and territories with 475 company-owned and 5,608 franchised units.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "At December 28, 2025, there were 6,083 Papa Johns restaurants in operation, consisting of 475 Company-owned and 5,608 franchised restaurants operating in 50 countries and territories."
+       }
+      },
+      {
+       "lead": "Reportable Segments:",
+       "text": "Comprises four segments: Domestic Company-owned, North America franchising, North America commissaries, and International.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Papa Johns has four defined reportable segments: Domestic Company-owned restaurants, North America franchising, North America commissaries, and International."
+       }
+      },
+      {
+       "lead": "Commissary Network:",
+       "text": "Operates 11 full-service regional dough centers in the U.S. and one in Canada supplying franchised and company stores.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The North America commissary segment comprises 11 full-service regional dough production and distribution centers (Quality Control Centers, or \u201cQC Centers\u201d) in the United States, which supply pizza sauce, dough, food products, paper products, smallwares and cleaning supplies twice weekly to each traditional restaurant served."
+       }
+      },
+      {
+       "lead": "Franchise Economics:",
+       "text": "Standard franchise agreements require a 5% royalty fee of gross revenue net of certain items.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our current standard franchise agreement requires the franchisee to pay a royalty fee of 5% of gross revenue, net of certain taxes, discounts, and refunds, and the majority of our existing franchised restaurants have a 5% contractual royalty rate in effect."
+       }
+      },
+      {
+       "lead": "Strategic Refranchising:",
+       "text": "Completed refranchising of 28 Orlando-area corporate restaurants to franchisee Wade Oney in August 2026.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "Papa Johns Completes Strategic Refranchising of Orlando-area Restaurants with Franchisee Wade Oney Successful longtime franchisee partner has assumed ownership and operation of 28 restaurants formerly owned and operated by Papa Johns USA, Inc."
+       }
+      },
+      {
+       "lead": "Enterprise Transformation:",
+       "text": "Initiated the Enterprise Transformation Plan in December 2025 to reduce overhead and improve profitability.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "In connection with this review, in December 2025 our Board of Directors approved the first phase of a new business transformation program (the \u201cEnterprise Transformation Plan\u201d), with the goal of creating capacity to invest in our next phase of growth by reducing non-consumer-facing spending and optimizing our restaurant portfolio to improve unit economics."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "FY2022 - FY2025 financial history under simplified sector KPI framework",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "net_debt_to_ebitda"
+    },
+    {
+     "data": "fcf_margin"
+    },
+    {
+     "data": "net_income"
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Net debt / EBITDA",
+     "value": "4.33x",
+     "basis": "data",
+     "why": "Core leverage driver in sector valuation."
+    },
+    {
+     "label": "FCF margin",
+     "value": "3.0%",
+     "basis": "data",
+     "why": "Key cash flow efficiency metric."
+    },
+    {
+     "label": "Employees",
+     "value": "9,400",
+     "basis": "data",
+     "why": "System scale metric."
+    },
+    {
+     "label": "Trailing P/E",
+     "value": "24.8x",
+     "basis": "data",
+     "why": "Valuation multiple."
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "ownership_management",
+   "title": "Institutional Ownership and Management",
+   "subtitle": "Top 13F holders and executive officers",
+   "rationale": "Widely held company with major institutional ownership by BlackRock and Vanguard, led by CEO Todd Penegor.",
+   "components": [
+    {
+     "type": "table",
+     "title": "Top Institutional Shareholders",
+     "columns": [
+      "Holder",
+      "Shares / Stake"
+     ],
+     "rows": [
+      [
+       "BlackRock, Inc.",
+       "14.3%"
+      ],
+      [
+       "The Vanguard Group",
+       "11.0%"
+      ],
+      [
+       "EARNEST Partners LLC",
+       "5.9%"
+      ],
+      [
+       "DePrince, Race & Zollo, Inc.",
+       "5.0%"
+      ]
+     ],
+     "source": {
+      "doc_id": "PROXY",
+      "quote": "BlackRock, Inc.(6) 4,702,444 14.3%"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Executive Leadership:",
+       "text": "Todd A. Penegor serves as President, CEO and Director (age 60).",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Papa John\u2019s International, Inc., a Delaware corporation"
+       }
+      },
+      {
+       "lead": "Insider Ownership:",
+       "text": "All 11 directors and current executive officers as a group beneficially own 576,217 shares (1.8%).",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "All 11 directors and current executive officers as a group 576,217 (5) 1.8%"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "recent_mna",
+   "title": "Recent Refranchising Transactions",
+   "subtitle": "Recent portfolio optimization activity",
+   "rationale": "Highlights the company's active refranchising strategy to transfer company-owned restaurants to experienced franchise operators.",
+   "components": [
+    {
+     "type": "timeline",
+     "title": "Refranchising Timeline",
+     "events": [
+      {
+       "date": "Aug-2026",
+       "title": "Orlando-area Refranchising",
+       "detail": "Completed refranchising of 28 corporate-owned restaurants in the Orlando area to franchisee Wade Oney.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "Papa Johns Completes Strategic Refranchising of Orlando-area Restaurants with Franchisee Wade Oney Successful longtime franchisee partner has assumed ownership and operation of 28 restaurants formerly owned and operated by Papa Johns USA, Inc."
+       }
+      },
+      {
+       "date": "FY-2025",
+       "title": "North America Refranchising",
+       "detail": "Refranchised 85 Domestic Company-owned restaurants during fiscal 2025 as part of network optimization.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Refranchised (85) 85 \u2014 \u2014 \u2014 \u2014 \u2014"
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Intense QSR Competition:",
+       "text": "Our profitability may suffer as a result of intense competition in the QSR industry.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our profitability may suffer as a result of intense competition in the QSR industry."
+       }
+      },
+      {
+       "lead": "Consumer Discretionary Spending:",
+       "text": "Changes in consumer preferences or discretionary consumer spending could adversely impact our results.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Changes in consumer preferences or discretionary consumer spending could adversely impact our results."
+       }
+      },
+      {
+       "lead": "Ingredient Cost Inflation:",
+       "text": "We may be adversely impacted by increases in the cost of food ingredients and other costs.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We may be adversely impacted by increases in the cost of food ingredients and other costs."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Todd A. Penegor serves as President, CEO and Director, leading the company's multi-phase business transformation initiatives.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "\u201cPapa Johns is entering the next phase of its transformation with Unbox Better, a plan built around two priorities: strengthening our brand by giving customers more compelling reasons to choose Papa Johns and strengthening our system to consistently deliver on the expectations we create,\u201d said Todd Penegor, President and CEO."
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-06",
+  "history": [
+   {
+    "fiscal_year": "FY2022",
+    "period_end": "2022-12-25",
+    "revenue_musd": 2102.1,
+    "ebitda_musd": 173.1,
+    "gross_profit_musd": 544.4,
+    "net_income_musd": 67.8,
+    "fcf_musd": 39.4,
+    "net_debt_musd": 549.7,
+    "revenue_growth_pct": 1.6,
+    "gross_margin_pct": 25.9,
+    "ebitda_margin_pct": 8.2,
+    "fcf_margin_pct": 1.9,
+    "operating_income_musd": 109.0,
+    "cfo_musd": 117.8,
+    "capex_musd": 78.4,
+    "capex_pct_revenue": 3.7,
+    "dividends_musd": 54.8,
+    "buybacks_musd": 125.0,
+    "shareholder_returns_musd": 179.8,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 3.18
+   },
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-12-31",
+    "revenue_musd": 2135.7,
+    "ebitda_musd": 211.2,
+    "gross_profit_musd": 577.3,
+    "net_income_musd": 82.1,
+    "fcf_musd": 116.4,
+    "net_debt_musd": 716.8,
+    "revenue_growth_pct": 1.6,
+    "gross_margin_pct": 27.0,
+    "ebitda_margin_pct": 9.9,
+    "fcf_margin_pct": 5.5,
+    "operating_income_musd": 147.1,
+    "cfo_musd": 193.1,
+    "capex_musd": 76.6,
+    "capex_pct_revenue": 3.6,
+    "dividends_musd": 58.5,
+    "buybacks_musd": 210.3,
+    "shareholder_returns_musd": 268.8,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 3.39
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-12-29",
+    "revenue_musd": 2059.4,
+    "ebitda_musd": 244.5,
+    "gross_profit_musd": 581.0,
+    "net_income_musd": 83.5,
+    "fcf_musd": 34.1,
+    "net_debt_musd": 703.7,
+    "revenue_growth_pct": -3.6,
+    "gross_margin_pct": 28.2,
+    "ebitda_margin_pct": 11.9,
+    "fcf_margin_pct": 1.7,
+    "operating_income_musd": 156.7,
+    "cfo_musd": 106.6,
+    "capex_musd": 72.5,
+    "capex_pct_revenue": 3.5,
+    "dividends_musd": 60.6,
+    "buybacks_musd": 2.1,
+    "shareholder_returns_musd": 62.6,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 2.88
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-12-28",
+    "revenue_musd": 2053.8,
+    "ebitda_musd": 165.6,
+    "gross_profit_musd": 593.3,
+    "net_income_musd": 30.5,
+    "fcf_musd": 61.3,
+    "net_debt_musd": 692.7,
+    "revenue_growth_pct": -0.3,
+    "gross_margin_pct": 28.9,
+    "ebitda_margin_pct": 8.1,
+    "fcf_margin_pct": 3.0,
+    "operating_income_musd": 89.1,
+    "cfo_musd": 126.0,
+    "capex_musd": 64.7,
+    "capex_pct_revenue": 3.2,
+    "dividends_musd": 61.1,
+    "buybacks_musd": 0.0,
+    "shareholder_returns_musd": 61.1,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 4.18
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 1864.0,
+    "growth_pct": -9.2,
+    "n_analysts": 13
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 1798.1,
+    "growth_pct": -3.5,
+    "n_analysts": 13
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": -0.8,
+   "latest_ebitda_margin_pct": 8.1,
+   "net_debt_to_ebitda_x": 4.33
+  },
+  "market": {
+   "name": "Papa John's International, Inc.",
+   "market_cap_musd": 620.5,
+   "enterprise_value_musd": 1514.9,
+   "ev_to_ebitda_x": 7.408,
+   "ev_to_revenue_x": 0.791,
+   "trailing_pe_x": 24.782894,
+   "employees": 9400,
+   "hq": "Louisville, KY, United States",
+   "sector": "Consumer Cyclical",
+   "industry": "Restaurants",
+   "website": "https://www.papajohns.com",
+   "pct_held_insiders": 0.0674,
+   "pct_held_institutions": 1.1549
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-06",
+  "officers": [
+   {
+    "name": "Mr. Todd Allan Penegor",
+    "title": "President, CEO & Director",
+    "age": 60,
+    "yearBorn": 1965
+   },
+   {
+    "name": "Mr. John Kevin Vasconi",
+    "title": "Chief Digital & Technology officer",
+    "age": 64,
+    "yearBorn": 1961
+   },
+   {
+    "name": "Ms. Caroline Miller Oyler",
+    "title": "Chief Legal & Administrative Officer",
+    "age": 59,
+    "yearBorn": 1966
+   },
+   {
+    "name": "Mr. Christopher K. Collins",
+    "title": "Interim CFO, Senior VP of Corporate Finance & Principal Accounting Officer",
+    "age": 55,
+    "yearBorn": 1970
+   },
+   {
+    "name": "Chris  Lyn-Sue",
+    "title": "Global Chief Marketing Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. James  Furnell",
+    "title": "Senior Vice President of Global People Experience",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Patrick  Coelho",
+    "title": "Senior Vice President of Development",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Kurt  Milburn",
+    "title": "Chief Supply Chain Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. John  Matter",
+    "title": "Global Chief Development Officer & Assistant Corporate Secretary",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Marc  Richard",
+    "title": "Senior Vice President of North America Operations",
+    "age": null,
+    "yearBorn": null
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.1598,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Brandes Investment Partners L.P.",
+    "pct_held": 0.1016,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Earnest Partners LLC",
+    "pct_held": 0.0837,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Bank of America Corporation",
+    "pct_held": 0.057800002,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "SEI Investments Co",
+    "pct_held": 0.0496,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Irth Capital Management LP                          ",
+    "pct_held": 0.0494,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.0436,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0398,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.0345,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Quinn Opportunity Partners, LLC",
+    "pct_held": 0.033800002,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.0674,
+  "pct_held_institutions": 1.1549,
+  "business_summary": "Papa John's International, Inc. operates and franchises pizza delivery and carryout restaurants under the Papa Johns trademark in the United States, Canada, and internationally. It operates through four segments: Domestic Company-Owned Restaurants, North America Franchising, North America Commissaries, and International. The company operates dine-in and delivery restaurants. It also offers pizza and other food and beverage products. In addition, the company supplies pizza sauce, dough, food products, paper products, smallware, and cleaning supplies to restaurants. Papa John's International, Inc. was founded in 1984 and is based in Louisville, Kentucky."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-2": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 2 - Significant Accounting Policies"
+  },
+  "10K-NOTE-3": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 3 - Leases"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 4 - Papa John's Marketing Fund, Inc."
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 5 - Revenue Recognition"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 6 - Stockholders??? Deficit"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 7 - Earnings per Share"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 8 - Fair Value Measurements and Disclosures"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 9 - Noncontrolling Interests"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 10 - Allowance for Credit Losses"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 11 - Goodwill"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 12 - Debt"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 13 - Property and Equipment, Net"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 14 - Accrued Expenses and Other Current Liabilities"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 15 - Other Long-term Liabilities"
+  },
+  "10K-NOTE-16": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 16 - Restructuring"
+  },
+  "10K-NOTE-17": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 17 - Income Taxes"
+  },
+  "10K-NOTE-18": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 18 - Litigation, Commitments and Contingencies"
+  },
+  "10K-NOTE-19": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 19 - Equity Compensation"
+  },
+  "10K-NOTE-20": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 20 - Employee Benefit Plans"
+  },
+  "10K-NOTE-21": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 21 - Divestitures"
+  },
+  "10K-NOTE-22": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 22 - Segment Information"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-11-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026070538/pzza-20261105.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2026-03-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026021204/pzza-20260325.htm",
+   "title": "Proxy statement (DEF 14A)"
+  },
+  "NEWS-1": {
+   "form": "8-K EX-99.1 (press release)",
+   "date": "2026-08-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026058907/pzza-20260825.htm",
+   "title": "News: Papa Johns Completes Strategic Refranchising of Orlando-area Restaurants with Franchisee Wade Oney Successful longtime franchisee partner has assumed ownership and operation of 28 restaurants formerly owned and operated "
+  }
+ },
+ "kpi_mode": "sector",
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "refranchise"
+   },
+   "result_chars": 9914
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 4,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b7: number '3.875%' not found in source or data\n- q2.tile4: number '1.5%' not found in source or data\n- q3.c2.b1: number '$78.8m' not found in source or data\n- q3.c2.b2: number '$105.4m' not found in source or data\n- RULE controlling_holder (mandatory): a holder group controls about 75% of voting power (PROXY): use the ownership_management module (who controls, share classes, management ages)\n- DUPLICATE: '$854.2m' appears in q3.c2.b1, q3 chart (same value); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '$139.0m' appears in q3.c2.b2, q3 chart (same value); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '-0.3%' appears in q2.tile1, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q1.c1.b1: 23 words (max 20); tighten it\n- STYLE: q1.c1.b3: 26 words (max 20); tighten it\n- STYLE: q1.c1.b4: 24 words (max 20); tighten it\n- STYLE: q1.c1.b7: 25 words (max 20); tighten it"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "BlackRock"
+   },
+   "result_chars": 3040
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- DUPLICATE: '-0.3%' appears in q2.tile1, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '28.9%' appears in q2.tile4, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- DUPLICATE: '7.41x' appears in q2.tile4, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 0,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 6,
+ "submissions": 4,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9184806034482759,
+   "natural_fill": 0.867
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9708512931034483,
+   "natural_fill": 0.971
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8182650862068965,
+   "natural_fill": 0.6
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.829364224137931,
+   "natural_fill": 0.714
+  }
+ ],
+ "usage": {
+  "input_tokens": 190081,
+  "output_tokens": 12099,
+  "calls": 6,
+  "cached_calls": 0
+ },
+ "seconds": 67.5
+}

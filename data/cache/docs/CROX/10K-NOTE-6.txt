@@ -1,0 +1,67 @@
+LEASES
+
+Right-of-Use Assets and Operating Lease Liabilities
+
+Amounts reported in the consolidated balance sheets were:
+
+ December 31,
+ 2025 
+2024
+ (in thousands)
+ ───────────────────────────────────────────────────────────────────────────────
+─────────
+ Assets:
+ Right-of-use assets $ 338,669 
+$307,228
+ Liabilities:
+ Current operating lease liabilities $ 85,772 
+$68,551
+ Long-term operating lease liabilities 297,192 
+283,406
+ Total operating lease liabilities $ 382,964 
+$351,957
+
+Lease Costs and Other Information
+
+Lease-related costs reported within ‘Cost of sales’ and ‘Selling, general and 
+administrative expenses’ were:
+
+ Year Ended December 31,
+ 2025 2024
+ (in thousands)
+ ───────────────────────────────────────────────────────────────────────────────
+───────────
+ Operating lease cost $ 104,313 $ 
+85,130
+ Short-term lease cost 11,455 
+12,051
+ Variable lease cost 45,405 
+48,402
+ Total lease costs $ 161,173 $ 
+145,583
+
+The weighted average remaining lease term and discount rate related to our lease
+liabilities as of December 31, 2025, were 5.5 years and 6.6%, respectively. As 
+of December 31, 2024, the weighted average remaining lease term and discount 
+rate related to our lease liabilities were 6.2 years and 6.5%, respectively.
+
+During the years ended December 31, 2024, and 2023, we also impaired certain 
+right-of-use assets as described in Note 7 - Fair Value Measurements.
+
+Maturities
+
+The maturities of our operating lease liabilities were:
+
+ As of
+ December 31, 2025
+ (in thousands)
+ ────────────────────────────────────────────────────────────────────────────
+ 2026 $ 98,450
+ 2027 91,560
+ 2028 73,371
+ 2029 58,487
+ 2030 43,158
+ Thereafter 95,745
+ Total future minimum lease payments 460,771
+ Less: imputed interest (77,807)
+ Total operating lease liabilities $ 382,964

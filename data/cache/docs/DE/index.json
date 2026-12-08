@@ -1,0 +1,231 @@
+{
+ "10K-ITEM1": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Item 1 - Business"
+ },
+ "10K-ITEM1A": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Item 1A - Risk factors"
+ },
+ "10K-ITEM7": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Item 7 - MD&A"
+ },
+ "10K-NOTE-1": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 1 - ORGANIZATION AND CONSOLIDATION"
+ },
+ "10K-NOTE-2": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 2 - SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND NEW ACCOUNTING PRONOUNCEMENTS"
+ },
+ "10K-NOTE-3": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 3 - ACQUISITIONS AND DISPOSITIONS"
+ },
+ "10K-NOTE-4": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 4 - SPECIAL ITEMS"
+ },
+ "10K-NOTE-5": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 5 - REVENUE RECOGNITION"
+ },
+ "10K-NOTE-6": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 6 - SUPPLEMENTAL CASH FLOW INFORMATION"
+ },
+ "10K-NOTE-7": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 7 - PENSION AND OTHER POSTRETIREMENT BENEFITS"
+ },
+ "10K-NOTE-8": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 8 - INCOME TAXES"
+ },
+ "10K-NOTE-9": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 9 - OTHER INCOME AND OTHER OPERATING EXPENSES"
+ },
+ "10K-NOTE-10": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 10 - MARKETABLE SECURITIES"
+ },
+ "10K-NOTE-11": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 11 - RECEIVABLES"
+ },
+ "10K-NOTE-12": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 12 - SECURITIZATION OF FINANCING RECEIVABLES"
+ },
+ "10K-NOTE-13": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 13 - INVENTORIES"
+ },
+ "10K-NOTE-14": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 14 - PROPERTY AND DEPRECIATION"
+ },
+ "10K-NOTE-15": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 15 - GOODWILL AND OTHER INTANGIBLE ASSETS - NET"
+ },
+ "10K-NOTE-16": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 16 - OTHER ASSETS"
+ },
+ "10K-NOTE-17": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 17 - SHORT-TERM BORROWINGS"
+ },
+ "10K-NOTE-18": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 18 - ACCOUNTS PAYABLE AND ACCRUED EXPENSES"
+ },
+ "10K-NOTE-19": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 19 - LONG-TERM BORROWINGS"
+ },
+ "10K-NOTE-20": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 20 - COMMITMENTS AND CONTINGENCIES"
+ },
+ "10K-NOTE-21": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 21 - CAPITAL STOCK AND NET INCOME PER SHARE"
+ },
+ "10K-NOTE-22": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 22 - SHARE-BASED COMPENSATION"
+ },
+ "10K-NOTE-23": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 23 - OTHER COMPREHENSIVE INCOME ITEMS"
+ },
+ "10K-NOTE-24": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 24 - LEASES"
+ },
+ "10K-NOTE-25": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 25 - FAIR VALUE MEASUREMENTS"
+ },
+ "10K-NOTE-26": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 26 - DERIVATIVE INSTRUMENTS"
+ },
+ "10K-NOTE-27": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 27 - SEGMENT DATA"
+ },
+ "10K-NOTE-28": {
+  "form": "10-K",
+  "date": "2025-12-18",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+  "period": "2025-11-02",
+  "title": "10-K Note 28 - SUBSEQUENT EVENT"
+ },
+ "ER": {
+  "form": "8-K Item 2.02 (Ex. 99.1)",
+  "date": "2026-11-25",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-20261125x8k.htm",
+  "title": "Latest earnings release (8-K Ex. 99.1)"
+ },
+ "PROXY": {
+  "form": "DEF 14A",
+  "date": "2026-01-14",
+  "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926003618/de-20260225xdef14a.htm",
+  "title": "Proxy statement (DEF 14A)"
+ }
+}

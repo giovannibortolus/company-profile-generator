@@ -1,0 +1,897 @@
+SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES
+
+Principles of Consolidation
+
+The accompanying consolidated financial statements include the accounts of The 
+Estée Lauder Companies Inc. and its subsidiaries (collectively, the “Company”). 
+All significant intercompany balances and transactions have been eliminated.
+
+Certain amounts in the notes to the consolidated financial statements of prior 
+years have been reclassified to conform to current-year presentation.
+
+Management Estimates
+
+The preparation of financial statements and related disclosures in conformity 
+with U.S. generally accepted accounting principles ("U.S. GAAP") requires 
+management to make estimates and assumptions that affect the reported amounts of
+assets and liabilities and disclosure of contingent assets and liabilities at 
+the date of the financial statements and the reported amounts of revenues and 
+expenses in those financial statements. Certain significant accounting policies 
+that contain subjective management estimates and assumptions include those 
+related to revenue recognition, inventory, pension and other post-retirement 
+benefit costs, business combinations and asset acquisitions, goodwill, other 
+indefinite-lived intangible assets and long-lived assets, income taxes and legal
+contingencies. Management evaluates the related estimates and assumptions on an 
+ongoing basis using historical experience and other factors, including the 
+current economic environment, as relevant, and makes adjustments when facts and 
+circumstances dictate. As future events and their effects cannot be determined 
+with precision, actual results could differ significantly from those estimates 
+and assumptions. Significant changes, if any, in those estimates and assumptions
+will be reflected in the consolidated financial statements in future periods.
+
+Currency Translation and Transactions
+
+All assets and liabilities of foreign subsidiaries and affiliates are translated
+at year-end rates of exchange, while revenue and expenses are translated at 
+monthly average rates of exchange for the period. Unrealized translation 
+(losses) gains, net of tax, reported as translation adjustments through other 
+comprehensive (loss) income (“OCI”) attributable to The Estée Lauder Companies 
+Inc. were $(127) million, $90 million and $(135) million, net of tax, in fiscal 
+2026, 2025 and 2024, respectively. For the Company’s subsidiaries operating in 
+highly inflationary economies, the U.S. dollar is the functional currency, and 
+these subsidiaries are not material to the Company's consolidated financial 
+statements or liquidity in fiscal 2026, 2025 and 2024. Remeasurement adjustments
+in financial statements in a highly inflationary economy and other transactional
+gains and losses are reflected in earnings.
+
+The Company enters into foreign currency forward contracts to hedge foreign 
+currency transactions for periods consistent with its identified exposures. The 
+Company also uses cross-currency swap contracts to hedge the impact of foreign 
+currency changes on certain intercompany foreign currency denominated debt. 
+Additionally, the Company enters into foreign currency forward contracts and 
+cross-currency swap contracts to hedge a portion of its net investment in 
+certain foreign operations, which are designated as net investment hedges. See 
+Note 12 - Derivative Financial Instruments for further discussion. The Company 
+categorizes these instruments as entered into for purposes other than trading.
+
+Net exchange (losses) gains on foreign currency transactions of $(20) million, 
+$58 million and $77 million in fiscal 2026, 2025 and 2024, respectively, are 
+included within Net sales and Selling, general and administrative expenses 
+within the accompanying consolidated statements of earnings (loss). The impact 
+recorded within Net sales relates solely to foreign currency forward contract 
+derivatives. See Note 12 - Derivative Financial Instruments for further 
+discussion.
+
+Cash and Cash Equivalents
+
+Cash and cash equivalents include $868 million and $1,017 million of short-term 
+time deposits at June 30, 2026 and 2025, respectively. The Company considers all
+highly liquid investments with original maturities of three months or less to be
+cash equivalents.
+
+Investments
+
+Investments in the common stock of privately-held companies in which the Company
+has the ability to exercise significant influence, but less than a controlling 
+financial interest, are accounted for under the equity method of accounting. For
+those equity securities without readily determinable fair values where the 
+Company does not have the ability to exercise significant influence, the Company
+records them at cost, less impairment, plus/minus subsequent observable price 
+changes, and performs an assessment each quarter to determine whether or not a 
+triggering event has occurred that results in changes in fair value. 
+Collectively, these investments were not material to the Company’s consolidated 
+financial statements as of June 30, 2026 and 2025 and are included in Other 
+assets in the accompanying consolidated balance sheets.
+
+Accounts Receivable
+
+Accounts receivable, net is stated net of the allowance for doubtful accounts, 
+including credit losses, and customer deductions. Payment terms are short-term 
+in nature and are generally less than one year.
+
+The Company is required to measure credit losses based on its estimate of 
+expected losses rather than incurred losses, which generally results in earlier 
+recognition of allowances for credit losses. The Company evaluates certain 
+criteria, including aging and historical write-offs, the current economic 
+condition of specific customers and future economic conditions of countries 
+utilizing a consumption index to determine the appropriate allowance for credit 
+losses. The Company writes-off receivables once it is determined that the 
+receivables are no longer collectible and as allowed by local laws.
+
+See Note 14 - Revenue Recognition for additional information.
+
+Inventory and Promotional Merchandise
+
+Inventory and promotional merchandise only includes inventory considered 
+saleable or usable in future periods, and is stated at the lower of cost or net 
+realizable value, with cost being based on standard cost and production 
+variances, which approximate actual cost on the first-in, first-out method. Cost
+components include raw materials, componentry, direct labor and overhead (e.g., 
+indirect labor, utilities, depreciation, purchasing, receiving, inspection and 
+warehousing) as well as inbound freight. Manufacturing overhead is allocated to 
+the cost of inventory based on the normal production capacity. Unallocated 
+overhead during periods of abnormally low production levels are recognized as 
+cost of sales in the period in which they are incurred. Promotional merchandise 
+is charged to expense at the time the merchandise is shipped to the Company’s 
+customers. Included in inventory and promotional merchandise is an inventory 
+obsolescence reserve, which represents the difference between the cost of the 
+inventory and its net realizable value. This reserve is calculated using an 
+estimated obsolescence percentage applied to the inventory based on age and 
+historical results. In addition, and as necessary, specific reserves may be 
+established for future known or anticipated events.
+
+Derivative Financial Instruments
+
+The Company’s derivative financial instruments are recorded as either assets or 
+liabilities on the balance sheet and measured at fair value. All derivatives are
+(i) designated as a hedge of the fair value of a recognized asset or liability 
+or of an unrecognized firm commitment (“fair value hedge"), (ii) designated as a
+hedge of a forecasted transaction to manage the variability of cash flows to be 
+received or paid related to a recognized asset or liability (“cash flow hedge"),
+(iii) designated as a hedge of a net investment in certain foreign operations 
+("net investment hedge"), or (iv) not designated as a hedging instrument.
+
+For each derivative contract entered into, where the Company looks to obtain 
+hedge accounting treatment, the Company formally and contemporaneously documents
+all relationships between hedging instruments and hedged items, as well as its 
+risk-management objective and strategy for undertaking the hedge transaction, 
+the nature of the risk being hedged, and how the hedging instruments’ 
+effectiveness in offsetting the hedged risk will be assessed prospectively and 
+retrospectively. This process includes linking all derivatives to specific 
+assets and liabilities on the balance sheet, net investments in certain foreign 
+operations, or to specific firm commitments or forecasted transactions. At 
+inception, the Company evaluates the effectiveness of hedge relationships 
+quantitatively, and has elected to perform, after initial evaluation, 
+qualitative effectiveness assessments of certain hedge relationships to support 
+an ongoing expectation of high effectiveness, if effectiveness testing is 
+required. If based on the qualitative assessment, it is determined that a 
+derivative has ceased to be a highly effective hedge, the Company will perform a
+quantitative assessment to determine whether to discontinue hedge accounting 
+with respect to that derivative prospectively.
+
+For a fair value hedge, changes in the fair value of a derivative are recorded 
+in current-period earnings, along with the loss or gain on the hedged asset or 
+liability that is attributable to the hedged risk (including losses or gains on 
+unrecognized firm commitments). For a cash flow hedge, changes in the fair value
+of a derivative of a forecasted transaction are recorded in OCI. Gains and 
+losses deferred in OCI are then recognized in current-period earnings when 
+earnings are affected by the variability of cash flows of the hedged forecasted 
+transaction. The Company also enters into foreign currency forward contracts and
+cross-currency swap contracts to hedge a portion of its net investment in 
+certain foreign operations, which are designated as net investment hedges. The 
+net gain or loss on these contracts is recorded within translation adjustments, 
+as a component of accumulated other comprehensive loss ("AOCI") on the Company’s
+consolidated balance sheets, until the sale or substantially complete 
+liquidation of the underlying assets of the Company’s investment. For derivative
+instruments, such as foreign currency forward contracts or option contracts, not
+designated as hedging instruments, changes in the fair value are reported in 
+current-period earnings.
+
+All derivative gains and losses relating to fair value hedges and cash flow 
+hedges are recognized in the same income statement line as the hedged items. 
+Cash flows from derivatives are classified within the consolidated statements of
+cash flows in the same category as the items being hedged. The cross-currency 
+swap contracts designated as fair value hedges are classified within financing 
+activities. The cross-currency swap contracts designated as net investment 
+hedges are classified within investing activities. The foreign currency forward 
+contracts designated as net investment hedges are classified within investing 
+activities, except the portion related to the excluded component which is 
+classified within operating activities. Cash flows, and their related gains and 
+losses, from the remaining derivative instruments are classified within 
+operating activities.
+
+From a consolidated balance sheet perspective, derivatives with fair values in a
+net asset position are bifurcated based on the cash flows expected to occur 
+within the next twelve months (current asset or liability) and those expected to
+occur beyond twelve months (noncurrent asset or liability). Derivatives with 
+fair values in a net liability position are classified in total as current, 
+regardless of the maturity date.
+
+See Note 12 - Derivative Financial Instruments for further discussion.
+
+Property, Plant and Equipment
+
+Property, plant and equipment, including leasehold and other improvements that 
+extend an asset’s useful life or productive capabilities, are carried at cost 
+less accumulated depreciation and amortization. Costs incurred for computer 
+software developed or obtained for internal use are capitalized during the 
+application development stage and expensed as incurred during the preliminary 
+project and post-implementation stages. Costs incurred for website development 
+are capitalized within each applicable development stage as required. Capital 
+costs incurred while an asset is being built, including any applicable interest 
+costs, are classified as construction in progress and are reclassified to its 
+respective asset class when placed into service. For financial statement 
+purposes, depreciation is provided principally on the straight-line method over 
+the estimated useful lives of the assets ranging from 2 to 40 years. Leasehold 
+improvements are amortized on a straight-line basis over the shorter of the 
+lives of the respective leases or the expected useful lives of those 
+improvements.
+
+Business Combinations and Asset Acquisitions
+
+The Company evaluates whether a transaction meets the definition of a business. 
+The Company first applies a screen test to determine if substantially all of the
+fair value of the gross assets acquired is concentrated in a single identifiable
+asset or group of similar identifiable assets. If the screen test is met, the 
+transaction is accounted for as an asset acquisition. If the screen test is not 
+met, the Company further considers whether the set of assets or acquired 
+entities have at a minimum, inputs and processes that have the ability to create
+outputs in the form of revenue. If the assets or acquired entities meet this 
+criteria, the transaction is accounted for as a business combination.
+
+The Company uses the acquisition method of accounting for acquired businesses. 
+Under the acquisition method, the Company's consolidated financial statements 
+reflect the operations of an acquired business starting from the closing date of
+the acquisition. The Company allocates the purchase price to the tangible and 
+identifiable intangible assets acquired and liabilities assumed based on their 
+estimated fair values on the acquisition date. Any residual purchase price is 
+recorded as goodwill.
+
+The Company recognizes assets acquired in an asset acquisition based on the cost
+to the Company on a relative fair value basis, which includes transaction costs 
+in addition to consideration transferred and liabilities assumed or issued as 
+part of the transaction. Neither goodwill nor bargain purchase gains are 
+recognized in an asset acquisition; any excess of consideration transferred over
+the fair value of the net assets acquired, or the opposite, is allocated to 
+qualifying assets based on their relative fair values.
+
+The determination of fair value, as well as the expected useful lives of certain
+assets acquired, requires management to make judgments and may involve the use 
+of significant estimates, including assumptions with respect to estimated future
+cash flows, discount rates and valuation multiples from comparable publicly 
+traded companies, among other things.
+
+Goodwill and Other Indefinite-lived Intangible Assets
+
+Goodwill is calculated as the excess of the cost of purchased businesses over 
+the estimated fair value of their underlying net assets. Other indefinite-lived 
+intangible assets consist of trademarks. Goodwill and other indefinite-lived 
+intangible assets are not amortized.
+
+The Company assesses goodwill and other indefinite-lived intangible assets at 
+least annually for impairment as of the beginning of the fiscal fourth quarter 
+or more frequently if certain events or circumstances exist. The Company tests 
+goodwill for impairment at the reporting unit level, which is one level below 
+the Company’s operating segments. The Company identifies its reporting units by 
+assessing whether the components of its operating segments constitute businesses
+for which discrete financial information is available and management of each 
+operating segment regularly reviews the operating results of those components. 
+The Company makes certain judgments and assumptions in allocating assets and 
+liabilities to determine carrying values for its reporting units. When testing 
+goodwill for impairment, the Company has the option of first performing a 
+qualitative assessment to determine whether it is more-likely-than-not that the 
+estimated fair value of a reporting unit is less than its carrying amount as a 
+basis for determining whether it is necessary to perform a quantitative goodwill
+impairment test. The quantitative impairment test for goodwill encompasses 
+calculating the estimated fair value of a reporting unit and comparing the 
+estimated fair value to its carrying value. If the carrying value exceeds the 
+estimated fair value, an impairment charge is recorded, up to the total amount 
+of goodwill allocated to that reporting unit. When testing other 
+indefinite-lived intangible assets for impairment, the Company also has the 
+option of first performing a qualitative assessment to determine whether it is 
+more-likely-than-not that the other indefinite-lived intangible asset is 
+impaired as a basis for determining whether it is necessary to perform a 
+quantitative test. The quantitative impairment test for other indefinite-lived 
+intangible assets encompasses calculating the estimated fair value of an other 
+indefinite-lived intangible asset and comparing the estimated fair value to its 
+carrying value. If the carrying value exceeds the estimated fair value, an 
+impairment charge is recorded.
+
+See Note 5 - Goodwill and Other Intangible Assets for further information.
+
+Long-Lived Assets
+
+The Company reviews long-lived assets, primarily intangible assets subject to 
+amortization, right-of-use assets and property, plant and equipment, for 
+impairment whenever events or changes in circumstances indicate that the 
+carrying amount may not be recoverable. When such events or changes in 
+circumstances occur, a recoverability test is performed comparing projected 
+undiscounted cash flows from the use and eventual disposition of an asset group 
+to its carrying value. The asset group is defined as the lowest level for which 
+identifiable cash flows are largely independent of the cash flows of other 
+groups of assets and liabilities. If the projected undiscounted cash flows are 
+less than the carrying value, then an impairment charge would be measured and 
+recorded for the excess of the carrying value over the estimated fair value. The
+calculated impairment loss for an asset group only reduces the carrying amounts 
+of the long-lived assets of the group and is allocated on a pro rata basis using
+the relative carrying amounts of those assets, however, the allocated impairment
+loss cannot reduce the carrying amount of a long-lived asset below its estimated
+fair value.
+
+Leases
+
+The Company recognizes a lease liability and a related right-of-use (“ROU”) 
+asset at the commencement date for leases on its consolidated balance sheet, 
+excluding short-term leases as noted below. The lease liability is equal to the 
+present value of unpaid lease payments over the remaining lease term. The 
+Company’s lease term at the commencement date may reflect options to extend or 
+terminate the lease when it is reasonably certain that such options will be 
+exercised. To determine the present value of the lease liability, if the rate 
+implicit in the lease is not readily determinable, the Company uses an 
+incremental borrowing rate, which is defined as the rate of interest that the 
+Company would have to pay to borrow (on a collateralized basis over a similar 
+term) an amount equal to the lease payments in similar economic environments. 
+The ROU asset is based on the corresponding lease liability adjusted for certain
+items such as initial direct costs, prepaid lease payments and lease incentives 
+received. Both operating and finance lease ROU assets are reviewed for 
+impairment, consistent with other long-lived assets, whenever events or changes 
+in circumstances indicate that the carrying amount may not be recoverable. After
+an ROU asset is impaired, any remaining balance of the ROU asset is amortized on
+a straight-line basis over the shorter of the remaining lease term or the 
+estimated useful life.
+
+After the lease commencement date, the Company evaluates lease modifications, if
+any, that could result in a change in the accounting for leases. For a lease 
+modification, an evaluation is performed to determine if it should be treated as
+either a separate lease or a change in the accounting of an existing lease. In 
+addition, significant changes in events or circumstances within the Company’s 
+control are assessed to determine whether a change in the accounting for leases 
+is required.
+
+For lease modifications that result in partial termination of the lease, the 
+Company has elected the proportional method whereby the carrying amount of the 
+ROU asset is decreased in proportion with the full or partial termination of the
+lease based on the adjustment to the carrying value of the lease liability.
+
+Certain of the Company’s leases contain variable lease payments for the right to
+use an underlying asset that vary due to changes in facts and circumstances 
+occurring after the commencement date, other than the passage of time. Variable 
+lease payments that are dependent on an index or rate (e.g., Consumer Price 
+Index) are included in the initial measurement of the lease liability, the 
+initial measurement of the ROU asset, and the lease classification test based on
+the index or rate as of the commencement date. Any changes from the commencement
+date estimation of the index- and rate-based variable payments are expensed as 
+incurred in the period of the change. Variable lease payments that are not known
+at the commencement date and are determinable based on the performance or use of
+the underlying asset, are not included in the initial measurement of the lease 
+liability or the ROU asset, but instead are expensed as incurred. The Company’s 
+variable lease payments primarily include rents based on a percentage of sales 
+in excess of stipulated levels, common area maintenance and real estate taxes 
+based on the percentage of the total square footage leased by the Company, as 
+well as variable costs relating to embedded leases, such as third-party 
+manufacturing and logistics agreements.
+
+Certain of the Company’s contracts contain lease components as well as non-lease
+components, such as an agreement to purchase services. For purposes of 
+allocating contract consideration, the Company does not separate the lease 
+components from non-lease components for all asset classes.
+
+Short-term leases (i.e. leases with a term of 12 months or less) are not 
+recorded as ROU assets or lease liabilities on the Company’s consolidated 
+balance sheets, and the related lease payments are recognized in earnings on a 
+straight-line basis over the lease term.
+
+For certain leases relating to automobiles, information technology equipment and
+office equipment, the Company utilizes the portfolio approach. Under this 
+approach, the Company combines and accounts for leases with similar 
+characteristics (e.g., lease term, discount rates, etc.) as a single lease (as a
+portfolio), provided its application is not materially different when compared 
+to the application at the individual lease level.
+
+See Note 6 - Leases for further information.
+
+Concentration of Credit Risk
+
+The Company is a worldwide manufacturer, marketer and seller of skin care, 
+makeup, fragrance and hair care products. The Company’s sales subject to credit 
+risk are made primarily to department stores, duty-free retailers, 
+specialty-multi retailers, online pure players, perfumeries and pharmacies, and 
+salons and spas. The Company grants credit to qualified customers. While the 
+Company does not believe it is exposed significantly to any undue concentration 
+of credit risk at this time, it continues to monitor its customers' abilities, 
+individually and collectively, to make timely payments.
+
+The Company’s largest customer for the year ended June 30, 2026 sells products 
+primarily in China travel retail. This customer accounted for $161 million, or 
+10%, and $97 million, or 7%, of the Company's accounts receivable at June 30, 
+2026 and 2025, respectively.
+
+Revenue Recognition
+
+Performance Obligations
+
+The Company recognizes revenue at a point in time when it satisfies a 
+performance obligation by transferring control over a product and other promised
+goods and services to a customer.
+
+The Company sells wholesale to customers in distribution channels that include 
+department stores, travel retail, specialty-multi retailers, perfumeries and 
+pharmacies, salons/spas and through various online sites operated by authorized 
+retailers, including pure-play sites. The primary performance obligation related
+to these channels of distribution is product sales where revenue is recognized 
+as control of the product transfers to the customer. In the Americas region, 
+revenue is generally recognized at the time the product is made available and 
+provided to the customer’s carrier at the Company’s location, and in the Europe,
+the United Kingdom and Ireland and Emerging Markets, Asia/Pacific and Mainland 
+China regions, revenue is generally recognized based upon the customer’s 
+receipt. The Company has certain arrangements with customers whereby it is 
+responsible for shipping and handling through the named place of destination, 
+which occurs after the customer has obtained control. As a result, the Company 
+has made a policy election that permits the Company to account for shipping and 
+handling activities that occur after the customer has obtained control of a good
+as a fulfillment cost rather than as an additional promised service. For these 
+arrangements, the Company accrues all shipping and handling expenses related to 
+the shipped products in the period that the revenue is recognized.
+
+The Company also sells direct to consumers across freestanding stores, its 
+brands' websites and through third-party online platforms. At Company-operated 
+freestanding stores, revenue is recognized when control of the product is 
+transferred at the point of sale. Revenue from online sales is recognized when 
+control of the product is transferred, generally based upon the consumer’s 
+receipt.
+
+In connection with the sale of product, the Company may provide other promised 
+goods and services that are deemed to be performance obligations. These are 
+comprised of gift with purchase and purchase with purchase promotions, customer 
+loyalty program obligations, gift cards and other promotional products including
+samples and testers.
+
+The Company provides gift with purchase promotional products to certain 
+customers generally without additional charge and also provides purchase with 
+purchase promotional products to certain customers at a discount in relation to 
+prices charged for saleable product. Revenue is allocated between saleable 
+product, gift with purchase product and purchase with purchase product based on 
+the estimated relative standalone selling prices. Revenue is deferred and 
+ultimately recognized based on the timing differences, if any, between when 
+control of these promotional products and control of the related saleable 
+products transfer to the Company’s customer (e.g., a third-party retailer), 
+which is calculated based on the weighted-average number of days between 
+promotional periods. The estimated standalone selling price allocated to these 
+promotional products is based on a cost plus margin approach.
+
+The Company offers a number of different loyalty programs to its customers 
+across brands, regions and distribution channels including points-based 
+programs, tier-based programs and other programs. Revenue is allocated between 
+the saleable product and the material right loyalty obligations based on 
+relative standalone selling prices when the consumer purchases the products that
+are earning them the right to the future benefits. Deferred revenue related to 
+the Company’s loyalty programs is estimated based on the standalone selling 
+price and is adjusted for an estimated breakage factor. Standalone selling price
+is determined primarily using the observable market price of the good or service
+benefit if it is sold by the Company or a cost plus margin approach for 
+goods/services not directly sold by the Company. Breakage rates consider 
+historical patterns of redemption and/or expiration. Revenue is recognized when 
+the benefits are redeemed or expire.
+
+The Company also offers gift cards through Company-operated freestanding stores 
+and Company-owned websites. The related deferred revenue is estimated based on 
+expected breakage that considers historical patterns of redemption taking into 
+consideration escheatment laws as applicable.
+
+In situations where promotional products are provided by the Company to its 
+customers at the same time as the related saleable product, such as shipments of
+samples and testers, the cost of these promotional products are recognized as a 
+cost of sales at the same time as the related revenue is recognized and no 
+deferral of revenue is required.
+
+Product Returns, Sales Incentives and Other Forms of Variable Consideration
+
+In measuring revenue and determining the consideration the Company is entitled 
+to as part of a contract with a customer, the Company takes into account the 
+related elements of variable consideration. Such elements of variable 
+consideration include product returns and sales incentives, such as volume 
+rebates and discounts, markdowns, margin adjustments and early-payment 
+discounts. The Company also enters into arrangements containing other forms of 
+variable consideration and makes payments to certain of its customers related to
+demonstration, advertising and counter construction. These activities may be 
+arranged either with unrelated third parties or in conjunction with the 
+customer. To the extent the Company receives a distinct good or service in 
+exchange for consideration and the fair value of the benefit can be reasonably 
+estimated, the Company’s share of the demonstration and advertising costs of 
+these transactions (regardless of to whom they were paid) are reflected in 
+Selling, general and administrative expenses in the accompanying consolidated 
+statements of earnings (loss), and for counter construction, the costs are 
+capitalized into property, plant and equipment and depreciated over their useful
+lives into Selling, general and administrative expenses in the accompanying 
+consolidated statements of earnings (loss). When the Company does not receive a 
+distinct good or service or for which the Company cannot reasonably estimate the
+fair value of the good or service in these types of arrangements, the 
+consideration payable to the customer is recorded as an adjustment to revenue at
+the later of when (i) the Company recognizes revenue for the transfer of the 
+related goods or services to the customer, or (ii) the Company pays, or promises
+to pay, the consideration.
+
+For the sale of goods with a right of return, the Company only recognizes 
+revenue for the consideration it expects to be entitled to (considering the 
+products to be returned) and records a sales return accrual within Other accrued
+liabilities for the amount it expects to credit back its customers. In addition,
+the Company recognizes an asset included in Inventory and promotional 
+merchandise and a corresponding adjustment to Cost of sales for the right to 
+recover goods from customers associated with the estimated returns.
+
+The sales return accrual and corresponding asset include estimates that directly
+impact reported net sales. These estimates are calculated based on a history of 
+actual returns, estimated future returns and information provided by retailers 
+regarding their inventory levels. Consideration of these factors results in an 
+estimate for anticipated sales returns that reflects increases or decreases 
+related to seasonal fluctuations. In addition, as necessary, sales return 
+accruals and the related assets may be established for significant future known 
+or anticipated events. The types of known or anticipated events that are 
+considered, and will continue to be considered, include the financial condition 
+of the Company’s customers, store closings by retailers, changes in the retail 
+environment and the Company’s decision to continue to support new and existing 
+products.
+
+The Company estimates sales incentives and other variable consideration using 
+the most likely amount method and records accruals within Other accrued 
+liabilities when control of the related product is transferred to the customer. 
+Under this method, certain forms of variable consideration are based on expected
+sell-through results, which requires subjective estimates. These estimates are 
+supported by historical results as well as specific facts and circumstances 
+related to the current period.
+
+See Note 14 - Revenue Recognition for further discussion and revenue 
+disaggregated by geographic region. For revenue disaggregated by product 
+category, see Note 23 - Segment Data and Related Information.
+
+Royalty Revenue - License Arrangements
+
+The Company has license arrangements for the license of the TOM FORD trademark 
+to the Marcolin Group (“Marcolin”) for eyewear and Ermenegildo Zegna N.V. 
+(“Zegna”) for fashionwear, which represents a revenue-generating activity in the
+ordinary course of business for the Company.
+
+The Company’s performance obligation is to license the TOM FORD trademark to 
+Marcolin and to Zegna, which grants them the right to access the symbolic 
+intellectual property. The licensing arrangements stipulate that licensees must 
+pay a sales-based royalty, with a guaranteed minimum, to the Company. The 
+Company satisfies its performance obligation over the license period as it 
+fulfills its promise to grant the licensees rights to use and benefit from the 
+intellectual property, as well as maintain the intellectual property. As such, 
+revenue for both the Marcolin and Zegna arrangements is recognized over time. 
+Royalty payments are collected on a quarterly basis. The Company expects the 
+guaranteed minimum royalty amounts to be exceeded and, as a result, sales-based 
+royalties will be recognized in the period in which the sales occur. The upfront
+payment received from Marcolin in connection with the license arrangement is 
+recognized on a straight-line basis over the estimated economic life of the 
+license.
+
+See Note 14 - Revenue Recognition for further information regarding the revenue 
+recognition impacts.
+
+Advertising and Promotion
+
+Global net advertising, marketing, promotion and product development expenses of
+$3,726 million, $3,643 million and $3,657 million in fiscal 2026, 2025 and 2024,
+respectively, are recorded in Selling, general and administrative expenses in 
+the accompanying consolidated statements of earnings (loss) and are expensed as 
+incurred. The cost of certain promotional products, including samples and 
+testers, are classified within Cost of sales in the accompanying consolidated 
+statements of earnings (loss).
+
+Research and Development
+
+Research and development expenses of $278 million, $316 million and $360 million
+in fiscal 2026, 2025 and 2024, respectively, are recorded in Selling, general 
+and administrative expenses in the accompanying consolidated statements of 
+earnings (loss) and are expensed as incurred.
+
+Shipping and Handling
+
+Shipping and handling expenses of $731 million, $729 million and $792 million in
+fiscal 2026, 2025 and 2024, respectively, are recorded in Selling, general and 
+administrative expenses in the accompanying consolidated statements of earnings 
+(loss) and include distribution center costs, promotional shipping costs, 
+third-party logistics costs and outbound freight.
+
+Royalty Fees - License Arrangements
+
+The Company’s license agreements where it is the licensee provide the Company 
+with worldwide rights to manufacture, market and sell beauty and beauty-related 
+products (or particular categories thereof) using the licensors’ trademarks. The
+Company's current license arrangements have an initial term of approximately 5 
+years to 10 years, and are renewable subject to the Company’s compliance with 
+the license agreement provisions. As of June 30, 2026, the remaining terms 
+considering available renewal periods range from 4 years to 24 years. Under each
+license, the Company is required to pay royalties to the licensor, at least 
+annually, based on net sales to third parties.
+
+Certain license agreements may require minimum royalty payments, incremental 
+royalties based on net sales levels and minimum spending on advertising and 
+promotional activities. Royalty expenses are accrued in the period in which net 
+sales are recognized while advertising and promotional expenses are accrued at 
+the time these costs are incurred.
+
+Stock-Based Compensation
+
+The Company records stock-based compensation, measured at the fair value of the 
+awards that are ultimately expected to vest, as an expense in the consolidated 
+financial statements, net of estimated forfeitures. All excess tax deficiencies 
+and tax benefits related to stock-based compensation awards are recorded as 
+income tax expense or benefit in the accompanying consolidated statements of 
+earnings (loss).
+
+Income Taxes
+
+The Company calculates and provides for income taxes in each tax jurisdiction in
+which it operates. As the application of various tax laws relevant to the 
+Company’s global business is often uncertain, significant judgment is required 
+in determining the Company’s annual tax expense and in evaluating the Company’s 
+tax positions. The provision for income taxes includes the amounts payable or 
+refundable for the current year, the effect of deferred taxes and impacts from 
+uncertain tax positions.
+
+The Company recognizes deferred tax assets and liabilities for future tax 
+consequences attributable to differences between financial statement carrying 
+amounts of existing assets and liabilities and their respective tax basis, net 
+operating losses, tax credit and other carryforwards. Deferred tax assets and 
+liabilities are measured using enacted tax rates when the assets and liabilities
+are expected to be realized or settled. The Company regularly reviews deferred 
+tax assets for realizability and establishes valuation allowances based on 
+available evidence including historical operating losses, projected future 
+taxable income, expected timing of the reversals of existing temporary 
+differences, and appropriate tax planning strategies. If the Company’s 
+assessment of the realizability of a deferred tax asset changes, an increase to 
+a valuation allowance will result in a reduction of net earnings at that time, 
+while the reduction of a valuation allowance will result in an increase of net 
+earnings at that time.
+
+The Company provides uncertain tax position reserves for U.S. federal, state, 
+local and foreign tax exposures relating to periods subject to audit. The 
+development of these reserves requires judgments about tax issues, potential 
+outcomes and timing, and is a subjective critical estimate. The Company assesses
+its tax positions and records tax benefits for all years subject to examination 
+based upon management’s evaluation of the facts, circumstances, and information 
+available at the reporting dates. For those tax positions where it is 
+more-likely-than-not that a tax benefit will be sustained, the Company has 
+recorded the largest amount of tax benefit with a greater than 50% likelihood of
+being realized upon settlement with a tax authority that has full knowledge of 
+all relevant information. For those tax positions where it is 
+more-likely-than-not that a tax benefit will not be sustained, no tax benefit 
+has been recognized in the consolidated financial statements. The Company 
+classifies applicable interest and penalties as a component of the provision for
+income taxes. Although the outcome relating to these exposures is uncertain, in 
+management’s opinion adequate provisions for income taxes have been made for 
+estimable potential liabilities emanating from these exposures. If actual 
+outcomes differ materially from these estimates, they could have a material 
+impact on the Company’s consolidated net earnings (loss).
+
+Redeemable Noncontrolling Interest
+
+On May 18, 2021, the Company acquired additional shares in DECIEM, a 
+Toronto-based skin care company. The Company originally acquired a minority 
+interest in DECIEM in June 2017. The acquisition of additional shares increased 
+the Company's equity interest and was considered a step acquisition. As part of 
+the increase in the Company's investment, the Company was granted the right to 
+purchase (“Call Option”), and granted the remaining investors a right to sell to
+the Company (“Put Option”), the remaining interests after a three-yea r period, 
+with a purchase price based on the future performance of DECIEM (the “net Put 
+(Call) Option”).
+
+As a result of this redemption feature, the Company recorded redeemable 
+noncontrolling interest, at its acquisition‑date fair value, that was classified
+as mezzanine equity in the accompanying consolidated balance sheets. 
+Noncontrolling interest is adjusted each reporting period for income 
+attributable to the noncontrolling interest. Each reporting period, an 
+adjustment, if any, is then recorded to adjust the noncontrolling interest to 
+the higher of either the redemption value, assuming it was redeemable at the 
+reporting date, or its carrying value. If and when applicable, these adjustments
+are recorded in Paid-in capital and are not reflected in the accompanying 
+consolidated statements of earnings (loss). In addition, based on the Company's 
+policy election, if the redemption value exceeds the fair value of the 
+noncontrolling interest on a cumulative basis, an adjustment is recorded in 
+Retained earnings and the Company will adjust Net earnings (loss) attributable 
+to The Estée Lauder Companies Inc. as required by the two-class method when 
+calculating net earnings per common share. Prior to May 31, 2024, the fair value
+of the noncontrolling interest per share was calculated by incorporating 
+significant assumptions including the starting equity value, revenue growth 
+rates and earnings before interest, taxes, depreciation and amortization 
+(“EBITDA”) and the following key assumptions into the Monte Carlo method: 
+risk-free rate, term to mid of last twelve-month period, operating leverage 
+adjustment, net sales discount rate, EBITDA discount rate, EBITDA volatility and
+net sales volatility. The Company was not required to record any adjustments, as
+described above.
+
+On May 31, 2024, the Company purchased the remaining interest of approximately 
+24% on a fully diluted basis in DECIEM at a contractually calculated amount 
+pursuant to the terms of the net Put (Call) Option, which resulted in the 
+settlement of the redeemable noncontrolling interest and DECIEM stock options 
+for $743 million and $114 million, respectively. Transaction costs associated 
+with the purchase were $2 million and were recorded as an adjustment to Paid-in 
+capital. As this purchase did not result in a change in control of DECIEM, the 
+change in ownership interest was accounted for as an equity transaction. 
+Differences between the balance of the redeemable noncontrolling interest at the
+date of redemption of the remaining interests and the consideration paid were 
+recognized in Paid-in capital in the accompanying consolidated balance sheets 
+and are not reflected in the accompanying consolidated statements of earnings 
+(loss). As such, any adjustments in the consideration paid will be recognized in
+Paid-in capital. Payments for the acquisition of redeemable noncontrolling 
+interest, inclusive of transaction costs, are classified as financing activities
+and payments to settle the DECIEM stock option liability are classified within 
+operating activities within the accompanying consolidated statements of cash 
+flows. As of June 30, 2026, the consideration paid to acquire the remaining 
+interest is subject to the final calculation of the purchase price pursuant to 
+the contract. These adjustments are not expected to be material.
+
+Recently Adopted Accounting Standards
+
+FASB ASU No. 2023-09 - Improvements to Income Tax Disclosures (Topic 740)
+
+In December 2023, the FASB issued authoritative guidance to amend and enhance 
+existing annual income tax disclosures primarily focusing on two reporting 
+areas: (1) greater disaggregation of information in the effective tax rate 
+reconciliations and (2) disclosure of income taxes paid, disaggregated by 
+applicable jurisdiction.
+
+Companies are required to use specific categories to prepare and disclose a 
+tabular rate reconciliation (using both percentages and reporting currency 
+amounts) of:
+
+• the reported income tax expense (or benefit) from continuing operations and 
+the product of the income (or loss) from continuing operations before income 
+taxes and the applicable statutory federal income tax rate of the jurisdiction 
+of domicile; and
+
+• reconciling items within certain categories that are equal to or greater than 
+a specified quantitative threshold, including the nature, effect, and underlying
+causes of the reconciling items and the judgment used in categorizing the 
+reconciling items.
+
+The guidance also requires companies to disclose the amount of income taxes paid
+(net of refunds received) disaggregated by federal, state, and foreign 
+jurisdictions including individual jurisdictions with amounts paid equal to or 
+greater than a specified quantitative threshold. The guidance also codifies 
+existing U.S. Securities and Exchange Commission ("SEC") rules that require 
+companies to disclose income (or loss) from continuing operations before income 
+tax expense (or benefit) disaggregated between domestic and foreign as well as 
+income tax expense (or benefit) from continuing operations disaggregated by 
+federal, state, and foreign jurisdictions.
+
+Effective for the Company: The guidance became effective for the Company’s 
+fiscal year ended June 30, 2026 Form 10-K and has been applied on a 
+retrospective basis.
+
+Impact on consolidated financial statements: The Company applied the disclosure 
+requirements as required by the amendment. Such information is included in Note 
+8 - Income Taxes and Note 22 - Statement of Cash Flows.
+
+Recently Issued Accounting Standards
+
+FASB ASU No. 2026-02 - Environmental Credits and Environmental Credit 
+Obligations (Topic 818)
+
+In May 2026, the FASB issued authoritative guidance establishing requirements 
+for the recognition, measurement, presentation and disclosure of environmental 
+credits and environmental credit obligations. Environmental credit assets should
+be recognized and measured, including both initial and subsequent measurement, 
+based on their intended use as well as how the credits are obtained. Costs for 
+environmental credits that do not meet the asset recognition criteria are 
+expensed as incurred. Environmental credit obligation liabilities are measured 
+based on the carrying amount of the environmental credit owned that are 
+considered probable of being used to settle the obligation (funded portion), 
+with any excess liability measured based on the fair value of the environmental 
+credits necessary to settle that portion of the liability (unfunded portion) at 
+the reporting date, with certain exceptions. Environmental credit assets and 
+environmental credit obligations should be presented separately within an 
+entity’s consolidated balance sheet. Entities are required to provide several 
+quantitative and qualitative disclosures for their environmental credits and 
+environmental obligations in annual reporting periods.
+
+Effective for the Company: The guidance becomes effective for the Company’s 
+first quarter of fiscal 2029 and is applied on a retrospective basis through a 
+cumulative-effect adjustment to the opening balance of retained earnings (prior 
+reporting periods are not recast). Early adoption is permitted as of the 
+beginning of an annual reporting period.
+
+Impact on consolidated financial statements: The Company is currently evaluating
+the impact that this guidance will have on its consolidated financial 
+statements.
+
+FASB ASU No. 2025-10 - Accounting for Government Grants Received by Business 
+Entities (Topic 832)
+
+In December 2025, the FASB issued authoritative guidance on the recognition, 
+measurement, and presentation of government grants received by business 
+entities. A government grant is defined as a transfer of a monetary asset or a 
+tangible nonmonetary asset, other than in an exchange transaction, from a 
+government to an entity. Government grants are recognized in earnings in the 
+same periods that the costs for which the grant was intended to compensate are 
+recognized. A government grant can be recognized once it is probable that both 
+of the following conditions are met: (1) the company will comply with the 
+conditions attached to the grant and (2) the grant will be received. The 
+guidance differentiates between a grant related to an asset and a grant related 
+to income, which is based on the purpose and conditions of the grant. A grant 
+related to an asset is a government grant that is conditioned on the purchase, 
+construction, or acquisition of an asset and is recognized on the balance sheet 
+once the probable threshold is met and the related costs are incurred. The 
+guidance allows companies to make an accounting policy election to use either a 
+deferred income approach or a cost accumulation approach for recognition of a 
+grant of an asset. A grant related to income is a government grant that does not
+meet the definition of a grant related to an asset and is recognized in earnings
+on a systematic and rational basis over the periods the related costs are 
+recognized as expenses. The guidance allows alternative accounting policies for 
+the financial statement presentation of a government grant, depending on the 
+type of grant as well as new disclosure requirements for grants related to an 
+asset and grants of tangible nonmonetary assets.
+
+Effective for the Company: The guidance becomes effective for the Company’s 
+first quarter of fiscal 2030. The guidance can be applied on a modified 
+prospective basis, modified retrospective basis or a full retrospective basis. 
+Early adoption is permitted.
+
+Impact on consolidated financial statements: The Company is currently evaluating
+the impact that this guidance will have on its consolidated financial 
+statements.
+
+FASB ASU No. 2025-06 - Targeted Improvements to the Accounting for Internal-Use 
+Software (Subtopic 350-40)
+
+In September 2025, the FASB issued authoritative guidance to modernize the 
+accounting for the costs to develop software for internal use to align better 
+with current software development methods, such as agile programming. 
+Capitalization of eligible costs will begin when (1) management has authorized 
+and committed to funding the software project, and (2) it is probable that the 
+project will be completed and the software will be used to perform the function 
+intended. In evaluating whether it is probable the project will be completed, 
+entities are required to consider whether there is significant uncertainty 
+associated with the development activities of the software. The new standard 
+does not change the types of costs that are capitalizable once the threshold for
+capitalization is met. Capitalization ceases when the software project is 
+substantially complete and ready for its intended use, which typically occurs 
+after all substantial testing is completed. Furthermore, the guidance supersedes
+website development costs guidance and incorporates the recognition requirements
+for website-specific development costs into Subtopic 350-40. The guidance 
+clarifies that existing disclosure requirements under ASC 360 for property, 
+plant and equipment apply to capitalized costs under the new standard, 
+regardless of how the internal-use software is classified on the balance sheet 
+or how it was acquired.
+
+Effective for the Company: The guidance becomes effective for the Company’s 
+first quarter of fiscal 2029. The guidance can be applied prospectively, 
+retrospectively or through a modified transition approach. Early adoption is 
+permitted.
+
+Impact on consolidated financial statements: The Company is currently evaluating
+the impact that this guidance will have on its consolidated financial 
+statements.
+
+FASB ASU No. 2025-05 - Measurement of Credit Losses for Accounts Receivable and 
+Contract Assets (Topic 326)
+
+In July 2025, the FASB issued guidance related to the estimation of expected 
+credit losses for current accounts receivable and current contract assets. The 
+amendment allows entities to elect a practical expedient to assume that current 
+conditions as of the balance sheet date do not change for the remaining life of 
+the asset in the development of a reasonable and supportable forecast as part of
+estimating expected credit losses. Entities electing the practical expedient are
+still required to adjust historical loss information to reflect current 
+conditions to the extent that historical loss information does not reflect 
+current conditions. An entity that elects to use the practical expedient is 
+required to disclose that fact.
+
+Effective for the Company: The guidance becomes effective for the Company’s 
+first quarter of fiscal 2027 and is applied prospectively. Early adoption is 
+permitted.
+
+Impact on consolidated financial statements: The Company will elect to adopt the
+practical expedient beginning in the first quarter of fiscal 2027 on a 
+prospective basis. The adoption of this practical expedient is not expected to 
+have a material impact on the Company's consolidated financial statements.
+
+FASB ASU No. 2024-03 and 2025-01 - Disaggregation of Income Statement Expenses 
+(Subtopic 220-40)
+
+In November 2024 and January 2025, the FASB issued authoritative guidance 
+requiring disclosures, in a tabular format in the notes to the consolidated 
+financial statements, on the disaggregation of relevant expense captions that 
+are included on the face of the consolidated statement of earnings (loss) within
+continuing operations. The relevant expense captions are required to be 
+disaggregated into natural expense categories including purchases of inventory, 
+employee compensation, depreciation and intangible asset amortization. The 
+guidance also requires certain expenses, gains or losses that require disclosure
+under existing U.S. GAAP, and that are recorded in a relevant expense caption on
+the face of the consolidated statement of earnings (loss), to be presented in 
+the same tabular disclosure. Qualitative disclosures about any remaining amounts
+in relevant expense line items are required as well. In addition, companies are 
+required to disclose the total amount of selling expenses and, on an annual 
+basis, how it defines selling expenses.
+
+Effective for the Company: The guidance is effective for the Company’s fiscal 
+year ending June 30, 2028 Form 10-K and then in interim periods beginning in the
+Company’s first quarter of fiscal 2029. Early adoption is permitted. The 
+guidance should be applied on a prospective basis; however, retrospective 
+application is permitted.
+
+Impact on consolidated financial statements: The Company is currently evaluating
+the impact that this guidance will have on its consolidated financial statement 
+disclosures.

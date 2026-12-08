@@ -1,0 +1,285 @@
+FINANCIAL INSTRUMENTS
+
+Cash, Cash Equivalents, and Investments
+
+The following tables summarize the Company’s cash and available-for-sale debt 
+securities’ amortized cost, gross unrealized gains, gross unrealized losses, 
+allowance for credit loss, and fair value by significant investment category 
+reported as cash and cash equivalents, short-term investments, or long-term 
+investments as of December 31, 2025, and 2024 (in millions):
+
+ 
+ 
+ Reported as:
+ Amortized Gross 
+Gross Allowance for Credit Loss Fair 
+Cash and Short-term Long-term
+
+ Cost 
+Unrealized Unrealized 
+Value Cash Investments 
+Investments
+
+ Gains 
+Losses 
+Equivalents
+ December 31, 2025
+ Cash $ 514.9 $ 
+— $ — $ — $
+514.9 $ 514.9 $ — $ 
+—
+ Level 1:
+ Money market funds 2,287.0 — 
+— — 
+2,287.0 2,287.0 — —
+ U.S. treasuries 5,694.3 39.0 
+(0.9) — 
+5,732.4 565.1 2,345.5 
+2,821.8
+ Subtotal 7,981.3 39.0 
+(0.9) — 
+8,019.4 2,852.1 2,345.5 
+2,821.8
+ Level 2:
+ Corporate debt securities 167.8 — 
+(0.7) (0.1) 167.0 
+1.0 78.4 87.6
+ U.S. government agencies 330.6 2.3 
+(0.1) — 332.8 
+— 143.0 189.8
+ Subtotal 498.4 2.3 
+(0.8) (0.1) 499.8 
+1.0 221.4 277.4
+ Total assets measured at fair value $ 8,994.6 $ 
+41.3 $ (1.7) $ (0.1) $
+9,034.1 $ 3,368.0 $ 2,566.9 $ 
+3,099.2
+
+ 
+ 
+ Reported as:
+ Amortized Gross 
+Gross Allowance for Credit Loss Fair 
+Cash and Short-term Long-term
+
+ Cost 
+Unrealized Unrealized 
+Value Cash Investments 
+Investments
+
+ Gains 
+Losses 
+Equivalents
+ December 31, 2024
+ Cash $ 479.4 $ 
+— $ — $ — 
+$ 479.4 $ 479.4 $ — 
+$ —
+ Level 1:
+ Money market funds 1,516.1 — 
+— — 
+1,516.1 1,516.1 — —
+ U.S. treasuries 6,011.5 13.2 
+(27.5) — 
+5,997.2 31.9 1,637.4 
+4,327.9
+ Subtotal 7,527.6 13.2 
+(27.5) — 
+7,513.3 1,548.0 1,637.4 
+4,327.9
+ Level 2:
+ Corporate debt securities 287.5 0.1 
+(3.7) (0.1) 283.8 
+— 189.7 94.1
+ U.S. government agencies 552.2 1.5 
+(2.4) — 551.3 
+— 154.2 397.1
+ Municipal securities 4.7 — 
+(0.1) — 4.6 
+— 4.6 —
+ Subtotal 844.4 1.6 
+(6.2) (0.1) 839.7 
+— 348.5 491.2
+ Total assets measured at fair value $ 8,851.4 $ 
+14.8 $ (33.7) $ (0.1) 
+$ 8,832.4 $ 2,027.4 $ 1,985.9 
+$ 4,819.1
+
+The following table summarizes the contractual maturities of the Company’s cash 
+equivalents and available-for-sale debt securities (excluding money market 
+funds), as of December 31, 2025 (in millions):
+
+ Amortized Fair
+
+ Cost Value
+ Mature in less than one year $3,126.0 $3,133.0
+ Mature in one to five years 3,066.7 3,099.2
+ Total $6,192.7 $6,232.2
+
+Actual maturities may differ from contractual maturities, because certain 
+borrowers have the right to call or prepay certain obligations. Gross realized 
+gains and losses recognized on the sale of investments were immaterial for the 
+years ended December 31, 2025, and 2024.
+
+The following tables present the breakdown of the available-for-sale debt 
+securities with unrealized losses as of December 31, 2025, and 2024 (in 
+millions):
+
+ Unrealized losses less 
+Unrealized losses 12 Total
+
+ than 12 months 
+months or greater
+ December 31, 2025 Fair 
+Unrealized Fair Unrealized 
+Fair Unrealized
+
+ Value Losses
+Value Losses Value 
+Losses
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+───────────────────────────────────────────────────────
+ U.S. treasuries $ 298.0 $ 
+(0.3) $ 164.4 $ (0.6) $ 
+462.4 $ (0.9)
+ Corporate debt securities 44.5 — 
+73.6 (0.7) 118.1 
+(0.7)
+ U.S. government agencies — — 
+29.2 (0.1) 29.2 
+(0.1)
+ Total $ 342.5 $ 
+(0.3) $ 267.2 $ (1.4) $ 
+609.7 $ (1.7)
+ December 31, 2024
+ U.S. treasuries $ 2,744.4 $ 
+(23.3) $ 190.1 $ (4.2) $ 
+2,934.5 $ (27.5)
+ Corporate debt securities — — 
+218.7 (3.7) 218.7 
+(3.7)
+ U.S. government agencies 178.1 (1.2) 
+106.7 (1.2) 284.8 
+(2.4)
+ Municipal securities — — 
+4.6 (0.1) 4.6 
+(0.1)
+ Total $ 2,922.5 $ 
+(24.5) $ 520.1 $ (9.2) $ 
+3,442.6 $ (33.7)
+
+The current unrealized losses on the Company’s available-for-sale debt 
+securities were caused by interest rate increases. The contractual terms of 
+those investments do not permit the issuer to settle the securities at a price 
+less than the amortized cost basis of the investments. As of December 31, 2025, 
+the Company does not intend to sell the investments in unrealized loss 
+positions, and it is not more-likely-than-not that the Company will be required 
+to sell any of the investments before recovery of their amortized cost basis, 
+which may be at maturity. Therefore, the Company does not expect to realize any 
+losses on these available-for-sale debt securities. Additional factors 
+considered in determining the treatment of unrealized losses include the 
+financial condition and near-term prospects of the investee, the extent of the 
+loss related to the credit of the issuer, and the expected cash flows from the 
+security.
+
+Equity Investments
+
+The following table is a summary of the activity related to equity investments 
+(in millions):
+
+ 
+ 
+ Reported as:
+ December 
+31, 2024 Changes in Fair Value (1) Purchases / Sales / 
+Other (2) December 31, 2025 Prepaids and other current assets 
+Intangible and other assets, net
+ Carrying 
+Value 
+Carrying Value
+ Equity investments without readily determinable fair value $84.6 
+$ (2.0) $39.1 
+$121.7 $ $121.7
+ (1) Recorded in interest and other income, net.
+ (2) Other includes foreign currency translation gains/(losses).
+
+During 2025, the Company did not hold any equity investments with readily 
+determinable fair values.
+
+During 2025, for equity investments without readily determinable fair value, the
+Company recognized a net decrease in fair value of $2.0 million primarily due to
+impairments and net decreases in observable price changes for certain equity 
+investments, partially offset by a gain from the sale of an equity investment, 
+which were reflected in interest and other income, net.
+
+Foreign Currency Derivatives
+
+The objective of the Company’s hedging program is to mitigate the impact of 
+changes in currency exchange rates on net cash flow from foreign 
+currency-denominated sales, expenses, intercompany balances, and other monetary 
+assets or liabilities denominated in currencies other than the U.S. dollar 
+(“USD”). The terms of the Company’s derivative contracts are generally thirteen 
+months or shorter. The derivative assets and liabilities are measured using 
+Level 2 fair value inputs.
+
+Cash Flow Hedges. The Company enters into currency forward contracts as cash 
+flow hedges to hedge certain forecasted revenue transactions denominated in 
+currencies other than the USD, primarily the Euro (“EUR”), the British Pound 
+(“GBP”),
+
+the Japanese Yen (“JPY”), the Korean Won (“KRW”), the New Taiwan Dollar (“TWD”),
+the Canadian Dollar (“CAD”), and the Indian Rupee (“INR”). The Company also 
+enters into currency forward contracts as cash flow hedges to hedge certain 
+forecasted expense transactions denominated in EUR and the Swiss Franc (“CHF”).
+
+For these derivatives, the Company reports the unrealized after-tax gain or loss
+from the hedge as a component of accumulated other comprehensive income (loss) 
+in stockholders’ equity and reclassifies the amount into earnings in the same 
+period in which the hedged transaction affects earnings. The amounts 
+reclassified to revenue and expenses related to the hedged transactions and the 
+ineffective portions of cash flow hedges were not material for the periods 
+presented.
+
+Other Derivatives Not Designated as Hedging Instruments. Other derivatives not 
+designated as hedging instruments consist primarily of forward contracts that 
+the Company uses to hedge intercompany balances and other monetary assets or 
+liabilities denominated in currencies other than the USD, primarily the EUR, 
+GBP, JPY, KRW, CHF, TWD, INR, and the Chinese Yuan (“CNY”).
+
+These derivative instruments are used to hedge against balance sheet foreign 
+currency exposures. The related gains and losses were as follows (in millions):
+
+ Year 
+Ended December 31,
+ 2025 
+2024 2023
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────────────────────────────────────────────────────────
+ Recognized gains (losses) in interest and other income, net $ 
+(5.5) $ 43.2 $ 4.8
+ Foreign exchange losses related to balance sheet re-measurement $ 
+(7.5) $ (45.9) $ (8.5)
+
+The notional amounts for derivative instruments provide one measure of the 
+transaction volume. Total gross notional amounts (in USD) for outstanding 
+derivatives and the aggregate gross fair value at the end of each period were as
+follows (in millions):
+
+ Derivatives Designated as Hedging 
+Instruments Derivatives Not Designated as Hedging 
+Instruments
+ December 31, 
+December 31, December 31, 
+December 31,
+
+ 2025 
+2024 2025 2024
+ Notional amounts:
+ Forward contracts $535.5 
+$382.2 $798.7 $693.5
+ Gross fair value recorded in:
+ Prepaids and other current assets $8.8 
+$14.9 $10.7 $13.0
+ Other accrued liabilities $4.1 
+$2.1 $6.6 $2.4

@@ -1,0 +1,1530 @@
+{
+ "ticker": "UCTT",
+ "provider": "deepseek",
+ "model": "deepseek-flash",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "Ultra Clean Holdings, Inc.",
+   "ticker": "UCTT",
+   "sector": "Semiconductor Equipment & Materials",
+   "one_liner": "Vertically integrated outsourced manufacturer of semiconductor equipment subsystems and ultra-high purity parts cleaning services"
+  },
+  "fingerprint": {
+   "business_model": "Contract manufacturer of gas and fluid delivery subsystems, process modules and precision parts, plus ultra-high purity parts cleaning, coating and contamination analytics",
+   "revenue_model": "transactional",
+   "customer_type": "B2B",
+   "customer_scale": "few large",
+   "major_customers": [
+    {
+     "name": "Lam Research Corporation",
+     "pct_revenue": 37.0
+    },
+    {
+     "name": "Applied Materials, Inc.",
+     "pct_revenue": 21.7
+    }
+   ],
+   "reportable_segments": 2,
+   "foreign_revenue_pct": 75.9,
+   "management_kpis": [
+    "revenue by segment",
+    "non-GAAP gross and operating margin",
+    "non-GAAP diluted EPS",
+    "capex as % of segment revenue"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "HIS Innovations Group acquired 25-Oct-2023 for $73.6m (sub-fab systems); no new M&A disclosed in FY2026"
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "UCT is a vertically integrated outsourced manufacturer of critical subsystems, gas and fluid delivery modules, process modules and precision components for semiconductor wafer fab equipment OEMs, plus ultra-high purity parts cleaning, coating and micro-contamination analytics for IDMs.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "UCT offers its customers an integrated outsourced solution for major subassemblies, improved design-to-delivery cycle times, design for manufacturability, prototyping and part and component manufacturing, as well as tool chamber parts cleaning and coating, and micro-contamination analytical services."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Two segments",
+       "text": "Products: gas and fluid delivery systems, modules and robotics; Services: chamber parts cleaning, coating and analytics.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Products include chemical delivery modules, frame assemblies, gas delivery systems, fluid delivery systems, precision robotics, process modules as well as other high-level assemblies."
+       }
+      },
+      {
+       "lead": "Footprint",
+       "text": "International revenue was 75.9% of FY2025, with plants and cleaning operations in APAC and EMEA.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our international revenues represented 75.9%, 73.0% and 69.6% of total revenues for fiscal years ended 2025, 2024 and 2023, respectively."
+       }
+      },
+      {
+       "lead": "Order model",
+       "text": "No material backlog: most orders ship in the same quarter, limiting visibility.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Forecasting our revenue can be challenging because we generally do not have a material backlog of unfilled orders"
+       }
+      },
+      {
+       "lead": "Capex model",
+       "text": "Capex is targeted at 2-4% of Products revenue and 5-10% of Services; FY2025 actual was $50.3m.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "capital expenditures are typically in the range of 2-4% of annual segment revenues for our Products segment and between 5-10% of annual segment revenues for our Services segment"
+       }
+      },
+      {
+       "lead": "FY2025 reset",
+       "text": "A $151.1m pre-tax goodwill impairment drove the FY2025 operating loss.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "The financial results for fiscal year 2025 reflect a pre-tax, non-cash charge of $151.1 million related to goodwill impairments."
+       }
+      },
+      {
+       "lead": "Working capital",
+       "text": "Inventories reached $723.3m, up from $390.9m at FY2025 year-end, as production scales for the ramp.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Inventories 723.3 390.9"
+       }
+      },
+      {
+       "lead": "Demand inflection",
+       "text": "Q3 FY2026 revenue rose 49% year on year and 18% on Q2 as OEM demand accelerated.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Record revenue of $759 million, up 18% compared to Q2 2026 and up 49% compared to Q3 2025."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "FY2022 to FY2025; USD in millions except percentages",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "gross_margin"
+    },
+    {
+     "data": "operating_income"
+    },
+    {
+     "data": "net_income"
+    },
+    {
+     "data": "cfo"
+    },
+    {
+     "label": "Products segment revenue",
+     "unit": "USD m",
+     "values": {
+      "FY2023": "1,501.6",
+      "FY2024": "1,853.7",
+      "FY2025": "1,799.3"
+     },
+     "source": {
+      "doc_id": "10K-NOTE-15",
+      "quote": "Products $1,799.3 $1,853.7"
+     }
+    },
+    {
+     "label": "Services segment revenue",
+     "unit": "USD m",
+     "values": {
+      "FY2023": "232.9",
+      "FY2024": "243.9",
+      "FY2025": "254.7"
+     },
+     "source": {
+      "doc_id": "10K-NOTE-15",
+      "quote": "Services 254.7 243.9"
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Q4 FY2026 revenue guide",
+     "value": "$800-860m",
+     "basis": "filing",
+     "why": "The only forward number management gives, and a further step up on the record Q3",
+     "source": {
+      "doc_id": "ER",
+      "quote": "The Company expects revenue in the range of $800 million to $860 million."
+     }
+    },
+    {
+     "label": "Non-GAAP op margin",
+     "value": "9.0%",
+     "sub": "Q3 FY2026; 7.0% in Q2, 5.7% a year ago",
+     "basis": "filing",
+     "why": "Shows the margin recovery off the FY2025 trough",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Non-GAAP operating margin 9.0 % 5.7 % 7.0 %"
+     }
+    },
+    {
+     "label": "Services gross margin",
+     "value": "28.8%",
+     "sub": "vs 15.6% for Products, Q3 FY2026",
+     "basis": "filing",
+     "why": "Services is 12% of revenue but earns roughly double the gross margin",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Gross margin 15.6 % 28.8% 16.9%"
+     }
+    },
+    {
+     "label": "Long-term debt",
+     "value": "$635.1m",
+     "sub": "vs $467.0m at FY2025 year-end",
+     "basis": "filing",
+     "why": "Balance sheet was rebuilt for the ramp, after the convertible refinancing",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Long-term debt 635.1 467.0"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "customer_concentration",
+   "title": "Customer concentration",
+   "subtitle": "FY2025; % of total revenue",
+   "rationale": "Two accounts supplied 58.7% of revenue and Lam alone 37.0%, so a buyer must underwrite account-level risk and receivables concentration.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "37.0%",
+     "label": "of FY2025 revenue from Lam Research (31.9% in FY2024)",
+     "source": {
+      "doc_id": "10K-NOTE-12",
+      "quote": "Lam Research Corporation 37.0% 31.9% 34.0%"
+     }
+    },
+    {
+     "type": "logos",
+     "title": "Second customer disclosed above 10%",
+     "items": [
+      {
+       "name": "Applied Materials",
+       "domain": "appliedmaterials.com",
+       "note": "21.7% of FY2025 revenue",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "Applied Materials, Inc. 21.7 22.6 23.4"
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Top two",
+       "text": "Lam and Applied Materials were 58.7% of FY2025 revenue, up from 54.5% in FY2024.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "Total 58.7% 54.5% 57.4%"
+       }
+      },
+      {
+       "lead": "No third customer",
+       "text": "Only those two are individually disclosed; the filings name no other customer.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "The Company\u2019s most significant customers (having individually accounted for 10% or more of revenues) are from Products segment and their related revenues as a percentage of total revenues were as follows:"
+       }
+      },
+      {
+       "lead": "Receivables",
+       "text": "Lam was 17.1% of gross accounts receivable at 26-Dec-2025, mirroring the revenue exposure.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "As of December 26, 2025, gross accounts receivable from Lam Research Corporation exceeded 10% of the Company's total gross accounts receivable, representing approximately 17.1% of the total."
+       }
+      },
+      {
+       "lead": "Receivables history",
+       "text": "Three customers, including ASML, were 41.9% of accounts receivable at FY2024 year-end.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "Three customers\u2019 gross accounts receivable balances, Applied Materials, Inc., Lam Research Corporation and ASML Holding NV were individually greater than 10.0% of gross accounts receivable as of December 27, 2024, in the aggregate approximately 41.9% of accounts receivable."
+       }
+      },
+      {
+       "lead": "Terms",
+       "text": "Payment terms run thirty to sixty days, with no collateral required from these OEMs.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "Typical payment terms with our customers range from thirty to sixty days."
+       }
+      },
+      {
+       "lead": "Qualification barrier",
+       "text": "New products need a lengthy and expensive customer qualification, which entrenches incumbents.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our customers require our products to undergo a lengthy and expensive qualification process."
+       }
+      },
+      {
+       "lead": "Customer leverage",
+       "text": "OEMs hold significant negotiating leverage and can force lower operating margins on UCT.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our customers also exert a significant amount of negotiating leverage over us, which may force us to accept lower operating margins, increased liability risks or changes in our operations in order to retain their business."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "ownership_management",
+   "title": "Ownership and management",
+   "subtitle": "Proxy beneficial ownership; single share class",
+   "rationale": "The register is index-dominated with no control block and a new CEO in 2025, so governance and succession, not takeover defences, are the ownership issues a buyer must check.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "14.8%",
+     "label": "largest holder (BlackRock); no controlling shareholder and one vote per share",
+     "source": {
+      "doc_id": "PROXY",
+      "quote": "BlackRock, Inc.(1) 6,748,231 14.8%"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Single class",
+       "text": "One share, one vote, and no dual-class stock, so no holder has special voting rights.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Each share of our common stock is entitled to one vote on all matters properly submitted for a stockholder vote."
+       }
+      },
+      {
+       "lead": "Vanguard",
+       "text": "Vanguard is the second largest holder at 10.1%.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "The Vanguard Group(2) 4,580,193 10.1%"
+       }
+      },
+      {
+       "lead": "Frontier",
+       "text": "Frontier Capital Management holds 7.7% of shares.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Frontier Capital Management Co., LLC.(3) 3,509,839 7.7%"
+       }
+      },
+      {
+       "lead": "Invesco",
+       "text": "Invesco holds 7.5% of shares.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Invesco Ltd.(4) 3,399,834 7.5%"
+       }
+      },
+      {
+       "lead": "Insiders",
+       "text": "All directors and executive officers together hold 1.8% of shares.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "All Executive Officers and Directors as a Group (17 persons)(13) 822,251 1.8%"
+       }
+      },
+      {
+       "lead": "CEO succession",
+       "text": "Xiao became CEO on September 2, 2025, after an interim CEO followed Scholhamer's exit.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "(5) Mr. Xiao was appointed, effective September 2, 2025, as the Company\u2019s Chief Executive Officer and a member of the Company\u2019s Board of Directors."
+       }
+      },
+      {
+       "lead": "Leadership",
+       "text": "CEO Jinsong Xiao is 54 and CFO Michael Keogh is 54.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "(5) Mr. Xiao was appointed, effective September 2, 2025, as the Company\u2019s Chief Executive Officer and a member of the Company\u2019s Board of Directors."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Convertible financing: $600.0m of convertible notes issued in FY2026 year-to-date.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "Proceeds from the issuance of convertible notes 600.0"
+    }
+   },
+   {
+    "text": "Cash conversion: FY2026 year-to-date operating cash flow was negative $116.7m as inventory built for the ramp.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "Net cash provided by (used in) operating activities (116.7) 57.5"
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 33,
+  "n_verified": 33,
+  "verified_share": 1.0,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "UCT is a vertically integrated outsourced manufacturer of critical subsystems, gas and fluid delivery modules, process modules and precision components for semiconductor wafer fab equipment OEMs, plus ultra-high purity parts cleaning, coating and micro-contamination analytics for IDMs.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Two segments Products: gas and fluid delivery systems, modules and robotics; Services: chamber parts cleaning, coating and analytics.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Footprint International revenue was 75.9% of FY2025, with plants and cleaning operations in APAC and EMEA.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Order model No material backlog: most orders ship in the same quarter, limiting visibility.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Capex model Capex is targeted at 2-4% of Products revenue and 5-10% of Services; FY2025 actual was $50.3m.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "FY2025 reset A $151.1m pre-tax goodwill impairment drove the FY2025 operating loss.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Working capital Inventories reached $723.3m, up from $390.9m at FY2025 year-end, as production scales for the ramp.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b7",
+    "text": "Demand inflection Q3 FY2026 revenue rose 49% year on year and 18% on Q2 as OEM demand accelerated.",
+    "verified": true
+   },
+   {
+    "where": "q2.row7.row1",
+    "text": "Products segment revenue | 1,501.6 | 1,853.7 | 1,799.3",
+    "verified": true
+   },
+   {
+    "where": "q2.row8.row1",
+    "text": "Services segment revenue | 232.9 | 243.9 | 254.7",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "$800-860m",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "9.0% Q3 FY2026; 7.0% in Q2, 5.7% a year ago",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "28.8% vs 15.6% for Products, Q3 FY2026",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "$635.1m vs $467.0m at FY2025 year-end",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "37.0% of FY2025 revenue from Lam Research (31.9% in FY2024)",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.l1",
+    "text": "21.7% of FY2025 revenue",
+    "verified": true
+   },
+   {
+    "where": "q3.c3.b1",
+    "text": "Top two Lam and Applied Materials were 58.7% of FY2025 revenue, up from 54.5% in FY2024.",
+    "verified": true
+   },
+   {
+    "where": "q3.c3.b2",
+    "text": "No third customer Only those two are individually disclosed; the filings name no other customer.",
+    "verified": true
+   },
+   {
+    "where": "q3.c3.b3",
+    "text": "Receivables Lam was 17.1% of gross accounts receivable at 26-Dec-2025, mirroring the revenue exposure.",
+    "verified": true
+   },
+   {
+    "where": "q3.c3.b4",
+    "text": "Receivables history Three customers, including ASML, were 41.9% of accounts receivable at FY2024 year-end.",
+    "verified": true
+   },
+   {
+    "where": "q3.c3.b5",
+    "text": "Terms Payment terms run thirty to sixty days, with no collateral required from these OEMs.",
+    "verified": true
+   },
+   {
+    "where": "q3.c3.b6",
+    "text": "Qualification barrier New products need a lengthy and expensive customer qualification, which entrenches incumbents.",
+    "verified": true
+   },
+   {
+    "where": "q3.c3.b7",
+    "text": "Customer leverage OEMs hold significant negotiating leverage and can force lower operating margins on UCT.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1",
+    "text": "14.8% largest holder (BlackRock); no controlling shareholder and one vote per share",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b1",
+    "text": "Single class One share, one vote, and no dual-class stock, so no holder has special voting rights.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b2",
+    "text": "Vanguard Vanguard is the second largest holder at 10.1%.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b3",
+    "text": "Frontier Frontier Capital Management holds 7.7% of shares.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b4",
+    "text": "Invesco Invesco holds 7.5% of shares.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b5",
+    "text": "Insiders All directors and executive officers together hold 1.8% of shares.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b6",
+    "text": "CEO succession Xiao became CEO on September 2, 2025, after an interim CEO followed Scholhamer's exit.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b7",
+    "text": "Leadership CEO Jinsong Xiao is 54 and CFO Michael Keogh is 54.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "Convertible financing: $600.0m of convertible notes issued in FY2026 year-to-date.",
+    "verified": true
+   },
+   {
+    "where": "also.b2",
+    "text": "Cash conversion: FY2026 year-to-date operating cash flow was negative $116.7m as inventory built for the ramp.",
+    "verified": true
+   }
+  ],
+  "problems": [],
+  "rule_violations": [],
+  "duplicates": [],
+  "style": []
+ },
+ "profile": {
+  "company": {
+   "name": "Ultra Clean Holdings, Inc.",
+   "ticker": "UCTT",
+   "sector": "Semiconductor Equipment & Materials",
+   "one_liner": "Vertically integrated outsourced manufacturer of semiconductor equipment subsystems and ultra-high purity parts cleaning services"
+  },
+  "fingerprint": {
+   "business_model": "Contract manufacturer of gas and fluid delivery subsystems, process modules and precision parts, plus ultra-high purity parts cleaning, coating and contamination analytics",
+   "revenue_model": "transactional",
+   "customer_type": "B2B",
+   "customer_scale": "few large",
+   "major_customers": [
+    {
+     "name": "Lam Research Corporation",
+     "pct_revenue": 37.0
+    },
+    {
+     "name": "Applied Materials, Inc.",
+     "pct_revenue": 21.7
+    }
+   ],
+   "reportable_segments": 2,
+   "foreign_revenue_pct": 75.9,
+   "management_kpis": [
+    "revenue by segment",
+    "non-GAAP gross and operating margin",
+    "non-GAAP diluted EPS",
+    "capex as % of segment revenue"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "HIS Innovations Group acquired 25-Oct-2023 for $73.6m (sub-fab systems); no new M&A disclosed in FY2026"
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "UCT is a vertically integrated outsourced manufacturer of critical subsystems, gas and fluid delivery modules, process modules and precision components for semiconductor wafer fab equipment OEMs, plus ultra-high purity parts cleaning, coating and micro-contamination analytics for IDMs.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "UCT offers its customers an integrated outsourced solution for major subassemblies, improved design-to-delivery cycle times, design for manufacturability, prototyping and part and component manufacturing, as well as tool chamber parts cleaning and coating, and micro-contamination analytical services."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Two segments",
+       "text": "Products: gas and fluid delivery systems, modules and robotics; Services: chamber parts cleaning, coating and analytics.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Products include chemical delivery modules, frame assemblies, gas delivery systems, fluid delivery systems, precision robotics, process modules as well as other high-level assemblies."
+       }
+      },
+      {
+       "lead": "Footprint",
+       "text": "International revenue was 75.9% of FY2025, with plants and cleaning operations in APAC and EMEA.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our international revenues represented 75.9%, 73.0% and 69.6% of total revenues for fiscal years ended 2025, 2024 and 2023, respectively."
+       }
+      },
+      {
+       "lead": "Order model",
+       "text": "No material backlog: most orders ship in the same quarter, limiting visibility.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Forecasting our revenue can be challenging because we generally do not have a material backlog of unfilled orders"
+       }
+      },
+      {
+       "lead": "Capex model",
+       "text": "Capex is targeted at 2-4% of Products revenue and 5-10% of Services; FY2025 actual was $50.3m.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "capital expenditures are typically in the range of 2-4% of annual segment revenues for our Products segment and between 5-10% of annual segment revenues for our Services segment"
+       }
+      },
+      {
+       "lead": "FY2025 reset",
+       "text": "A $151.1m pre-tax goodwill impairment drove the FY2025 operating loss.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "The financial results for fiscal year 2025 reflect a pre-tax, non-cash charge of $151.1 million related to goodwill impairments."
+       }
+      },
+      {
+       "lead": "Working capital",
+       "text": "Inventories reached $723.3m, up from $390.9m at FY2025 year-end, as production scales for the ramp.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Inventories 723.3 390.9"
+       }
+      },
+      {
+       "lead": "Demand inflection",
+       "text": "Q3 FY2026 revenue rose 49% year on year and 18% on Q2 as OEM demand accelerated.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Record revenue of $759 million, up 18% compared to Q2 2026 and up 49% compared to Q3 2025."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "FY2022 to FY2025; USD in millions except percentages",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "gross_margin"
+    },
+    {
+     "data": "operating_income"
+    },
+    {
+     "data": "net_income"
+    },
+    {
+     "data": "cfo"
+    },
+    {
+     "label": "Products segment revenue",
+     "unit": "USD m",
+     "values": {
+      "FY2023": "1,501.6",
+      "FY2024": "1,853.7",
+      "FY2025": "1,799.3"
+     },
+     "source": {
+      "doc_id": "10K-NOTE-15",
+      "quote": "Products $1,799.3 $1,853.7"
+     }
+    },
+    {
+     "label": "Services segment revenue",
+     "unit": "USD m",
+     "values": {
+      "FY2023": "232.9",
+      "FY2024": "243.9",
+      "FY2025": "254.7"
+     },
+     "source": {
+      "doc_id": "10K-NOTE-15",
+      "quote": "Services 254.7 243.9"
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Q4 FY2026 revenue guide",
+     "value": "$800-860m",
+     "basis": "filing",
+     "why": "The only forward number management gives, and a further step up on the record Q3",
+     "source": {
+      "doc_id": "ER",
+      "quote": "The Company expects revenue in the range of $800 million to $860 million."
+     }
+    },
+    {
+     "label": "Non-GAAP op margin",
+     "value": "9.0%",
+     "sub": "Q3 FY2026; 7.0% in Q2, 5.7% a year ago",
+     "basis": "filing",
+     "why": "Shows the margin recovery off the FY2025 trough",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Non-GAAP operating margin 9.0 % 5.7 % 7.0 %"
+     }
+    },
+    {
+     "label": "Services gross margin",
+     "value": "28.8%",
+     "sub": "vs 15.6% for Products, Q3 FY2026",
+     "basis": "filing",
+     "why": "Services is 12% of revenue but earns roughly double the gross margin",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Gross margin 15.6 % 28.8% 16.9%"
+     }
+    },
+    {
+     "label": "Long-term debt",
+     "value": "$635.1m",
+     "sub": "vs $467.0m at FY2025 year-end",
+     "basis": "filing",
+     "why": "Balance sheet was rebuilt for the ramp, after the convertible refinancing",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Long-term debt 635.1 467.0"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "customer_concentration",
+   "title": "Customer concentration",
+   "subtitle": "FY2025; % of total revenue",
+   "rationale": "Two accounts supplied 58.7% of revenue and Lam alone 37.0%, so a buyer must underwrite account-level risk and receivables concentration.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "37.0%",
+     "label": "of FY2025 revenue from Lam Research (31.9% in FY2024)",
+     "source": {
+      "doc_id": "10K-NOTE-12",
+      "quote": "Lam Research Corporation 37.0% 31.9% 34.0%"
+     }
+    },
+    {
+     "type": "logos",
+     "title": "Second customer disclosed above 10%",
+     "items": [
+      {
+       "name": "Applied Materials",
+       "domain": "appliedmaterials.com",
+       "note": "21.7% of FY2025 revenue",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "Applied Materials, Inc. 21.7 22.6 23.4"
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Top two",
+       "text": "Lam and Applied Materials were 58.7% of FY2025 revenue, up from 54.5% in FY2024.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "Total 58.7% 54.5% 57.4%"
+       }
+      },
+      {
+       "lead": "No third customer",
+       "text": "Only those two are individually disclosed; the filings name no other customer.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "The Company\u2019s most significant customers (having individually accounted for 10% or more of revenues) are from Products segment and their related revenues as a percentage of total revenues were as follows:"
+       }
+      },
+      {
+       "lead": "Receivables",
+       "text": "Lam was 17.1% of gross accounts receivable at 26-Dec-2025, mirroring the revenue exposure.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "As of December 26, 2025, gross accounts receivable from Lam Research Corporation exceeded 10% of the Company's total gross accounts receivable, representing approximately 17.1% of the total."
+       }
+      },
+      {
+       "lead": "Receivables history",
+       "text": "Three customers, including ASML, were 41.9% of accounts receivable at FY2024 year-end.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "Three customers\u2019 gross accounts receivable balances, Applied Materials, Inc., Lam Research Corporation and ASML Holding NV were individually greater than 10.0% of gross accounts receivable as of December 27, 2024, in the aggregate approximately 41.9% of accounts receivable."
+       }
+      },
+      {
+       "lead": "Terms",
+       "text": "Payment terms run thirty to sixty days, with no collateral required from these OEMs.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "Typical payment terms with our customers range from thirty to sixty days."
+       }
+      },
+      {
+       "lead": "Qualification barrier",
+       "text": "New products need a lengthy and expensive customer qualification, which entrenches incumbents.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our customers require our products to undergo a lengthy and expensive qualification process."
+       }
+      },
+      {
+       "lead": "Customer leverage",
+       "text": "OEMs hold significant negotiating leverage and can force lower operating margins on UCT.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our customers also exert a significant amount of negotiating leverage over us, which may force us to accept lower operating margins, increased liability risks or changes in our operations in order to retain their business."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "ownership_management",
+   "title": "Ownership and management",
+   "subtitle": "Proxy beneficial ownership; single share class",
+   "rationale": "The register is index-dominated with no control block and a new CEO in 2025, so governance and succession, not takeover defences, are the ownership issues a buyer must check.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "14.8%",
+     "label": "largest holder (BlackRock); no controlling shareholder and one vote per share",
+     "source": {
+      "doc_id": "PROXY",
+      "quote": "BlackRock, Inc.(1) 6,748,231 14.8%"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Single class",
+       "text": "One share, one vote, and no dual-class stock, so no holder has special voting rights.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Each share of our common stock is entitled to one vote on all matters properly submitted for a stockholder vote."
+       }
+      },
+      {
+       "lead": "Vanguard",
+       "text": "Vanguard is the second largest holder at 10.1%.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "The Vanguard Group(2) 4,580,193 10.1%"
+       }
+      },
+      {
+       "lead": "Frontier",
+       "text": "Frontier Capital Management holds 7.7% of shares.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Frontier Capital Management Co., LLC.(3) 3,509,839 7.7%"
+       }
+      },
+      {
+       "lead": "Invesco",
+       "text": "Invesco holds 7.5% of shares.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Invesco Ltd.(4) 3,399,834 7.5%"
+       }
+      },
+      {
+       "lead": "Insiders",
+       "text": "All directors and executive officers together hold 1.8% of shares.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "All Executive Officers and Directors as a Group (17 persons)(13) 822,251 1.8%"
+       }
+      },
+      {
+       "lead": "CEO succession",
+       "text": "Xiao became CEO on September 2, 2025, after an interim CEO followed Scholhamer's exit.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "(5) Mr. Xiao was appointed, effective September 2, 2025, as the Company\u2019s Chief Executive Officer and a member of the Company\u2019s Board of Directors."
+       }
+      },
+      {
+       "lead": "Leadership",
+       "text": "CEO Jinsong Xiao is 54 and CFO Michael Keogh is 54.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "(5) Mr. Xiao was appointed, effective September 2, 2025, as the Company\u2019s Chief Executive Officer and a member of the Company\u2019s Board of Directors."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Convertible financing: $600.0m of convertible notes issued in FY2026 year-to-date.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "Proceeds from the issuance of convertible notes 600.0"
+    }
+   },
+   {
+    "text": "Cash conversion: FY2026 year-to-date operating cash flow was negative $116.7m as inventory built for the ramp.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "Net cash provided by (used in) operating activities (116.7) 57.5"
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-06",
+  "history": [
+   {
+    "fiscal_year": "FY2022",
+    "period_end": "2022-12-30",
+    "revenue_musd": 2374.3,
+    "ebitda_musd": 158.8,
+    "gross_profit_musd": 465.0,
+    "net_income_musd": 40.4,
+    "fcf_musd": -52.9,
+    "net_debt_musd": 126.5,
+    "revenue_growth_pct": 13.0,
+    "gross_margin_pct": 19.6,
+    "ebitda_margin_pct": 6.7,
+    "fcf_margin_pct": -2.2,
+    "operating_income_musd": 120.4,
+    "cfo_musd": 47.2,
+    "capex_musd": 100.1,
+    "capex_pct_revenue": 4.2,
+    "dividends_musd": null,
+    "buybacks_musd": 12.1,
+    "shareholder_returns_musd": 12.1,
+    "r_and_d_musd": 28.5,
+    "r_and_d_pct_revenue": 1.2,
+    "net_debt_to_ebitda_x": 0.8
+   },
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-12-29",
+    "revenue_musd": 1734.5,
+    "ebitda_musd": 72.8,
+    "gross_profit_musd": 277.3,
+    "net_income_musd": -31.1,
+    "fcf_musd": 60.1,
+    "net_debt_musd": null,
+    "revenue_growth_pct": -26.9,
+    "gross_margin_pct": 16.0,
+    "ebitda_margin_pct": 4.2,
+    "fcf_margin_pct": 3.5,
+    "operating_income_musd": 35.2,
+    "cfo_musd": 135.9,
+    "capex_musd": 75.8,
+    "capex_pct_revenue": 4.4,
+    "dividends_musd": null,
+    "buybacks_musd": 29.4,
+    "shareholder_returns_musd": 29.4,
+    "r_and_d_musd": 28.3,
+    "r_and_d_pct_revenue": 1.6,
+    "net_debt_to_ebitda_x": null
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-12-27",
+    "revenue_musd": 2097.6,
+    "ebitda_musd": 136.9,
+    "gross_profit_musd": 356.3,
+    "net_income_musd": 23.7,
+    "fcf_musd": 1.5,
+    "net_debt_musd": 185.8,
+    "revenue_growth_pct": 20.9,
+    "gross_margin_pct": 17.0,
+    "ebitda_margin_pct": 6.5,
+    "fcf_margin_pct": 0.1,
+    "operating_income_musd": 91.2,
+    "cfo_musd": 65.0,
+    "capex_musd": 63.5,
+    "capex_pct_revenue": 3.0,
+    "dividends_musd": null,
+    "buybacks_musd": 0.0,
+    "shareholder_returns_musd": 0.0,
+    "r_and_d_musd": 28.3,
+    "r_and_d_pct_revenue": 1.3,
+    "net_debt_to_ebitda_x": 1.36
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-12-26",
+    "revenue_musd": 2054.0,
+    "ebitda_musd": -59.5,
+    "gross_profit_musd": 322.9,
+    "net_income_musd": -181.2,
+    "fcf_musd": 15.3,
+    "net_debt_musd": 169.6,
+    "revenue_growth_pct": -2.1,
+    "gross_margin_pct": 15.7,
+    "ebitda_margin_pct": -2.9,
+    "fcf_margin_pct": 0.7,
+    "operating_income_musd": -107.4,
+    "cfo_musd": 65.6,
+    "capex_musd": 50.3,
+    "capex_pct_revenue": 2.4,
+    "dividends_musd": null,
+    "buybacks_musd": 3.4,
+    "shareholder_returns_musd": 3.4,
+    "r_and_d_musd": 32.0,
+    "r_and_d_pct_revenue": 1.6,
+    "net_debt_to_ebitda_x": -2.85
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 2772.8,
+    "growth_pct": 35.0,
+    "n_analysts": 6
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 3877.1,
+    "growth_pct": 39.8,
+    "n_analysts": 6
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": -4.7,
+   "latest_ebitda_margin_pct": -2.9,
+   "net_debt_to_ebitda_x": 2.95
+  },
+  "market": {
+   "name": "Ultra Clean Holdings, Inc.",
+   "market_cap_musd": 1772.1,
+   "enterprise_value_musd": 2397.1,
+   "ev_to_ebitda_x": 13.128,
+   "ev_to_revenue_x": 0.981,
+   "trailing_pe_x": 61.583332,
+   "employees": 6948,
+   "hq": "Hayward, CA, United States",
+   "sector": "Technology",
+   "industry": "Semiconductor Equipment & Materials",
+   "website": "https://www.uct.com",
+   "pct_held_insiders": 0.01858,
+   "pct_held_institutions": 1.03728
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-06",
+  "officers": [
+   {
+    "name": "Mr. Jinsong  Xiao",
+    "title": "CEO & Director",
+    "age": 54,
+    "yearBorn": 1971
+   },
+   {
+    "name": "Mr. Jeffrey L. Mckibben",
+    "title": "Chief Information Officer",
+    "age": 62,
+    "yearBorn": 1963
+   },
+   {
+    "name": "Ms. Sheri L. Savage",
+    "title": "Finance Advisor",
+    "age": 54,
+    "yearBorn": 1971
+   },
+   {
+    "name": "Mr. Christopher S. Cook",
+    "title": "Chief Business Officer",
+    "age": 56,
+    "yearBorn": 1969
+   },
+   {
+    "name": "Mr. Michael D. Keogh Jr.",
+    "title": "Chief Financial Officer",
+    "age": 54,
+    "yearBorn": 1971
+   },
+   {
+    "name": "Mr. Robert  Wunar",
+    "title": "Chief Operating Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Bryan  Dennis",
+    "title": "Chief Accounting Officer",
+    "age": 43,
+    "yearBorn": 1982
+   },
+   {
+    "name": "Ms. Rhonda M. Bennetto B.B.A.",
+    "title": "Senior Vice President of Investor Relations",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Yoonku  Cho",
+    "title": "General Counsel & Corporate Secretary",
+    "age": 47,
+    "yearBorn": 1978
+   },
+   {
+    "name": "Cheryl  Knepfler",
+    "title": "Managing Director of Marketing",
+    "age": null,
+    "yearBorn": null
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.147,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Invesco Ltd.",
+    "pct_held": 0.0726,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Capital World Investors",
+    "pct_held": 0.0559,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.0553,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.040599998,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0376,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Boston Partners",
+    "pct_held": 0.028399998,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Geode Capital Management, LLC",
+    "pct_held": 0.0276,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Alliancebernstein L.P.",
+    "pct_held": 0.020499999,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Driehaus Capital Management, LLC",
+    "pct_held": 0.0199,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.01858,
+  "pct_held_institutions": 1.03728,
+  "business_summary": "Ultra Clean Holdings, Inc. develops and supplies critical subsystems, components and parts, and cleaning and analytical services for the semiconductor industry in the United States and internationally. The company offers outsourced solutions for the development, design, component sourcing and cleaning, prototyping, engineering, and manufacturing and testing of advanced systems. It also provides a range of gas delivery solutions, such as precision thermal products, valves, connectors, industrial process connectors and valves, pneumatic actuators, manifolds and safety solutions, hoses, pressure gauges, gas lines, and component heaters, as well as complex weldments. In addition, the company offers assemblies, including gas and fluid delivery solutions, wafer transport systems, mechatronic assemblies, process modules, and sub-fab process equipment support racks; weldments and frames with exacting standards; heaters, sensors, and controllers for precise temperature control; integrated device manufacturers and OEMs validated process tool chamber parts cleaning and coating services; and tool part process optimization solutions, analytical verification of process tool chamber part cleaning effectiveness and micro contamination analysis of tool parts, wafers and depositions, chemicals, cleanroom materials, deionized water, and airborne molecular contamination. It primarily serves customers in the semiconductor capital equipment and semiconductor integrated device manufacturing industries, as well as display, consumer, medical, energy, industrial, and research equipment industries. The company was founded in 1991 and is headquartered in Hayward, California."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-1": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 1 - Organization and Significant Accounting Policies"
+  },
+  "10K-NOTE-2": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 2 - Business Combinations"
+  },
+  "10K-NOTE-3": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 3 - Balance Sheet Information"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 4 - Fair Value"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 5 - Goodwill and Intangible Assets"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 6 - Borrowing Arrangements"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 7 - Income Taxes"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 8 - Retirement Plans"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 9 - Commitments and Contingencies"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 10 - Stockholders' Equity and Noncontrolling Interests"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 11 - Employee Stock Plans"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 12 - Revenue Recognition"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 13 - Leases"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 14 - Net Income (Loss) Per Share"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 15 - Reportable Segments"
+  },
+  "10K-NOTE-16": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm",
+   "period": "2025-12-26",
+   "title": "10-K Note 16 - Government Subsidies"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-10-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026067578/uctt-20261027.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2026-04-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000114036126016813/ny20064711x1_def14a.htm",
+   "title": "Proxy statement (DEF 14A)"
+  }
+ },
+ "trace": [
+  {
+   "tool": "list_documents",
+   "args": {},
+   "result_chars": 2282
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "backlog"
+   },
+   "result_chars": 1016
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "ER",
+    "page": 3
+   },
+   "result_chars": 6308
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "ER",
+    "page": 4
+   },
+   "result_chars": 2373
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "ER",
+    "page": 2
+   },
+   "result_chars": 6289
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 14,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b6: number '$73.5m' not found in source or data\n- q1.c1.b6: number '$107.4m' not found in source or data\n- q2.tile1: number '$759m' not found in source or data\n- q2.tile2: number '7.0%' not found in source or data\n- q4.c1: number '25' not found in source or data\n- q4.c2.b1: number '$600.0m' not found in source or data\n- q4.c2.b1: number '$25.1m' not found in source or data\n- q4.c2.b1: number '9M' not found in source or data\n- q4.c2.b2: number '9M' not found in source or data\n- q4.c2.b2: number '$723.3m' not found in source or data\n- q4.c2.b2: number '$116.7m' not found in source or data\n- q4.c2.b3: number '$34.0m' not found in source or data\n- q4.c2.b3: number '9M' not found in source or data\n- also.b1: number '25' not found in source or data\n- RULE controlling_holder (mandatory): a holder group controls about 50% of voting power (PROXY): use the ownership_management module (who controls, share classes, management ages)\n- DUPLICATE: '10%' appears in q1.c1.b5, q3.c3.b2; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '9m' appears in q4.c2.b1, q4.c2.b2, q4.c2.b3, q4.c3.b1; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q1.c1.b1: 28 words (max 20); tighten it\n- STYLE: q1.c1.b4: 22 words (max 20); tighten it\n- STYLE: q3.c3.b2: 21 words (max 20); tighten it"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "beneficial ownership five percent",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 4584
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "voting power group shareholders",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "PROXY",
+    "page": 6
+   },
+   "result_chars": 6849
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "PROXY",
+    "page": 5
+   },
+   "result_chars": 6172
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "PROXY"
+    ],
+    "query": "Class B common stock votes per share"
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "PROXY",
+    "page": 4
+   },
+   "result_chars": 6640
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q3 uses only 55% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\n- Q4 uses only 59% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- STYLE: q4.c2.b6: express amounts in $m or $bn (e.g. $2.99bn), not thousands or 7+ digit figures"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 0,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 15,
+ "submissions": 4,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8194504310344828,
+   "natural_fill": 0.767
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9708512931034483,
+   "natural_fill": 0.971
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.7688038793103448,
+   "natural_fill": 0.545
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8107758620689656,
+   "natural_fill": 0.588
+  }
+ ],
+ "usage": {
+  "input_tokens": 528473,
+  "output_tokens": 48029,
+  "calls": 11,
+  "cached_calls": 0
+ },
+ "seconds": 175.1
+}

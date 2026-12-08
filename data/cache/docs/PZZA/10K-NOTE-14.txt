@@ -1,0 +1,34 @@
+14. Accrued Expenses and Other Current Liabilities
+
+Accrued expenses and other current liabilities consist of the following:
+
+ (In thousands) December 28, December 
+29,
+
+ 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────
+ Marketing $ 35,808 
+$ 35,751
+ Salaries, benefits and bonuses 41,439 
+33,208
+ Insurance reserves, current 32,743 
+32,004
+ Purchases 16,586 
+19,386
+ Interest accrual 6,442 
+8,777
+ Professional fees 6,884 
+2,707
+ Litigation accrual (a) 2,500 
+5,000
+ Other 26,613 
+18,746
+ Total $ 169,015 
+$ 155,579
+
+______________________________
+
+(a) See “Note 18. Litigation, Commitments and Contingencies” for additional 
+information.

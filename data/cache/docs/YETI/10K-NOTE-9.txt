@@ -1,0 +1,125 @@
+LONG-TERM DEBT
+
+Long-term debt consisted of the following at the dates indicated (in thousands):
+
+ January 3, 
+December 28,
+
+ 2026 
+2024
+ Term Loan A, due 2028 $ 73,828 $ 
+78,047
+ Finance lease debt 1,190 
+3,446
+ Total debt 75,018 
+81,493
+ Current maturities of long-term debt (4,219) 
+(4,219)
+ Current maturities of finance lease debt (953) 
+(2,256)
+ Total long-term debt 69,846 
+75,018
+ Unamortized deferred financing fees (1,545) 
+(2,197)
+ Total long-term debt, net $ 68,301 $ 
+72,821
+
+At January 3, 2026, the future maturities of principal amounts of our debt 
+obligations, excluding finance lease obligations, for the next five years and in
+total (see Note 6 for future maturities of finance lease obligations), consisted
+of the following (in thousands):
+
+ Amount
+ 2026 $ 4,219
+ 2027 4,219
+ 2028 65,390
+ 2029 —
+ 2030 —
+ Total $ 73,828
+
+Credit Facility
+
+In May 2016, we entered into a senior secured credit agreement (as amended, the 
+“Credit Agreement”) that provided for: (a) a five-year $100.0 million revolving 
+credit facility (“Revolving Credit Facility”); (b) a five-year $445.0 million 
+term loan A (“Term Loan A”); and (c) a six-year $105.0 million term loan B 
+(“Term Loan B”) (together with amendments described below, the “Credit 
+Facility”). During 2019, we voluntarily repaid in full the principal amount 
+outstanding under Term Loan B.
+
+On July 15, 2017, we amended the Credit Facility to reset the net leverage ratio
+covenant for the period ending June 2017 and thereafter. On December 17, 2019, 
+we further amended our Credit Facility, which increased the remaining principal 
+amount of Term Loan A from approximately $298.0 million to $300.0 million; 
+increased the commitments under the Revolving Credit Facility from $100.0 
+million to $150.0 million; extended the maturity date of both Term Loan A and 
+the Revolving Credit Facility to December 17, 2024; revised the leverage ratios 
+and reduced the interest rates spreads and commitment fee payable on the average
+daily unused amount of the revolving commitment; and revised the scheduled 
+quarterly principal payments of Term Loan A.
+
+On March 31, 2023, we amended the Credit Facility, leaving the material terms of
+the Credit Facility substantially unchanged, with the exception of certain 
+changes to implement the replacement of LIBOR with SOFR.
+
+On June 22, 2023, we further amended the Credit Facility, which extended the 
+maturity date of both the Term Loan A and the Revolving Credit Facility from 
+December 17, 2024 to June 22, 2028; refinanced and replaced the existing Term 
+Loan A in full with a new $84.4 million Term Loan A (discussed below); and 
+increased the commitments under the Revolving Credit Facility from $150.0 
+million to $300.0 million. As a result of the amendment, we recognized a $0.3 
+million loss on modification and extinguishment of debt and we capitalized $2.8 
+million of new lender and third-party fees in the second quarter of 2023.
+
+On February 26, 2024, we further amended the Credit Facility, leaving the 
+material terms of the Credit Facility substantially unchanged, with the 
+exception of a definitional update and a change to permit a Hedging Agreement 
+(as defined in the Credit Facility) entered into in connection with an 
+accelerated share purchase program under the Credit Facility.
+
+Pursuant to the Credit Agreement, we are required to make quarterly principal 
+payments equal to 1.25% of the then-outstanding aggregate principal amount of 
+the Term Loan A. As amended, the scheduled quarterly principal payments began on
+September 30, 2023 and are due each December 31, March 31, June 30 and September
+30 thereafter, with the remaining principal balance due on the maturity date. 
+Borrowings under the Term Loan A and the Revolving Credit Facility bear interest
+at Term SOFR or the Alternate Base Rate (each as defined in the Credit 
+Agreement) plus an applicable rate ranging from 1.75% to 2.50% for Term 
+SOFR-based loans and from 0.75% to 1.50% for Alternate Base Rate-based loans, 
+depending upon our total Net Leverage Ratio (as defined in the Credit 
+Agreement). Additionally, a commitment fee ranging from 0.200% to 0.300%, 
+determined by reference to a pricing grid based on our net leverage ratio, is 
+payable on the average daily unused amounts under the Revolving Credit Facility.
+As of January 3, 2026 and December 28, 2024, we had no borrowings outstanding 
+under our Revolving Credit Facility.
+
+The Credit Facility also provides us with the ability to issue up to $40.0 
+million in letters of credit. While our issuance of letters of credit does not 
+increase our borrowings outstanding under our Revolving Credit Facility, it does
+reduce the amount available. As of January 3, 2026, we had no outstanding 
+letters of credit.
+
+The weighted average interest rate on borrowings outstanding under the Term Loan
+A during the twelve months ended January 3, 2026 and December 28, 2024 was 6.11%
+and 7.09%, respectively.
+
+The Credit Facility includes customary financial and non-financial covenants 
+limiting, among other things, mergers and acquisitions; investments, loans, and 
+advances; affiliate transactions; changes to capital structure and the business;
+additional indebtedness; additional liens; the payment of dividends; and the 
+sale of assets, in each case, subject to certain customary exceptions. The 
+Credit Facility contains customary events of default, including payment 
+defaults, breaches of representations and warranties, covenant defaults, 
+defaults under other material debt, events of bankruptcy and insolvency, failure
+of any guaranty or security document supporting the Credit Facility to be in 
+full force and effect, and a change of control of our business. At January 3, 
+2026, we were in compliance with the covenants under our Credit Facility.
+
+Term Loan A
+
+The Term Loan A is an $84.4 million term loan facility, maturing on June 22, 
+2028. Principal payments of $5.6 million were due quarterly during 2021 and 
+through March 2023 and $1.1 million are due from September 2023 through March 
+2028, with any remaining unpaid balance due at maturity. The outstanding 
+principal balance of the Term Loan A was $73.8 million and $78.0 million as of 
+January 3, 2026 and December 28, 2024, respectively.

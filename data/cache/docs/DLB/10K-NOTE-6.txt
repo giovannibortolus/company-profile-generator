@@ -1,0 +1,39 @@
+Property, Plant, and Equipment
+
+PP&E are recorded at cost, with depreciation expense included in cost of 
+licensing, cost of products and services, R&D, S&M, and G&A expenses in our 
+consolidated statements of operations. Depreciation expense was $48.2 million, 
+$42.5 million, and $42.4 million in fiscal 2026, 2025, and 2024, respectively.
+
+As of September 25, 2026 and September 26, 2025, PP&E consisted of the following
+(in thousands):
+
+ Property, Plant, and Equipment September 25, 
+September 26,
+
+ 2026 
+2025
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────
+ Land $ 42,008 
+$ 42,021
+ Buildings and building improvements 292,101 
+290,920
+ Leasehold improvements 46,084 
+84,605
+ Machinery and equipment 158,193 
+163,382
+ Computer equipment and software 200,239 
+195,521
+ Furniture and fixtures 27,690 
+31,476
+ Equipment provided under operating leases 258,719 
+234,426
+ Construction-in-progress 35,752 
+36,181
+ Property, plant, and equipment, gross 1,060,786 
+1,078,532
+ Less: accumulated depreciation (603,440) 
+(607,924)
+ Property, plant, and equipment, net $ 457,346 
+$ 470,608

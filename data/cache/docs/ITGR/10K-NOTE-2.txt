@@ -1,0 +1,355 @@
+BUSINESS ACQUISITIONS
+
+2025 Acquisitions
+
+Precision Coating LLC Acquisition
+
+On January 7, 2025, the Company acquired substantially all of the assets and 
+assumed certain liabilities of certain subsidiaries of Katahdin Industries, 
+Inc., including its main operating subsidiary, Precision Coating LLC 
+(collectively “Precision”). Prior to the acquisition, Precision was a 
+privately-held manufacturer specializing in high value surface coating 
+technology platforms, including fluoropolymer, anodic coatings, ion treatment 
+solutions and laser processing. Based in Massachusetts, Precision has additional
+locations in the New England area and an additional facility in Costa Rica.
+
+The total consideration transferred was $153.5 million, including contingent 
+consideration, working capital and other purchase price adjustments. The Company
+recorded contingent consideration with an estimated acquisition date fair value 
+of $1.4 million, representing the Company’s obligation, under the purchase 
+agreement, to make an additional payment of up to $5.0 million based on a 
+specified revenue growth milestone being met in 2025. The Company funded the 
+cash portion of the purchase price with borrowings under its Revolving Credit 
+Facility.
+
+VSi Parylene Acquisition
+
+On February 28, 2025, the Company acquired substantially all of the assets and 
+assumed certain liabilities of Vertical Solutions, Inc., d/b/a VSi Parylene 
+(“VSi”). Headquartered in Colorado, prior to the acquisition VSi was a 
+privately-held full-service provider of parylene coating solutions, primarily 
+focused on complex medical device applications.
+
+The total consideration transferred was $24.0 million, including shares of 
+Integer’s common stock (“Common Stock”) with a fair value of $4.0 million, 
+contingent consideration, working capital and other purchase price adjustments. 
+The Company recorded contingent consideration with an estimated acquisition date
+fair value of $1.1 million, representing the Company’s obligation, under the 
+purchase agreement, to make additional payments of up to $4.0 million, in the 
+aggregate, based on specified annual revenue growth milestones being met through
+2028. The Company funded the cash portion of the purchase price with borrowings 
+under its Revolving Credit Facility.
+
+Biocoat Incorporated
+
+On December 4, 2025, the Company acquired certain assets of Biocoat Incorporated
+(“Biocoat”). Prior to the acquisition, Biocoat was a privately-held manufacturer
+specializing in high value surface coating technology platforms, including UV 
+and thermal cure hydrophilic coatings. The Company is based in Pennsylvania.
+
+The total consideration transferred was $15.0 million, including contingent 
+consideration, working capital and other purchase price adjustments. The Company
+recorded contingent consideration with an estimated acquisition date fair value 
+of $7.0 million, representing the Company’s obligation, under the purchase 
+agreement, to make an additional payment of up to $7.0 million based on 
+specified operational milestones being met after close. The Company funded the 
+cash portion of the purchase price with borrowings under its Revolving Credit 
+Facility (as defined below).
+
+Consistent with the Company’s tuck-in acquisition strategy, the acquisitions of 
+Precision, VSi and Biocoat further increase the Company’s service offerings to 
+include differentiated and proprietary coatings capabilities that position the 
+Company to better meet customers’ evolving needs.
+
+The Company has finalized the purchase price allocation for Precision and has 
+preliminarily estimated fair values for the assets purchased and liabilities 
+assumed as of the date of the VSi and Biocoat acquisitions. The determination of
+estimated fair value required management to make significant estimates and 
+assumptions based on information that was available at the time that the 
+condensed consolidated financial statements were prepared. The amounts reported 
+are considered preliminary as the Company is completing the valuations that are 
+required to allocate the purchase prices in areas such as property and 
+equipment, intangible assets, liabilities and goodwill. As a result, the 
+preliminary allocation of the purchase price may change in the future, including
+in ways which could be material.
+
+During 2025, the Company recorded measurement period adjustments for Precision 
+related to revisions of the preliminary fair value estimates of certain acquired
+property, plant and equipment, resulting in an increase of $0.7 million to 
+property, plant and equipment and a corresponding decrease to goodwill. Other 
+measurement period adjustments recorded during 2025 were not material. The 
+changes to the preliminary fair value estimates resulting from the measurement 
+period adjustments recorded during 2025 did not have a material impact to the 
+Company’s Consolidated Statements of Operations.
+
+(2.) BUSINESS ACQUISITIONS (Continued)
+
+In connection with the Precision, VSi and Biocoat acquisitions, during the year 
+ended December 31, 2025, the Company incurred direct acquisition-related costs 
+of $2.7 million, which includes an aggregate net benefit of $1.4 million 
+recorded during 2025 to adjust the fair value of acquisition-related contingent 
+consideration liabilities related to the those acquisitions. See Note 18, 
+“Financial Instruments and Fair Value Measurements,” for additional information 
+related to the fair value measurement of the contingent consideration.
+
+The following table summarizes the final purchase price for Precision and 
+preliminary purchase price allocations for VSi and Biocoat (in thousands):
+
+ Precision VSi 
+Biocoat Total
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────────────────────────────────────────────────────
+ Fair value of net assets acquired
+ Current assets (excluding inventory) $ 11,609 $ 
+1,982 $ — $ 13,591
+ Inventory 4,019 
+1,018 — 5,037
+ Property, plant and equipment 13,674 
+2,732 1,043 17,449
+ Goodwill 50,823 
+5,265 10,344 66,432
+ Intangible assets:
+ Customer relationships 52,000 
+7,700 520 60,220
+ Technology 20,700 
+5,900 3,100 29,700
+ Operating lease assets 13,862 
+1,505 128 15,495
+ Other noncurrent assets 43 — 
+— 43
+ Current liabilities (4,341) 
+(883) (87) (5,311)
+ Operating lease liabilities (noncurrent) (8,922) 
+(1,256) (47) (10,225)
+ Fair value of net assets acquired $ 153,467 $ 
+23,963 $ 15,001 $ 192,431
+
+Intangible Assets
+
+The preliminary fair values of the assets acquired were determined using one of 
+three valuation approaches: market, income or cost. The selection of a 
+particular method for a given asset depended on the reliability of available 
+data and the nature of the asset, among other considerations.
+
+Current Assets and Liabilities
+
+The fair value of current assets and liabilities was assumed to approximate 
+their carrying value as of the acquisition date due to the short-term nature of 
+these assets and liabilities.
+
+Property, Plant and Equipment
+
+The fair value of Property, Plant and Equipment acquired was estimated by 
+applying the cost approach for personal property and leasehold improvements. The
+cost approach was applied by developing a replacement cost and adjusting for 
+economic depreciation and obsolescence.
+
+Leases
+
+The Company recognized operating lease liabilities and right-of-use assets for 
+manufacturing facilities and equipment in accordance with ASC 842, Leases. 
+Additionally, the Company recorded favorable lease terms associated with 
+Precision for operating leases in the U.S. in the amount of $4.2 million. The 
+favorable lease terms were recorded as an increase to the right-of-use lease 
+assets.
+
+Goodwill
+
+The excess of the purchase price over the fair value of net tangible and 
+intangible assets acquired and liabilities assumed was allocated to goodwill. 
+The goodwill resulting from the transaction is primarily attributable to future 
+customer relationships and the assembled workforce of the acquired business. The
+goodwill acquired in connection with the Precision and VSi acquisitions is 
+deductible for tax purposes
+
+(2.) BUSINESS ACQUISITIONS (Continued)
+
+Intangible Assets
+
+The purchase price allocated to definite-lived intangible assets for all 2025 
+acquisitions was follows (dollars in thousands):
+
+ Fair Value Assigned Weighted 
+Average Amortization Period Weighted Average Discount Rate
+
+ 
+ (Years)
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────
+ Customer relationships $ 60,220 
+16 12.9%
+ Technology 29,700 
+12.1 12.7%
+
+Customer Relationships - Customer relationships represent the estimated fair 
+value of contractual and non-contractual customer relationships Precision, VSi 
+and Biocoat each had as of the acquisition date. These relationships were valued
+separately from goodwill at the amount that an independent third party would be 
+willing to pay for these relationships. The fair value of customer relationships
+was determined using the multi-period excess-earnings method, a form of the 
+income approach. For both acquisitions, the estimated useful life of the 
+existing customer base was based upon the historical customer annual attrition 
+rate of 5.0%, as well as management’s understanding of the industry and product 
+life cycles.
+
+Technology - Technology consists of technical processes, patented and unpatented
+technology, manufacturing know-how, trade secrets and the understanding with 
+respect to products or processes that have been developed by Precision, VSi and 
+Biocoat and that will be leveraged in current and future products. The fair 
+value of technology acquired was determined utilizing the relief from royalty 
+method, a form of the income approach, with royalty rates ranging from 5.0% to 
+8.0%. The estimated useful life of the technology is based upon management’s 
+estimate of the product life cycle associated with the technology before it will
+be replaced by new technologies.
+
+Contingent Consideration (Earnouts) - As part of the Precision, VSi and Biocoat 
+acquisitions, the Company may be required to pay additional consideration based 
+on a specified milestones. For Precision, the Company would have been required 
+to pay up to an additional $5.0 million of consideration based on a specified 
+revenue growth milestone being met in 2025. The revenue growth milestone for 
+Precision was not met for 2025 and the Company determined that no additional 
+consideration was required to be paid. For VSi, the Company may be required to 
+pay up to additional $4.0 million of consideration, in the aggregate, based on 
+specified annual revenue growth milestones being met through 2028. For Biocoat, 
+the Company may be required to pay $7.0 million of consideration based upon 
+specified operational milestones being met after close. Any amounts earned under
+the earnouts will be paid in cash following the conclusion of each respective 
+period. The contingent consideration is classified as Level 3 in the fair value 
+hierarchy. The fair value the Precision and VSi contingent consideration is 
+measured based on a probability-weighted discounted cash flow analysis. The fair
+value of the Biocoat contingent consideration is equal to its undiscounted cash 
+flow due to the probability and expected completion of the operational milestone
+within the first twelve months. See Note 18, “Financial Instruments and Fair 
+Value Measurements,” for additional information related to the fair value 
+measurement of the contingent consideration.
+
+2024 Acquisition
+
+On January 5, 2024, the Company acquired 100% of the outstanding capital stock 
+of Pulse Technologies, Inc. (“Pulse”), a privately-held technology, engineering 
+and contract manufacturing company focused on complex micro machining of medical
+device components for high growth structural heart, heart pump, 
+electrophysiology, leadless pacing, and neuromodulation markets. Based in 
+Pennsylvania, Pulse also provides proprietary advanced technologies, including 
+hierarchical surface restructuring (HSRTM), scratch-free surface finishes, and 
+titanium nitride coatings. Consistent with the Company’s tuck-in acquisition 
+strategy, the acquisition of Pulse further increases the Company’s end-to-end 
+development capabilities and manufacturing footprint in targeted growth markets 
+and provides customers with expanded capabilities, capacity and resources to 
+accelerate the time to market for customer products. The Company funded the 
+purchase price with borrowings under its Revolving Credit Facility. During the 
+year ended December 31, 2024, the Company incurred direct acquisition-related 
+costs of $2.5 million related to the Pulse acquisition.
+
+The total consideration transferred was $142.3 million, including contingent 
+consideration, working capital and other purchase price adjustments. The Company
+recorded contingent consideration with an estimated acquisition date fair value 
+of $3.6 million, representing the Company’s obligation, under the purchase 
+agreement, to make an additional payment of up to $20.0 million based on a 
+specified revenue growth milestone being met in 2025. See Note 18, “Financial 
+Instruments and Fair Value Measurements,” for additional information related to 
+the fair value measurement of the contingent consideration.
+
+(2.) BUSINESS ACQUISITIONS (Continued)
+
+The final purchase price allocation was as follows (in thousands):
+
+ Fair value of net assets acquired
+ Current assets (excluding inventory) $7,456
+ Inventory 8,612
+ Property, plant and equipment 25,950
+ Goodwill 38,058
+ Intangible assets:
+ Customer relationships 48,000
+ Technology 16,000
+ Finance lease assets 7,964
+ Current liabilities (1,760)
+ Finance lease liabilities (7,936)
+ Fair value of net assets acquired $142,344
+
+2023 Acquisition
+
+Effective as of October 1, 2023, the Company acquired substantially all of the 
+assets and assumed certain liabilities of InNeuroCo, Inc. (“InNeuroCo”), a 
+privately-held company based in Florida. InNeuroCo was a recognized leader in 
+neurovascular catheter innovation with strong development and manufacturing 
+capabilities. InNeuroCo’s expertise and highly differentiated neurovascular 
+catheter innovation complements the Company’s existing capabilities and market 
+focus. Consistent with the Company’s strategy, the addition of InNeuroCo further
+increases Integer’s ability to provide enhanced solutions to its customers in 
+the neurovascular catheter space. The Company funded the purchase price with 
+borrowings under its Revolving Credit Facility. During the year ended December 
+31, 2023, the Company incurred direct acquisition-related costs of $0.8 million 
+related to the InNeuroCo acquisition.
+
+The total consideration transferred was $44.5 million, consisting of an initial 
+cash payment of $43.6 million and $0.9 million in estimated fair value of 
+contingent consideration. The contingent consideration represents the estimated 
+fair value of the Company’s obligation, under the purchase agreement, to make 
+additional payments of up to $13.5 million based on specified annual revenue 
+growth milestones being met through 2027, and a one-time contingent payment to 
+be made based on cumulative revenue amounts through 2027 exceeding a specified 
+revenue target. See Note 18, “Financial Instruments and Fair Value 
+Measurements,” for additional information related to the fair value measurement 
+of the contingent consideration.
+
+The final purchase price allocation was as follows (in thousands):
+
+ Fair value of net assets acquired
+ Current assets (excluding inventory) $8,471
+ Inventory 5,376
+ Property, plant and equipment 3,436
+ Goodwill 19,442
+ Intangible assets:
+ Customer relationships 4,000
+ Technology 5,200
+ Operating lease assets 2,072
+ Current liabilities (2,331)
+ Operating lease liabilities (1,157)
+ Fair value of net assets acquired $44,509
+
+(2.) BUSINESS ACQUISITIONS (Continued)
+
+Actual and Pro Forma (unaudited) disclosures
+
+The following table presents (in thousands) unaudited pro forma financial 
+information for the years ended December 31, 2024 and 2023, as if Precision, 
+Pulse, and InNeuroCo had been included in the Company’s financial results as of 
+the beginning of fiscal year 2024, 2023 and 2022, respectively, through the date
+of acquisition. Pro forma results for VSi and Biocoat have not been presented as
+their results are not material in relation to the consolidated financial 
+statements of the Company. Actual results for each acquired business are 
+included in the Company’s consolidated results subsequent to the date of 
+acquisition (in thousands):
+
+ 2024 2023
+ ───────────────────────────────────────────────────────────────────────────────
+────────
+ Sales $ 1,773,860 $ 
+1,616,952
+ Income from continuing operations 109,963 
+78,050
+
+The unaudited pro forma results are presented for illustrative purposes only and
+do not reflect the realization of potential cost savings, and any related 
+integration costs. Certain costs savings may result from the acquisition; 
+however, there can be no assurance that these cost savings will be achieved. 
+These unaudited pro forma results do not purport to be indicative of the results
+that would have been obtained, or to be a projection of results that may be 
+obtained in the future. These unaudited pro forma results include certain 
+adjustments, primarily due to increases in amortization expense due to the fair 
+value adjustments of intangible assets, the increases to interest expense 
+reflecting the amount borrowed in connection with the acquisition, acquisition 
+related costs and the impact of income taxes on the pro forma adjustments. The 
+impact of discontinued operations have been removed from pro forma sales for 
+each of the periods presented.
+
+From the date of acquisition through the year ended December 31, 2025, sales 
+related to Precision, VSi and Biocoat were $58.7 million, and earnings were not 
+material. As of the closing date, the Company began to immediately integrate the
+2025 acquisitions into existing operations and management structure, making it 
+impracticable to determine the post-acquisition earnings on a standalone basis. 
+From the date of acquisition through the year ended December 31, 2024, sales 
+related to Pulse were $41.7 million. From the date of acquisition through the 
+year ended December 31, 2023, sales related to InNeuroCo were $5.2 million, and 
+earnings were not material.

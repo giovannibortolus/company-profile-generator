@@ -1,0 +1,405 @@
+Income Taxes
+
+Our income tax expense, deferred tax assets and liabilities, and unrecognized 
+tax benefits reflect management's best assessment of estimated current and 
+future liabilities. We are subject to income taxes in the U.S. and numerous 
+foreign jurisdictions. Significant judgments and estimates are required in 
+determining the consolidated income tax expense.
+
+Income Tax Provision
+
+The following two tables present the components of our income before provision 
+for income taxes by geographic region and the portion of our provision for 
+income taxes classified as current and deferred (in thousands):
+
+ Fiscal Year Ended
+ September 25, 
+September 26, September 27,
+
+ 2026 
+2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────────────────
+ United States $ 115,427 
+$102,907 $89,505
+ Foreign 221,953 
+200,578 222,974
+ Total income before income taxes $ 337,380 
+$303,485 $312,479
+
+ Fiscal Year Ended
+ September 25, September 
+26, September 27,
+
+ 2026 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────────────────────────────────────────
+ Current:
+ Federal $ (3,928) $ 
+(35,095) $ 702
+ State 566 581 
+1,124
+ Foreign 80,036 
+76,520 68,013
+ Total current 76,674 
+42,006 69,839
+ Deferred:
+ Federal 6,493 
+4,369 (21,357)
+ State 2 (25) 
+43
+ Foreign (5,314) 643 
+(362)
+ Total deferred 1,181 
+4,987 (21,676)
+ Provision for income taxes $ 77,855 $ 
+46,993 $ 48,163
+
+Repatriation of Undistributed Foreign Earnings
+
+As a result of the Tax Cuts and Jobs Act ("Tax Act"), foreign accumulated 
+earnings that were subject to the mandatory Transition Tax as of December 31, 
+2017, can be repatriated to the U.S. without incurring further U.S. federal tax.
+The Tax Act changed to a modified territorial tax system through the provision 
+of a 100% dividend received deduction for the foreign-source portions of 
+dividends received from controlled foreign subsidiaries. As a result, we have 
+reevaluated our historical assertion and determined that we no longer consider a
+vast majority of these earnings to be indefinitely reinvested. During fiscal 
+2026, we repatriated $75 million of foreign subsidiary earnings which were 
+exempt from foreign withholding tax. As of September 25, 2026, the total 
+undistributed earnings of our foreign subsidiaries were approximately $538 
+million. As of September 25, 2026, the Company has not recorded a deferred tax 
+liability on the portion of undistributed earnings of certain foreign 
+subsidiaries that it intends to indefinitely reinvest. These amounts would 
+become subject to tax upon repatriation to the U.S. parent or upon sale or 
+liquidation of the subsidiaries. Determination of the amount of the unrecognized
+deferred tax liability is not practicable.
+
+Deferred Income Taxes
+
+Deferred income taxes reflect the net tax effects of temporary differences 
+between the carrying amounts of assets and liabilities for financial reporting 
+purposes and the amounts used for income tax purposes, using enacted tax rates 
+in effect for the year in which the differences are expected to reverse. A 
+summary of the tax effects of the temporary differences were as follows (in 
+thousands):
+
+ Fiscal Year Ended
+ September 25, 
+September 26,
+
+ 2026 
+2025
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────
+ Deferred income tax assets:
+ Investments $ 2,621 
+$ 5,435
+ Inventories 1,492 
+3,195
+ Net operating loss 1,344 
+1,426
+ Accrued expenses 14,397 
+14,427
+ Stock-based compensation 17,425 
+17,483
+ Revenue recognition 2,961 
+3,000
+ Depreciation and amortization 141,186 
+142,408
+ Lease liability 9,824 
+7,675
+ Research and development credits 46,449 
+42,488
+ Foreign tax credits 22,054 
+20,565
+ Deemed repatriated earnings tax benefit 20,289 
+14,587
+ Other 4,948 
+3,648
+ Total gross deferred income tax assets 284,990 
+276,337
+ Less: valuation allowance (57,627) 
+(51,015)
+ Total deferred income tax assets 227,363 
+225,322
+ Deferred income tax liabilities:
+ Right of use asset (6,713) 
+(4,981)
+ Intangible assets (7,266) 
+(5,980)
+ Deferred income tax assets, net $ 213,384 
+$ 214,361
+
+Net Operating Losses and Tax Credit Carryforwards
+
+As of September 25, 2026, the NOL carryforwards for U.S. federal and California 
+were $0.7 million and $1.1 million, respectively, and will start to expire in 
+fiscal 2034 and 2036, respectively. Additionally, we had foreign NOL 
+carryforwards of $4.9 million as of September 25, 2026, which will carry forward
+indefinitely. As of September 25, 2026, we had foreign tax credit and federal 
+R&D tax credit carryforwards of $26.0 million and $29.3 million, respectively, 
+which will start to expire in fiscal 2029 and fiscal 2035, respectively. We had 
+California R&D tax credits of $52.4 million and foreign R&D tax credits of $9.5 
+million, which will carry forward indefinitely.
+
+Valuation Allowance. As of September 25, 2026, a $38.5 million valuation 
+allowance was recorded against California deferred tax assets, a $5.6 million 
+valuation allowance was recorded against federal tax credit deferred tax assets,
+and a $13.5 million valuation allowance was recorded against foreign deferred 
+tax assets for which ultimate realization of its future benefits is uncertain.
+
+Effective Tax Rate
+
+Each period, the combination of multiple different factors can impact our 
+effective tax rate. These factors include both recurring items such as tax rates
+and the relative amount of income earned in foreign jurisdictions, as well as 
+discrete items that may occur in, but are not necessarily consistent between 
+periods. Upon adoption of ASU 2023-09, the reconciliation of taxes at the 
+federal statutory rate to our provision for (benefit from) income taxes for the 
+fiscal year ended September 25, 2026 was as follows (in thousands):
+
+ September
+25,
+
+ 2026
+ Federal statutory rate $ 
+70,850 21.0%
+ State income taxes, net of federal effect (1) 477 
+0.1
+ Foreign tax effects
+ Ireland
+ Statutory tax rate difference between Ireland and United States 
+(15,055) (4.5)
+ Foreign tax credits 
+(3,842) (1.1)
+ Other (592) 
+(0.2)
+ China
+ Withholding tax 
+27,850 8.3
+ Other 622 
+0.2
+ Taiwan
+ Withholding tax 
+5,155 1.5
+ Japan
+ Withholding tax 
+3,762 1.1
+ Australia
+ Research and development tax credits 
+(3,654) (1.1)
+ Foreign Valuation Allowance 
+2,467 0.7
+ Other 
+1,137 0.3
+ All Other Jurisdictions
+ Withholding tax 
+12,501 3.7
+ Other (848) 
+(0.3)
+ Effects of cross-border tax laws
+ Foreign derived intangible income deduction 
+(6,322) (1.9)
+ Global intangible low-taxed income 
+2,209 0.6
+ Other 768 
+0.2
+ Tax credits
+ Research and development tax credits 
+(5,680) (1.7)
+ Foreign tax credits 
+(28,029) (8.1)
+ Changes in Valuation Allowance 
+1,612 0.5
+ Nontaxable or nondeductible items
+ Stock-based compensation 
+8,620 2.6
+ Other (738) 
+(0.2)
+ Changes in unrecognized tax benefit 
+4,585 1.4
+ Effective tax rate $ 
+77,855 23.1%
+
+(1) The states and local jurisdictions that contribute to the majority (greater 
+than 50%) of the tax effect in this category include New York and Massachusetts.
+
+A reconciliation of the federal statutory tax rate to our effective tax rate on 
+income from continuing operations for the fiscal years ended September 26, 2025 
+and September 27, 2024 in accordance with the guidance prior to the adoption of 
+ASU 2023-09 was as follows:
+
+ Fiscal Year Ended
+ September 26, 
+September 27,
+
+ 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+───────────
+ Federal statutory rate 21.0% 
+21.0%
+ State income taxes, net of federal effect 0.2 
+0.2
+ Stock-based compensation 3.5 
+1.1
+ Research and development tax credits (5.1) 
+(2.7)
+ Foreign-derived intangible income deduction (1.4) 
+(1.3)
+ U.S. tax on foreign entities 1.3 
+1.3
+ Foreign rate differential (1.2) 
+(2.1)
+ Increase (decrease) unrecognized tax benefit (2.7) 
+0.6
+ Tax Act of 2017 — 
+(3.2)
+ Other (0.1) 
+0.5
+ Effective tax rate 15.5% 
+15.4%
+
+Our effective tax rate was 23.1% in fiscal 2026, compared with our federal 
+statutory rate of 21.0%, and with our effective tax rate in fiscal 2025 of 
+15.5%. The increase in our effective tax rate was primarily due to lower 
+recognition of tax benefits from previously unrecognized tax benefits due to the
+expiration of the statute of limitations, lower tax benefits related to 
+settlement of stock-based awards, and lower tax credits.
+
+Our effective tax rate was 15.5% in fiscal 2025, compared with our effective tax
+rate in fiscal 2024 of 15.4%. The increase in our effective tax rate was 
+primarily due to lower tax benefits related to settlement of stock-based awards 
+and a non-recurring benefit related to the Transition Tax liability under the 
+Tax Act recognized in fiscal 2024, partially offset by the recognition of tax 
+benefits from previously unrecognized tax benefits due to the expiration of the 
+statute of limitations and higher tax credits.
+
+Income Tax Payments
+
+Upon adoption of ASU 2023-09, cash paid for income taxes, net of refunds, during
+the year ended September 25, 2026 was as follows (in thousands):
+
+ September 25,
+
+ 2026
+ Federal $ 
+11,144
+ State 738
+ Foreign
+ China 
+22,551
+ Ireland 
+16,495
+ Taiwan 
+3,696
+ Other 
+15,356
+ Cash paid for income taxes, net of refunds received $ 
+69,980
+
+Uncertain Tax Positions
+
+As of September 25, 2026, the total amount of gross unrecognized tax benefits 
+was $92.3 million, of which $28.0 million, if recognized, would reduce our 
+effective tax rate. Our liability increased from fiscal 2025 primarily due to 
+releases from the expiration of the statute of limitations, partially offset by 
+additional accruals in fiscal 2026. Our liability for unrecognized tax benefits 
+is classified within other non-current liabilities in our consolidated balance 
+sheet. Aggregate changes in the balance of gross unrecognized tax benefits, 
+excluding interest and penalties, were as follows (in thousands):
+
+ Fi
+scal Year Ended
+ Se
+ptember 25, September 26, September 27,
+
+ 20
+26 2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────
+ Beginning Balance $ 
+83,666 $ 81,615 $ 76,304
+ Gross increases - tax positions taken during prior years 
+2,159 15,687 2,346
+ Gross decreases - tax positions taken during prior years 
+(838) (1,946) —
+ Gross increases - tax positions taken during current year 
+11,435 7,514 10,626
+ Gross decreases - settlements with tax authorities during current year 
+(116) (343)
+ Lapse of statute of limitations 
+(4,151) (19,088) (7,318)
+ Ending Balance $ 
+92,271 $ 83,666 $ 81,615
+
+Classification of Interest and Penalties
+
+We include interest and penalties related to gross unrecognized tax benefits 
+within our provision for income taxes. To the extent accrued interest and 
+penalties do not ultimately become payable, amounts accrued are reduced in the 
+period that such determination is made and are reflected as a reduction of the 
+overall income tax provision. In fiscal 2026, our current tax provision was 
+decreased by the release of accrued interest expense of $0.1 million, while in 
+fiscal year 2025, our current tax provision was decreased by the release of 
+accrued interest expense of $12.2 million. Accrued interest and penalties are 
+included within the related tax liability line item in our consolidated balance 
+sheets. Our accrued interest and penalties on unrecognized tax benefits as of 
+September 25, 2026 and September 26, 2025 were as follows (in thousands):
+
+ Fiscal Year Ended
+ September 25, September 26,
+
+ 2026 2025
+ ──────────────────────────────────────────────────────────────────────────
+ Accrued interest $ 1,352 $1,428
+ Accrued penalties 98 98
+ Total $ 1,450 $1,526
+
+We continue to monitor the progress of ongoing income tax controversies and the 
+impact, if any, of the expected tolling of the statute of limitations in various
+taxing jurisdictions. We file income tax returns in the U.S. federal, states, 
+and foreign jurisdictions. Our major tax jurisdictions are the U.S. federal, 
+California, and Ireland.
+
+Our operations in certain jurisdictions remain subject to examination for fiscal
+2015 to 2025, some of which are currently under audit or review. We are 
+currently under audit by the IRS for our fiscal 2018 U.S. federal tax year. The 
+resolution of these audits could have a material impact to our consolidated 
+financial statements. We believe that an adequate provision has been made for 
+any adjustments that may result from tax examinations. However, the outcome of 
+tax audits cannot be predicted with certainty. If resolution of any tax issues 
+addressed in our current audits are inconsistent with management’s expectations,
+we may be required to adjust our tax provision for income taxes in the period 
+such resolution occurs.
+
+The final U.S. foreign tax credit regulations, issued on January 4, 2022, 
+introduced significant changes to foreign tax credit utilization. However, 
+temporary relief was granted and extended indefinitely until further notice. 
+These provisions may have a material adverse effect on our future tax provisions
+unless modified or withdrawn.
+
+The OECD published its model rules which established a global minimum corporate 
+tax rate of 15% for certain multinational enterprises ("Pillar Two"). In January
+2026, the OECD issued guidance providing for a "Side-by-Side Safe Harbor" 
+election, which allows U.S. domestic operations to be excluded from the 
+application of the 15% global minimum corporate tax. However, it does not exempt
+foreign subsidiaries from local minimum tax requirements. Many countries have 
+implemented or are in the process of implementing the Pillar Two legislation, 
+which became applicable to us beginning in fiscal 2025. We recorded an 
+immaterial amount of Pillar Two tax in our fiscal 2026 consolidated financial 
+statements. We will continue to monitor the impact as countries implement 
+legislation and the OECD provides additional guidance.
+
+In July 2025, the OBBBA was signed into law in the U.S. the OBBBA contains 
+several changes to corporate income tax provisions, including the extension of 
+many expiring provisions from the Tax Cuts and Jobs Act of 2017, and 
+modifications to capitalization of research and experimental expenditures, 
+accelerated fixed asset depreciation, and other tax provisions. The 
+international provisions are generally effective for our fiscal 2027. We 
+recognized the tax impacts of the OBBBA provisions currently in effect in our 
+financial statements for fiscal 2026. We will continue to evaluate the effects 
+of these provisions for future periods.

@@ -1,0 +1,97 @@
+8. Fair Value Measurements and Disclosures
+
+The Company determines the fair value of financial assets and liabilities based 
+on the price that would be received to sell the asset or paid to transfer the 
+liability to a market participant. Certain assets and liabilities are measured 
+at fair value on a recurring basis and are required to be classified and 
+disclosed in one of the following three categories:
+
+• Level 1: Quoted market prices in active markets for identical assets or 
+liabilities.
+
+• Level 2: Observable market-based inputs or unobservable inputs that are 
+corroborated by market data.
+
+• Level 3: Unobservable inputs that are not corroborated by market data.
+
+Fair value is a market-based measurement, not an entity specific measurement. 
+Considerable judgment is required to interpret market data to estimate fair 
+value; accordingly, the fair values presented do not necessarily indicate what 
+the Company or its debtholders could realize in a current market exchange.
+
+Our financial assets and liabilities that were measured at fair value on a 
+recurring basis as of December 28, 2025 and December 29, 2024 are as follows:
+
+ Carrying Fair 
+Value Measurements
+
+ Value
+ (in thousands) Level 1
+Level 2 Level 3
+ December 28, 2025
+ Financial assets:
+ Cash surrender value of life insurance policies (a) $29,432 $ 
+29,432 $ — $
+ Financial liabilities:
+ Interest rate swaps (b) $807 $ 
+— $ 807 $
+ December 29, 2024
+ Financial assets:
+ Cash surrender value of life insurance policies (a) $30,775 $ 
+30,775 $ — $
+ Interest rate swaps (b) $— $ 
+— $ — $
+ Financial liabilities:
+ Interest rate swaps (b) $161 $ 
+— $ 161 $
+
+______________________________
+
+(a) Represents life insurance policies held in our non-qualified deferred 
+compensation plan. See “Note 20. Employee Benefit Plans” for additional 
+information.
+
+(b) The fair value of our interest rate swaps is based on the sum of all future 
+net present value cash flows. The future cash flows are derived based on the 
+terms of our interest rate swaps, as well as considering published discount 
+factors, and projected Secured Overnight Financing Rates (“SOFR”). See “Note 12.
+Debt” for further discussion.
+
+As of December 28, 2025, a building occupied by our former print and promotions 
+business in Louisville, Kentucky met the criteria for held-for-sale 
+classification. The remaining book value, which is measured at fair value less 
+cost to sell, was $3.8 million and was classified as Assets held for sale in the
+Consolidated Balance Sheets as of December 28, 2025. The fair value measurement 
+was based on observable market data (Level 2 of the fair value hierarchy) and is
+considered a nonrecurring fair value measurement. The sale of this building was 
+finalized on February 18, 2026.
+
+There were no transfers among levels within the fair value hierarchy during 
+fiscal 2025 or 2024.
+
+The fair value of certain assets and liabilities approximates carrying value 
+because of the short-term nature of the accounts, including cash and cash 
+equivalents, accounts receivable, net of allowances, and accounts payable. The 
+carrying value of notes receivable, net of allowances, also approximates fair 
+value. The Company’s revolving credit facilities and term loan borrowings under 
+the Company’s credit agreement approximate carrying value due to their variable 
+market-based interest rate. See “Note 12. Debt” for further discussion on the 
+amendment to our credit agreement executed during 2025. The Company’s 3.875% 
+senior notes are classified as a Level 2 fair value measurement since the 
+Company estimates the fair
+
+value by using recent trading transactions, and have the following estimated 
+fair values and carrying values (excluding the impact of unamortized debt 
+issuance costs) as of December 28, 2025 and December 29, 2024:
+
+ December 28, 2025 
+December 29, 2024
+ (in thousands) Carrying Fair 
+Carrying Fair
+
+ Value Value 
+Value Value
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────
+ 3.875% Senior Notes $ 400,000 $380,000 $ 
+400,000 $356,000

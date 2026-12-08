@@ -1,0 +1,1117 @@
+{
+ "ticker": "COST",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "Costco Wholesale Corporation",
+   "ticker": "COST",
+   "sector": "Consumer Defensive",
+   "one_liner": "Operates membership warehouse clubs worldwide, offering high-quality goods at low prices."
+  },
+  "fingerprint": {
+   "business_model": "Membership warehouse club retailer operating physical locations and e-commerce sites.",
+   "revenue_model": "mixed",
+   "customer_type": "mixed",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 3,
+   "foreign_revenue_pct": 27.5,
+   "management_kpis": [
+    "Comparable sales",
+    "Paid members",
+    "Renewal rate",
+    "Executive member penetration",
+    "Digitally-enabled comparable sales"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": null
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Costco Wholesale Corporation operates membership warehouses and e-commerce sites, offering low prices on limited selections of nationally-branded and private-label products to drive high sales volumes and rapid inventory turnover.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "We operate membership warehouses and e-commerce sites based on the concept that offering low prices on a limited selection of nationally-branded and private-label products in a wide range of categories will produce high sales volumes and rapid inventory turnover."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Global Footprint",
+       "text": "Operated 939 membership warehouses worldwide as of August 30, 2026, across multiple countries.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Costco operated 939, 914, and 890 warehouses worldwide at August 30, 2026, August 31, 2025, and September 1, 2024."
+       }
+      },
+      {
+       "lead": "Paid Members",
+       "text": "Paid members reached 84,100 thousand in FY2026, up from 81,000 thousand in FY2025.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Paid members1 84,100 81,000 76,200"
+       }
+      },
+      {
+       "lead": "Renewal Rates",
+       "text": "Worldwide renewal rate was 89.8% and reached 92.3% in the U.S. and Canada at the end of FY2026.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our member renewal rate was 92.3% in the U.S. and Canada and 89.8% worldwide at the end of 2026."
+       }
+      },
+      {
+       "lead": "Executive Membership",
+       "text": "Executive members totaled 42,300 thousand, generating approximately 75.2% of worldwide net sales in FY2026.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Executive members represented 42,300, 38,700, and 35,400 of total paid members in 2026, 2025, and 2024. The penetration of sales to Executive members represented approximately 75.2% of worldwide net sales in 2026."
+       }
+      },
+      {
+       "lead": "SKU Discipline",
+       "text": "Maintains less than 4,000 active stock keeping units per warehouse in core operations to drive volume efficiency.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We carry less than 4,000 active stock keeping units (SKUs) per warehouse in our core warehouse business, significantly less than other broadline retailers."
+       }
+      },
+      {
+       "lead": "Private Label Brand",
+       "text": "Develops high-quality Kirkland Signature products that offer significant member value and higher relative profit margins.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We believe that Kirkland Signature products are high quality, offered at prices that are generally lower than national brands, and help lower costs, differentiate our merchandise offerings, and generally earn higher margins."
+       }
+      },
+      {
+       "lead": "Headcount",
+       "text": "Employed approximately 355,000 workers worldwide at the end of FY2026, with an hourly average of about $33.00.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "At the end of 2026, we employed 355,000 employees worldwide... bringing our average rate at the end of 2026 for hourly employees in the U.S. to approximately $33.00."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "kpi_tiles": [
+    {
+     "label": "Paid Members",
+     "value": "84,100k",
+     "sub": "Up from 81,000k paid members in FY2025",
+     "basis": "filing",
+     "why": "Demonstrates compounding expansion in the core fee-generating membership base.",
+     "source": {
+      "doc_id": "10K-ITEM1",
+      "quote": "Paid members1 84,100 81,000 76,200"
+     }
+    },
+    {
+     "label": "Digitally-Enabled Sales Growth",
+     "value": "20.9%",
+     "sub": "FY2026 annual growth rate",
+     "basis": "filing",
+     "why": "Highlights accelerating e-commerce and digital channel momentum.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Digitally-Enabled 19.5% 19.8% 20.9% 20.7%"
+     }
+    },
+    {
+     "label": "Membership Fee Revenue",
+     "value": "$5,907m",
+     "sub": "Compared to $5,323m in FY2025",
+     "basis": "filing",
+     "why": "Membership fees provide high-margin recurring cash flows underpinning profitability.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Membership fees 1,850 1,724 5,907 5,323"
+     }
+    },
+    {
+     "label": "Merchandise Inventories",
+     "value": "$19,324m",
+     "sub": "Inventory level at year-end FY2026",
+     "basis": "filing",
+     "why": "Reflects rapid inventory turnover where goods sell before supplier payment terms come due.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Merchandise inventories 19,324 18,116"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Revenue by Reportable Segment",
+   "subtitle": "FY2026 Total Revenue $303,154m; USD in millions",
+   "rationale": "Shows geographic breakdown, segment operating income, and relative scale across Costco's three reportable operating segments.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "Segment Revenue Breakdown (FY2026)",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "United States",
+       "value": 72.5,
+       "raw_value": 219823.0
+      },
+      {
+       "label": "Other International",
+       "value": 14.1,
+       "raw_value": 42770.0
+      },
+      {
+       "label": "Canada",
+       "value": 13.4,
+       "raw_value": 40561.0
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-11",
+      "quote": "Total revenue $ 303,154 $ 275,235 $ 254,453"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "U.S. Revenue",
+       "text": "The United States segment generated $219,823m in total revenue in FY2026.",
+       "source": {
+        "doc_id": "10K-NOTE-11",
+        "quote": "United States Total revenue $ 219,823 $ 200,046 $ 184,143"
+       }
+      },
+      {
+       "lead": "Canada Revenue",
+       "text": "The Canada segment generated $40,561m in total revenue in FY2026.",
+       "source": {
+        "doc_id": "10K-NOTE-11",
+        "quote": "Canada Total revenue $ 40,561 $ 36,923 $ 34,874"
+       }
+      },
+      {
+       "lead": "International Scale",
+       "text": "Other International segment revenue reached $42,770m in FY2026 compared to $38,266m in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-11",
+        "quote": "Other International Total revenue $ 42,770 $ 38,266 $ 35,436"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "custom",
+   "title": "Merchandise Category Breakdown",
+   "subtitle": "FY2026 Net Sales $297,247m; USD in millions",
+   "rationale": "Illustrates the product mix across core merchandise categories and ancillary warehouse businesses.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "Net Sales by Category (FY2026)",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Foods and Sundries",
+       "value": 39.3,
+       "raw_value": 116788.0
+      },
+      {
+       "label": "Non-Foods",
+       "value": 26.0,
+       "raw_value": 77375.0
+      },
+      {
+       "label": "Warehouse Ancillary & Other",
+       "value": 20.6,
+       "raw_value": 61369.0
+      },
+      {
+       "label": "Fresh Foods",
+       "value": 14.0,
+       "raw_value": 41715.0
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-11",
+      "quote": "Total net sales $ 297,247 $ 269,912 $ 249,625"
+     }
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Geographic Concentration",
+       "text": "We are highly dependent on the financial performance of our U.S. and Canadian operations.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We are highly dependent on the financial performance of our U.S. and Canadian operations."
+       }
+      },
+      {
+       "lead": "Membership Retention",
+       "text": "Our failure to maintain membership growth, loyalty, brand recognition, and our culture could adversely affect our results.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our failure to maintain membership growth, loyalty, brand recognition, and our culture could adversely affect our results of operations."
+       }
+      },
+      {
+       "lead": "Competition",
+       "text": "We face strong competition from other retailers and warehouse club operators across global markets.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We face strong competition from other retailers and warehouse club operators, which could adversely affect our business, financial condition and results of operations."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Gasoline operations accounted for 11% of total net sales in FY2026 across 774 operating gas stations.",
+    "source": {
+     "doc_id": "10K-ITEM1",
+     "quote": "We operated 774 gas stations at the end of 2026. Our gasoline business represented 11% of total net sales in 2026."
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 23,
+  "n_verified": 23,
+  "verified_share": 1.0,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "Costco Wholesale Corporation operates membership warehouses and e-commerce sites, offering low prices on limited selections of nationally-branded and private-label products to drive high sales volumes and rapid inventory turnover.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Global Footprint Operated 939 membership warehouses worldwide as of August 30, 2026, across multiple countries.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Paid Members Paid members reached 84,100 thousand in FY2026, up from 81,000 thousand in FY2025.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Renewal Rates Worldwide renewal rate was 89.8% and reached 92.3% in the U.S. and Canada at the end of FY2026.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Executive Membership Executive members totaled 42,300 thousand, generating approximately 75.2% of worldwide net sales in FY2026.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "SKU Discipline Maintains less than 4,000 active stock keeping units per warehouse in core operations to drive volume efficiency.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Private Label Brand Develops high-quality Kirkland Signature products that offer significant member value and higher relative profit margins.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b7",
+    "text": "Headcount Employed approximately 355,000 workers worldwide at the end of FY2026, with an hourly average of about $33.00.",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "84,100k Up from 81,000k paid members in FY2025",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "20.9% FY2026 annual growth rate",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "$5,907m Compared to $5,323m in FY2025",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "$19,324m Inventory level at year-end FY2026",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "United States: 72.5",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Other International: 14.1",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Canada: 13.4",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b1",
+    "text": "U.S. Revenue The United States segment generated $219,823m in total revenue in FY2026.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b2",
+    "text": "Canada Revenue The Canada segment generated $40,561m in total revenue in FY2026.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b3",
+    "text": "International Scale Other International segment revenue reached $42,770m in FY2026 compared to $38,266m in FY2025.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1",
+    "text": "Foods and Sundries: 39.3",
+    "verified": true
+   },
+   {
+    "where": "q4.c1",
+    "text": "Non-Foods: 26.0",
+    "verified": true
+   },
+   {
+    "where": "q4.c1",
+    "text": "Warehouse Ancillary & Other: 20.6",
+    "verified": true
+   },
+   {
+    "where": "q4.c1",
+    "text": "Fresh Foods: 14.0",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "Gasoline operations accounted for 11% of total net sales in FY2026 across 774 operating gas stations.",
+    "verified": true
+   }
+  ],
+  "problems": [],
+  "rule_violations": [],
+  "duplicates": [],
+  "style": []
+ },
+ "profile": {
+  "company": {
+   "name": "Costco Wholesale Corporation",
+   "ticker": "COST",
+   "sector": "Consumer Defensive",
+   "one_liner": "Operates membership warehouse clubs worldwide, offering high-quality goods at low prices."
+  },
+  "fingerprint": {
+   "business_model": "Membership warehouse club retailer operating physical locations and e-commerce sites.",
+   "revenue_model": "mixed",
+   "customer_type": "mixed",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 3,
+   "foreign_revenue_pct": 27.5,
+   "management_kpis": [
+    "Comparable sales",
+    "Paid members",
+    "Renewal rate",
+    "Executive member penetration",
+    "Digitally-enabled comparable sales"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": null
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Costco Wholesale Corporation operates membership warehouses and e-commerce sites, offering low prices on limited selections of nationally-branded and private-label products to drive high sales volumes and rapid inventory turnover.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "We operate membership warehouses and e-commerce sites based on the concept that offering low prices on a limited selection of nationally-branded and private-label products in a wide range of categories will produce high sales volumes and rapid inventory turnover."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Global Footprint",
+       "text": "Operated 939 membership warehouses worldwide as of August 30, 2026, across multiple countries.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Costco operated 939, 914, and 890 warehouses worldwide at August 30, 2026, August 31, 2025, and September 1, 2024."
+       }
+      },
+      {
+       "lead": "Paid Members",
+       "text": "Paid members reached 84,100 thousand in FY2026, up from 81,000 thousand in FY2025.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Paid members1 84,100 81,000 76,200"
+       }
+      },
+      {
+       "lead": "Renewal Rates",
+       "text": "Worldwide renewal rate was 89.8% and reached 92.3% in the U.S. and Canada at the end of FY2026.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our member renewal rate was 92.3% in the U.S. and Canada and 89.8% worldwide at the end of 2026."
+       }
+      },
+      {
+       "lead": "Executive Membership",
+       "text": "Executive members totaled 42,300 thousand, generating approximately 75.2% of worldwide net sales in FY2026.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Executive members represented 42,300, 38,700, and 35,400 of total paid members in 2026, 2025, and 2024. The penetration of sales to Executive members represented approximately 75.2% of worldwide net sales in 2026."
+       }
+      },
+      {
+       "lead": "SKU Discipline",
+       "text": "Maintains less than 4,000 active stock keeping units per warehouse in core operations to drive volume efficiency.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We carry less than 4,000 active stock keeping units (SKUs) per warehouse in our core warehouse business, significantly less than other broadline retailers."
+       }
+      },
+      {
+       "lead": "Private Label Brand",
+       "text": "Develops high-quality Kirkland Signature products that offer significant member value and higher relative profit margins.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We believe that Kirkland Signature products are high quality, offered at prices that are generally lower than national brands, and help lower costs, differentiate our merchandise offerings, and generally earn higher margins."
+       }
+      },
+      {
+       "lead": "Headcount",
+       "text": "Employed approximately 355,000 workers worldwide at the end of FY2026, with an hourly average of about $33.00.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "At the end of 2026, we employed 355,000 employees worldwide... bringing our average rate at the end of 2026 for hourly employees in the U.S. to approximately $33.00."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "kpi_tiles": [
+    {
+     "label": "Paid Members",
+     "value": "84,100k",
+     "sub": "Up from 81,000k paid members in FY2025",
+     "basis": "filing",
+     "why": "Demonstrates compounding expansion in the core fee-generating membership base.",
+     "source": {
+      "doc_id": "10K-ITEM1",
+      "quote": "Paid members1 84,100 81,000 76,200"
+     }
+    },
+    {
+     "label": "Digitally-Enabled Sales Growth",
+     "value": "20.9%",
+     "sub": "FY2026 annual growth rate",
+     "basis": "filing",
+     "why": "Highlights accelerating e-commerce and digital channel momentum.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Digitally-Enabled 19.5% 19.8% 20.9% 20.7%"
+     }
+    },
+    {
+     "label": "Membership Fee Revenue",
+     "value": "$5,907m",
+     "sub": "Compared to $5,323m in FY2025",
+     "basis": "filing",
+     "why": "Membership fees provide high-margin recurring cash flows underpinning profitability.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Membership fees 1,850 1,724 5,907 5,323"
+     }
+    },
+    {
+     "label": "Merchandise Inventories",
+     "value": "$19,324m",
+     "sub": "Inventory level at year-end FY2026",
+     "basis": "filing",
+     "why": "Reflects rapid inventory turnover where goods sell before supplier payment terms come due.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Merchandise inventories 19,324 18,116"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Revenue by Reportable Segment",
+   "subtitle": "FY2026 Total Revenue $303,154m; USD in millions",
+   "rationale": "Shows geographic breakdown, segment operating income, and relative scale across Costco's three reportable operating segments.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "Segment Revenue Breakdown (FY2026)",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "United States",
+       "value": 72.5,
+       "raw_value": 219823.0
+      },
+      {
+       "label": "Other International",
+       "value": 14.1,
+       "raw_value": 42770.0
+      },
+      {
+       "label": "Canada",
+       "value": 13.4,
+       "raw_value": 40561.0
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-11",
+      "quote": "Total revenue $ 303,154 $ 275,235 $ 254,453"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "U.S. Revenue",
+       "text": "The United States segment generated $219,823m in total revenue in FY2026.",
+       "source": {
+        "doc_id": "10K-NOTE-11",
+        "quote": "United States Total revenue $ 219,823 $ 200,046 $ 184,143"
+       }
+      },
+      {
+       "lead": "Canada Revenue",
+       "text": "The Canada segment generated $40,561m in total revenue in FY2026.",
+       "source": {
+        "doc_id": "10K-NOTE-11",
+        "quote": "Canada Total revenue $ 40,561 $ 36,923 $ 34,874"
+       }
+      },
+      {
+       "lead": "International Scale",
+       "text": "Other International segment revenue reached $42,770m in FY2026 compared to $38,266m in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-11",
+        "quote": "Other International Total revenue $ 42,770 $ 38,266 $ 35,436"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "custom",
+   "title": "Merchandise Category Breakdown",
+   "subtitle": "FY2026 Net Sales $297,247m; USD in millions",
+   "rationale": "Illustrates the product mix across core merchandise categories and ancillary warehouse businesses.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "Net Sales by Category (FY2026)",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Foods and Sundries",
+       "value": 39.3,
+       "raw_value": 116788.0
+      },
+      {
+       "label": "Non-Foods",
+       "value": 26.0,
+       "raw_value": 77375.0
+      },
+      {
+       "label": "Warehouse Ancillary & Other",
+       "value": 20.6,
+       "raw_value": 61369.0
+      },
+      {
+       "label": "Fresh Foods",
+       "value": 14.0,
+       "raw_value": 41715.0
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-11",
+      "quote": "Total net sales $ 297,247 $ 269,912 $ 249,625"
+     }
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Geographic Concentration",
+       "text": "We are highly dependent on the financial performance of our U.S. and Canadian operations.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We are highly dependent on the financial performance of our U.S. and Canadian operations."
+       }
+      },
+      {
+       "lead": "Membership Retention",
+       "text": "Our failure to maintain membership growth, loyalty, brand recognition, and our culture could adversely affect our results.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our failure to maintain membership growth, loyalty, brand recognition, and our culture could adversely affect our results of operations."
+       }
+      },
+      {
+       "lead": "Competition",
+       "text": "We face strong competition from other retailers and warehouse club operators across global markets.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We face strong competition from other retailers and warehouse club operators, which could adversely affect our business, financial condition and results of operations."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Gasoline operations accounted for 11% of total net sales in FY2026 across 774 operating gas stations.",
+    "source": {
+     "doc_id": "10K-ITEM1",
+     "quote": "We operated 774 gas stations at the end of 2026. Our gasoline business represented 11% of total net sales in 2026."
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-05",
+  "history": [
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-09-03",
+    "revenue_musd": 242290.0,
+    "ebitda_musd": 10191.0,
+    "gross_profit_musd": 29704.0,
+    "net_income_musd": 6292.0,
+    "fcf_musd": 6745.0,
+    "net_debt_musd": -7242.0,
+    "revenue_growth_pct": 6.8,
+    "gross_margin_pct": 12.3,
+    "ebitda_margin_pct": 4.2,
+    "fcf_margin_pct": 2.8
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-09-01",
+    "revenue_musd": 254453.0,
+    "ebitda_musd": 11522.0,
+    "gross_profit_musd": 32095.0,
+    "net_income_musd": 7367.0,
+    "fcf_musd": 6629.0,
+    "net_debt_musd": -4009.0,
+    "revenue_growth_pct": 5.0,
+    "gross_margin_pct": 12.6,
+    "ebitda_margin_pct": 4.5,
+    "fcf_margin_pct": 2.6
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-08-31",
+    "revenue_musd": 275235.0,
+    "ebitda_musd": 12809.0,
+    "gross_profit_musd": 35349.0,
+    "net_income_musd": 8099.0,
+    "fcf_musd": 7837.0,
+    "net_debt_musd": -8373.0,
+    "revenue_growth_pct": 8.2,
+    "gross_margin_pct": 12.8,
+    "ebitda_margin_pct": 4.7,
+    "fcf_margin_pct": 2.8
+   },
+   {
+    "fiscal_year": "FY2026",
+    "period_end": "2026-08-30",
+    "revenue_musd": 303154.0,
+    "ebitda_musd": 14359.0,
+    "gross_profit_musd": 38875.0,
+    "net_income_musd": 9226.0,
+    "fcf_musd": 9382.0,
+    "net_debt_musd": -14045.0,
+    "revenue_growth_pct": 10.1,
+    "gross_margin_pct": 12.8,
+    "ebitda_margin_pct": 4.7,
+    "fcf_margin_pct": 3.1
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 329875.0,
+    "growth_pct": 8.8,
+    "n_analysts": 36
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 355457.6,
+    "growth_pct": 7.8,
+    "n_analysts": 33
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": 7.8,
+   "latest_ebitda_margin_pct": 4.7,
+   "net_debt_to_ebitda_x": -0.78
+  },
+  "market": {
+   "name": "Costco Wholesale Corporation",
+   "market_cap_musd": 489675.7,
+   "enterprise_value_musd": 478555.7,
+   "ev_to_ebitda_x": 33.737,
+   "ev_to_revenue_x": 1.579,
+   "trailing_pe_x": 53.22929,
+   "employees": 355000,
+   "hq": "Issaquah, WA, United States",
+   "sector": "Consumer Defensive",
+   "industry": "Discount Stores",
+   "website": "https://www.costco.com",
+   "pct_held_insiders": 0.001,
+   "pct_held_institutions": 0.74527
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-05",
+  "officers": [
+   {
+    "name": "Mr. Ron M. Vachris",
+    "title": "President, CEO & Director",
+    "age": 60,
+    "yearBorn": 1965
+   },
+   {
+    "name": "Mr. Gary  Millerchip",
+    "title": "Executive VP & CFO",
+    "age": 53,
+    "yearBorn": 1972
+   },
+   {
+    "name": "Mr. Javier  Polit",
+    "title": "Executive VP and CI&DO of Information Systems",
+    "age": 60,
+    "yearBorn": 1965
+   },
+   {
+    "name": "Mr. Pierre  Riel",
+    "title": "Executive VP & COO of International Division",
+    "age": 62,
+    "yearBorn": 1963
+   },
+   {
+    "name": "Ms. Tiffany M. Barbre",
+    "title": "Senior VP, Corporate Controller & Principal Accounting Officer",
+    "age": 51,
+    "yearBorn": 1974
+   },
+   {
+    "name": "Ms. Claudine E. Adamo",
+    "title": "Executive Vice President of Administration",
+    "age": 55,
+    "yearBorn": 1970
+   },
+   {
+    "name": "Mr. John  Sullivan",
+    "title": "Executive VP, General Counsel & Corporate Secretary",
+    "age": 65,
+    "yearBorn": 1960
+   },
+   {
+    "name": "Sheri  Flies",
+    "title": "Senior Vice President of Global Sustainability & Compliance",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Peter  Gruening",
+    "title": "Senior VP of Membership, Marketing & Member Service Centers",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Brenda  Weber",
+    "title": "Senior Vice President of Human Resources",
+    "age": null,
+    "yearBorn": null
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.0794,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.0655,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0419,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Invesco Ltd.",
+    "pct_held": 0.0318,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Geode Capital Management, LLC",
+    "pct_held": 0.024300002,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.023699999,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Morgan Stanley",
+    "pct_held": 0.0225,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Bank of America Corporation",
+    "pct_held": 0.017,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "NORGES BANK",
+    "pct_held": 0.0146,
+    "date_reported": "2026-06-30 00:00:00"
+   },
+   {
+    "holder": "Northern Trust Corporation",
+    "pct_held": 0.0108,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.001,
+  "pct_held_institutions": 0.74527,
+  "business_summary": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Australia, Taiwan, China, Spain, France, Sweden, Iceland, and New Zealand. It offers merchandise, including sundries, dry groceries, candies, coolers, freezers, liquor, and tobacco; non-food merchandise comprising consumer electronics, appliances, small electrics, health and beauty aids, hardware, lawn and garden, sporting goods, tires, toys and seasonal, automotive, stamps, tickets, apparel, furniture, domestics, housewares, special order kiosks, and jewelry; and fresh food, such as meat, produce, deli, and bakery products. The company is also involved in warehouse ancillary operations, which include gasoline, pharmacies, food courts, optical, hearing aids, and tire installation centers. In addition, it engages in e-commerce, business centers, travel, and other businesses. Further, the company operates e-commerce sites; and offers branded and private-label products in various categories. The company was formerly known as Costco Companies, Inc. and changed its name to Costco Wholesale Corporation in August 1999. Costco Wholesale Corporation was founded in 1976 and is based in Issaquah, Washington."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-1": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Note 1 - Summary of Significant Accounting Policies"
+  },
+  "10K-NOTE-2": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Note 2 - Investments"
+  },
+  "10K-NOTE-3": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Note 3 - Fair Value Measurement"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Note 4 - Debt"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Note 5 - Leases"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Note 6 - Stockholders' Equity"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Note 7 - Stock-Based Compensation Plans"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Note 8 - Income Taxes"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Note 9 - Net Income per Common and Common Equivalent Share"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Note 10 - Commitment and Contingencies"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-10-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "period": "2026-08-30",
+   "title": "10-K Note 11 - Segment Reporting"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-09-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000084/cost-20260924.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2025-12-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000159/cost-20251204.htm",
+   "title": "Proxy statement (DEF 14A)"
+  }
+ },
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Kirkland Signature"
+   },
+   "result_chars": 6118
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 13,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b1: number '15' not found in source or data\n- q1.c1.b2: quote not found in 10K-ITEM1: 'Membership at the end of 2026, 2025, and 2024 was made up of the following (in t'\n- q1.c1.b2: number '84.1 million' not found in source or data\n- q1.c1.b2: number '150.4 million' not found in source or data\n- q1.c1.b4: number '42.3 million' not found in source or data\n- q2.tile1: quote not found in 10K-ITEM1: 'Paid members 84,100 81,000 76,200'\n- q2.tile1: number '3.8%' not found in source or data\n- q2.tile1: number '84.1m' not found in source or data\n- q2.tile1: number '81.0m' not found in source or data\n- q2.tile3: number '+11.0%' not found in source or data\n- q3.c1: quote not found in 10K-NOTE-11: 'United Total revenue $ 219,823 Canada Total revenue $ 40,561 Other International'\n- q3.c2.b2: number '11.8%' not found in source or data\n- q4.c1: quote not found in 10K-NOTE-11: 'Foods and Sundries $ 116,788 Non-Foods 77,375 Fresh Foods 41,715 Warehouse Ancil'\n- STYLE: q1.c1.b3: 21 words (max 20); tighten it\n- STYLE: q1.c1.b7: 21 words (max 20); tighten it\n- STYLE: q4.c2.b2: 21 words (max 20); tighten it\n- STYLE: q4.c2.b3: 24 words (max 20); tighten it"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "membership at the end of"
+   },
+   "result_chars": 8094
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 3,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b2: number '84,100' not found in source or data\n- q1.c1.b2: number '150,400' not found in source or data\n- q3.c2.b1: number '$7,647m' not found in source or data"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 1,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b2: number '150,400' not found in source or data"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q3 uses only 46% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 0,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 7,
+ "submissions": 5,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "fill": 0.9293921821305842,
+   "natural_fill": 0.875
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "fill": 0.9715957903780069,
+   "natural_fill": 0.972
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "fill": 0.6894866838487973,
+   "natural_fill": 0.459
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "fill": 0.8410115979381443,
+   "natural_fill": 0.662
+  }
+ ],
+ "usage": {
+  "input_tokens": 187769,
+  "output_tokens": 16357,
+  "calls": 7,
+  "cached_calls": 0
+ },
+ "seconds": 37.6
+}

@@ -1,0 +1,220 @@
+Investments and Fair Value Measurements
+
+Our cash equivalents consist of highly-liquid money market funds. Our short-term
+and long-term investments primarily consist of equity method investments and 
+equity securities without a readily determinable fair value. Our mutual fund 
+investments held in our SERP are classified as trading securities. Derivative 
+contracts are used to hedge currency risk, and these are carried at fair value 
+and classified as other current assets, other non-current assets, and accrued 
+liabilities in the consolidated balance sheets.
+
+Our cash and investment portfolio consisted of the following (in thousands):
+
+ 
+ September 25, 2026
+ 
+ Cost Unrealized 
+Estimated Fair Value
+ 
+ Gains Losses 
+Total Level 1 Level 2 
+Level 3
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+───────────────────
+ Cash and cash equivalents:
+ Cash 
+$ 550,536 $ — $ $ 
+550,536 $ 550,536 $ — $
+ Cash equivalents:
+ Money market funds 
+72,340 — — 72,340 
+72,340 — —
+ Cash and cash equivalents 
+622,876 — — 622,876 
+622,876 — —
+ Short-term investments:
+ Marketable equity securities 
+500 — — 500 
+500 — —
+ Short-term investments 
+500 — — 500 
+500 — —
+ Long-term investments:
+ Other investments 
+89,435 — — 89,435 — 
+— —
+ Long-term investments 
+89,435 — — 89,435 — 
+— —
+ Total cash, cash equivalents, and investments 
+$ 712,811 $ — $ $ 
+712,811 $ 623,376 $ — $
+ Investments held in supplemental retirement plan:
+ Assets 
+$ 5,685 $ — $ $ 
+5,685 $ 5,685 $ — $
+ Included in prepaid expenses and other current assets and other non-current 
+assets
+ Liabilities 
+$ 5,685 $ — $ $ 
+5,685 $ 5,685 $ — $
+ Included in accrued liabilities and other non-current liabilities
+ Currency derivatives as hedge instruments:
+ Assets: Included in other current assets 
+$ — $ 276 $ $ 
+276 $ — $ 276 $
+ Liabilities: Included in other accrued liabilities 
+— — (67) (67) 
+— (67) —
+
+ 
+ September 26, 2025
+ 
+ Cost Unrealized 
+Estimated Fair Value
+ 
+ Gains Losses
+Total Level 1 Level 2 
+Level 3
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+───────────────────────
+ Cash and cash equivalents:
+ Cash 
+$ 529,422 $ — $ $ 
+529,422 $ 529,422 $ — $
+ Cash equivalents:
+ Money market funds 
+172,471 — — 172,471 
+172,471 — —
+ Cash and cash equivalents 
+701,893 — — 701,893 
+701,893 — —
+ Short-term investments:
+ Marketable equity securities 
+703 — — 703 
+703 — —
+ Short-term investments 
+703 — — 703 
+703 — —
+ Long-term investments:
+ Other investments 
+80,205 — — 80,205 — 
+— —
+ Long-term investments 
+80,205 — — 80,205 — 
+— —
+ Total cash, cash equivalents, and investments 
+$ 782,801 $ — $ $ 
+782,801 $ 702,596 $ — $
+ Investments held in supplemental retirement plan:
+ Assets 
+$ 5,413 $ — $ $ 
+5,413 $ 5,413 $ — $
+ Included in prepaid expenses and other current assets and other non-current 
+assets
+ Liabilities 
+$ 5,413 $ — $ $ 
+5,413 $ 5,413 $ — $
+ Included in accrued liabilities and other non-current liabilities
+ Currency derivatives as hedge instruments:
+ Assets: Included in other current assets 
+$ — $ 1,442 $ $ 
+1,442 $ — $ 1,442 $
+ Assets: included in other non-current assets 
+— 111 — 111 
+— 111 —
+ Liabilities: Included in other accrued liabilities 
+— — (48) (48)
+— (48) —
+
+Equity Securities
+
+Our equity securities primarily consist of our equity method investments, 
+including our equity method investment in Access Advance, of $77.7 million and 
+$68.5 million as of September 25, 2026 and September 26, 2025, respectively, and
+equity securities without a readily determinable fair value, valued at $11.8 
+million and $11.8 million as of September 25, 2026 and September 26, 2025, 
+respectively. The equity method investments and equity securities without a 
+readily determinable fair value are recorded within long-term investments in our
+consolidated balance sheets.
+
+The equity method investments are regularly assessed for impairment, and in the 
+case of an impairment, we adjust the carrying value of our investment. Our share
+of our equity method investees' net income or loss is included in Other 
+income/(expense) on the consolidated statements of operations. Our share of our 
+equity method investees' net income was $17.5 million, $24.1 million and $14.2 
+million in fiscal 2026, fiscal 2025, and fiscal 2024, respectively.
+
+Fair Value Hierarchy
+
+Fair value is the exchange price that would be received for an asset or paid to 
+transfer a liability in the principal or most advantageous market for the asset 
+or liability, in an orderly transaction between market participants at the 
+measurement date. We minimize the use of unobservable inputs and use observable 
+market data, if available, when determining fair value. We classify our inputs 
+to measure fair value using the following three-level hierarchy:
+
+Level 1: Quoted prices in active markets at the measurement date for identical 
+assets and liabilities. We base the fair value of our Level 1 financial 
+instruments, which are traded in active markets, using quoted market prices for 
+identical instruments.
+
+Level 2: Prices may be based upon quoted prices in active markets or inputs not 
+quoted on active markets but are corroborated by market data. We obtain the fair
+value of our Level 2 financial instruments from a professional pricing service, 
+which may use quoted market prices for identical or comparable instruments, or 
+model driven
+
+valuations using observable market data or inputs corroborated by observable 
+market data. To validate the fair value determination provided by our primary 
+pricing service, we perform quality controls over values received which include 
+comparing our pricing service provider’s assessment of the fair values of our 
+investment securities against the fair values of our investment securities 
+obtained from another independent source, reviewing the pricing movement in the 
+context of overall market trends, and reviewing trading information from our 
+investment managers. In addition, we assess the inputs and methods used in 
+determining the fair value in order to determine the classification of 
+securities in the fair value hierarchy. The fair value of the currency 
+derivatives are calculated from market spot rates, forward rates, interest 
+rates, and credit ratings at the end of the period.
+
+Level 3: Unobservable inputs are used when little or no market data is available
+and reflect management’s estimates of assumptions that market participants would
+use in pricing the asset or liability.
+
+The following table describes the valuation techniques and inputs applicable to 
+each class of security held within our investment portfolio:
+
+ Asset Type Primary Source Update Frequency Fair Value 
+Methodology Secondary Source
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────────────────────
+ Level 1
+ Money Market Funds Not Applicable Daily $1 per share
+Not Applicable
+
+Cash Equivalents Maturities
+
+The following table summarizes the amortized cost and estimated fair value of 
+our cash equivalents as of September 25, 2026 and September 26, 2025, which are 
+recorded within cash and cash equivalents in our consolidated balance sheets (in
+thousands):
+
+ September 25, 2026 
+September 26, 2025
+ Range of maturity Amortized Cost Fair Value 
+Amortized Cost Fair Value
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────────────────
+ Due within 1 year $ 72,340 $ 
+72,340 $ 172,471 $ 172,471
+ Due in 1 to 2 years — — 
+— —
+ Due in 2 to 5 years — — 
+— —
+ Total $ 72,340 $ 
+72,340 $ 172,471 $ 172,471

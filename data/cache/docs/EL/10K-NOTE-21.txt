@@ -1,0 +1,91 @@
+ACCUMULATED OTHER COMPREHENSIVE LOSS
+
+The components of AOCI included in the accompanying consolidated balance sheets 
+consist of the following:
+
+ Y
+ear Ended June 30,
+ (In millions) 
+2026 2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+──
+ Net derivative instruments, beginning of year 
+$ (5) $ 52 $ 44
+ Gain (loss) on derivative instruments (1) 
+29 (19) 79
+ (Provision) benefit for income taxes 
+(6) 6 (18)
+ Reclassification to earnings (loss) during the year:
+ Foreign currency forward contracts (2) 
+29 (35) (50)
+ Interest rate contracts (3) 
+(2) (2) —
+ Cross-currency swap contracts (1)(4) 
+(19) (19) (19)
+ Income tax impact of reclassification (5) 
+(3) 12 16
+ Net derivative instruments, end of year 
+23 (5) 52
+ Net pension and post-retirement adjustments, beginning of year 
+(204) (183) (177)
+ Changes in plan assets and benefit obligations:
+ Net actuarial gains (losses) recognized 
+77 (31) (27)
+ Prior service credit recognized 
+— — 25
+ Translation adjustments 
+1 (1) 1
+ (Provision) benefit for income taxes 
+(17) 6 —
+ Amortization and settlements included in net periodic benefit cost (6):
+ Net actuarial gains and losses 
+20 14 (4)
+ Net prior service cost 
+(5) (6) (3)
+ Curtailments 
+— (2) —
+ Settlements 
+1 1 —
+ Income tax impact of reclassification (5) 
+(3) (2) 2
+ Net pension and post-retirement adjustments, end of year 
+(130) (204) (183)
+ Cumulative translation adjustments, beginning of year 
+(918) (1,009) (801)
+ Translation adjustments (7) 
+(106) 95 (129)
+ Purchase of shares from redeemable noncontrolling interest (8) 
+— — (73)
+ Provision for income taxes 
+(22) (4) (6)
+ Cumulative translation adjustments, end of year 
+(1,046) (918) (1,009)
+ Accumulated other comprehensive loss 
+$ (1,153) $ (1,127) $ (1,140)
+
+(1) Includes the gain recognized in AOCI from cross-currency swap contracts 
+which represents the amount excluded from effectiveness testing.
+
+(2) Amounts recorded in Net Sales in the accompanying consolidated statements of
+earnings (loss).
+
+(3) Amounts recorded in Interest expense in the accompanying consolidated 
+statements of earnings (loss).
+
+(4) Amounts recorded in Selling, general and administrative in the accompanying 
+consolidated statements of earnings (loss).
+
+(5) Amounts recorded in Provision for income taxes in the accompanying 
+consolidated statements of earnings (loss).
+
+(6) Reclassification adjustments for pension and post-retirement plans are 
+recorded in Other components of net periodic benefit cost in the accompanying 
+consolidated statements of earnings (loss).
+
+(7) See Note 12 - Derivative Financial Instruments for gains (losses) relating 
+to net investment hedges.
+
+(8) Upon purchase of the remaining interest in DECIEM during the fourth quarter 
+of fiscal 2024, the cumulative amount of translation adjustments were 
+reallocated from redeemable noncontrolling interest back to the Company.

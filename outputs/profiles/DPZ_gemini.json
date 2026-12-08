@@ -1,0 +1,1117 @@
+{
+ "ticker": "DPZ",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "Domino's Pizza, Inc.",
+   "ticker": "DPZ",
+   "sector": "Consumer Cyclical",
+   "one_liner": "World's largest pizza company operating a global asset-light franchise and supply chain network."
+  },
+  "fingerprint": {
+   "business_model": "Primarily a franchisor with integrated supply chain and Company-owned stores.",
+   "revenue_model": "recurring",
+   "customer_type": "B2C",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 3,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Global retail sales growth",
+    "Same store sales growth",
+    "Global net store growth",
+    "Supply chain gross margin"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": null
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Domino's Pizza, Inc. is the world's largest pizza company with over 22,100 locations across more than 90 markets, operating through an asset-light franchise model complemented by U.S. supply chain distribution and Company-owned stores.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Domino\u2019s is the largest pizza company in the world with more than 22,100 locations in over 90 markets around the world as of December 28, 2025, and operates two distinct service models within its stores, with a significant business in both delivery and carryout."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Franchise-led model:",
+       "text": "Approximately 99% of Domino's global stores are owned and operated by independent franchisees.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We are primarily a franchisor, with approximately 99% of Domino\u2019s global stores owned and operated by our independent franchisees as of December 28, 2025."
+       }
+      },
+      {
+       "lead": "Dual service model:",
+       "text": "Stores operate significant businesses in both delivery and carryout service formats.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Domino\u2019s is the largest pizza company in the world with more than 22,100 locations in over 90 markets around the world as of December 28, 2025, and operates two distinct service models within its stores, with a significant business in both delivery and carryout."
+       }
+      },
+      {
+       "lead": "Supply chain integration:",
+       "text": "Generates revenues by distributing food and products to stores primarily in the U.S. and Canada.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We also generate revenues and earnings by selling food and other products to franchisees through our supply chain operations primarily in the U.S. and Canada and by operating a number of Company-owned stores in the U.S."
+       }
+      },
+      {
+       "lead": "Hungry for MORE:",
+       "text": "Strategic plan aims to generate MORE sales, MORE stores and MORE profits.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our Hungry for MORE strategy aims to generate MORE sales, MORE stores and MORE profits."
+       }
+      },
+      {
+       "lead": "Market leadership:",
+       "text": "Recognized as the number one QSR pizza chain in the U.S.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Within the U.S. QSR pizza category, we are recognized as number one, with approximately 23.3% total market share based on consumer spending data for the year ending December 2025 (up from approximately 22.5% for the year ended December 2024)."
+       }
+      },
+      {
+       "lead": "Global store footprint:",
+       "text": "Global store count reached 22,706 locations as of September 6, 2026.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Store count at September 6, 2026 187 7,070 7,257 15,449 22,706"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "kpi_tiles": [
+    {
+     "label": "Global Stores",
+     "value": "22,706",
+     "sub": "As of September 6, 2026",
+     "basis": "filing",
+     "why": "Demonstrates total global physical footprint expansion.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Store count at September 6, 2026 187 7,070 7,257 15,449 22,706"
+     }
+    },
+    {
+     "label": "Supply Chain Margin",
+     "value": "12.2%",
+     "sub": "Q3 2026 vs 11.3% in Q3 2025",
+     "basis": "filing",
+     "why": "Highlights procurement productivity in the distribution segment.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Supply chain gross margin 12.2% 11.3% + 0.9 pp 12.1% 11.6% + 0.5 pp"
+     }
+    },
+    {
+     "label": "Net Store Additions",
+     "value": "175",
+     "sub": "Q3 2026 net openings",
+     "basis": "filing",
+     "why": "Reflects ongoing quarterly network expansion pace.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Global net store growth of 175 stores, including 26 net store openings in the U.S. and 149 net store openings internationally"
+     }
+    },
+    {
+     "label": "Operating Income",
+     "value": "$241.8m",
+     "sub": "Q3 2026 vs $223.2m in Q3 2025",
+     "basis": "filing",
+     "why": "Measures core operational profitability growth.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Income from operations $241.8 $223.2 + 8.3% $704.2 $658.3 + 7.0%"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Revenue by Segment & Income",
+   "subtitle": "FY2025; USD in millions",
+   "rationale": "Breaks down consolidated revenues and segment income across U.S. stores, supply chain, and international franchise segments.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2025 Segment Revenue Breakdown",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Supply Chain",
+       "value": 60.5,
+       "raw_value": 2989529
+      },
+      {
+       "label": "U.S. Stores",
+       "value": 32.6,
+       "raw_value": 1611761
+      },
+      {
+       "label": "International Franchise",
+       "value": 6.9,
+       "raw_value": 338704
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-15",
+      "quote": "Segment revenues $ 1,611,761 $ 2,989,529 $ 338,704 $ 4,939,994"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Supply chain scale:",
+       "text": "Supply chain segment revenues reached $2,989,529 thousand in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "Segment revenues $ 1,611,761 $ 2,989,529 $ 338,704 $ 4,939,994"
+       }
+      },
+      {
+       "lead": "U.S. stores contribution:",
+       "text": "U.S. stores segment revenues reached $1,611,761 thousand in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "Segment revenues $ 1,611,761 $ 2,989,529 $ 338,704 $ 4,939,994"
+       }
+      },
+      {
+       "lead": "International franchise:",
+       "text": "International franchise segment revenues reached $338,704 thousand in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "Segment revenues $ 1,611,761 $ 2,989,529 $ 338,704 $ 4,939,994"
+       }
+      },
+      {
+       "lead": "Segment income:",
+       "text": "Total Segment Income reached $1,183,964 thousand in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "Total Segment Income $ 1,183,964 $ 1,106,666 $ 1,026,015"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "custom",
+   "title": "Watchouts & Risk Factors",
+   "subtitle": "Key operational and financial risk headings from 10-K Item 1A",
+   "rationale": "Highlights key operational, competitive, and financial risks facing the business model.",
+   "components": [
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Intense competition:",
+       "text": "QSR pizza and food delivery markets are highly competitive.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "The quick service restaurant (\u201cQSR\u201d) pizza category and the food service and food delivery markets in general are highly competitive and such competition could adversely affect our operating results."
+       }
+      },
+      {
+       "lead": "Cost inflation:",
+       "text": "Increases in food, labor and other costs impact profitability.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Increases in food, labor and other costs, labor shortages or negative economic conditions could adversely affect our profitability and operating results."
+       }
+      },
+      {
+       "lead": "Substantial debt:",
+       "text": "Substantial indebtedness could limit our ability to respond to business changes.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our substantial indebtedness could adversely affect our business and limit our ability to plan for or respond to changes in our business."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Supply chain disruptions:",
+       "text": "Shortages or interruptions in supply or delivery of fresh food could affect results.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Shortages, interruptions or disruptions in the supply or delivery of fresh food products and store equipment could adversely affect our operating results."
+       }
+      },
+      {
+       "lead": "Franchisee dependency:",
+       "text": "Earnings and business growth depend on the success and actions of franchisees.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our earnings and business growth strategies depend on the success of our franchisees, and we may be harmed by actions taken by our franchisees, or employees of our franchisees, which are outside of our control."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "No single customer accounted for more than 10% of total consolidated revenues in 2025, 2024 or 2023.",
+    "source": {
+     "doc_id": "10K-ITEM1",
+     "quote": "No customer accounted for more than 10% of our total consolidated revenues in 2025, 2024 or 2023."
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 21,
+  "n_verified": 21,
+  "verified_share": 1.0,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "Domino's Pizza, Inc. is the world's largest pizza company with over 22,100 locations across more than 90 markets, operating through an asset-light franchise model complemented by U.S. supply chain distribution and Company-owned stores.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Franchise-led model: Approximately 99% of Domino's global stores are owned and operated by independent franchisees.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Dual service model: Stores operate significant businesses in both delivery and carryout service formats.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Supply chain integration: Generates revenues by distributing food and products to stores primarily in the U.S. and Canada.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Hungry for MORE: Strategic plan aims to generate MORE sales, MORE stores and MORE profits.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "Market leadership: Recognized as the number one QSR pizza chain in the U.S.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Global store footprint: Global store count reached 22,706 locations as of September 6, 2026.",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "22,706 As of September 6, 2026",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "12.2% Q3 2026 vs 11.3% in Q3 2025",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "175 Q3 2026 net openings",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "$241.8m Q3 2026 vs $223.2m in Q3 2025",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Supply Chain: 60.5",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "U.S. Stores: 32.6",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "International Franchise: 6.9",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b1",
+    "text": "Supply chain scale: Supply chain segment revenues reached $2,989,529 thousand in FY2025.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b2",
+    "text": "U.S. stores contribution: U.S. stores segment revenues reached $1,611,761 thousand in FY2025.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b3",
+    "text": "International franchise: International franchise segment revenues reached $338,704 thousand in FY2025.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b4",
+    "text": "Segment income: Total Segment Income reached $1,183,964 thousand in FY2025.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b1",
+    "text": "Supply chain disruptions: Shortages or interruptions in supply or delivery of fresh food could affect results.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b2",
+    "text": "Franchisee dependency: Earnings and business growth depend on the success and actions of franchisees.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "No single customer accounted for more than 10% of total consolidated revenues in 2025, 2024 or 2023.",
+    "verified": true
+   }
+  ],
+  "problems": [],
+  "rule_violations": [],
+  "duplicates": [],
+  "style": []
+ },
+ "profile": {
+  "company": {
+   "name": "Domino's Pizza, Inc.",
+   "ticker": "DPZ",
+   "sector": "Consumer Cyclical",
+   "one_liner": "World's largest pizza company operating a global asset-light franchise and supply chain network."
+  },
+  "fingerprint": {
+   "business_model": "Primarily a franchisor with integrated supply chain and Company-owned stores.",
+   "revenue_model": "recurring",
+   "customer_type": "B2C",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 3,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Global retail sales growth",
+    "Same store sales growth",
+    "Global net store growth",
+    "Supply chain gross margin"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": null
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Domino's Pizza, Inc. is the world's largest pizza company with over 22,100 locations across more than 90 markets, operating through an asset-light franchise model complemented by U.S. supply chain distribution and Company-owned stores.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Domino\u2019s is the largest pizza company in the world with more than 22,100 locations in over 90 markets around the world as of December 28, 2025, and operates two distinct service models within its stores, with a significant business in both delivery and carryout."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Franchise-led model:",
+       "text": "Approximately 99% of Domino's global stores are owned and operated by independent franchisees.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We are primarily a franchisor, with approximately 99% of Domino\u2019s global stores owned and operated by our independent franchisees as of December 28, 2025."
+       }
+      },
+      {
+       "lead": "Dual service model:",
+       "text": "Stores operate significant businesses in both delivery and carryout service formats.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Domino\u2019s is the largest pizza company in the world with more than 22,100 locations in over 90 markets around the world as of December 28, 2025, and operates two distinct service models within its stores, with a significant business in both delivery and carryout."
+       }
+      },
+      {
+       "lead": "Supply chain integration:",
+       "text": "Generates revenues by distributing food and products to stores primarily in the U.S. and Canada.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We also generate revenues and earnings by selling food and other products to franchisees through our supply chain operations primarily in the U.S. and Canada and by operating a number of Company-owned stores in the U.S."
+       }
+      },
+      {
+       "lead": "Hungry for MORE:",
+       "text": "Strategic plan aims to generate MORE sales, MORE stores and MORE profits.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our Hungry for MORE strategy aims to generate MORE sales, MORE stores and MORE profits."
+       }
+      },
+      {
+       "lead": "Market leadership:",
+       "text": "Recognized as the number one QSR pizza chain in the U.S.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Within the U.S. QSR pizza category, we are recognized as number one, with approximately 23.3% total market share based on consumer spending data for the year ending December 2025 (up from approximately 22.5% for the year ended December 2024)."
+       }
+      },
+      {
+       "lead": "Global store footprint:",
+       "text": "Global store count reached 22,706 locations as of September 6, 2026.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Store count at September 6, 2026 187 7,070 7,257 15,449 22,706"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "kpi_tiles": [
+    {
+     "label": "Global Stores",
+     "value": "22,706",
+     "sub": "As of September 6, 2026",
+     "basis": "filing",
+     "why": "Demonstrates total global physical footprint expansion.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Store count at September 6, 2026 187 7,070 7,257 15,449 22,706"
+     }
+    },
+    {
+     "label": "Supply Chain Margin",
+     "value": "12.2%",
+     "sub": "Q3 2026 vs 11.3% in Q3 2025",
+     "basis": "filing",
+     "why": "Highlights procurement productivity in the distribution segment.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Supply chain gross margin 12.2% 11.3% + 0.9 pp 12.1% 11.6% + 0.5 pp"
+     }
+    },
+    {
+     "label": "Net Store Additions",
+     "value": "175",
+     "sub": "Q3 2026 net openings",
+     "basis": "filing",
+     "why": "Reflects ongoing quarterly network expansion pace.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Global net store growth of 175 stores, including 26 net store openings in the U.S. and 149 net store openings internationally"
+     }
+    },
+    {
+     "label": "Operating Income",
+     "value": "$241.8m",
+     "sub": "Q3 2026 vs $223.2m in Q3 2025",
+     "basis": "filing",
+     "why": "Measures core operational profitability growth.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Income from operations $241.8 $223.2 + 8.3% $704.2 $658.3 + 7.0%"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Revenue by Segment & Income",
+   "subtitle": "FY2025; USD in millions",
+   "rationale": "Breaks down consolidated revenues and segment income across U.S. stores, supply chain, and international franchise segments.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2025 Segment Revenue Breakdown",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Supply Chain",
+       "value": 60.5,
+       "raw_value": 2989529
+      },
+      {
+       "label": "U.S. Stores",
+       "value": 32.6,
+       "raw_value": 1611761
+      },
+      {
+       "label": "International Franchise",
+       "value": 6.9,
+       "raw_value": 338704
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-15",
+      "quote": "Segment revenues $ 1,611,761 $ 2,989,529 $ 338,704 $ 4,939,994"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Supply chain scale:",
+       "text": "Supply chain segment revenues reached $2,989,529 thousand in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "Segment revenues $ 1,611,761 $ 2,989,529 $ 338,704 $ 4,939,994"
+       }
+      },
+      {
+       "lead": "U.S. stores contribution:",
+       "text": "U.S. stores segment revenues reached $1,611,761 thousand in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "Segment revenues $ 1,611,761 $ 2,989,529 $ 338,704 $ 4,939,994"
+       }
+      },
+      {
+       "lead": "International franchise:",
+       "text": "International franchise segment revenues reached $338,704 thousand in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "Segment revenues $ 1,611,761 $ 2,989,529 $ 338,704 $ 4,939,994"
+       }
+      },
+      {
+       "lead": "Segment income:",
+       "text": "Total Segment Income reached $1,183,964 thousand in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-15",
+        "quote": "Total Segment Income $ 1,183,964 $ 1,106,666 $ 1,026,015"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "custom",
+   "title": "Watchouts & Risk Factors",
+   "subtitle": "Key operational and financial risk headings from 10-K Item 1A",
+   "rationale": "Highlights key operational, competitive, and financial risks facing the business model.",
+   "components": [
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Intense competition:",
+       "text": "QSR pizza and food delivery markets are highly competitive.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "The quick service restaurant (\u201cQSR\u201d) pizza category and the food service and food delivery markets in general are highly competitive and such competition could adversely affect our operating results."
+       }
+      },
+      {
+       "lead": "Cost inflation:",
+       "text": "Increases in food, labor and other costs impact profitability.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Increases in food, labor and other costs, labor shortages or negative economic conditions could adversely affect our profitability and operating results."
+       }
+      },
+      {
+       "lead": "Substantial debt:",
+       "text": "Substantial indebtedness could limit our ability to respond to business changes.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our substantial indebtedness could adversely affect our business and limit our ability to plan for or respond to changes in our business."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Supply chain disruptions:",
+       "text": "Shortages or interruptions in supply or delivery of fresh food could affect results.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Shortages, interruptions or disruptions in the supply or delivery of fresh food products and store equipment could adversely affect our operating results."
+       }
+      },
+      {
+       "lead": "Franchisee dependency:",
+       "text": "Earnings and business growth depend on the success and actions of franchisees.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our earnings and business growth strategies depend on the success of our franchisees, and we may be harmed by actions taken by our franchisees, or employees of our franchisees, which are outside of our control."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "No single customer accounted for more than 10% of total consolidated revenues in 2025, 2024 or 2023.",
+    "source": {
+     "doc_id": "10K-ITEM1",
+     "quote": "No customer accounted for more than 10% of our total consolidated revenues in 2025, 2024 or 2023."
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-05",
+  "history": [
+   {
+    "fiscal_year": "FY2022",
+    "period_end": "2022-01-02",
+    "revenue_musd": 4357.4,
+    "ebitda_musd": 848.2,
+    "gross_profit_musd": 1688.2,
+    "net_income_musd": 510.5,
+    "fcf_musd": 560.0,
+    "net_debt_musd": null,
+    "revenue_growth_pct": 5.8,
+    "gross_margin_pct": 38.7,
+    "ebitda_margin_pct": 19.5,
+    "fcf_margin_pct": 12.9
+   },
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-12-31",
+    "revenue_musd": 4479.4,
+    "ebitda_musd": 900.2,
+    "gross_profit_musd": 1727.4,
+    "net_income_musd": 519.1,
+    "fcf_musd": 485.5,
+    "net_debt_musd": null,
+    "revenue_growth_pct": 2.8,
+    "gross_margin_pct": 38.6,
+    "ebitda_margin_pct": 20.1,
+    "fcf_margin_pct": 10.8
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-12-29",
+    "revenue_musd": 4706.4,
+    "ebitda_musd": 966.7,
+    "gross_profit_musd": 1848.5,
+    "net_income_musd": 584.2,
+    "fcf_musd": 512.0,
+    "net_debt_musd": -171.3,
+    "revenue_growth_pct": 5.1,
+    "gross_margin_pct": 39.3,
+    "ebitda_margin_pct": 20.5,
+    "fcf_margin_pct": 10.9
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-12-28",
+    "revenue_musd": 4940.0,
+    "ebitda_musd": 1042.8,
+    "gross_profit_musd": 1973.6,
+    "net_income_musd": 601.7,
+    "fcf_musd": 671.5,
+    "net_debt_musd": -111.0,
+    "revenue_growth_pct": 5.0,
+    "gross_margin_pct": 40.0,
+    "ebitda_margin_pct": 21.1,
+    "fcf_margin_pct": 13.6
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 5187.4,
+    "growth_pct": 5.0,
+    "n_analysts": 29
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 5271.0,
+    "growth_pct": 1.6,
+    "n_analysts": 29
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": 4.3,
+   "latest_ebitda_margin_pct": 21.1,
+   "net_debt_to_ebitda_x": 4.69
+  },
+  "market": {
+   "name": "Domino's Pizza, Inc.",
+   "market_cap_musd": 11766.9,
+   "enterprise_value_musd": 16659.7,
+   "ev_to_ebitda_x": 15.979,
+   "ev_to_revenue_x": 3.288,
+   "trailing_pe_x": 19.88327,
+   "employees": 6200,
+   "hq": "Ann Arbor, MI, United States",
+   "sector": "Consumer Cyclical",
+   "industry": "Restaurants",
+   "website": "https://biz.dominos.com",
+   "pct_held_insiders": 0.00508,
+   "pct_held_institutions": 1.06493
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-05",
+  "officers": [
+   {
+    "name": "Mr. David Allen Brandon",
+    "title": "Executive Chairman",
+    "age": 73,
+    "yearBorn": 1952
+   },
+   {
+    "name": "Mr. Joseph Hugh Jordan",
+    "title": "CEO & Director",
+    "age": 51,
+    "yearBorn": 1974
+   },
+   {
+    "name": "Mr. Sandeep  Reddy C.F.A.",
+    "title": "Executive VP & CFO",
+    "age": 54,
+    "yearBorn": 1971
+   },
+   {
+    "name": "Ms. Cynthia A. Headen",
+    "title": "Executive Vice President & Chief Supply Chain Officer",
+    "age": 56,
+    "yearBorn": 1969
+   },
+   {
+    "name": "Mr. Brian James Pangburn",
+    "title": "VP, Principal Accounting Officer & Controller",
+    "age": 40,
+    "yearBorn": 1985
+   },
+   {
+    "name": "Mr. Gregory J. Lemenchick",
+    "title": "Vice President of Investor Relations",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Ryan K. Mulally",
+    "title": "Executive VP, General Counsel & Corporate Secretary",
+    "age": 50,
+    "yearBorn": 1975
+   },
+   {
+    "name": "Ms. Katherine E. Trumbull",
+    "title": "Executive VP & Chief Marketing Officer",
+    "age": 43,
+    "yearBorn": 1982
+   },
+   {
+    "name": "Ms. Maureen S. Pittenger",
+    "title": "Executive VP, Chief Human Resources Officer & Enterprise Communications",
+    "age": 51,
+    "yearBorn": 1974
+   },
+   {
+    "name": "Mr. Frank R. Garrido",
+    "title": "Executive VP & Chief Restaurant Officer",
+    "age": 54,
+    "yearBorn": 1971
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "FMR, LLC",
+    "pct_held": 0.115200005,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Soroban Capital Partners LP",
+    "pct_held": 0.065799996,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.064899996,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.0624,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.055999998,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Invesco Ltd.",
+    "pct_held": 0.0463,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Geode Capital Management, LLC",
+    "pct_held": 0.037,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0355,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Morgan Stanley",
+    "pct_held": 0.026600001,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "AQR Capital Management, LLC",
+    "pct_held": 0.025899999,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.00508,
+  "pct_held_institutions": 1.06493,
+  "business_summary": "Domino's Pizza, Inc. operates as a pizza company worldwide. The company operates through three segments: U.S. Stores, International Franchise, and Supply Chain. It offers pizzas under the Domino's brand name through company-owned and franchised stores. The company also provides bread products, wings, boneless chicken, pastas, oven-baked sandwiches, soft drink products and desserts. In addition, it offers parmesan stuffed crust pizza; spicy chicken bacon ranch specialty pizza; and garlic, and cinnamon bread bites, as well as croissant, chocolate volcano, and chicken burst pizzas. Domino's Pizza, Inc. was founded in 1960 and is based in Ann Arbor, Michigan."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 4 - Cybersecurity Risk Management, Strategy, and Governance"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 5 - Description of Business and Summary of Significant Accounting Policies"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 6 - Earnings Per Share"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 7 - Financing Arrangements"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 8 - Fair Value Measurements"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 9 - Leases"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 10 - Commitments and Contingencies"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 11 - Income Taxes"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 12 - Employee Benefits"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 13 - Equity Incentive Plans"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 14 - Capital Structure"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 15 - Segment Information"
+  },
+  "10K-NOTE-16": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 16 - Company-owned Store Transactions"
+  },
+  "10K-NOTE-17": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
+   "period": "2025-12-28",
+   "title": "10-K Note 17 - SCHEDULE I - CONDENSED FINANCIAL INFORMATION OF THE REGISTRANT"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-10-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000128668126000039/dpz-20261013.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2026-03-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286681/000128668126000012/dpz-20260309.htm",
+   "title": "Proxy statement (DEF 14A)"
+  }
+ },
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Security Ownership of Certain Beneficial Owners"
+   },
+   "result_chars": 3083
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "page": 26,
+    "doc_id": "PROXY"
+   },
+   "result_chars": 7043
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "PROXY",
+    "page": 25
+   },
+   "result_chars": 6108
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Security Ownership of Management"
+   },
+   "result_chars": 3090
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "The following table sets forth information"
+   },
+   "result_chars": 3042
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 7,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q3.c1: value 2989.5 for 'Supply Chain' not found in source or data\n- q3.c1: value 1611.8 for 'U.S. Stores' not found in source or data\n- q3.c1: value 338.7 for 'International Franchise' not found in source or data\n- q3.c2.b1: number '$2,989.5 million' not found in source or data\n- q3.c2.b2: number '$1,611.8 million' not found in source or data\n- q3.c2.b3: number '$338.7 million' not found in source or data\n- q3.c2.b3: number '90' not found in source or data\n- DUPLICATE: '$4.84bn' appears in q2.tile2, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q1.c1.b3: 21 words (max 20); tighten it\n- STYLE: q1.c1.b4: 23 words (max 20); tighten it\n- STYLE: q1.c1.b5: 25 words (max 20); tighten it\n- STYLE: q3.c2.b1: 24 words (max 20); tighten it\n- STYLE: q4.c1.b1: 21 words (max 20); tighten it\n- STYLE: q4.c1.b2: 22 words (max 20); tighten it\n- STYLE: q4.c1.b3: 24 words (max 20); tighten it"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q3 uses only 47% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\n- Q4 uses only 32% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 0,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 8,
+ "submissions": 3,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "fill": 0.8991623711340206,
+   "natural_fill": 0.694
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "fill": 0.9715957903780069,
+   "natural_fill": 0.972
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "fill": 0.7375966494845361,
+   "natural_fill": 0.469
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "fill": 0.5107925257731959,
+   "natural_fill": 0.318
+  }
+ ],
+ "usage": {
+  "input_tokens": 186407,
+  "output_tokens": 8189,
+  "calls": 8,
+  "cached_calls": 0
+ },
+ "seconds": 66.7
+}

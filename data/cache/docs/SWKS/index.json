@@ -1,0 +1,154 @@
+{
+ "10K-ITEM1": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Item 1 - Business"
+ },
+ "10K-ITEM1A": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Item 1A - Risk factors"
+ },
+ "10K-ITEM7": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Item 7 - MD&A"
+ },
+ "10K-NOTE-1": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 1 - Description Of Business"
+ },
+ "10K-NOTE-2": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 2 - Basis of Presentation And Summary of Significant Accounting Policies"
+ },
+ "10K-NOTE-3": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 3 - Marketable Securities"
+ },
+ "10K-NOTE-4": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 4 - Fair Value"
+ },
+ "10K-NOTE-5": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 5 - Inventory"
+ },
+ "10K-NOTE-6": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 6 - Property, Plant, And Equipment, Net"
+ },
+ "10K-NOTE-7": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 7 - Goodwill and Intangible Assets"
+ },
+ "10K-NOTE-8": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 8 - Income Taxes"
+ },
+ "10K-NOTE-9": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 9 - Stockholders' Equity"
+ },
+ "10K-NOTE-10": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 10 - Leases"
+ },
+ "10K-NOTE-11": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 11 - Commitments And Contingencies"
+ },
+ "10K-NOTE-12": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 12 - Guarantees and Indemnities"
+ },
+ "10K-NOTE-13": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 13 - Earnings Per Share"
+ },
+ "10K-NOTE-14": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 14 - Segment Information And Concentrations"
+ },
+ "10K-NOTE-15": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 15 - Supplemental Financial Information"
+ },
+ "10K-NOTE-16": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 16 - Debt"
+ },
+ "10K-NOTE-17": {
+  "form": "10-K",
+  "date": "2026-11-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+  "period": "2026-10-02",
+  "title": "10-K Note 17 - Subsequent Event"
+ },
+ "ER": {
+  "form": "8-K Item 2.02 (Ex. 99.1)",
+  "date": "2026-11-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000052/swks-20261103.htm",
+  "title": "Latest earnings release (8-K Ex. 99.1)"
+ },
+ "PROXY": {
+  "form": "DEF 14A",
+  "date": "2026-04-03",
+  "url": "https://www.sec.gov/Archives/edgar/data/4127/000110465926039476/tm261577-5_def14a.htm",
+  "title": "Proxy statement (DEF 14A)"
+ }
+}

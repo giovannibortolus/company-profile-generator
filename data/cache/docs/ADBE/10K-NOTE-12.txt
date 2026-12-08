@@ -1,0 +1,217 @@
+STOCK-BASED COMPENSATION
+
+Our stock-based compensation programs are long-term retention programs that are 
+intended to attract, retain and provide incentives for employees, officers and 
+directors, and to align stockholder and employee interests. We have the 
+following stock-based compensation plans and programs:
+
+Restricted Stock Units and Performance Share Programs
+
+We grant restricted stock units and performance share awards to eligible 
+employees under our 2019 Equity Incentive Plan (“2019 Plan”). Restricted stock 
+units generally vest over four years. Certain grants have other vesting periods 
+approved by the Executive Compensation Committee of our Board of Directors (the 
+“ECC”).
+
+As of November 28, 2025, we had reserved 76.0 million shares of our common stock
+for issuance under our 2019 Plan and had 32.8 million shares available for 
+grant.
+
+Our Performance Share Programs aim to help focus key employees on building 
+stockholder value, provide significant award potential for achieving outstanding
+company performance and enhance our ability to attract and retain highly 
+talented and competent individuals. The ECC approves the terms of each of our 
+Performance Share Programs, including the award calculation methodology. In 
+January 2025, the ECC approved the 2025 Performance Share Program.
+
+Shares outstanding under our 2025, 2024 and 2023 Performance Share Programs may 
+be earned based on the achievement of (i) an objective relative total 
+stockholder return measured over a three-year performance period, as well as 
+(ii) revenue-based financial metrics measured over three one-year performance 
+periods. Each type of performance goal is weighted
+
+50% and achievement of each performance goal is determined independently of the 
+other. Shares associated with each performance goal are not awarded until the 
+corresponding performance targets are defined.
+
+Performance share awards in each of our 2025, 2024 and 2023 Performance Share 
+Programs will cliff-vest upon the later of (i) the three-year anniversary of the
+earliest vesting commencement date in the respective Performance Share Program, 
+or (ii) the ECC's certification of the level of achievement of the final 
+performance period in the respective Performance Share Program, contingent upon 
+the participant’s continued service. Participants can earn between 0% and 200% 
+of the target number of performance shares.
+
+As of November 28, 2025, the shares awarded under our 2025, 2024 and 2023 
+Performance Share Programs remained outstanding and unvested.
+
+Employee Stock Purchase Plan
+
+Our Employee Stock Purchase Plan (“ESPP”) allows eligible employee participants 
+to purchase shares of our common stock at a discount through payroll deductions.
+The ESPP consists of twenty-four-month offering periods with four six-month 
+purchase periods in each offering period. Employees purchase shares in each 
+purchase period at 85% of the market value of our common stock at either the 
+beginning of the offering period or the end of the purchase period, whichever 
+price is lower. If the market value of our common stock at the end of a purchase
+period is lower than the market value at the beginning of the offering period, 
+participants are rolled over into the subsequent offering, resulting in a reset 
+of the offering price and the twenty-four month offering period.
+
+The ESPP will continue until the earlier of termination by the Board of 
+Directors or the date on which all of the shares available for issuance under 
+the plan have been issued.
+
+As of November 28, 2025, we had reserved 103.0 million shares of our common 
+stock for issuance under the ESPP and approximately 7.4 million shares remain 
+available for future issuance.
+
+Issuance of Shares
+
+Upon vesting of restricted stock units and performance shares or purchase of 
+shares under the ESPP, we will issue treasury stock. If treasury stock is not 
+available, common stock will be issued. In order to minimize the impact of 
+ongoing dilution from issuance of shares, we instituted a stock repurchase 
+program. See Note 14 for information regarding our stock repurchase programs.
+
+Valuation of Stock-Based Compensation
+
+Stock-based compensation cost is measured at the grant date based on the fair 
+value of the award.
+
+Our restricted stock units are valued based on the fair market value of the 
+award on the grant date. Our performance share awards which are contingent upon 
+achievement of relative total stockholder return are valued using a Monte Carlo 
+Simulation model. Our performance share awards which are contingent upon 
+achievement of revenue-based financial metrics are valued based on the fair 
+market value of the award on the grant date.
+
+We use the Black-Scholes option pricing model to determine the fair value of 
+ESPP purchase rights. The determination of the grant date fair value of our ESPP
+purchase rights is affected by our stock price as well as assumptions regarding 
+a number of variables. These variables include our expected stock price 
+volatility over the expected term of the awards, actual and projected employee 
+stock option exercise behaviors, a risk-free interest rate and any expected 
+dividends.
+
+Summary of Restricted Stock Units
+
+Restricted stock unit activity for fiscal 2025 was as follows:
+
+ Number of Weighted Average 
+Aggregate Weighted Average
+ Shares 
+Fair Value Remaining Contractual Life
+ (in millions) 
+(in millions) (years)
+ Grant Date
+
+ Fair Value
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────
+ Beginning outstanding balance 7.0 $473.28
+ Awarded 5.2 $407.67
+ Released (3.6) $461.67
+ Forfeited (0.7) $460.23
+ Ending outstanding balance 7.9 $436.52 
+$2,532 1.37
+ Expected to vest 7.3 $436.93 
+$2,331 1.31
+
+The weighted average grant date fair values of restricted stock units granted 
+during fiscal 2025, 2024 and 2023 were $407.67, $579.87 and $376.83, 
+respectively. The total fair value of restricted stock units vested during 
+fiscal 2025, 2024 and 2023 was $1.35 billion, $1.87 billion and $1.71 billion, 
+respectively.
+
+Summary of Performance Shares
+
+Performance share activity for fiscal 2025 was as follows:
+
+ Number of Weighted Average 
+Aggregate Weighted Average
+ Shares 
+Fair Value Remaining Contractual Life
+ (in millions) 
+(in millions) (years)
+ Grant Date
+
+ Fair Value
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────
+ Beginning outstanding balance 0.5 $537.00
+ Awarded 0.3 $448.63
+ Released (0.1) $505.05
+ Forfeited (0.1) $526.47
+ Ending outstanding balance 0.6 $501.16 
+$183 1.05
+ Expected to vest 0.5 $501.33 
+$171 1.00
+
+Shares released during fiscal 2025 resulted from overall payout at 79% of target
+for the 2022 Performance Share Program, as certified by the ECC in the first 
+quarter of fiscal 2025.
+
+The weighted average grant date fair values of performance share awards granted 
+during fiscal 2025, 2024 and 2023 were $448.63, $645.40 and $437.58, 
+respectively. The total fair value of performance share awards vested during 
+fiscal 2025, 2024 and 2023 was $49 million, $63 million and $39 million, 
+respectively.
+
+Summary of Employee Stock Purchase Plan Shares
+
+Employees purchased 1.1 million shares at an average price of $321.93, 1.2 
+million shares at an average price of $298.53, and 1.1 million shares at an 
+average price of $286.31 for fiscal 2025, 2024 and 2023, respectively. The 
+intrinsic value of shares purchased during fiscal 2025, 2024 and 2023 was $88 
+million, $324 million and $185 million, respectively. The intrinsic value is 
+calculated as the difference between the market value on the date of purchase 
+and the purchase price of the shares.
+
+Compensation Costs
+
+We recognize the estimated compensation costs of restricted stock units, net of 
+estimated forfeitures, on a straight-line basis over the requisite service 
+period of the entire award, which is generally the vesting period. The estimated
+compensation cost is based on the fair value of our common stock on the date of 
+grant.
+
+Compensation costs for our performance share awards which are contingent upon 
+achievement of relative total stockholder return are recognized, net of 
+estimated forfeitures, on a straight-line basis over the requisite performance 
+period or service period of the entire award, whichever is longer. Compensation 
+costs for our performance share awards which are contingent upon achievement of 
+revenue-based financial metrics are recognized, net of estimated forfeitures, 
+based upon the expected levels of achievement, which are assessed periodically 
+until certification by the ECC.
+
+We estimate forfeitures at the time of grant and revise those estimates in 
+subsequent periods if actual forfeitures differ from those estimates. We use 
+historical data to estimate forfeitures and record stock-based compensation 
+expense only for those awards that are expected to vest.
+
+As of November 28, 2025, there was $3.24 billion of unrecognized compensation 
+cost, adjusted for estimated forfeitures, related to unvested stock-based awards
+and purchase rights which will be recognized over a weighted average period of 
+2.19 years. Total unrecognized compensation cost will be adjusted for future 
+changes in estimated forfeitures.
+
+Total stock-based compensation costs included in our Consolidated Statements of 
+Income for fiscal 2025, 2024 and 2023 were as follows:
+
+ (in millions) 2025 2024 2023
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────
+ Cost of revenue $ 122 $ 117 $ 
+115
+ Research and development 1,010 932 874
+ Sales and marketing 557 535 495
+ General and administrative 253 249 234
+ Total (1) $ 1,942 $ 1,833 $ 
+1,718
+
+_________________________________________
+
+(1) During fiscal 2025, 2024 and 2023, we recorded tax benefits related to 
+stock-based compensation costs of $262 million, $372 million and $299 million, 
+respectively.

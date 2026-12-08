@@ -1,0 +1,75 @@
+Goodwill and Intangible Assets
+
+Goodwill
+
+The following table outlines changes to the carrying amount of goodwill (in 
+thousands):
+
+ Goodwill
+ Balance as of September 27, 2024 $ 533,208
+ Translation adjustments 1,757
+ Measurement period adjustments (5,065)
+ Balance as of September 26, 2025 $ 529,900
+ Translation adjustments (843)
+ Balance as of September 25, 2026 $ 529,057
+
+Intangible Assets
+
+Intangible assets are stated at their original cost less accumulated 
+amortization, and principally consist of acquired patents, technology, and 
+customer relationships and contracts. Intangible assets subject to amortization 
+consisted of the following (in thousands):
+
+ September 25, 2026 
+September 26, 2025
+ Intangible Assets, Net Cost 
+Accumulated Net Cost 
+Accumulated Net
+
+ Amor
+tization 
+ Amortization
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────
+ Acquired patents and technology $ 648,230 $ 
+(356,055) $ 292,175 $ 587,743 $ 
+(324,507) $ 263,236
+ Customer relationships 187,841 
+(90,698) 97,143 221,007 
+(87,401) 133,606
+ Other intangible assets 23,147 
+(23,051) 96 23,171 
+(22,956) 215
+ Total $ 859,218 $ 
+(469,804) $ 389,414 $ 831,921 $ 
+(434,864) $ 397,057
+
+During fiscal 2026, we purchased various patents for cash consideration of $60.3
+million, and upon acquisition, these patents had a weighted-average useful life 
+of 12.9 years. These patents have been categorized as "acquired patents and 
+technology" intangible assets class.
+
+During fiscal 2026, Via sold its HEVC/VVC program intangible assets for a total 
+consideration of $25.0 million. Refer to Note 18 "Related Parties" for more 
+information.
+
+During fiscal 2025, we purchased various patents for purchase consideration of 
+$5.6 million, and upon acquisition, these intangible assets had a 
+weighted-average useful life of 14 years.
+
+Amortization expense for our intangible assets is included in cost of licensing,
+cost of products and services, R&D, S&M, and G&A expenses in our consolidated 
+statements of operations. Amortization expense was $45.5 million, $45.3 million,
+and $33.2 million in fiscal 2026, fiscal 2025, and fiscal 2024, respectively. As
+of September 25, 2026, expected amortization expense of our intangible assets in
+future fiscal periods was as follows (in thousands):
+
+ Fiscal Year Amortization Expense
+ 2027 $ 47,612
+ 2028 43,893
+ 2029 42,927
+ 2030 41,604
+ 2031 40,291
+ Thereafter 173,087
+ Total $ 389,414

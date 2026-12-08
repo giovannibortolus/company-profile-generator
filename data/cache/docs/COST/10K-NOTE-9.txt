@@ -1,0 +1,23 @@
+Note 9 - Net Income per Common and Common Equivalent Share
+
+The following table shows the amounts used in computing net income per share and
+the weighted average number of shares of basic and of potentially dilutive 
+common shares outstanding (shares in 000’s):
+
+ 2026 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────────────
+ Net income $ 9,226 $ 8,099 
+$ 7,367
+ Weighted average basic shares 443,953 443,985 
+443,914
+ RSUs 474 818 
+845
+ Weighted average diluted shares 444,427 444,803 
+444,759
+
+Basic earnings per share is calculated by dividing net income by the weighted 
+average number of shares of common stock outstanding during the period. Diluted 
+earnings per share is calculated based on the dilutive effect of RSUs using the 
+treasury stock method.

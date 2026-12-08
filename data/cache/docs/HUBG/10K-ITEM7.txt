@@ -1,0 +1,303 @@
+Item 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS 
+
+ EXECUTIVE SUMMARY 
+
+ We are a leading supply chain solutions provider in North America that offers comprehensive transportation and logistics management services focused on reliability, visibility and value for our customers. Our service offerings include a full range of freight transportation and logistics services, some of which are provided using assets we own and operate, and some of which are provided by third parties with whom we contract. Our services include intermodal, truckload, less-than-truckload, flatbed, temperature-controlled, dedicated and regional trucking. Other services include full outsource logistics solutions, transportation management services, consolidation and fulfillment services, final mile delivery, parcel and international services.
+
+ We service a large and diversified customer base in a broad range of industries, including retail, consumer products and durable goods. We believe our strategy to offer multi-modal supply chain management solutions serves to strengthen and deepen our relationships with our customers and allows us to provide a more cost effective and higher service solution.
+
+ We concluded we have two reportable segments - Intermodal and Transportation Solutions (“ITS”), and Logistics, which are based primarily on the services each segment provides. 
+
+ Intermodal and Transportation Solutions. Our ITS segment offers high service, nationwide door-to-door intermodal transportation, providing value, visibility and reliability in both transcontinental and local lanes by combining rail transportation with local trucking. This segment includes our trucking operations which provides our customers with local pickup and delivery as well as high service local and regional trucking transportation using equipment dedicated to their needs. In 2024, approximately 73% of our drayage services was provided by our own fleet. We arrange for the movement of our customers’ freight in one of our approximately 50,000 containers. We contract with railroads to provide transportation for the long-haul portion of the shipment between rail terminals. Drayage between origin or destination and rail terminals are provided by our own trucking operations and third parties with whom we contract. Our dedicated service operation offers fleets of equipment and drivers to each customer on a contract basis, as well as the management and infrastructure to operate according to the customer’s high service expectations. As of December 31, 2024, our trucking transportation operation consisted of approximately 2,300 tractors, 3,200 employee drivers and 4,700 trailers. We also contract for services with approximately 500 independent owner-operators. These assets and contractual services are used to support drayage for our intermodal service offering and to serve our customers who require high service local and regional trucking transportation using equipment dedicated to their needs. Our dedicated service operation offers fleets of equipment and drivers to each customer on a contract basis, as well as the management and infrastructure to operate according to the customer’s high service expectations. 
+
+ Logistics. Our Logistics segment offers a wide range of non-asset-based services including transportation management, freight brokerage services, shipment optimization, load consolidation, mode selection, carrier management, load planning and execution, cross-docking, consolidation and fulfillment services and final mile delivery. Logistics includes our brokerage business which consists of a full range of trucking transportation services, including dry van, expedited, less-than-truckload (“LTL”), refrigerated and flatbed, all of which is provided by third-party carriers with whom we contract. We leverage proprietary technology along with collaborative relationships with third-party service providers to deliver cost savings and performance-enhancing supply chain services to our clients. Our transportation management offering also serves as a source of volume for our ITS segment. Many of the customers for these solutions are consumer goods companies who sell into the retail channel. Our final mile delivery offering provides residential final mile delivery and installation of appliances and big and bulky goods. Final mile operates through a network of independent service providers in company, customer and third-party facilities throughout the continental United States. Our business operates or has access to approximately 7 million square feet of warehousing and cross-dock space across North America, to which our customers ship their goods to be stored and distributed to destinations including residences, retail stores and other commercial locations. These services offer our customers shipment visibility, transportation cost savings, high service and compliance with retailers’ increasingly stringent supply chain requirements.
+
+ We are focused on several margin enhancement projects including network optimization, matching of inbound and outbound loads, reducing empty miles, improving our recovery of accessorial costs, increasing our driver and asset utilization, reducing repositioning costs, providing holistic solutions and improving low profit freight. Hub’s top 50 customers represent approximately 68% of revenue for fiscal 2024 while one customer accounted for more than 10% of our annual revenue in 2024 in both segments. We use various performance indicators to manage our business. We closely monitor profit levels for our customers. We also evaluate on-time performance, customer service, cost per load and daily sales outstanding by customer account. Vendor cost changes and vendor service levels are also monitored closely. 
+
+ 22
+
+ Uncertainties and risks to our outlook include inflation, increased healthcare costs, a slowdown in consumer spending (driven by, among other factors, rising inflation, tariffs, increases in interest rates, an economic recession and geopolitical concerns), a shift by consumers to spending on services at the expense of goods, an increase of retailers’ inventory levels, the ability of customers to pay our accounts receivable, a significant increase in transportation supply in the marketplace, aggressive pricing actions by our competitors and any inability to pass cost increases, such as transportation and warehouse costs, through to our customers, economic factors such as the impact of potentially increasing tariffs between trading partners, all of which could have a materially negative impact on our revenue, profitability and cash flow in 2025. Exiting of truckload capacity, retail inventory levels declining leading to restocking demand, a return of typical shipping peak season demands and a stronger used tractor market could have a materially positive impact on our revenue, profitability and cash flows in 2025.
+
+ Strategic Transactions 
+
+ On October 23, 2024, we entered into an investment agreement with Corporación Interamericana de Logística, S.A. de C.V. and certain associated entities (commonly known as “EASO”), to acquire a controlling interest in EASO. The estimated fair value of total consideration transferred was approximately $55 million for a 51% equity stake in EASO. 
+
+ On December 20, 2023, we acquired 100% of the equity interests of Forward Air Final Mile (“FAFM”). Total consideration for the transaction was approximately $257.2 million in cash.
+
+ On August 22, 2022, we acquired 100% of the equity interests of TAGG. Total consideration for the transaction was approximately $103.4 million in cash.
+
+ RESULTS OF OPERATIONS
+
+ Year Ended December 31, 2024 Compared to Year Ended December 31, 2023 
+
+ The following table summarizes our operating revenue by segment (in thousands): 
+
+ Years Ended
+Operating Revenue December 31,
+2024 2023
+Intermodal and Transportation Solutions $ 2,243,440 $ 2,495,663
+Logistics 1,829,450 1,820,856
+Inter-segment eliminations (126,500) (113,934)
+Total operating revenue $ 3,946,390 $ 4,202,585
+
+ The following table summarizes our operating income by segment (in thousands):
+
+ Years Ended
+Operating Income December 31,
+2024 2023
+Intermodal and Transportation Solutions $ 56,952 $107,117
+Logistics 83,339 105,114
+Total operating income $ 140,291 $212,231
+
+ Total consolidated operating revenue decreased 6% to $3.9 billion in 2024 from $4.2 billion in 2023. 
+
+ Intermodal and Transportation Solutions (“ITS”) revenue decreased 10% to $2.2 billion primarily due to a 15% decline in intermodal revenue per load (primarily due to lower prices, lower fuel surcharges, accessorial revenue and mix), partially offset by a 5% increase in intermodal volumes and a 1% growth in dedicated revenues due to customers onboarded in late 2023.
+
+ ITS operating income decreased to $57 million, 2.5% of revenue, as compared to $107 million, 4.3% of revenue in the prior year due to lower customer rates in intermodal, lower accessorial income and more normalized bonus expense for employees. These headwinds were partially offset by lower drayage costs and lower equipment costs.
+
+ 23
+
+ Logistics revenue remained consistent at $1.8 billion primarily driven by lower revenue per load in our brokerage service line, lower volumes in our brokerage business and lower revenue in our managed transportation and consolidation and fulfillment services. This was partially offset by growth in our final mile business due to the FAFM acquisition in late 2023. 
+
+ Logistics operating income was 4.6% of revenue in 2024 compared to 5.8% in 2023. Lower revenue was partially offset by lower purchased transportation costs and a change of business mix between our lines of business. Operating income was $83 million as compared to $105 million last year driven by lower yields in brokerage and we incurred approximately $13 million of incremental costs related to warehouse consolidation to provide better customer service, our network alignment initiative within consolidation and fulfillment.
+
+ The following is a summary of operating results and certain items in the consolidated statements of income as a percentage of revenue (in thousands): 
+
+ Years Ended
+December 31,
+2024 2023
+Operating revenue $ 3,946,390 100.0% $ 4,202,585 100.0%
+Operating expenses:
+Purchased transportation and warehousing 2,930,562 74.2% 3,145,595 74.8%
+Salaries and benefits 577,464 14.6% 553,326 13.2%
+Depreciation and amortization 141,469 3.6% 143,523 3.4%
+Insurance and claims 44,180 1.1% 49,040 1.2%
+General and administrative 113,698 2.9% 105,705 2.5%
+Gain on sale of assets, net (1,274) 0.0% (6,835) -0.2%
+Total operating expenses 3,806,099 96.4% 3,990,354 94.9%
+Operating income $ 140,291 3.6% $ 212,231 5.1%
+
+ CONSOLIDATED OPERATING EXPENSES
+
+ Purchased Transportation and Warehousing
+
+ Purchased transportation and warehousing costs decreased 7% to $2.9 billion in 2024 from $3.1 billion in 2023. As a percentage of revenue, purchased transportation and warehousing costs decreased to 74.2% in 2024 versus 74.8% in 2023 due to cost control initiatives.
+
+ Purchased transportation and warehousing costs declined as compared to prior year due to lower volumes in brokerage, and reductions in third party carrier costs, partially offset by network alignment costs.
+
+ Salaries and Benefits
+
+ Salaries and benefits increased to $577 million in 2024 from $553 million in 2023. As a percentage of revenue, salaries and benefits increased to 14.6% in 2024 from 13.2% in 2023.
+
+ This expense increase was due primarily to the FAFM acquisition on December 20, 2023 and the EASO transaction on October 23, 2024, as well as an increase in incentive compensation expense of $8 million, partially offset by decreases in driver related expenses of $15 million related to lower average driver headcount, lower office compensation expense of $7 million and lower restricted stock expense of $3 million.
+
+ Headcount, which includes drivers, warehouse personnel and office employees, was 6,471 as of December 31, 2024, which included 477 employees of EASO. As of December 31, 2023, headcount was 5,956. The increase in headcount was due primarily to the EASO transaction.
+
+ Depreciation and Amortization
+
+ Depreciation and amortization expense decreased to $141 million in 2024 from $144 million in 2023. This expense decrease was primarily due to decreased container depreciation expense resulting from changes made in the third quarter of 2024 to the estimated useful lives of our containers as well as decreased tractor depreciation expense resulting from a smaller tractor fleet in 2024. These decreases were partially offset by an increase in amortization expense of intangibles related to the FAFM acquisition and the EASO transaction. This expense, as a percentage of revenue, increased to 3.6% in 2024 from 3.4% in 2023. Depreciation expense includes transportation equipment, technology investments, leasehold improvements, warehouse equipment, office equipment and building improvements. Amortization expense includes trade names, customer relationships, carrier network relationships, independent contractor relationships, developed technology and carrier and independent service provider relationships.
+
+ 24
+
+ Insurance and Claims
+
+ Insurance and claims expense decreased to $44 million in 2024 from $49 million in 2023. This expense decrease was primarily due to less claim expenses related to both auto liability and workers compensation claims in 2024. These expenses, as a percentage of revenue, decreased to 1.1% in 2024 from 1.2% in 2023.
+
+ General and Administrative
+
+ General and administrative expenses increased to $114 million in 2024 from $106 million in 2023. These expenses, as a percentage of revenue, increased to 2.9% in 2024 from 2.5% in 2023. 
+
+ This expense increase was primarily due increased expenses from FAFM, which incurred twelve months of expenses in 2024 as compared to less than a month of expenses in 2023, increased expenses from EASO which was acquired in October 2024, as well as increases in rent expense, use tax expense, legal expense and IT service expense. These increases were partially offset by the non-recurrence of an impairment of a right-of-use asset and a decrease in bad debt expense. 
+
+ Gain on Sale of Assets, Net
+
+ Net gains on the sale of equipment decreased to $1 million in 2024 from $7 million in 2023. This decrease resulted from both less units sold and a lower average gain per unit sold in 2024 as compared to 2023. 
+
+ Other Income (Expense)
+
+ Other expense, net increased to $8 million in 2024 from $3 million in 2023. The change was driven by decreased interest income in 2024 primarily due to lower average cash balances throughout the year. Interest expense increased to $14 million in 2024 from $13 million in 2023 driven by higher interest rates on our debt, partially offset by lower average debt balances. 
+
+ Provision for Income Taxes
+
+ The provision for income taxes decreased to $29 million in 2024 from $42 million in 2023 due to a decrease in pre-tax income. We provided for income taxes using an effective rate of 21.5% in 2024 and an effective rate of 19.9% in 2023. The effective tax rate was higher in 2024 because there were significant refund claims made in 2023 related to a change in state apportionment methodology that did not reoccur in 2024.
+
+ RESULTS OF OPERATIONS 
+
+ Year Ended December 31, 2023 Compared to Year Ended December 31, 2022 
+
+ The following table summarizes our operating revenue by segment (in thousands): 
+
+ Years Ended
+Operating Revenue December 31,
+2023 2022
+Intermodal and Transportation Solutions $ 2,495,663 $ 3,312,431
+Logistics 1,820,856 2,121,818
+Inter-segment eliminations (113,934) (93,759)
+Total operating revenue $ 4,202,585 $ 5,340,490
+
+ The following table summarizes our operating income by segment (in thousands):
+
+ Years Ended
+Operating Income December 31,
+2023 2022
+Intermodal and Transportation Solutions $ 107,117 $348,537
+Logistics 105,114 126,184
+Total operating income $ 212,231 $474,721
+
+ 25
+
+ Total consolidated operating revenue decreased 21% to $4.2 billion in 2023 from $5.3 billion in 2022. 
+
+ Intermodal and Transportation Solutions (“ITS”) revenue decreased 25% to $2.5 billion primarily due to a 14% decrease in intermodal volume due to low transportation demand and an oversupply of truckload carrier capacity, a 14% decrease in intermodal revenue per load (primarily due to lower price, fuel prices and mix) and a 4% decline in dedicated revenues due to lost customers partially offset by growth with existing and new customers. 
+
+ ITS operating income decreased to $107 million, 4.3% of revenue, as compared to $349 million, 10.5% of revenue in the prior year due to lower volume, lower customer rates, and lower surcharges and accessorial income. These headwinds were partially offset by lower drayage costs as we increased the portion of drayage handled on our own fleet to 78% in 2023 as compared to 55% in the prior year, as well as an improvement in profitability at our dedicated trucking service line. 
+
+ Logistics revenue decreased 14% to $1.8 billion primarily driven by lower revenue per load in our brokerage service line and lower managed transportation and final mile service line revenue, partially offset by an increase in consolidation and fulfillment revenue. Brokerage volumes were flat compared to the prior year. Logistics operating income was 6% of revenue in both 2023 and 2022. Operating income was $105 million as compared to $126 million last year, as lower revenue was partially offset by lower purchased transportation costs and our yield management initiatives. 
+
+ The following is a summary of operating results and certain items in the consolidated statements of income as a percentage of revenue (in thousands): 
+
+ Years Ended
+December 31,
+2023 2022
+Operating revenue $ 4,202,585 100.0% $ 5,340,490 100.0%
+Operating expenses:
+Purchased transportation and warehousing 3,145,595 74.8% 4,036,503 75.6%
+Salaries and benefits 553,326 13.2% 543,010 10.2%
+Depreciation and amortization 143,523 3.4% 131,789 2.5%
+Insurance and claims 49,040 1.2% 58,064 1.1%
+General and administrative 105,705 2.5% 120,579 2.2%
+Gain on sale of assets, net (6,835) -0.2% (24,176) -0.5%
+Total operating expenses 3,990,354 94.9% 4,865,769 91.1%
+Operating income $ 212,231 5.1% $ 474,721 8.9%
+
+ CONSOLIDATED OPERATING EXPENSES
+
+ Purchased Transportation and Warehousing
+
+ Purchased transportation and warehousing costs decreased 22% to $3.1 billion in 2023 from $4.0 billion in 2022. As a percentage of revenue, purchased transportation and warehousing costs decreased to 74.8% in 2023 versus 75.6% in 2022 due to cost control initiatives and less third-party drayage usage.
+
+ Purchased transportation and warehousing costs declined as compared to prior year due to lower volumes, reductions in third party carrier costs and decreased use of third-party carriers for drayage in ITS. 
+
+ Salaries and Benefits
+
+ Salaries and benefits increased to $553 million in 2023 from $543 million in 2022. As a percentage of revenue, salaries and benefits increased to 13.2% in 2023 from 10.2% in 2022.
+
+ This increase was primarily due to $81 million of incremental expense related to the increase of our average company driver count and warehouse employees. The increase includes a $5 million increase in medical benefits, as well as increased expenses resulting from TAGG, which incurred twelve months of expenses in 2023 as compared to just over seven months of expenses in 2022 and FAFM which was acquired in December 2023. These increases were partially offset by a $71 million reduction in office employee compensation due to lower headcount and lower incentive compensation expense. 
+
+ Headcount, which includes drivers, warehouse personnel and office employees, was 5,956, which includes 641 employees of FAFM, as of December 31, 2023 and 5,921 as of December 31, 2022. The increase in headcount was due primarily to the acquisition of FAFM partially offset by decreases in both office employees and company drivers.
+
+ 26
+
+ Depreciation and Amortization
+
+ Depreciation and amortization expense increased to $144 million in 2023 from $132 million in 2022. This increase was primarily due to increased container, tractor and warehouse equipment depreciation expense as well as the amortization of intangibles related to the acquisitions of TAGG and FAFM. This expense, as a percentage of revenue, increased to 3.4% in 2023 from 2.5% in 2022. Depreciation expense includes transportation equipment, technology investments, leasehold improvements, warehouse equipment, office equipment and building improvements. 
+
+ Insurance and Claims
+
+ Insurance and claims expense decreased to $49 million in 2023 from $58 million in 2022. This decrease was primarily due to less claim expenses related to both auto liability and workers compensation claims in 2023. These expenses, as a percentage of revenue, increased to 1.2% in 2023 from 1.1% in 2022.
+
+ General and Administrative
+
+ General and administrative expenses decreased to $106 million in 2023 from $121 million in 2022. These expenses, as a percentage of revenue, increased to 2.5% in 2023 from 2.2% in 2022. 
+
+ This expense decrease was primarily due to less impairment of a right-of-use asset and decreases in use tax expense, outside sales commissions, bad debt expense and professional services expense including IT software expense. These decreases were partially offset by higher rent expense, the closing costs related to the FAFM acquisition, higher temporary labor expense as well as increased expenses resulting from TAGG, which incurred twelve months of expenses in 2023 as compared to just over four months of expenses in 2022 and FAFM which was acquired in December 2023.
+
+ Gain on Sale of Assets, Net
+
+ Net gains on the sale of equipment decreased to $7 million in 2023 from $24 million in 2022. This decrease resulted from both less units sold and a lower average gain per unit sold in 2023 as compared to 2022. We expect gains in 2024 to continue to be lower than prior years due to a softer used tractor market.
+
+ Other Income (Expense)
+
+ Other Expense decreased to $3 million in 2023 from $7 million in 2022. Interest expense increased to $13 million in 2023 from $7 million in 2022 due primarily to higher interest rates on our debt and higher average debt balances. The expense increase was partially offset by increased interest income of $10 million in 2023 due to higher interest rates on our cash balance and higher cash balances throughout the year. 
+
+ Provision for Income Taxes
+
+ The provision for income taxes decreased to $42 million in 2023 from $111 million in 2022 due to a decrease in pre-tax income. We provided for income taxes using an effective rate of 19.9% in 2023 and an effective rate of 23.7% in 2022. The lower effective tax rate in 2023 resulted primarily from a change in state apportionment methodology.
+
+ LIQUIDITY AND CAPITAL RESOURCES
+
+ Our financing and liquidity strategy is to fund operating cash payments and future dividends through cash received from the provision of services, cash on hand, and to a lesser extent, from cash received from the sale of equipment. As of December 31, 2024, we had $98 million of cash and cash equivalents. We also had $29 million of restricted cash and $22 million of restricted investments which are held for payments of long-term liabilities. We generally fund our purchases of transportation equipment through the issuance of secured, fixed rate Equipment Notes. In prior years, we have funded our business acquisitions from cash on hand. Our investment agreement with EASO in October 2024 is consistent with this approach. Payments for our other investing activities, such as the construction of our office buildings and our capitalized technology investments, have been funded by cash on hand or cash flows from operations. Cash used in financing activities including the purchase of treasury stock and dividend payments have been funded by cash from operations or cash on hand. We have not historically used our Credit Facility to fund our operating, investing, or financing cash needs, though it is available to fund future cash requirements as needed. Based on past performance and current expectations, we believe cash on hand and cash received from the provision of services, along with other financing sources, will provide us the necessary capital to fund transactions and achieve our planned growth for the next twelve months and the foreseeable future.
+
+ Cash provided by operating activities for the year ended December 31, 2024 was approximately $194 million, which resulted from non-cash charges of $196 million and income of $104 million, partially offset by changes in operating assets and liabilities of $106 million. 
+
+ 27
+
+ Cash provided by operating activities totaled $194 million in 2024 compared to $422 million in 2023. The $228 million decrease in cash flow was primarily due to a decrease in the change in assets and liabilities of $150 million, a decrease in net income of $64 million and a decrease in non-cash charges of $14 million. 
+
+ Net cash used in investing activities for the year ended December 31, 2024 was $53 million which included capital expenditures of $51 million and net cash used in acquisitions of $14 million, partially offset by proceeds from the sale of equipment of $12 million. Capital expenditures of $51 million related primarily to technology investments of $19 million, tractor purchases of $16 million, warehouse equipment of $9 million and the remainder for other transportation equipment. 
+
+ Capital expenditures decreased by approximately $89 million in 2024 as compared to 2023. The 2024 decrease was due to decreases in tractor purchases of $54 million, container purchases of $39 million, warehouse purchases of $3 million and the remainder related to leasehold improvements. These decreases were partially offset by increased technology investments of $5 million and increased purchases of other transportation equipment of $4 million.
+
+ In 2025, we estimate capital expenditures will range from $50 million to $70 million. We expect transportation equipment purchases to range from $25 million to $45 million, technology investments of approximately $25 million as well as warehouse equipment and other expenditures. We plan to fund these expenditures with a combination of cash and debt.
+
+ Net cash used in financing activities for the year ended December 31, 2024 was $201 million which includes cash used for the repayments of long-term debt of $107 million, purchase of treasury stock of $68 million, dividends paid of $30 million, cash used for stock tendered for payments of withholding taxes of $11 million, finance lease payments of $2 million and a distribution to non-controlling interest holders of $1 million, partially offset by proceeds from the issuance of debt of $18 million. Our debt balance decreased by $86 million during 2024. Debt incurred in 2024 was used to fund the purchase of transportation equipment. 
+
+ The $53 million increase in cash used in financing activities for 2024 versus 2023 was primarily due to an increase in dividends paid of $30 million, increases in repayments of long-term debt, distributions to non-controlling interests and cash paid for stock related to employee withholding taxes of $1 million each and a decrease in proceeds from the issuance of debt of $96 million, partially offset by a decrease in the purchase of treasury stock of $75 million.
+
+ In 2024, cash paid for income taxes was $44 million, of which $34 million related to 2024 and $10 million related to 2023. The $34 million of cash paid for income taxes related to 2024 was more than the 2024 income tax expense of $29 million. This difference is a result of unfavorable book to tax differences, primarily those related to depreciation, which caused 2024 taxable income to be more than 2024 financial statement income before taxes. We expect our cash payments for income taxes in 2025 to exceed our income tax expense.
+
+ See Note 10 of the consolidated financial statements for details related to interest rates and commitment fees.
+
+ We have standby letters of credit that expire in 2025. Our letters of credit were $1 million as of both December 31, 2024 and December 31, 2023, respectively. 
+
+ As of December 31, 2024 and December 31, 2023, we had no borrowings under our respective credit agreements. Our unused and available borrowings were $349 million as of both December 31, 2024 and December 31, 2023, respectively. We were in compliance with the financial covenants in our credit agreements as of December 31, 2024 and December 31, 2023. 
+
+ 28
+
+ CONTRACTUAL OBLIGATIONS 
+
+ Aggregated information about our obligations and commitments to make future contractual payments such as debt and lease obligations as of December 31, 2024 is presented in the following table (in thousands). 
+
+ Future Payments Due:
+
+ Operating Finance Interest
+Leases Leases Debt on Debt Total
+Year 1 $ 58,769 $ 689 $ 100,001 $ 10,432 $ 169,891
+Year 2 55,418 303 84,812 6,594 147,127
+Year 3 47,061 32 55,612 3,071 105,776
+Year 4 39,991 - 22,453 828 63,272
+Year 5 35,804 - 1,484 27 37,315
+Thereafter 50,132 - - - 50,132
+$ 287,175 $ 1,024 $ 264,362 $ 20,952 $ 573,513
+
+ As of February 18, 2025, we signed various operating leases which had not commenced as of December 31, 2024. Based on the present value of the lease payments, the estimated right-of-use (“ROU”) assets and lease liabilities related to these contracts will total approximately $2.7 million. 
+
+ Deferred Compensation
+
+ Under our Non-qualified Deferred Compensation Plan (the “Plan”), participants can elect to defer certain compensation. Payments under the Plan are due as follows (in thousands): 
+
+ Year 1 $3,771
+Year 2 1,930
+Year 3 1,366
+Year 4 1,372
+Year 5 1,125
+Thereafter 11,826
+$21,390
+
+ The above future payments are fully funded by our restricted investments comprised of mutual funds and other security instruments as noted in Note 14.
+
+ CRITICAL ACCOUNTING POLICIES 
+
+ The preparation of financial statements in conformity with United States generally accepted accounting principles requires management to make estimates and assumptions. In certain circumstances, those estimates and assumptions can affect amounts reported in the accompanying Consolidated Financial Statements. We have made our best estimates and judgments of certain amounts included in the financial statements, giving due consideration to materiality. We do not believe there is a great likelihood that materially different amounts would be reported related to the accounting policies described below. However, application of these accounting policies involves the exercise of judgment and use of assumptions as to future uncertainties and, as a result, actual results could differ from these estimates. The following is a brief discussion of the more significant accounting policies and estimates. These critical accounting policies are further discussed in Note 1 of the consolidated financial statements, which describes these and our other significant accounting policies. 
+
+ 29
+
+ Revenue Recognition 
+
+ In accordance with the Accounting Standards Codification (ASC) topic 606, “Revenue from Contracts with Customers,” our significant accounting policy for revenue is as follows:
+
+ Revenue is recognized when we transfer services to our customers in an amount that reflects the consideration we expect to receive. We account for a contract when it has approval and commitment from both parties, the rights of the parties are identified, payment terms are identified, the contract has commercial substance and collectability of consideration is probable. We generally recognize revenue over time because of continuous transfer of control to the customer. Since control is transferred over time, revenue and related transportation costs are recognized based on relative transit time, which is based on the extent of progress towards completion of the related performance obligation. We enter into contracts that can include various combinations of services, which are capable of being distinct and accounted for as separate performance obligations. Taxes assessed by a governmental authority that are both imposed on and concurrent with a specific revenue-producing transaction, that are collected by us from a customer, are excluded from revenue. Further, in most cases, we report our revenue on a gross basis because we are the primary obligor as we are responsible for providing the service desired by the customer. Our customers view us as responsible for fulfillment including the acceptability of the service. Service requirements may include, for example, on-time delivery, handling freight loss and damage claims, setting appointments for pick-up and delivery and tracing shipments in transit. We have discretion in setting prices for our services and as a result, the amount we earn varies. In addition, we have the discretion to select our vendors from multiple suppliers for the services ordered by our customers. Due to these factors, we report revenue on a gross basis for most of our revenue. 
+
+ Allowance for Uncollectible Trade Accounts 
+
+ We extend credit to customers after a review of each customer’s credit profile and history. An allowance for uncollectible trade accounts has been established through an analysis of the accounts receivable aging, an assessment of collectability based on historical trends and an evaluation based on current economic conditions. Annually we review, in hindsight, the percentage of receivables that are collected that aged over one year, those that are not one year old and the accounts that went into bankruptcy. We reserve for accounts less than one year old based on specifically identified uncollectible balances and our historic collection percentage, including receivable adjustments charged through revenue for items such as billing disputes. In establishing a reserve for certain account balances specifically identified as uncollectible, we consider the aging of the customer receivables, the specific details as to why the receivable has not been paid, the customer’s current and projected financial results, the customer’s ability to meet and sustain its financial commitments, the positive or negative effects of the current and projected industry outlook and the general economic conditions. Our historical collection percentage has been over 98% on average for receivables that are less than one year old. Changes in our historical collection percentages of receivables that are less than one year old either positively or negatively, based on our collection history, would affect our calculated allowance for uncollectible trade accounts. 
+
+ Once a receivable ages over one year, our collection percentage is much lower, thus a separate allowance is calculated for open receivables that have aged over one year. We also review our collection percentage after a customer has gone into bankruptcy. Although these collection percentages may change both negatively and positively, since only a small portion of our receivables are aged over one year or are involved in a bankruptcy case, a large change in either of those collection percentages would not have a material impact on our financial statements. Our level of reserves for customer accounts receivable fluctuates depending upon all the factors mentioned above. Historically, our reserve for uncollectible accounts has approximated actual accounts written off and we do not expect the reserve for uncollectible accounts to change significantly relative to our accounts receivable balance. The allowance for uncollectible accounts is reported on the balance sheet in net accounts receivable. Recoveries of receivables previously charged off are recorded when received.
+
+ Claims Accruals
+
+ We purchase insurance coverage for a portion of expenses related to employee injuries, vehicular collisions, accidents, and cargo damage. Certain insurance arrangements include high SIR limits or deductibles applicable to each claim. We have umbrella policies to limit our exposure above these SIR limits and deductibles.
+
+ 30
+
+ Our claims accrual policy for all self-insured claims is to recognize a liability at the time of the incident based on our analysis of the nature and severity of the claims and analyses provided by third-party claims administrators, as well as legal and regulatory factors. Our safety and claims personnel work directly with representatives from the insurance companies and third-party administrators to continually update the estimated cost of each claim. The ultimate cost of a claim develops over time as additional information regarding the nature, timing, and extent of damages claimed becomes available. Accordingly, we use actuarial methods to develop current claim information to derive an estimate of our ultimate claim liability. This process involves the use of loss-development factors based on our historical claims experience. In doing so, the recorded liability considers future claims growth and provides an allowance for incurred-but-not-reported claims. Changes in loss development factors caused by differences between the estimates of future medical costs, future severity trend factors and future legal costs could materially change our recorded claim accrual liability. Our claim accrual liability is classified as either current or non-current in the consolidated balance sheet based on an estimate of when the claims are expected to be paid. We do not discount our estimated losses. In addition, we record receivables for amounts expected to be reimbursed for payments made in excess of self-insurance levels on covered claims.

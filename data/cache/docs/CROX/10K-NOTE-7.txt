@@ -1,0 +1,103 @@
+FAIR VALUE MEASUREMENTS
+
+Recurring Fair Value Measurements
+
+The financial assets and liabilities that are measured and recorded at fair 
+value on a recurring basis consist of our derivative instruments. Our derivative
+instruments are forward foreign currency exchange contracts. We manage credit 
+risk of our derivative instruments on the basis of our net exposure with our 
+counterparty. All of our derivative instruments are classified as Level 2 of the
+fair value hierarchy and are reported in the consolidated balance sheets within 
+either ‘Prepaid expenses and other assets’ or ‘Accrued expenses and other 
+liabilities’ at December 31, 2025, and 2024, netted by counterparty. The fair 
+values of our derivative instruments were an insignificant asset and an 
+insignificant liability at December 31, 2025, and an insignificant asset and an 
+insignificant liability at December 31, 2024. See Note 8 - Derivative Financial 
+Instruments for more information.
+
+The carrying amounts of our cash, cash equivalents, and restricted cash 
+approximate their fair value and are classified as Level 1 of the fair value 
+hierarchy. The carrying amounts of our accounts receivable, accounts payable, 
+and current accrued expenses and other liabilities approximate their fair value 
+as recorded due to the short-term maturity of these instruments and are 
+classified as Level 2 of the fair value hierarchy.
+
+Our borrowing instruments are recorded at their carrying values in the 
+consolidated balance sheets, which may differ from their respective fair values.
+The Term Loan B Facility, as described in more detail in Note 9 - Borrowings, is
+classified as Level 1 of the fair value hierarchy. The Notes (as defined below) 
+are also classified as Level 1 of the fair value hierarchy and are reported in 
+our consolidated balance sheet at face value, less unamortized issuance costs. 
+The fair value of our Revolving Facility (as defined below) approximates its 
+carrying value at December 31, 2025, and 2024, based on interest rates currently
+available to us for similar borrowings. The carrying values and fair values of 
+our borrowing instruments as of December 31, 2025, and 2024, were:
+
+ December 31, 2025 
+December 31, 2024
+ Carrying Value Fair 
+Carrying Value Fair
+
+ Value 
+Value
+ (in thousands)
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────────────────────────────────────────────────────
+ Term Loan B Facility $ 500,000 $ 
+504,063 $ 500,000 $ 503,125
+ 2029 Notes 350,000 
+339,304 350,000 323,780
+ 2031 Notes 350,000 
+323,971 350,000 305,610
+ Revolving Facility 62,000 
+62,000 190,000 190,000
+
+Non-Financial Assets and Liabilities
+
+Our non-financial assets, which primarily consist of property and equipment, 
+right-of-use assets, goodwill, trademarks, customer relationships, and other 
+intangible assets, are not required to be carried at fair value on a recurring 
+basis and are reported at carrying value.
+
+The fair values of these assets were determined based on Level 3 measurements, 
+including estimates of the amount and timing of future cash flows based upon 
+historical experience, expected market conditions, and management’s plans. We 
+recorded impairments within ‘Goodwill impairment’ and ‘Asset impairments’ in our
+consolidated statements of operations as follows:
+
+ Year Ended December 31,
+ 2025 
+2024 2023
+ (in thousands)
+ Indefinite-lived trademark impairment (1) $ 
+430,000 $ — $ —
+ Goodwill impairment (1) 307,000 
+— —
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────────────────────────────────────────
+ Information technology systems impairment (2) 
+1,115 18,172 —
+ Leasehold improvement assets impairment (3) — 
+— 1,007
+ Right-of-use assets impairment (3) (4) — 
+5,909 8,280
+ Total asset impairments $ 
+738,115 $ 24,081 $ 9,287
+
+(1) During the year ended December 31, 2025, we recognized impairment charges of
+$430.0 million and $307.0 million related to our indefinite-lived HEYDUDE 
+trademark and HEYDUDE Brand reporting unit goodwill, respectively. Refer to Note
+3 - Goodwill and Intangible Assets, Net for additional information.
+
+(2) During the year ended December 31, 2025, we recognized an impairment of $1.1
+million related to the discontinuation of an information technology project. 
+During the year ended December 31, 2024, we recognized an impairment charge for 
+information technology systems related to the HEYDUDE integration of $17.4 
+million to prepaid assets and $0.8 million to intangible assets.
+
+(3) During the year ended December 31, 2023, we recognized an impairment of $9.3
+million for our former corporate headquarters in Broomfield, Colorado.
+
+(4) During the year ended December 31, 2024, we recognized an impairment of $5.5
+million for our former HEYDUDE Brand warehouses in Las Vegas, Nevada, and $0.4 
+million for our former Crocs Brand warehouse in Oudenbosch, the Netherlands.

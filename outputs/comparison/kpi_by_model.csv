@@ -1,0 +1,7 @@
+model,runs,kpi_recall_pct,kpi_precision_pct
+gemini-lite,8,70.9,54.2
+gemini-lite-sector,8,66.2,21.9
+dsflash,8,91.7,53.5
+dspro,8,80.8,56.5
+gpt,8,83.1,50.9
+sonnet,8,84.4,55.1

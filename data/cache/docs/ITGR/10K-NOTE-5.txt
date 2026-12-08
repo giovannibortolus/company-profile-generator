@@ -1,0 +1,11 @@
+INVENTORIES
+
+Inventories comprise the following (in thousands):
+
+ December 31,
+ 2025 2024
+ ─────────────────────────────────────────────────────────────────────────
+ Raw materials $ 94,131 $ 104,620
+ Work-in-process 143,467 126,810
+ Finished goods 16,141 15,696
+ Total $ 253,739 $ 247,126

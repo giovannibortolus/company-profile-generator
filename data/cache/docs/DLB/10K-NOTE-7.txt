@@ -1,0 +1,325 @@
+Leases
+
+As Lessee
+
+As a lessee, we enter into contracts to access and utilize office space, 
+including portions attributable to the noncontrolling interests in our 
+consolidated subsidiaries. We determine if a contract contains a lease based on 
+whether we have the right to obtain substantially all of the economic benefits 
+from the use of an identified asset and whether we have the right to direct the 
+use of an identified asset in exchange for consideration, which relates to an 
+asset which we do not own. Right-Of-Use ("ROU") assets represent our right to 
+use an underlying asset for the lease term and lease liabilities represent our 
+obligation to make lease payments arising from the lease. ROU assets are 
+recognized as the lease liability, adjusted for lease incentives received, 
+initial direct costs, and prepaid lease payments. Lease liabilities are 
+recognized at the present value of the future lease payments at the lease 
+commencement date. The interest rate used to determine the present value of the 
+future lease payments is our Incremental Borrowing Rate ("IBR"), because the 
+interest rate implicit in our leases is not readily determinable. The IBR is a 
+hypothetical rate based on our understanding of what our credit rating would be 
+and resulting interest we would pay to borrow an amount equal to the lease 
+payments in a similar economic environment over the lease term on a 
+collateralized basis. Lease payments may be fixed or variable, however, only 
+fixed payments are included in our lease liability calculation. Variable lease 
+payments are recognized in operating expenses in the period in which the 
+obligation for those payments is incurred.
+
+The lease term of operating leases vary from less than one year to 14 years. We 
+have leases that include one or more options to extend the lease term for up to 
+5 years as well as options to terminate the lease within one year. Our lease 
+terms may include options to extend or terminate the lease when it is reasonably
+certain that we will exercise such options.
+
+The components of lease expense were as follows (in thousands):
+
+ Fiscal Year Ended
+ September 25, September 26, 
+September 27,
+
+ 2026 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────
+ Lease cost
+ Operating lease cost $ 12,837 $13,075 
+$14,275
+ Variable lease cost 1,129 2,015 
+1,947
+ Total lease cost $ 13,966 $15,090 
+$16,222
+
+Supplemental cash flow information related to leases was as follows (in 
+thousands):
+
+ 
+ Fiscal Year Ended
+ 
+ September 25, September 26, 
+September 27,
+
+ 
+ 2026 2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+──────────────────────
+ Other information
+ Cash paid for amounts included in the measurement of operating lease 
+liabilities $ 13,330 $ 14,862 
+$ 15,602
+ Right-of-use assets obtained in exchange for operating lease obligations 
+18,213 4,731 21,087
+
+Supplemental balance sheet information related to leases was as follows:
+
+ September 25, September 26,
+
+ 2026 2025
+ Operating Leases
+ Weighted-average remaining lease term 6.5 years 4.8 years
+ Weighted-average discount rate 5.5% 6.0%
+
+The following table presents the maturity analysis of lease liabilities (in 
+thousands):
+
+ September 25, 2026
+ ──────────────────────────────────────────────────────────────────────────
+ Operating Leases
+ Fiscal 2027 $ 12,387
+ Fiscal 2028 11,012
+ Fiscal 2029 7,937
+ Fiscal 2030 4,439
+ Fiscal 2031 3,563
+ Thereafter 15,946
+ Total undiscounted lease payments 55,284
+ Less: imputed interest (9,489)
+ Total lease liabilities $ 45,795
+
+As Lessor
+
+As a lessor, we lease our Dolby Cinema product solution to exhibitors. The terms
+of these leases are typically 10 to 15 years. Lease components consist of fixed 
+payments and/or variable lease payments based on contracted percentages of 
+revenue. Generally, leases do not grant any right to the lessee to purchase the 
+underlying asset at the end of the lease term. Dolby Cinema lease arrangements 
+have options to extend the lease term at expiration by increments ranging from 1
+to 5 years.
+
+Assets provided under an operating lease are carried at cost within property, 
+plant, and equipment, net on the consolidated balance sheets, and depreciated 
+over the useful life of the asset using the straight-line method. Fixed 
+operating lease payments are recognized on a straight-line basis over the lease 
+term to revenue. Variable lease payments received under our Dolby Cinema 
+operating leases are computed as shares of lessees' box office revenue and 
+recognized to revenue in the period that box office sales occur. Lease incentive
+payments we make to lessees are amortized as a reduction in revenue over the 
+lease term. The components of lease income were as follows (in thousands):
+
+ Fiscal Year Ended
+ September 25, 
+September 26, September 27,
+
+ 2026 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────────────────────────────────────────
+ Operating Lease Income
+ Variable operating lease income $ 47,765 $ 
+36,828 $ 31,794
+ Fixed operating lease income 4,042 
+4,294 3,570
+
+If a lease is classified as a sales-type lease, the carrying amount of the asset
+is derecognized from property, plant, and equipment, net, and a net investment 
+in the lease is recorded. The net investment in the lease is measured at 
+commencement date as the sum of the lease receivable and the estimated residual 
+value of the equipment. The unguaranteed residual value of the equipment is 
+determined as the estimated carrying value of the asset at the end of the lease 
+term had the asset been depreciated on a straight-line basis. The unguaranteed 
+residual value of sales-type leases was $0.5 million and $0.5 million as of 
+September 25, 2026 and September 26, 2025, respectively. Selling profit or loss 
+arising from a sales-type lease is recorded at lease commencement and presented 
+on a gross basis. Over the term of the lease, we recognize interest income on 
+the net investment in the lease, and variable lease payments, which are not 
+included in the net investment in the lease. The variable lease payments are not
+material.
+
+The following table presents the maturity analysis of fixed lease payments due 
+to Dolby (in thousands):
+
+ September 25, 2026
+ Operating Leases 
+Sales-Type Leases
+ Fiscal 2029 and thereafter — —
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────
+ Fiscal 2027 $ $ 
+220
+ Fiscal 2028 — 220
+ Total undiscounted cash flows $ 440
+ Less: Carrying value of lease receivables —
+ Difference $ 
+440
+
+Leases
+
+As Lessee
+
+As a lessee, we enter into contracts to access and utilize office space, 
+including portions attributable to the noncontrolling interests in our 
+consolidated subsidiaries. We determine if a contract contains a lease based on 
+whether we have the right to obtain substantially all of the economic benefits 
+from the use of an identified asset and whether we have the right to direct the 
+use of an identified asset in exchange for consideration, which relates to an 
+asset which we do not own. Right-Of-Use ("ROU") assets represent our right to 
+use an underlying asset for the lease term and lease liabilities represent our 
+obligation to make lease payments arising from the lease. ROU assets are 
+recognized as the lease liability, adjusted for lease incentives received, 
+initial direct costs, and prepaid lease payments. Lease liabilities are 
+recognized at the present value of the future lease payments at the lease 
+commencement date. The interest rate used to determine the present value of the 
+future lease payments is our Incremental Borrowing Rate ("IBR"), because the 
+interest rate implicit in our leases is not readily determinable. The IBR is a 
+hypothetical rate based on our understanding of what our credit rating would be 
+and resulting interest we would pay to borrow an amount equal to the lease 
+payments in a similar economic environment over the lease term on a 
+collateralized basis. Lease payments may be fixed or variable, however, only 
+fixed payments are included in our lease liability calculation. Variable lease 
+payments are recognized in operating expenses in the period in which the 
+obligation for those payments is incurred.
+
+The lease term of operating leases vary from less than one year to 14 years. We 
+have leases that include one or more options to extend the lease term for up to 
+5 years as well as options to terminate the lease within one year. Our lease 
+terms may include options to extend or terminate the lease when it is reasonably
+certain that we will exercise such options.
+
+The components of lease expense were as follows (in thousands):
+
+ Fiscal Year Ended
+ September 25, September 26, 
+September 27,
+
+ 2026 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────
+ Lease cost
+ Operating lease cost $ 12,837 $13,075 
+$14,275
+ Variable lease cost 1,129 2,015 
+1,947
+ Total lease cost $ 13,966 $15,090 
+$16,222
+
+Supplemental cash flow information related to leases was as follows (in 
+thousands):
+
+ 
+ Fiscal Year Ended
+ 
+ September 25, September 26, 
+September 27,
+
+ 
+ 2026 2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+──────────────────────
+ Other information
+ Cash paid for amounts included in the measurement of operating lease 
+liabilities $ 13,330 $ 14,862 
+$ 15,602
+ Right-of-use assets obtained in exchange for operating lease obligations 
+18,213 4,731 21,087
+
+Supplemental balance sheet information related to leases was as follows:
+
+ September 25, September 26,
+
+ 2026 2025
+ Operating Leases
+ Weighted-average remaining lease term 6.5 years 4.8 years
+ Weighted-average discount rate 5.5% 6.0%
+
+The following table presents the maturity analysis of lease liabilities (in 
+thousands):
+
+ September 25, 2026
+ ──────────────────────────────────────────────────────────────────────────
+ Operating Leases
+ Fiscal 2027 $ 12,387
+ Fiscal 2028 11,012
+ Fiscal 2029 7,937
+ Fiscal 2030 4,439
+ Fiscal 2031 3,563
+ Thereafter 15,946
+ Total undiscounted lease payments 55,284
+ Less: imputed interest (9,489)
+ Total lease liabilities $ 45,795
+
+As Lessor
+
+As a lessor, we lease our Dolby Cinema product solution to exhibitors. The terms
+of these leases are typically 10 to 15 years. Lease components consist of fixed 
+payments and/or variable lease payments based on contracted percentages of 
+revenue. Generally, leases do not grant any right to the lessee to purchase the 
+underlying asset at the end of the lease term. Dolby Cinema lease arrangements 
+have options to extend the lease term at expiration by increments ranging from 1
+to 5 years.
+
+Assets provided under an operating lease are carried at cost within property, 
+plant, and equipment, net on the consolidated balance sheets, and depreciated 
+over the useful life of the asset using the straight-line method. Fixed 
+operating lease payments are recognized on a straight-line basis over the lease 
+term to revenue. Variable lease payments received under our Dolby Cinema 
+operating leases are computed as shares of lessees' box office revenue and 
+recognized to revenue in the period that box office sales occur. Lease incentive
+payments we make to lessees are amortized as a reduction in revenue over the 
+lease term. The components of lease income were as follows (in thousands):
+
+ Fiscal Year Ended
+ September 25, 
+September 26, September 27,
+
+ 2026 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────────────────────────────────────────
+ Operating Lease Income
+ Variable operating lease income $ 47,765 $ 
+36,828 $ 31,794
+ Fixed operating lease income 4,042 
+4,294 3,570
+
+If a lease is classified as a sales-type lease, the carrying amount of the asset
+is derecognized from property, plant, and equipment, net, and a net investment 
+in the lease is recorded. The net investment in the lease is measured at 
+commencement date as the sum of the lease receivable and the estimated residual 
+value of the equipment. The unguaranteed residual value of the equipment is 
+determined as the estimated carrying value of the asset at the end of the lease 
+term had the asset been depreciated on a straight-line basis. The unguaranteed 
+residual value of sales-type leases was $0.5 million and $0.5 million as of 
+September 25, 2026 and September 26, 2025, respectively. Selling profit or loss 
+arising from a sales-type lease is recorded at lease commencement and presented 
+on a gross basis. Over the term of the lease, we recognize interest income on 
+the net investment in the lease, and variable lease payments, which are not 
+included in the net investment in the lease. The variable lease payments are not
+material.
+
+The following table presents the maturity analysis of fixed lease payments due 
+to Dolby (in thousands):
+
+ September 25, 2026
+ Operating Leases 
+Sales-Type Leases
+ Fiscal 2029 and thereafter — —
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────
+ Fiscal 2027 $ $ 
+220
+ Fiscal 2028 — 220
+ Total undiscounted cash flows $ 440
+ Less: Carrying value of lease receivables —
+ Difference $ 
+440

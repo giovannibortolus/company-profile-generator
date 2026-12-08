@@ -1,0 +1,1365 @@
+{
+ "ticker": "YETI",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "YETI Holdings, Inc.",
+   "ticker": "YETI",
+   "sector": "Consumer Discretionary",
+   "one_liner": "Global designer, retailer, and distributor of premium outdoor coolers, drinkware, and equipment."
+  },
+  "fingerprint": {
+   "business_model": "Omni-channel premium branded consumer products via wholesale and direct-to-consumer channels.",
+   "revenue_model": "transactional",
+   "customer_type": "mixed",
+   "customer_scale": "thousands",
+   "major_customers": [],
+   "reportable_segments": 1,
+   "foreign_revenue_pct": 21.1,
+   "management_kpis": [
+    "Drinkware growth",
+    "International growth",
+    "Adjusted gross margin",
+    "Adjusted operating margin"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Acquired Helimix assets in Q3 2025 and Mystery Ranch in Feb 2024."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Founded in 2006, YETI designs, markets, and distributes premium outdoor products known for uncompromising quality and brand loyalty.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Headquartered in Austin, Texas, YETI is a global designer, retailer, and distributor of innovative outdoor products. From coolers and drinkware to bags and apparel, YETI products are built to meet the unique and varying needs of diverse outdoor pursuits, whether in the remote wilderness, at the beach, or anywhere life takes you."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Portfolio",
+       "text": "Offers Coolers & Equipment, Drinkware, and Other, anchored by rotomolded hard coolers and kitchen-grade stainless-steel drinkware.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our product portfolio consists of three categories: Coolers & Equipment; Drinkware; and Other. We have a history of consistently broadening our high-performance, premium-priced product portfolio to meet our expanding customer base and their evolving pursuits."
+       }
+      },
+      {
+       "lead": "Channels",
+       "text": "Operates via wholesale and direct-to-consumer channels, partnering with approximately 5,300 retail locations worldwide.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "As of January 3, 2026, we sold through a diverse base of approximately 5,300 retail partners worldwide. No single customer accounted for 10% or more of our gross sales in 2025."
+       }
+      },
+      {
+       "lead": "Geography",
+       "text": "United States net sales reached $1,474,141 thousand in FY2025, while international sales reached $394,353 thousand.",
+       "source": {
+        "doc_id": "10K-NOTE-3",
+        "quote": "United States $1,474,141 $1,490,468 $1,398,925\n International 394,353 339,405 259,788\n Total net sales $1,868,494 $1,829,873 $1,658,713"
+       }
+      },
+      {
+       "lead": "Sourcing",
+       "text": "Manages third-party manufacturing across China, Thailand, Vietnam, and other regions, owning proprietary tooling and product specifications.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We do not own or operate any manufacturing facilities. We match sourcing partnerships to deliver flexibility and scalability to support multiple product introductions and evolving channel strategies."
+       }
+      },
+      {
+       "lead": "M&A",
+       "text": "Expanded capabilities through bolt-on transactions, acquiring Mystery Ranch in February 2024 and Helimix shaker bottle assets in Q3 2025.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "On February 2, 2024, we completed the acquisition of all of the equity interests of Mystery Ranch, a designer and manufacturer of durable load-bearing backpacks, bags, and pack accessories."
+       }
+      },
+      {
+       "lead": "Liquidity",
+       "text": "Maintains a strong balance sheet with net cash position and an undrawn revolving credit facility.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "We continue to maintain strong liquidity with cash exceeding total debt, excluding finance leases and unamortized deferred financing fees, and an undrawn revolving credit facility of $300 million as of October 3, 2026."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operating metrics",
+   "subtitle": "FY2022-FY2026; USD in millions except per-share data",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "gross_margin"
+    },
+    {
+     "data": "ebitda"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "fcf"
+    },
+    {
+     "label": "Drinkware Net Sales",
+     "unit": "musd",
+     "values": {
+      "FY2023": "1023.0",
+      "FY2024": "1094.2",
+      "FY2025": "1085.8"
+     },
+     "source": {
+      "doc_id": "10K-NOTE-3",
+      "quote": "Drinkware $1,085,838 $1,094,165 $1,022,982"
+     }
+    },
+    {
+     "label": "Coolers & Equipment Net Sales",
+     "unit": "musd",
+     "values": {
+      "FY2023": "597.5",
+      "FY2024": "698.6",
+      "FY2025": "748.5"
+     },
+     "source": {
+      "doc_id": "10K-NOTE-3",
+      "quote": "Coolers & Equipment $748,523 $698,606 $597,511"
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "FY2026 Guidance EPS",
+     "value": "$2.90-2.95",
+     "sub": "16-18% growth",
+     "basis": "filing",
+     "why": "Updated full-year outlook per Q3 2026 earnings release",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Adjusted net income per diluted share between $2.90 and $2.95, representing growth of approximately 16% to 18%"
+     }
+    },
+    {
+     "label": "Q3 2026 Intl Growth",
+     "value": "+19%",
+     "sub": "to $119.1m",
+     "basis": "filing",
+     "why": "Strong momentum in Europe, Australia, and Asia",
+     "source": {
+      "doc_id": "ER",
+      "quote": "International sales increased 19% to $119.1 million, reflecting strong growth in Europe and Australia, as well as continued expansion in Japan."
+     }
+    },
+    {
+     "label": "Q3 2026 Wholesale",
+     "value": "+19%",
+     "sub": "to $237.3m",
+     "basis": "filing",
+     "why": "Robust performance across US, Europe, and Australia",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Wholesale channel sales increased 19% to $237.3 million, driven by robust performance across the US, Europe and Australia."
+     }
+    },
+    {
+     "label": "Share Repurchases",
+     "value": "$20.0m",
+     "sub": "in Q3 2026",
+     "basis": "filing",
+     "why": "Capital return under $500m authorization",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Pursuant to our existing $500 million share repurchase authorization, in the third quarter of 2026, we repurchased approximately 0.5 million shares for $20.0 million"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_product_or_channel",
+   "title": "Revenue mix by product category and channel",
+   "subtitle": "FY2025 net sales breakdown; USD in millions",
+   "rationale": "Illustrates YETI's balance across Drinkware, Coolers & Equipment, and omni-channel distribution.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "Net Sales by Product Category",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Drinkware",
+       "value": 58.1,
+       "raw_value": 1085.8
+      },
+      {
+       "label": "Coolers & Equipment",
+       "value": 40.1,
+       "raw_value": 748.5
+      },
+      {
+       "label": "Other",
+       "value": 1.8,
+       "raw_value": 34.1
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-3",
+      "quote": "Coolers & Equipment $748,523 $698,606 $597,511\n Drinkware 1,085,838 1,094,165 1,022,982\n Other 34,133 37,102 38,220"
+     }
+    },
+    {
+     "type": "bar100",
+     "title": "Net Sales by Distribution Channel",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Direct-to-Consumer",
+       "value": 60.4,
+       "raw_value": 1127.8
+      },
+      {
+       "label": "Wholesale",
+       "value": 39.6,
+       "raw_value": 740.7
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-3",
+      "quote": "Wholesale $740,703 $742,278 $661,000\n Direct-to-consumer 1,127,791 1,087,595 997,713"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Drinkware",
+       "text": "Drinkware net sales reached $1,085.8m in FY2025, driven by continuous innovation across bottles and tumblers.",
+       "source": {
+        "doc_id": "10K-NOTE-3",
+        "quote": "Drinkware $1,085,838 $1,094,165 $1,022,982"
+       }
+      },
+      {
+       "lead": "Channels",
+       "text": "Direct-to-consumer sales reached $1,127.8m while wholesale reached $740.7m in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-3",
+        "quote": "Wholesale $740,703 $742,278 $661,000\n Direct-to-consumer 1,127,791 1,087,595 997,713"
+       }
+      },
+      {
+       "lead": "Global Reach",
+       "text": "International sales grew across Europe, Australia, and Asia markets as part of the broader expansion strategy.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "International sales increased 19% to $119.1 million, reflecting strong growth in Europe and Australia, as well as continued expansion in Japan."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "ownership_management",
+   "title": "Governance and major shareholders",
+   "subtitle": "Proxy data as of March 2026",
+   "rationale": "Highlights institutional sponsorship and executive leadership team driving the growth strategy.",
+   "components": [
+    {
+     "type": "table",
+     "title": "Top Institutional Shareholders (Proxy / 13G)",
+     "columns": [
+      "Holder",
+      "Shares",
+      "Ownership %"
+     ],
+     "rows": [
+      [
+       "Vanguard Group",
+       "8,381,676",
+       "11.07%"
+      ],
+      [
+       "BlackRock, Inc.",
+       "7,572,836",
+       "10.00%"
+      ],
+      [
+       "Wellington Management Group LLP",
+       "5,386,954",
+       "7.12%"
+      ],
+      [
+       "Capital World Investors",
+       "4,233,516",
+       "5.59%"
+      ],
+      [
+       "Baillie Gifford & Co",
+       "3,945,196",
+       "5.21%"
+      ]
+     ],
+     "source": {
+      "doc_id": "PROXY",
+      "quote": "Vanguard Group(5) 8,381,676 11.07%"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "CEO Stake",
+       "text": "CEO Matthew J. Reintjes beneficially owns 905,469 shares of common stock.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Matthew J. Reintjes(9) 905,469 1.20%"
+       }
+      },
+      {
+       "lead": "Tariffs",
+       "text": "Subject to tariff risks; U.S. Supreme Court IEEPA decision in February 2026 created uncertainties around refund claims.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "On February 20, 2026, the U.S. Supreme Court invalidated tariffs imposed under the International Emergency Economic Power Act (the \u201cIEEPA Decision\u201d). There remains significant uncertainty regarding the implementation of the IEEPA Decision"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Term Loan A principal balance was $73.8m as of January 3, 2026, maturing June 22, 2028.",
+    "source": {
+     "doc_id": "10K-NOTE-9",
+     "quote": "Term Loan A, due 2028 $ 73,828 $ 78,047"
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 29,
+  "n_verified": 23,
+  "verified_share": 0.793,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "Founded in 2006, YETI designs, markets, and distributes premium outdoor products known for uncompromising quality and brand loyalty.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Portfolio Offers Coolers & Equipment, Drinkware, and Other, anchored by rotomolded hard coolers and kitchen-grade stainless-steel drinkware.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Channels Operates via wholesale and direct-to-consumer channels, partnering with approximately 5,300 retail locations worldwide.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Geography United States net sales reached $1,474,141 thousand in FY2025, while international sales reached $394,353 thousand.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Sourcing Manages third-party manufacturing across China, Thailand, Vietnam, and other regions, owning proprietary tooling and product specifications.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "M&A Expanded capabilities through bolt-on transactions, acquiring Mystery Ranch in February 2024 and Helimix shaker bottle assets in Q3 2025.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Liquidity Maintains a strong balance sheet with net cash position and an undrawn revolving credit facility.",
+    "verified": true
+   },
+   {
+    "where": "q2.row7.row1",
+    "text": "Drinkware Net Sales | 1023.0 | 1094.2 | 1085.8",
+    "verified": false
+   },
+   {
+    "where": "q2.row8.row1",
+    "text": "Coolers & Equipment Net Sales | 597.5 | 698.6 | 748.5",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "$2.90-2.95 16-18% growth",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "+19% to $119.1m",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "+19% to $237.3m",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "$20.0m in Q3 2026",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Drinkware: 58.1",
+    "verified": false
+   },
+   {
+    "where": "q3.c1",
+    "text": "Coolers & Equipment: 40.1",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Other: 1.8",
+    "verified": true
+   },
+   {
+    "where": "q3.c2",
+    "text": "Direct-to-Consumer: 60.4",
+    "verified": false
+   },
+   {
+    "where": "q3.c2",
+    "text": "Wholesale: 39.6",
+    "verified": true
+   },
+   {
+    "where": "q3.c3.b1",
+    "text": "Drinkware Drinkware net sales reached $1,085.8m in FY2025, driven by continuous innovation across bottles and tumblers.",
+    "verified": false
+   },
+   {
+    "where": "q3.c3.b2",
+    "text": "Channels Direct-to-consumer sales reached $1,127.8m while wholesale reached $740.7m in FY2025.",
+    "verified": false
+   },
+   {
+    "where": "q3.c3.b3",
+    "text": "Global Reach International sales grew across Europe, Australia, and Asia markets as part of the broader expansion strategy.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.row1",
+    "text": "Vanguard Group | 8,381,676 | 11.07%",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.row2",
+    "text": "BlackRock, Inc. | 7,572,836 | 10.00%",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.row3",
+    "text": "Wellington Management Group LLP | 5,386,954 | 7.12%",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.row4",
+    "text": "Capital World Investors | 4,233,516 | 5.59%",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.row5",
+    "text": "Baillie Gifford & Co | 3,945,196 | 5.21%",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b1",
+    "text": "CEO Stake CEO Matthew J. Reintjes beneficially owns 905,469 shares of common stock.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b2",
+    "text": "Tariffs Subject to tariff risks; U.S. Supreme Court IEEPA decision in February 2026 created uncertainties around refund claims.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "Term Loan A principal balance was $73.8m as of January 3, 2026, maturing June 22, 2028.",
+    "verified": false
+   }
+  ],
+  "problems": [
+   "q2.row7: quote not found in 10K-NOTE-3: 'Drinkware $1,085,838 $1,094,165 $1,022,982'",
+   "q2.row7.row1: number '1023.0' not found",
+   "q2.row7.row1: number '1094.2' not found",
+   "q2.row7.row1: number '1085.8' not found",
+   "q3.c1: value 1085.8 for 'Drinkware' not found in source or data",
+   "q3.c2: value 1127.8 for 'Direct-to-Consumer' not found in source or data",
+   "q3.c3.b1: quote not found in 10K-NOTE-3: 'Drinkware $1,085,838 $1,094,165 $1,022,982'",
+   "q3.c3.b1: number '$1,085.8m' not found in source or data",
+   "q3.c3.b2: number '$1,127.8m' not found in source or data",
+   "also.b1: number '22,' not found in source or data"
+  ],
+  "rule_violations": [],
+  "duplicates": [
+   {
+    "fact": "19%",
+    "places": [
+     "q2.tile2",
+     "q2.tile3"
+    ]
+   },
+   {
+    "fact": "$1,085.8m",
+    "places": [
+     "q3.c3.b1",
+     "q3 chart (same value)"
+    ]
+   },
+   {
+    "fact": "$1,127.8m",
+    "places": [
+     "q3.c3.b2",
+     "q3 chart (same value)"
+    ]
+   }
+  ],
+  "style": [
+   "q1.c1.b3: express amounts in $m or $bn (e.g. $2.99bn), not thousands or 7+ digit figures"
+  ]
+ },
+ "profile": {
+  "company": {
+   "name": "YETI Holdings, Inc.",
+   "ticker": "YETI",
+   "sector": "Consumer Discretionary",
+   "one_liner": "Global designer, retailer, and distributor of premium outdoor coolers, drinkware, and equipment."
+  },
+  "fingerprint": {
+   "business_model": "Omni-channel premium branded consumer products via wholesale and direct-to-consumer channels.",
+   "revenue_model": "transactional",
+   "customer_type": "mixed",
+   "customer_scale": "thousands",
+   "major_customers": [],
+   "reportable_segments": 1,
+   "foreign_revenue_pct": 21.1,
+   "management_kpis": [
+    "Drinkware growth",
+    "International growth",
+    "Adjusted gross margin",
+    "Adjusted operating margin"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Acquired Helimix assets in Q3 2025 and Mystery Ranch in Feb 2024."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Founded in 2006, YETI designs, markets, and distributes premium outdoor products known for uncompromising quality and brand loyalty.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Headquartered in Austin, Texas, YETI is a global designer, retailer, and distributor of innovative outdoor products. From coolers and drinkware to bags and apparel, YETI products are built to meet the unique and varying needs of diverse outdoor pursuits, whether in the remote wilderness, at the beach, or anywhere life takes you."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Portfolio",
+       "text": "Offers Coolers & Equipment, Drinkware, and Other, anchored by rotomolded hard coolers and kitchen-grade stainless-steel drinkware.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our product portfolio consists of three categories: Coolers & Equipment; Drinkware; and Other. We have a history of consistently broadening our high-performance, premium-priced product portfolio to meet our expanding customer base and their evolving pursuits."
+       }
+      },
+      {
+       "lead": "Channels",
+       "text": "Operates via wholesale and direct-to-consumer channels, partnering with approximately 5,300 retail locations worldwide.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "As of January 3, 2026, we sold through a diverse base of approximately 5,300 retail partners worldwide. No single customer accounted for 10% or more of our gross sales in 2025."
+       }
+      },
+      {
+       "lead": "Geography",
+       "text": "United States net sales reached $1,474,141 thousand in FY2025, while international sales reached $394,353 thousand.",
+       "source": {
+        "doc_id": "10K-NOTE-3",
+        "quote": "United States $1,474,141 $1,490,468 $1,398,925\n International 394,353 339,405 259,788\n Total net sales $1,868,494 $1,829,873 $1,658,713"
+       }
+      },
+      {
+       "lead": "Sourcing",
+       "text": "Manages third-party manufacturing across China, Thailand, Vietnam, and other regions, owning proprietary tooling and product specifications.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We do not own or operate any manufacturing facilities. We match sourcing partnerships to deliver flexibility and scalability to support multiple product introductions and evolving channel strategies."
+       }
+      },
+      {
+       "lead": "M&A",
+       "text": "Expanded capabilities through bolt-on transactions, acquiring Mystery Ranch in February 2024 and Helimix shaker bottle assets in Q3 2025.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "On February 2, 2024, we completed the acquisition of all of the equity interests of Mystery Ranch, a designer and manufacturer of durable load-bearing backpacks, bags, and pack accessories."
+       }
+      },
+      {
+       "lead": "Liquidity",
+       "text": "Maintains a strong balance sheet with net cash position and an undrawn revolving credit facility.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "We continue to maintain strong liquidity with cash exceeding total debt, excluding finance leases and unamortized deferred financing fees, and an undrawn revolving credit facility of $300 million as of October 3, 2026."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operating metrics",
+   "subtitle": "FY2022-FY2026; USD in millions except per-share data",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "gross_margin"
+    },
+    {
+     "data": "ebitda"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "fcf"
+    },
+    {
+     "label": "Coolers & Equipment Net Sales",
+     "unit": "musd",
+     "values": {
+      "FY2023": "597.5",
+      "FY2024": "698.6",
+      "FY2025": "748.5"
+     },
+     "source": {
+      "doc_id": "10K-NOTE-3",
+      "quote": "Coolers & Equipment $748,523 $698,606 $597,511"
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "FY2026 Guidance EPS",
+     "value": "$2.90-2.95",
+     "sub": "16-18% growth",
+     "basis": "filing",
+     "why": "Updated full-year outlook per Q3 2026 earnings release",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Adjusted net income per diluted share between $2.90 and $2.95, representing growth of approximately 16% to 18%"
+     }
+    },
+    {
+     "label": "Q3 2026 Intl Growth",
+     "value": "+19%",
+     "sub": "to $119.1m",
+     "basis": "filing",
+     "why": "Strong momentum in Europe, Australia, and Asia",
+     "source": {
+      "doc_id": "ER",
+      "quote": "International sales increased 19% to $119.1 million, reflecting strong growth in Europe and Australia, as well as continued expansion in Japan."
+     }
+    },
+    {
+     "label": "Q3 2026 Wholesale",
+     "value": "+19%",
+     "sub": "to $237.3m",
+     "basis": "filing",
+     "why": "Robust performance across US, Europe, and Australia",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Wholesale channel sales increased 19% to $237.3 million, driven by robust performance across the US, Europe and Australia."
+     }
+    },
+    {
+     "label": "Share Repurchases",
+     "value": "$20.0m",
+     "sub": "in Q3 2026",
+     "basis": "filing",
+     "why": "Capital return under $500m authorization",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Pursuant to our existing $500 million share repurchase authorization, in the third quarter of 2026, we repurchased approximately 0.5 million shares for $20.0 million"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_product_or_channel",
+   "title": "Revenue mix by product category and channel",
+   "subtitle": "FY2025 net sales breakdown; USD in millions",
+   "rationale": "Illustrates YETI's balance across Drinkware, Coolers & Equipment, and omni-channel distribution.",
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Global Reach",
+       "text": "International sales grew across Europe, Australia, and Asia markets as part of the broader expansion strategy.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "International sales increased 19% to $119.1 million, reflecting strong growth in Europe and Australia, as well as continued expansion in Japan."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "ownership_management",
+   "title": "Governance and major shareholders",
+   "subtitle": "Proxy data as of March 2026",
+   "rationale": "Highlights institutional sponsorship and executive leadership team driving the growth strategy.",
+   "components": [
+    {
+     "type": "table",
+     "title": "Top Institutional Shareholders (Proxy / 13G)",
+     "columns": [
+      "Holder",
+      "Shares",
+      "Ownership %"
+     ],
+     "rows": [
+      [
+       "Vanguard Group",
+       "8,381,676",
+       "11.07%"
+      ],
+      [
+       "BlackRock, Inc.",
+       "7,572,836",
+       "10.00%"
+      ],
+      [
+       "Wellington Management Group LLP",
+       "5,386,954",
+       "7.12%"
+      ],
+      [
+       "Capital World Investors",
+       "4,233,516",
+       "5.59%"
+      ],
+      [
+       "Baillie Gifford & Co",
+       "3,945,196",
+       "5.21%"
+      ]
+     ],
+     "source": {
+      "doc_id": "PROXY",
+      "quote": "Vanguard Group(5) 8,381,676 11.07%"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "CEO Stake",
+       "text": "CEO Matthew J. Reintjes beneficially owns 905,469 shares of common stock.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "Matthew J. Reintjes(9) 905,469 1.20%"
+       }
+      },
+      {
+       "lead": "Tariffs",
+       "text": "Subject to tariff risks; U.S. Supreme Court IEEPA decision in February 2026 created uncertainties around refund claims.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "On February 20, 2026, the U.S. Supreme Court invalidated tariffs imposed under the International Emergency Economic Power Act (the \u201cIEEPA Decision\u201d). There remains significant uncertainty regarding the implementation of the IEEPA Decision"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": []
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-06",
+  "history": [
+   {
+    "fiscal_year": "FY2022",
+    "period_end": "2022-12-31",
+    "revenue_musd": 1595.2,
+    "ebitda_musd": 166.2,
+    "gross_profit_musd": 763.4,
+    "net_income_musd": 89.7,
+    "fcf_musd": 55.0,
+    "net_debt_musd": -122.2,
+    "revenue_growth_pct": 46.1,
+    "gross_margin_pct": 47.9,
+    "ebitda_margin_pct": 10.4,
+    "fcf_margin_pct": 3.4,
+    "operating_income_musd": 126.4,
+    "cfo_musd": 100.9,
+    "capex_musd": 45.9,
+    "capex_pct_revenue": 2.9,
+    "dividends_musd": 0.0,
+    "buybacks_musd": 100.0,
+    "shareholder_returns_musd": 100.0,
+    "r_and_d_musd": 15.4,
+    "r_and_d_pct_revenue": 1.0,
+    "net_debt_to_ebitda_x": -0.74
+   },
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-12-30",
+    "revenue_musd": 1658.7,
+    "ebitda_musd": 271.9,
+    "gross_profit_musd": 943.2,
+    "net_income_musd": 169.9,
+    "fcf_musd": 235.3,
+    "net_debt_musd": -352.5,
+    "revenue_growth_pct": 4.0,
+    "gross_margin_pct": 56.9,
+    "ebitda_margin_pct": 16.4,
+    "fcf_margin_pct": 14.2,
+    "operating_income_musd": 225.5,
+    "cfo_musd": 285.9,
+    "capex_musd": 50.7,
+    "capex_pct_revenue": 3.1,
+    "dividends_musd": null,
+    "buybacks_musd": 0.0,
+    "shareholder_returns_musd": 0.0,
+    "r_and_d_musd": 15.5,
+    "r_and_d_pct_revenue": 0.9,
+    "net_debt_to_ebitda_x": -1.3
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-12-28",
+    "revenue_musd": 1829.9,
+    "ebitda_musd": 293.5,
+    "gross_profit_musd": 1063.3,
+    "net_income_musd": 175.7,
+    "fcf_musd": 219.6,
+    "net_debt_musd": -276.5,
+    "revenue_growth_pct": 10.3,
+    "gross_margin_pct": 58.1,
+    "ebitda_margin_pct": 16.0,
+    "fcf_margin_pct": 12.0,
+    "operating_income_musd": 245.4,
+    "cfo_musd": 261.4,
+    "capex_musd": 41.8,
+    "capex_pct_revenue": 2.3,
+    "dividends_musd": null,
+    "buybacks_musd": 200.0,
+    "shareholder_returns_musd": 200.0,
+    "r_and_d_musd": 21.1,
+    "r_and_d_pct_revenue": 1.2,
+    "net_debt_to_ebitda_x": -0.94
+   },
+   {
+    "fiscal_year": "FY2026",
+    "period_end": "2026-01-03",
+    "revenue_musd": 1868.5,
+    "ebitda_musd": 267.8,
+    "gross_profit_musd": 1072.7,
+    "net_income_musd": 165.4,
+    "fcf_musd": 212.1,
+    "net_debt_musd": -110.3,
+    "revenue_growth_pct": 2.1,
+    "gross_margin_pct": 57.4,
+    "ebitda_margin_pct": 14.3,
+    "fcf_margin_pct": 11.3,
+    "operating_income_musd": 213.6,
+    "cfo_musd": 254.7,
+    "capex_musd": 42.7,
+    "capex_pct_revenue": 2.3,
+    "dividends_musd": null,
+    "buybacks_musd": 297.8,
+    "shareholder_returns_musd": 297.8,
+    "r_and_d_musd": 25.2,
+    "r_and_d_pct_revenue": 1.3,
+    "net_debt_to_ebitda_x": -0.41
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 1980.4,
+    "growth_pct": 6.0,
+    "n_analysts": 17
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 2097.2,
+    "growth_pct": 5.9,
+    "n_analysts": 17
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": 5.4,
+   "latest_ebitda_margin_pct": 14.3,
+   "net_debt_to_ebitda_x": 0.59
+  },
+  "market": {
+   "name": "YETI Holdings, Inc.",
+   "market_cap_musd": 2692.5,
+   "enterprise_value_musd": 2843.0,
+   "ev_to_ebitda_x": 11.239,
+   "ev_to_revenue_x": 1.452,
+   "trailing_pe_x": 15.424999,
+   "employees": 1390,
+   "hq": "Austin, TX, United States",
+   "sector": "Consumer Cyclical",
+   "industry": "Leisure",
+   "website": "https://www.yeti.com",
+   "pct_held_insiders": 0.0066799996,
+   "pct_held_institutions": 1.2629
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-06",
+  "officers": [
+   {
+    "name": "Mr. Matthew J. Reintjes",
+    "title": "President, CEO & Chairman",
+    "age": 50,
+    "yearBorn": 1975
+   },
+   {
+    "name": "Mr. Martin H. Duff IV",
+    "title": "Senior VP, Chief Supply Chain & Operations Officer",
+    "age": 49,
+    "yearBorn": 1976
+   },
+   {
+    "name": "Mr. Bryan C. Barksdale J.D.",
+    "title": "Senior VP, Chief Legal Officer & Secretary",
+    "age": 54,
+    "yearBorn": 1971
+   },
+   {
+    "name": "Mr. Scott C. Bomar",
+    "title": "CFO, Senior VP & Treasurer",
+    "age": 53,
+    "yearBorn": 1972
+   },
+   {
+    "name": "Mr. Arvind  Bhatia C.F.A.",
+    "title": "Vice President of Investor Relations",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Corrine  Doran",
+    "title": "Vice President of Corporate Development",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Bill  Neff",
+    "title": "Head of Marketing",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Evonne  Delaney",
+    "title": "Chief Human Resources Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Layne  Rigney",
+    "title": "Head of Soft Goods",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Hannah  Mara",
+    "title": "Head of Product - Home & Hydration",
+    "age": null,
+    "yearBorn": null
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.098900005,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "FMR, LLC",
+    "pct_held": 0.080699995,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Wellington Management Group, LLP",
+    "pct_held": 0.0582,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Reinhart Partners, LLC",
+    "pct_held": 0.0535,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.049099997,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.044899996,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "American Century Companies Inc",
+    "pct_held": 0.044099998,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "BAILLIE GIFFORD & CO",
+    "pct_held": 0.040900003,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Quantinno Capital Management, LP",
+    "pct_held": 0.0339,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0324,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.0066799996,
+  "pct_held_institutions": 1.2629,
+  "business_summary": "YETI Holdings, Inc. designs, retails, and distributes outdoor products under the YETI brand name in the United States, Canada, Australia, New Zealand, Europe, and Japan. It offers hard coolers, including the YETI Tundra, YETI Roadie, YETI V Series hard coolers, YETI TANK ice bucket, and YETI Silo 6G water cooler, as well as related accessories comprising locks, dry baskets, beverage holders, and dividers. The company also provides soft cooler bags, such as under the Hopper collection and Daytrip collection; duffel bags, backpacks, luggage, and packing cubes comprising the Panga collection, Crossroads collection, Camino Caryall, SideKick Dry gear case, Cayo collection, and Ranchero collection; cargo and storage solutions that include the LoadOut GoBox, LoadOut bucket, and LoadOut swivel seat names; and outdoor living products, which consist of Trailhead camp chair, Lowlands blanket, Boomer dog bowls, Hondo beach chair, can crusher, and the YETI Fire Pit. In addition, it offers bottles and jugs under the Rambler, Yonder, and Silo collections; cups, mugs, and tumblers under the Rambler collection; Rambler products, including tableware, coffeeware, barware, and containers, as well as insulated bowls and food jars, ceramic-lined mugs and stackable cups, French presses, pitchers, wine chillers, wine tumblers, the beverage bucket, colsters, and cocktail shakers; and cookware. Further, the company provides apparel, such as hats, shirts, and sweatshirts, as well as ice substitutes and other YETI branded products. It sells its products through its direct-to-consumer channel, including websites, corporate sales programs, and retail stores, as well as through its wholesale channel. YETI Holdings, Inc. was founded in 2006 and is headquartered in Austin, Texas."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-1": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 1 - ORGANIZATION AND SIGNIFICANT ACCOUNTING POLICIES"
+  },
+  "10K-NOTE-2": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 2 - ACQUISITIONS"
+  },
+  "10K-NOTE-3": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 3 - REVENUE"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 4 - PREPAID EXPENSES AND OTHER CURRENT ASSETS"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 5 - PROPERTY AND EQUIPMENT"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 6 - LEASES"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 7 - INTANGIBLE ASSETS"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 8 - ACCRUED EXPENSES AND OTHER CURRENT LIABILITIES"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 9 - LONG-TERM DEBT"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 10 - STOCK-BASED COMPENSATION"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 11 - STOCKHOLDERS' EQUITY"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 12 - COMMITMENTS AND CONTINGENCIES"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 13 - INCOME TAXES"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 14 - EARNINGS PER SHARE"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 15 - SEGMENT INFORMATION"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-11-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000043/yeti-20261112.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2026-03-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000114036126011375/edge20057452x1_def14a.htm",
+   "title": "Proxy statement (DEF 14A)"
+  }
+ },
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Mystery Ranch acquisition date purchase price"
+   },
+   "result_chars": 948
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Helimix Butter Pat acquisition"
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Helimix Butter Pat"
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Helimix"
+   },
+   "result_chars": 9045
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 22,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b2: number '5,300' not found in source or data\n- q1.c1.b3: number '79%' not found in source or data\n- q1.c1.b3: number '$1,474m' not found in source or data\n- q1.c1.b6: number '$38.0m' not found in source or data\n- q1.c1.b7: number '$110.3m' not found in source or data\n- q1.c1.b7: number '$300m' not found in source or data\n- q2.row7: quote not found in 10K-NOTE-3: 'Drinkware $1,085,838 $1,094,165 $1,022,982'\n- q2.row7.row1: number '967.5' not found\n- q2.row7.row1: number '1023.0' not found\n- q2.row7.row1: number '1094.2' not found\n- q2.row7.row1: number '1085.8' not found\n- q2.tile4: number '$150m' not found in source or data\n- q3.c1: value 1085.8 for 'Drinkware' not found in source or data\n- q3.c2: value 1127.8 for 'Direct-to-Consumer' not found in source or data\n- q3.c3.b1: quote not found in 10K-NOTE-3: 'Drinkware $1,085,838 $1,094,165 $1,022,982'\n- q3.c3.b1: number '$1,085.8m' not found in source or data\n- q3.c3.b2: number '60%' not found in source or data\n- q4.c1: quote not found in PROXY: 'Vanguard Group 8,381,676 11.07%\n BlackRock, Inc. 7,572,836 10.00%\n Wellington Ma'\n- q4.c2.b1: quote not found in PROXY: 'Matthew J. Reintjes 905,469 1.20%'\n- also.b1: number '22,' not found in source or data\n- also.b1: number '1.75%' not found in source or data\n- also.b1: number '2.50%' not found in source or data\n- DUPLICATE: '60%' appears in q1.c1.b2, q3.c3.b2; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '$300m' appears in q1.c1.b7, q2.tile3; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '$1,085.8m' appears in q3.c3.b1, q3 chart (same value); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q1.c1.b1: 22 words (max 20); tighten it\n- STYLE: q1.c1.b2: 27 words (max 20); tighten it\n- STYLE: q1.c1.b3: 25 words (max 20); tighten it\n- STYLE: q1.c1.b4: 24 words (max 20); tighten it\n- STYLE: q1.c1.b5: 24 words (max 20); tighten it\n- STYLE: q1.c1.b6: 27 words (max 20); tighten it\n- STYLE: q1.c1.b7: 27 words (max 20); tighten it\n- STYLE: q3.c3.b1: 22 words (max 20); tighten it\n- STYLE: q4.c2.b1: 22 words (max 20); tighten it\n- STYLE: q4.c2.b2: 25 words (max 20); tighten it"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Vanguard Group 8,381,676"
+   },
+   "result_chars": 1031
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Drinkware 1,085,838 1,094,165"
+   },
+   "result_chars": 1465
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "repurchased approximately 0.5 million shares"
+   },
+   "result_chars": 2101
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 14,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b3: number '$1,474.1m' not found in source or data\n- q2.row7: quote not found in 10K-NOTE-3: 'Drinkware $1,085,838 $1,094,165 $1,022,982'\n- q2.row7.row1: number '1023.0' not found\n- q2.row7.row1: number '1094.2' not found\n- q2.row7.row1: number '1085.8' not found\n- q3.c1: value 1085.8 for 'Drinkware' not found in source or data\n- q3.c2: value 1127.8 for 'Direct-to-Consumer' not found in source or data\n- q3.c3.b1: quote not found in 10K-NOTE-3: 'Drinkware $1,085,838 $1,094,165 $1,022,982'\n- q3.c3.b1: number '$1,085.8m' not found in source or data\n- q3.c3.b2: number '$1,127.8m' not found in source or data\n- q4.c1: quote not found in PROXY: 'Vanguard Group 8,381,676 11.07%\n BlackRock, Inc. 7,572,836 10.00%\n Wellington Ma'\n- q4.c2.b1: quote not found in PROXY: 'Matthew J. Reintjes 905,469 1.20%'\n- q4.c2.b1: number '905,469' not found in source or data\n- also.b1: number '22,' not found in source or data\n- DUPLICATE: '19%' appears in q2.tile2, q2.tile3; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '$1,085.8m' appears in q3.c3.b1, q3 chart (same value); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '$1,127.8m' appears in q3.c3.b2, q3 chart (same value); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q4.c2.b2: 22 words (max 20); tighten it"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Matthew J. Reintjes 905,469"
+   },
+   "result_chars": 1062
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Term Loan A, due 2028 73,828"
+   },
+   "result_chars": 1887
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 13,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q2.row7: quote not found in 10K-NOTE-3: 'Drinkware $1,085,838 $1,094,165 $1,022,982'\n- q2.row7.row1: number '1094.2' not found\n- q2.row7.row1: number '1085.8' not found\n- q2.row7.row1: number '1085.8' not found\n- q3.c1: value 1085.8 for 'Drinkware' not found in source or data\n- q3.c2: value 1127.8 for 'Direct-to-Consumer' not found in source or data\n- q3.c3.b1: quote not found in 10K-NOTE-3: 'Drinkware $1,085,838 $1,094,165 $1,022,982'\n- q3.c3.b1: number '$1,085,838' not found in source or data\n- q4.c1: quote not found in PROXY: 'Vanguard Group 8,381,676 11.07%\n BlackRock, Inc. 7,572,836 10.00%\n Wellington Ma'\n- q4.c2.b1: quote not found in PROXY: 'Matthew J. Reintjes 905,469 1.20%'\n- q4.c2.b1: number '905,469' not found in source or data\n- also.b1: number '$73,828' not found in source or data\n- also.b1: number '22,' not found in source or data\n- DUPLICATE: '19%' appears in q2.tile2, q2.tile3; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q1.c1.b3: express amounts in $m or $bn (e.g. $2.99bn), not thousands or 7+ digit figures\n- STYLE: q3.c3.b1: express amounts in $m or $bn (e.g. $2.99bn), not thousands or 7+ digit figures\n- STYLE: q3.c3.b2: express amounts in $m or $bn (e.g. $2.99bn), not thousands or 7+ digit figures"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Vanguard Group(5) 8,381,676"
+   },
+   "result_chars": 1031
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Term Loan A, due 2028 $ 73,828"
+   },
+   "result_chars": 1887
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 11,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q3 uses only 0% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 10,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 16,
+ "submissions": 5,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8890676910299004,
+   "natural_fill": 0.716
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9719165282392026,
+   "natural_fill": 0.972
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0,
+   "natural_fill": 0
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8325373754152824,
+   "natural_fill": 0.699
+  }
+ ],
+ "usage": {
+  "input_tokens": 512781,
+  "output_tokens": 17041,
+  "calls": 16,
+  "cached_calls": 0
+ },
+ "seconds": 100.2
+}

@@ -1,0 +1,430 @@
+DEBT
+
+Long-term debt comprises the following (in thousands):
+
+ December 31, 2025 
+December 31, 2024
+ Principal Amount 
+Discounts and Deferred Issuance Costs Net Carrying Amount 
+Principal Amount Discounts and Deferred Issuance Costs 
+Net Carrying Amount
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+───────────────────────────────────────────────────────────────────
+ Senior Secured Credit Facilities:
+ Revolving credit facilities $ — $
+— $ — $ 126,000 
+$ — $ 
+126,000
+ Term loan A 91,000 
+(221) 
+90,779 375,000 
+(1,302) 373,698
+ 2028 Convertible Notes 116,284 
+(1,542) 114,742 
+499,994 (9,539) 
+490,455
+ 2030 Convertible Notes 1,000,000 
+(20,342) 979,658 — 
+— —
+ Total $ 1,207,284 $
+(22,105) $ 1,185,179 $ 
+1,000,994 $ (10,841) $ 
+990,153
+ Current portion of long-term debt 
+— 
+(10,000)
+ Long-term debt 
+$ 1,185,179 
+$ 980,153
+
+In September 2021, the Company entered into a credit agreement (the “2021 Credit
+Agreement”), governing the Company’s senior secured credit facilities (the 
+“Senior Secured Credit Facilities”). As of December 31, 2025, the Senior Secured
+Credit Facilities consists of a revolving credit facility (the “Revolving Credit
+Facility”) and a “term A” loan (the “TLA Facility”). In February 2023, the 
+Company issued $500 million aggregate principal amount of 2.125% Convertible 
+Senior Notes due in 2028 (the “2028 Convertible Notes”). In March 2025, the 
+Company issued $1.0 billion aggregate principal amount of 1.875% Convertible 
+Senior Notes due in 2030 (the “2030 Convertible Notes”).
+
+Senior Secured Credit Facilities
+
+Revolving Credit Facility
+
+The Revolving Credit Facility matures on February 15, 2028. As of December 31, 
+2025, the Company had available borrowing capacity on the Revolving Credit 
+Facility of $794.7 million after giving effect to $5.3 million of outstanding 
+standby letters of credit. Borrowings under the Revolving Credit Facility bear 
+interest at a rate based on the secured overnight financing rate for the 
+applicable interest period plus an adjustment of 0.10% per annum, in relation to
+any loan in U.S. dollars, and the Euro Interbank Offered Rate, in relation to 
+any loan in Euros, plus a margin based on the Company’s Secured Net Leverage 
+Ratio (as defined in the 2021 Credit Agreement). In addition, the Company is 
+required to pay a quarterly commitment fee on the unused portion of the 
+Revolving Credit Facility, which ranges between 0.15% and 0.25%, depending on 
+the Company’s Secured Net Leverage Ratio. As of December 31, 2025, the 
+commitment fee on the unused portion of the Revolving Credit Facility was 0.15%.
+
+Term Loan Facilities
+
+The TLA Facility matures on February 15, 2028, and requires quarterly 
+installments. The quarterly principal installments under the TLA Facility 
+increase over the term of the loan. The interest rate terms for the TLA Facility
+are the same as those described above for the Revolving Credit Facility 
+borrowings in U.S. dollars. During 2025, the Company prepaid the required 
+quarterly principal installments under the TLA Facility through maturity. In 
+connection with the partial repayments of the TLA Facility, the Company incurred
+a $0.9 million loss on extinguishment of debt from the write-off of a portion of
+the remaining deferred debt issuance costs, which were expensed and included in 
+Interest expense during 2025. As of December 31, 2025, the interest rate on the 
+TLA Facility was 5.07%.
+
+Covenants
+
+The Senior Secured Credit Facilities agreement contains customary terms and 
+conditions, including representations and warranties and affirmative and 
+negative covenants, as well as financial covenants for the benefit of the 
+lenders under the Revolving Credit Facility and the TLA Facility, which require 
+that (i) the Company maintain a Total Net Leverage Ratio not to exceed 
+5.00:1.00, subject to increase in certain circumstances following qualified 
+acquisitions, but shall not exceed 5.50:1.00 and (ii) the Company maintain an 
+interest coverage ratio of at least 2.50:1.00. As of December 31, 2025, the 
+Company was in compliance with these financial covenants.
+
+(9.) DEBT (Continued)
+
+Contractual maturities under the Senior Secured Credit Facilities as of December
+31, 2025 are as follows (in thousands):
+
+ 2026 2027 2028
+ Future minimum principal payments $ $ $91,000
+ ──────────────────────────────────────────────────────────────────────
+
+2030 Convertible Notes Issuance and 2028 Convertible Notes Exchange Transactions
+
+On March 18, 2025, the Company issued $1.0 billion in aggregate principal amount
+of 2030 Convertible Notes due 2030 that bear interest at a fixed rate of 1.875% 
+per annum by private placement to qualified institutional buyers pursuant to 
+Rule 144A under the Securities Act of 1933, as amended (the “Securities Act”), 
+which included the exercise in full of the initial purchasers’ option to 
+purchase up to an additional $125.0 million principal amount of the 2030 
+Convertible Notes. The 2030 Convertible Notes were issued pursuant to an 
+indenture dated as of March 18, 2025, by and between the Company and Wilmington 
+Trust, National Association, as trustee (the “2030 Convertible Notes 
+Indenture”). The 2030 Convertible Notes are senior unsecured obligations of the 
+Company. The Company used a portion of the proceeds from the issuance of the 
+2030 Convertible Notes to exchange $383.7 million in aggregate principal amount 
+of the 2028 Convertible Notes in privately-negotiated transactions for an 
+aggregate cash exchange consideration of $384.4 million in cash and 1,553,806 
+shares of Common Stock (the “Note Exchange Transactions”).
+
+The Company determined that the exchange of the 2028 Convertible Notes in the 
+Note Exchange Transactions met the criteria to be accounted as an induced 
+conversion in accordance with Accounting Standards Codification 470-20, Debt 
+with Conversion and Other Options (ASC 470-20). As a result of the induced 
+conversion, the Company recorded $46.7 million in induced conversion expense 
+within Other loss, net in the Consolidated Statements of Operations. The induced
+conversion expense represents the fair value of the consideration issued in the 
+Note Exchange Transactions upon conversion in excess of the fair value of the 
+securities issuable under the original terms of the 2028 Convertible Notes.
+
+Contemporaneously with the Note Exchange Transactions, the Company and the 
+financial institutions party to the 2028 Capped Calls agreed to terminate a 
+portion of the 2028 Capped Calls (as defined below) in a notional amount 
+corresponding to the amount of 2028 Convertible Notes exchanged in the Note 
+Exchange Transactions. In connection herewith, the Company received 436,963 
+shares of Common Stock, the fair value of the terminated portion of the 2028 
+Capped Calls, upon settlement. As these transactions met certain accounting 
+criteria, the partial redemption of the 2028 Capped Calls was recorded as an 
+adjustment to additional paid-in capital (see Capped Call Transactions below). 
+The terms of the remaining 2028 Capped Calls remain unchanged.
+
+2030 Convertible Notes
+
+The issuance of the 2030 Convertible Notes resulted in $976.1 million in net 
+proceeds to the Company after deducting initial purchasers’ discounts and 
+issuance costs.
+
+The 2030 Convertible Notes bear interest at a fixed rate of 1.875% per annum, 
+payable semiannually in arrears on March 15 and September 15 of each year, 
+beginning on September 15, 2025. The 2030 Convertible Notes will mature on March
+15, 2030, unless earlier repurchased, redeemed or converted in accordance with 
+their terms.
+
+Debt discount and issuance costs related to the 2030 Convertible Notes were 
+$23.9 million, including $22.5 million of discount and $1.4 million of new debt 
+issuance costs related to the 2030 Convertible Notes. The debt discount and 
+issuance costs are amortized as interest expense using the effective interest 
+method over the term of the 2030 Convertible Notes. The effective interest rate 
+of the 2030 Convertible Notes was 2.38% as of December 31, 2025.
+
+Holders of the 2030 Convertible Notes may convert all or a portion of their 2030
+Convertible Notes at their option prior to December 15, 2029, in multiples of 
+$1,000 principal amounts, only under the following circumstances:
+
+• during any calendar quarter commencing after the calendar quarter ended on 
+June 30, 2025 (and only during such calendar quarter), if the last reported sale
+price of the Common Stock for at least 20 trading days (whether or not 
+consecutive) during a period of 30 consecutive trading days ending on, and 
+including, the last trading day of the immediately preceding calendar quarter is
+greater than or equal to 150% of the conversion price on each applicable trading
+day;
+
+• during the five business day period after any ten consecutive trading day 
+period (the “Measurement Period”) in which the trading price (as defined in the 
+2030 Convertible Notes Indenture) per $1,000 principal amount of the 2030 
+Convertible Notes for each trading day of the Measurement Period was less than 
+98% of the product of the last reported sale price of the Common Stock and the 
+conversion rate in effect on each such trading day;
+
+• if the Company calls any or all of the 2030 Convertible Notes for redemption, 
+at any time prior to the close of business on the scheduled trading day 
+immediately preceding the redemption date; or
+
+• upon the occurrence of specified corporate events.
+
+(9.) DEBT (Continued)
+
+As of December 31, 2025, the conditions allowing holders of the 2030 Convertible
+Notes to convert had not been met and, therefore, the 2030 Convertible Notes are
+classified as a long-term liability on the Consolidated Balance Sheets at 
+December 31, 2025.
+
+On or after December 15, 2029, until the close of business on the second 
+scheduled trading day immediately preceding the maturity date, holders of the 
+2030 Convertible Notes may convert all or any portion of the 2030 Convertible 
+Notes at their option at the conversion rate then in effect, irrespective of 
+these conditions. The Company will settle conversions of the 2030 Convertible 
+Notes by paying cash up to the aggregate principal amount of the 2030 
+Convertible Notes to be converted and cash, shares of Common Stock or a 
+combination of cash and shares of Common Stock, at the Company’s election, in 
+respect of the remainder, if any, of the Company’s conversion obligation in 
+excess of the aggregate principal amount of the 2030 Convertible Notes being 
+converted. The conversion rate will initially be 6.6243 shares of Common Stock 
+per $1,000 principal amount of 2030 Convertible Notes (equivalent to an initial 
+conversion price of approximately $150.96 per share of Common Stock). The 
+conversion rate is subject to customary adjustments upon the occurrence of 
+certain events. If the Company undergoes a fundamental change (as defined in the
+2030 Convertible Notes Indenture), subject to certain conditions, holders may 
+require the Company to repurchase for cash all or any portion of their 2030 
+Convertible Notes, in principal amounts of $1,000 or a multiple thereof, at a 
+fundamental change repurchase price equal to 100% of the principal amount of the
+2030 Convertible Notes to be repurchased, plus accrued and unpaid interest, if 
+any, to, but excluding, the fundamental change repurchase date. In addition, 
+following certain corporate events or if the Company issues a notice of 
+redemption, it will, under certain circumstances, increase the conversion rate 
+for holders who elect to convert their 2030 Convertible Note in connection with 
+such corporate event or during the relevant redemption period.
+
+The Company may not redeem the 2030 Convertible Notes prior to March 20, 2028. 
+The Company may redeem for cash all or part of the 2030 Convertible Notes, at 
+its option, on or after March 20, 2028, if the last reported sale price of its 
+Common Stock has been at least 140% of the conversion price then in effect for 
+at least 20 trading days (whether or not consecutive) during any 30 consecutive 
+trading day period (including the last trading day of such period) ending on, 
+and including, the trading day immediately preceding the date on which the 
+Company provides notice of redemption at a redemption price equal to 100% of the
+principal amount of the 2030 Convertible Notes to be redeemed, plus accrued and 
+unpaid interest to, but excluding, the redemption date (as defined in the 2030 
+Convertible Notes Indenture).
+
+The 2030 Convertible Notes Indenture provides for customary events of default, 
+which include (subject in certain cases to grace and cure periods), among 
+others: nonpayment of principal or interest; failure by the Company to comply 
+with its conversion obligations upon exercise of a holder’s conversion right 
+under the 2030 Convertible Notes Indenture; breach of covenants or other 
+agreements in the 2030 Convertible Notes Indenture; defaults by the Company or 
+any significant subsidiary (as defined in the 2030 Convertible Notes Indenture) 
+with respect to other indebtedness in excess of a threshold amount; failure by 
+the Company or any significant subsidiary to pay final judgments in excess of a 
+threshold amount; and the occurrence of certain events of bankruptcy, insolvency
+or reorganization with respect to the Company or any significant subsidiary. 
+Generally, if an event of default occurs and is continuing under the 2030 
+Convertible Notes Indenture, either the trustee or the holders of at least 25% 
+in aggregate principal amount of the 2030 Convertible Notes then outstanding may
+declare the principal amount plus accrued and unpaid interest on the 2030 
+Convertible Notes to be immediately due and payable.
+
+2028 Convertible Notes
+
+In February 2023, the Company issued the 2028 Convertible Notes with an 
+aggregate principal amount of $500 million in a private offering, which 
+aggregate principal amount included the exercise in full of the initial 
+purchasers’ option to purchase up to an additional $65 million principal amount 
+of the 2028 Convertible Notes. The 2028 Convertible Notes were issued pursuant 
+to an indenture dated as of February 3, 2023, by and between the Company and 
+Wilmington Trust, National Association, as trustee. On March 18, 2025, in 
+connection with the issuance of the 2030 Convertible Notes, the Company used 
+part of the net proceeds therefrom to exchange $383.7 million in aggregate 
+principal amount of the 2028 Convertible Notes in privately-negotiated 
+transactions. Subsequent to exchange, the remaining aggregate principal amount 
+of the 2028 Convertible Notes was $116.3 million. For additional information, 
+refer to “2030 Convertible Notes Issuance and 2028 Convertible Notes Exchange 
+Transactions” above.
+
+(9.) DEBT (Continued)
+
+The 2028 Convertible Notes are senior unsecured obligations of the Company, 
+which bear interest at a fixed rate of 2.125% per annum, payable semiannually in
+arrears on February 15 and August 15 of each year. The 2028 Convertible Notes 
+will mature on February 15, 2028 unless repurchased, redeemed, or converted in 
+accordance with their terms prior to such date and do not contain financial 
+maintenance covenants. The 2028 Convertible Notes are convertible at an initial 
+conversion rate of 11.4681 shares of the Company’s common stock per $1,000 
+principal amount of the 2028 Convertible Notes, which is equivalent to an 
+initial conversion price of approximately $87.20 per share of common stock. The 
+conversion rate is subject to standard anti-dilutive adjustments and adjustments
+upon the occurrence of specified events.
+
+The Company may not redeem the 2028 Convertible Notes prior to February 20, 
+2026. The Company may redeem for cash all or any portion of the 2028 Convertible
+Notes, at its option, on or after February 20, 2026 and prior to February 15, 
+2028, if the last reported sale price of its common stock has been at least 130%
+of the conversion price then in effect for at least 20 trading days (whether or 
+not consecutive) during any 30 consecutive trading day period (including the 
+last trading day of such period) ending not more than two trading days 
+immediately preceding the date on which the Company provides notice of 
+redemption at a redemption price equal to 100% of the principal amount of the 
+2028 Convertible Notes to be redeemed, plus accrued and unpaid interest, if any,
+to, but excluding, the redemption date.
+
+Holders of the 2028 Convertible Notes may convert all or a portion of their 2028
+Convertible Notes at their option prior to November 15, 2027, in multiples of 
+$1,000 principal amounts, only under the following circumstances:
+
+• during any calendar quarter commencing after the calendar quarter ended on 
+March 31, 2023 (and only during such calendar quarter), if the last reported 
+sale price of the Company’s common stock for at least 20 trading days (whether 
+or not consecutive) during a period of 30 consecutive trading days ending on, 
+and including, the last trading day of the immediately preceding calendar 
+quarter is greater than or equal to 130% of the conversion price on each 
+applicable trading day;
+
+• during the five business day period after any ten consecutive trading day 
+period (the “Measurement Period”) in which the trading price (as defined in the 
+indenture governing the 2028 Convertible Notes) per $1,000 principal amount of 
+the 2028 Convertible Notes for each trading day of the Measurement Period was 
+less than 98% of the product of the last reported sale price of the Company’s 
+common stock and the conversion rate in effect on each such trading day;
+
+• if the Company calls any or all of the 2028 Convertible Notes for redemption, 
+at any time prior to the close of business on the second scheduled trading day 
+immediately preceding the redemption date; or
+
+• upon the occurrence of specified corporate events.
+
+As of December 31, 2025, the conditions allowing holders of the 2028 Convertible
+Notes to convert had not been met and, therefore, the 2030 Convertible Notes are
+classified as a long-term liability on the Consolidated Balance Sheets at 
+December 31, 2025.
+
+On or after November 15, 2027 until the close of business on the second 
+scheduled trading day immediately preceding the maturity date, holders may 
+convert all or any portion of their 2028 Convertible Notes, in multiples of 
+$1,000 principal amount, at the option of the holder regardless of the foregoing
+circumstances.
+
+Upon conversion, the 2028 Convertible Notes will be settled in cash up to the 
+aggregate principal amount of the 2028 Convertible Notes to be converted, and in
+cash, shares of the Company’s common stock or a combination thereof, at the 
+Company’s option, in respect of the remainder, if any, of the Company’s 
+conversion obligation in excess of the aggregate principal amount of the 2028 
+Convertible Notes being converted. If the Company undergoes a fundamental change
+(as defined in the indenture governing the 2028 Convertible Notes), subject to 
+certain conditions, holders may require the Company to repurchase for cash all 
+or any portion of their 2028 Convertible Notes, in principal amounts of $1,000 
+or a multiple thereof, at a fundamental change repurchase price equal to 100% of
+the principal amount of the 2028 Convertible Notes to be repurchased, plus 
+accrued and unpaid interest, if any, to, but excluding, the fundamental change 
+repurchase date. In addition, following certain corporate events or if the 
+Company issues a notice of redemption, the Company will, under certain 
+circumstances, increase the conversion rate for holders who elect to convert 
+their 2028 Convertible Note in connection with such corporate event or during 
+the relevant redemption period.
+
+The 2028 Convertible Notes are accounted for as a single liability measured at 
+amortized cost. The discount and issuance costs related to the 2028 Convertible 
+Notes are being amortized to interest expense over the contractual term of the 
+2028 Convertible Notes at an effective interest rate of 2.76%.
+
+(9.) DEBT (Continued)
+
+Capped Call Transactions
+
+Capped Calls
+
+In connection with the issuance of the 2028 Convertible Notes and 2030 
+Convertible Notes, the Company entered into privately negotiated capped calls 
+(the “2028 Capped Calls” and “2030 Capped Calls”) (collectively, the “Capped 
+Calls”) with certain financial institutions. The Capped Calls are expected 
+generally to reduce the potential dilution to the Common Stock upon any 
+conversion of the Convertible Notes and/or offset any cash payments the Company 
+is required to make in excess of the principal amount of converted Convertible 
+Notes, as the case may be, with such reduction and/or offset subject to a cap.
+
+The initial strike price and cap price of the 2030 Capped Calls is $150.96 per 
+share and $189.44 per share, respectively, of common stock, and are subject to 
+customary anti-dilution adjustments under the terms of the 2030 Capped Calls. 
+The initial strike price and cap price of the 2028 Capped Calls is $87.20 per 
+share and $108.59 per share, respectively, of common stock, and are subject to 
+customary anti-dilution adjustments under the terms of the 2028 Capped Calls.
+
+For accounting purposes, the Capped Calls are separate transactions, and not 
+integrated with the issuance of the Convertible Notes. As these transactions 
+meet certain accounting criteria, the Capped Calls are recorded in stockholders’
+equity and are not accounted for as derivatives. The Convertible Notes and the 
+Capped Calls will be integrated for tax purposes. The accounting impact of this 
+tax treatment results in the Capped Calls being deductible as original issue 
+discount for tax purposes over the term of the Convertible Notes, generating a 
+deferred tax asset which is recognized through equity. The cost to the Company 
+of the 2030 Capped Calls was $71.0 million, which was recorded, net of a 
+deferred tax asset of $17.9 million, as a reduction to additional paid-in 
+capital.
+
+As noted above, a portion of the 2028 Capped Calls were terminated in 
+conjunction with the Note Exchange Transactions. The fair value of the 
+terminated portion of the 2028 Capped Calls was $26.9 million, which was 
+recorded as an increase to additional paid-in capital. The Company also recorded
+income tax expense of $4.1 million and a corresponding reduction to the deferred
+tax asset associated with the terminated portion of the 2028 Capped Calls.
+
+Deferred Debt Issuance Costs and Discounts
+
+The change in deferred debt issuance costs related to the Company’s Revolving 
+Credit Facility during the year ended December 31, 2025 was as follows (in 
+thousands):
+
+ December 31, 2024 3,418
+ Amortization during the period (1,109)
+ December 31, 2025 $2,309
+
+The change in debt discount and deferred debt issuance costs related to the TLA 
+Facility and Convertible Notes during the year ended December 31, 2025 was as 
+follows (in thousands):
+
+ Def
+erred Debt Issuance Costs Debt Discount 
+Total
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+─────────────────
+ December 31, 2024 
+2,055 8,786 10,841
+ Financing costs incurred 
+1,386 22,500 23,886
+ Write-off of deferred debt issuance costs and unamortized discount(a) 
+(1,433) (6,308) (7,741)
+ Amortization during the period 
+(487) (4,394) 
+(4,881)
+ December 31, 2025 $ 
+1,521 $ 20,584 $ 22,105
+
+__________
+
+(a) Includes deferred debt issuance costs and unamortized discount of $0.5 
+million and $6.3 million, respectively, which were written off upon conversion 
+of the 2028 Convertible Notes and recognized, net of a deferred tax asset of 
+$1.7 million, as a reduction of additional paid-in capital.

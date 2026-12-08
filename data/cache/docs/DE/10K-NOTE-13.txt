@@ -1,0 +1,16 @@
+13. INVENTORIES
+
+A majority of inventories owned by us are valued at cost on the “last-in, 
+first-out” (LIFO) basis. If all inventories valued on a LIFO basis had been 
+valued on a “first-in, first-out” (FIFO) basis, the estimated inventories by 
+major classification would have been as follows at the end of 2025 and 2024:
+
+ 2025 2024
+ ───────────────────────────────────────────────────────────────────────────
+ Raw materials and supplies $ 3,402 $ 3,486
+ Work-in-process 956 930
+ Finished goods and parts 5,769 5,364
+ Total FIFO value 10,127 9,780
+ Excess of FIFO over LIFO 2,721 2,687
+ Inventories $ 7,406 $ 7,093
+ Percent valued on LIFO basis 53% 54%

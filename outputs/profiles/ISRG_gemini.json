@@ -1,0 +1,1064 @@
+{
+ "ticker": "ISRG",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "Intuitive Surgical, Inc.",
+   "ticker": "ISRG",
+   "sector": "Healthcare",
+   "one_liner": "Global technology leader in robotic-assisted surgery and minimally invasive care ecosystems."
+  },
+  "fingerprint": {
+   "business_model": "Robotic surgical systems, instruments, and recurring service ecosystem",
+   "revenue_model": "mixed",
+   "customer_type": "B2B",
+   "customer_scale": "thousands",
+   "major_customers": [],
+   "reportable_segments": 1,
+   "foreign_revenue_pct": 32.0,
+   "management_kpis": [
+    "da Vinci and Ion procedure volume growth",
+    "System placements and installed base",
+    "Non-GAAP gross profit margin"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": null
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Intuitive Surgical, Inc. is a global technology leader in minimally invasive care, pioneering robotic-assisted surgery through its comprehensive da Vinci and Ion ecosystems. The company provides a connected portfolio of surgical systems, instruments, accessories, learning, and services to hospitals worldwide.",
+   "description_source": {
+    "doc_id": "ER",
+    "quote": "Intuitive (the \u201cCompany\u201d) (Nasdaq: ISRG), a global technology leader in minimally invasive care and the pioneer of robotic-assisted surgery, today announced financial results for the quarter ended September 30, 2026."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Installed Base Scale:",
+       "text": "Grew da Vinci installed base to 12,094 systems as of September 30, 2026, up 12% year-over-year.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "The Company grew its da Vinci surgical system installed base to 12,094 systems as of September 30, 2026, an increase of 12% compared with 10,763 as of September 30, 2025."
+       }
+      },
+      {
+       "lead": "Fifth-Generation Platform:",
+       "text": "Accelerating phased commercial launch of da Vinci 5, reaching 315 placements in Q3 2026.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "The third quarter 2026 da Vinci surgical system placements included 315 da Vinci 5 systems, compared with 240 in the third quarter of 2025."
+       }
+      },
+      {
+       "lead": "Diagnostic Extension:",
+       "text": "Expanded Ion endoluminal system installed base to 1,152 systems as of September 30, 2026, a 21% increase.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "The Company grew its Ion endoluminal system installed base to 1,152 systems as of September 30, 2026, an increase of 21% compared with 954 as of September 30, 2025."
+       }
+      },
+      {
+       "lead": "Procedure Volume:",
+       "text": "Da Vinci procedures grew approximately 14% and Ion procedures grew approximately 31% in Q3 2026.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Da Vinci procedures grew approximately 14%, and Ion procedures grew approximately 31%."
+       }
+      },
+      {
+       "lead": "Recurring Revenue Stream:",
+       "text": "Instruments and accessories revenue reached $1.80 billion in Q3 2026, representing 59% of total revenue.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Third quarter 2026 instruments and accessories revenue increased by 18% to $1.80 billion, compared with $1.52 billion in the third quarter of 2025."
+       }
+      },
+      {
+       "lead": "Global Footprint:",
+       "text": "International markets accounted for 32% of total revenue in FY2025, operating through a single reportable segment.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "During the years ended December 31, 2025, 2024, and 2023, domestic revenue accounted for 68%, 67% and 66%, respectively, of total revenue, while revenue from the Company\u2019s OUS markets accounted for 32%, 33% and 34%, respectively, of total revenue. The Company manages the business activities on a consolidated basis and operates in one reportable segment."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "kpi_tiles": [
+    {
+     "label": "da Vinci Installed Base",
+     "value": "12,094",
+     "basis": "filing",
+     "why": "Measures core operating scale and recurring instrument pull-through potential.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "The Company grew its da Vinci surgical system installed base to 12,094 systems as of September 30, 2026, an increase of 12% compared with 10,763 as of September 30, 2025."
+     }
+    },
+    {
+     "label": "Q3 Procedure Growth",
+     "value": "15%",
+     "basis": "filing",
+     "why": "Reflects underlying clinical adoption across multi-port, single-port, and Ion platforms.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Worldwide procedures (da Vinci and Ion combined) grew approximately 15% compared with the third quarter of 2025."
+     }
+    },
+    {
+     "label": "Remaining Performance Oblig.",
+     "value": "$3.0bn",
+     "basis": "filing",
+     "why": "Represents future committed service revenue under system sale, lease, and service contracts.",
+     "source": {
+      "doc_id": "10K-NOTE-4",
+      "quote": "The transaction price allocated to the remaining performance obligations was $3.0 billion as of December 31, 2025."
+     }
+    },
+    {
+     "label": "Ion Installed Base",
+     "value": "1,152",
+     "basis": "filing",
+     "why": "Demonstrates successful category expansion into diagnostic bronchoscopy.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "The Company grew its Ion endoluminal system installed base to 1,152 systems as of September 30, 2026, an increase of 21% compared with 954 as of September 30, 2025."
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_product_or_channel",
+   "title": "Revenue Disaggregation and Leasing",
+   "subtitle": "FY2025; USD in millions",
+   "rationale": "Illustrates product mix and leasing structure breakdown across instruments, systems, and operating leases.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2025 Revenue Mix ($10,064.7m total)",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Instruments and accessories",
+       "value": 59.8,
+       "raw_value": 6018.9
+      },
+      {
+       "label": "Systems",
+       "value": 24.6,
+       "raw_value": 2473.7
+      },
+      {
+       "label": "Services",
+       "value": 15.6,
+       "raw_value": 1572.1
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-4",
+      "quote": "Total revenue $ 10,064.7 $ 8,352.1 $ 7,124.1"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Operating Lease Revenue:",
+       "text": "Operating lease revenue reached $874.3 million in FY2025, up from $654.2 million in FY2024.",
+       "source": {
+        "doc_id": "10K-NOTE-4",
+        "quote": "Operating lease revenue* $874.3 $654.2 $500.5"
+       }
+      },
+      {
+       "lead": "Variable Lease Revenue:",
+       "text": "Variable lease revenue related to usage-based arrangements was $530.9 million in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-4",
+        "quote": "Variable lease revenue related to usage-based arrangements included within operating lease revenue $530.9 $338.4 $216.5"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "custom",
+   "title": "Legal Settlements and Key Risks",
+   "subtitle": "Litigation and Operational Risk Factors",
+   "rationale": "Highlights the recent $450 million antitrust litigation settlement and critical operational watchouts.",
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Antitrust Charge:",
+       "text": "Recorded a $450 million pre-tax charge in Q3 2026 to settle antitrust litigation.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Third quarter 2026 GAAP net income attributable to Intuitive Surgical, Inc. included a pre-tax charge of $450 million in connection with the settlement of previously disclosed antitrust class action litigation."
+       }
+      },
+      {
+       "lead": "Deferred Revenue:",
+       "text": "Deferred revenue was $598.1 million as of December 31, 2025, primarily relating to service contracts.",
+       "source": {
+        "doc_id": "10K-NOTE-4",
+        "quote": "Deferred revenue $598.1 $522.9"
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Competition:",
+       "text": "Competitors' products or lack of procedure acceptance could reduce revenue and customers.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "OUR COMMERCIAL LANDSCAPE IS HIGHLY COMPETITIVE, AND CUSTOMERS MAY CHOOSE OUR COMPETITORS\u2019 PRODUCTS OR SERVICES OR MAY NOT ACCEPT ROBOTIC-ASSISTED MEDICAL PROCEDURES, WHICH COULD RESULT IN REDUCED REVENUE AND LOSS OF CUSTOMERS."
+       }
+      },
+      {
+       "lead": "Supply Chain:",
+       "text": "Sole-sourced suppliers may harm ability to meet product demand.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "OUR RELIANCE ON SOLE- AND SINGLE-SOURCED SUPPLIERS AND ABILITY TO PURCHASE AT ACCEPTABLE PRICES A SUFFICIENT SUPPLY OF MATERIALS COULD HARM OUR ABILITY TO MEET PRODUCT DEMAND IN A TIMELY MANNER OR WITHIN BUDGET."
+       }
+      },
+      {
+       "lead": "Defects:",
+       "text": "Product defects or performance problems may cause recalls and harm reputation.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "IF OUR PRODUCTS CONTAIN DEFECTS OR ENCOUNTER PERFORMANCE PROBLEMS, WE MAY HAVE TO RECALL OUR PRODUCTS AND OUR REPUTATION MAY SUFFER."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Intuitive repurchased 7.8 million shares of its common stock for $2.94 billion in the third quarter of 2026.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "The Company repurchased 7.8 million shares of its common stock for $2.94 billion in the third quarter of 2026."
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 19,
+  "n_verified": 19,
+  "verified_share": 1.0,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "Intuitive Surgical, Inc. is a global technology leader in minimally invasive care, pioneering robotic-assisted surgery through its comprehensive da Vinci and Ion ecosystems. The company provides a connected portfolio of surgical systems, instruments, accessories, learning, and services to hospitals worldwide.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Installed Base Scale: Grew da Vinci installed base to 12,094 systems as of September 30, 2026, up 12% year-over-year.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Fifth-Generation Platform: Accelerating phased commercial launch of da Vinci 5, reaching 315 placements in Q3 2026.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Diagnostic Extension: Expanded Ion endoluminal system installed base to 1,152 systems as of September 30, 2026, a 21% increase.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Procedure Volume: Da Vinci procedures grew approximately 14% and Ion procedures grew approximately 31% in Q3 2026.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "Recurring Revenue Stream: Instruments and accessories revenue reached $1.80 billion in Q3 2026, representing 59% of total revenue.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Global Footprint: International markets accounted for 32% of total revenue in FY2025, operating through a single reportable segment.",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "12,094",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "15%",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "$3.0bn",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "1,152",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Instruments and accessories: 59.8",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Systems: 24.6",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Services: 15.6",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b1",
+    "text": "Operating Lease Revenue: Operating lease revenue reached $874.3 million in FY2025, up from $654.2 million in FY2024.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b2",
+    "text": "Variable Lease Revenue: Variable lease revenue related to usage-based arrangements was $530.9 million in FY2025.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.b1",
+    "text": "Antitrust Charge: Recorded a $450 million pre-tax charge in Q3 2026 to settle antitrust litigation.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.b2",
+    "text": "Deferred Revenue: Deferred revenue was $598.1 million as of December 31, 2025, primarily relating to service contracts.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "Intuitive repurchased 7.8 million shares of its common stock for $2.94 billion in the third quarter of 2026.",
+    "verified": true
+   }
+  ],
+  "problems": [],
+  "rule_violations": [],
+  "duplicates": [],
+  "style": []
+ },
+ "profile": {
+  "company": {
+   "name": "Intuitive Surgical, Inc.",
+   "ticker": "ISRG",
+   "sector": "Healthcare",
+   "one_liner": "Global technology leader in robotic-assisted surgery and minimally invasive care ecosystems."
+  },
+  "fingerprint": {
+   "business_model": "Robotic surgical systems, instruments, and recurring service ecosystem",
+   "revenue_model": "mixed",
+   "customer_type": "B2B",
+   "customer_scale": "thousands",
+   "major_customers": [],
+   "reportable_segments": 1,
+   "foreign_revenue_pct": 32.0,
+   "management_kpis": [
+    "da Vinci and Ion procedure volume growth",
+    "System placements and installed base",
+    "Non-GAAP gross profit margin"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": null
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Intuitive Surgical, Inc. is a global technology leader in minimally invasive care, pioneering robotic-assisted surgery through its comprehensive da Vinci and Ion ecosystems. The company provides a connected portfolio of surgical systems, instruments, accessories, learning, and services to hospitals worldwide.",
+   "description_source": {
+    "doc_id": "ER",
+    "quote": "Intuitive (the \u201cCompany\u201d) (Nasdaq: ISRG), a global technology leader in minimally invasive care and the pioneer of robotic-assisted surgery, today announced financial results for the quarter ended September 30, 2026."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Installed Base Scale:",
+       "text": "Grew da Vinci installed base to 12,094 systems as of September 30, 2026, up 12% year-over-year.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "The Company grew its da Vinci surgical system installed base to 12,094 systems as of September 30, 2026, an increase of 12% compared with 10,763 as of September 30, 2025."
+       }
+      },
+      {
+       "lead": "Fifth-Generation Platform:",
+       "text": "Accelerating phased commercial launch of da Vinci 5, reaching 315 placements in Q3 2026.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "The third quarter 2026 da Vinci surgical system placements included 315 da Vinci 5 systems, compared with 240 in the third quarter of 2025."
+       }
+      },
+      {
+       "lead": "Diagnostic Extension:",
+       "text": "Expanded Ion endoluminal system installed base to 1,152 systems as of September 30, 2026, a 21% increase.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "The Company grew its Ion endoluminal system installed base to 1,152 systems as of September 30, 2026, an increase of 21% compared with 954 as of September 30, 2025."
+       }
+      },
+      {
+       "lead": "Procedure Volume:",
+       "text": "Da Vinci procedures grew approximately 14% and Ion procedures grew approximately 31% in Q3 2026.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Da Vinci procedures grew approximately 14%, and Ion procedures grew approximately 31%."
+       }
+      },
+      {
+       "lead": "Recurring Revenue Stream:",
+       "text": "Instruments and accessories revenue reached $1.80 billion in Q3 2026, representing 59% of total revenue.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Third quarter 2026 instruments and accessories revenue increased by 18% to $1.80 billion, compared with $1.52 billion in the third quarter of 2025."
+       }
+      },
+      {
+       "lead": "Global Footprint:",
+       "text": "International markets accounted for 32% of total revenue in FY2025, operating through a single reportable segment.",
+       "source": {
+        "doc_id": "10K-NOTE-12",
+        "quote": "During the years ended December 31, 2025, 2024, and 2023, domestic revenue accounted for 68%, 67% and 66%, respectively, of total revenue, while revenue from the Company\u2019s OUS markets accounted for 32%, 33% and 34%, respectively, of total revenue. The Company manages the business activities on a consolidated basis and operates in one reportable segment."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "kpi_tiles": [
+    {
+     "label": "da Vinci Installed Base",
+     "value": "12,094",
+     "basis": "filing",
+     "why": "Measures core operating scale and recurring instrument pull-through potential.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "The Company grew its da Vinci surgical system installed base to 12,094 systems as of September 30, 2026, an increase of 12% compared with 10,763 as of September 30, 2025."
+     }
+    },
+    {
+     "label": "Q3 Procedure Growth",
+     "value": "15%",
+     "basis": "filing",
+     "why": "Reflects underlying clinical adoption across multi-port, single-port, and Ion platforms.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Worldwide procedures (da Vinci and Ion combined) grew approximately 15% compared with the third quarter of 2025."
+     }
+    },
+    {
+     "label": "Remaining Performance Oblig.",
+     "value": "$3.0bn",
+     "basis": "filing",
+     "why": "Represents future committed service revenue under system sale, lease, and service contracts.",
+     "source": {
+      "doc_id": "10K-NOTE-4",
+      "quote": "The transaction price allocated to the remaining performance obligations was $3.0 billion as of December 31, 2025."
+     }
+    },
+    {
+     "label": "Ion Installed Base",
+     "value": "1,152",
+     "basis": "filing",
+     "why": "Demonstrates successful category expansion into diagnostic bronchoscopy.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "The Company grew its Ion endoluminal system installed base to 1,152 systems as of September 30, 2026, an increase of 21% compared with 954 as of September 30, 2025."
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_product_or_channel",
+   "title": "Revenue Disaggregation and Leasing",
+   "subtitle": "FY2025; USD in millions",
+   "rationale": "Illustrates product mix and leasing structure breakdown across instruments, systems, and operating leases.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2025 Revenue Mix ($10,064.7m total)",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Instruments and accessories",
+       "value": 59.8,
+       "raw_value": 6018.9
+      },
+      {
+       "label": "Systems",
+       "value": 24.6,
+       "raw_value": 2473.7
+      },
+      {
+       "label": "Services",
+       "value": 15.6,
+       "raw_value": 1572.1
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-4",
+      "quote": "Total revenue $ 10,064.7 $ 8,352.1 $ 7,124.1"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Operating Lease Revenue:",
+       "text": "Operating lease revenue reached $874.3 million in FY2025, up from $654.2 million in FY2024.",
+       "source": {
+        "doc_id": "10K-NOTE-4",
+        "quote": "Operating lease revenue* $874.3 $654.2 $500.5"
+       }
+      },
+      {
+       "lead": "Variable Lease Revenue:",
+       "text": "Variable lease revenue related to usage-based arrangements was $530.9 million in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-4",
+        "quote": "Variable lease revenue related to usage-based arrangements included within operating lease revenue $530.9 $338.4 $216.5"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "custom",
+   "title": "Legal Settlements and Key Risks",
+   "subtitle": "Litigation and Operational Risk Factors",
+   "rationale": "Highlights the recent $450 million antitrust litigation settlement and critical operational watchouts.",
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Antitrust Charge:",
+       "text": "Recorded a $450 million pre-tax charge in Q3 2026 to settle antitrust litigation.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Third quarter 2026 GAAP net income attributable to Intuitive Surgical, Inc. included a pre-tax charge of $450 million in connection with the settlement of previously disclosed antitrust class action litigation."
+       }
+      },
+      {
+       "lead": "Deferred Revenue:",
+       "text": "Deferred revenue was $598.1 million as of December 31, 2025, primarily relating to service contracts.",
+       "source": {
+        "doc_id": "10K-NOTE-4",
+        "quote": "Deferred revenue $598.1 $522.9"
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Competition:",
+       "text": "Competitors' products or lack of procedure acceptance could reduce revenue and customers.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "OUR COMMERCIAL LANDSCAPE IS HIGHLY COMPETITIVE, AND CUSTOMERS MAY CHOOSE OUR COMPETITORS\u2019 PRODUCTS OR SERVICES OR MAY NOT ACCEPT ROBOTIC-ASSISTED MEDICAL PROCEDURES, WHICH COULD RESULT IN REDUCED REVENUE AND LOSS OF CUSTOMERS."
+       }
+      },
+      {
+       "lead": "Supply Chain:",
+       "text": "Sole-sourced suppliers may harm ability to meet product demand.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "OUR RELIANCE ON SOLE- AND SINGLE-SOURCED SUPPLIERS AND ABILITY TO PURCHASE AT ACCEPTABLE PRICES A SUFFICIENT SUPPLY OF MATERIALS COULD HARM OUR ABILITY TO MEET PRODUCT DEMAND IN A TIMELY MANNER OR WITHIN BUDGET."
+       }
+      },
+      {
+       "lead": "Defects:",
+       "text": "Product defects or performance problems may cause recalls and harm reputation.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "IF OUR PRODUCTS CONTAIN DEFECTS OR ENCOUNTER PERFORMANCE PROBLEMS, WE MAY HAVE TO RECALL OUR PRODUCTS AND OUR REPUTATION MAY SUFFER."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Intuitive repurchased 7.8 million shares of its common stock for $2.94 billion in the third quarter of 2026.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "The Company repurchased 7.8 million shares of its common stock for $2.94 billion in the third quarter of 2026."
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-05",
+  "history": [
+   {
+    "fiscal_year": "FY2022",
+    "period_end": "2022-12-31",
+    "revenue_musd": 6222.2,
+    "ebitda_musd": 1903.1,
+    "gross_profit_musd": 4196.0,
+    "net_income_musd": 1322.3,
+    "fcf_musd": null,
+    "net_debt_musd": null,
+    "revenue_growth_pct": 9.0,
+    "gross_margin_pct": 67.4,
+    "ebitda_margin_pct": 30.6,
+    "fcf_margin_pct": null
+   },
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-12-31",
+    "revenue_musd": 7124.1,
+    "ebitda_musd": 2148.8,
+    "gross_profit_musd": 4729.5,
+    "net_income_musd": 1798.0,
+    "fcf_musd": null,
+    "net_debt_musd": null,
+    "revenue_growth_pct": 14.5,
+    "gross_margin_pct": 66.4,
+    "ebitda_margin_pct": 30.2,
+    "fcf_margin_pct": null
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-12-31",
+    "revenue_musd": 8352.1,
+    "ebitda_musd": 2787.9,
+    "gross_profit_musd": 5634.2,
+    "net_income_musd": 2322.6,
+    "fcf_musd": null,
+    "net_debt_musd": null,
+    "revenue_growth_pct": 17.2,
+    "gross_margin_pct": 67.5,
+    "ebitda_margin_pct": 33.4,
+    "fcf_margin_pct": null
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-12-31",
+    "revenue_musd": 10064.7,
+    "ebitda_musd": 3545.5,
+    "gross_profit_musd": 6642.3,
+    "net_income_musd": 2856.0,
+    "fcf_musd": null,
+    "net_debt_musd": null,
+    "revenue_growth_pct": 20.5,
+    "gross_margin_pct": 66.0,
+    "ebitda_margin_pct": 35.2,
+    "fcf_margin_pct": null
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 11927.9,
+    "growth_pct": 18.5,
+    "n_analysts": 32
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 13356.9,
+    "growth_pct": 12.0,
+    "n_analysts": 32
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": 17.4,
+   "latest_ebitda_margin_pct": 35.2,
+   "net_debt_to_ebitda_x": -0.9
+  },
+  "market": {
+   "name": "Intuitive Surgical, Inc.",
+   "market_cap_musd": 146155.4,
+   "enterprise_value_musd": 142244.5,
+   "ev_to_ebitda_x": 31.817,
+   "ev_to_revenue_x": 12.286,
+   "trailing_pe_x": 51.988907,
+   "employees": 17021,
+   "hq": "Sunnyvale, CA, United States",
+   "sector": "Healthcare",
+   "industry": "Medical Instruments & Supplies",
+   "website": "https://www.intuitive.com",
+   "pct_held_insiders": 0.0053399997,
+   "pct_held_institutions": 0.88683
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-05",
+  "officers": [
+   {
+    "name": "Dr. Gary S. Guthart Ph.D.",
+    "title": "Executive Chair",
+    "age": 59,
+    "yearBorn": 1966
+   },
+   {
+    "name": "Mr. David J. Rosa",
+    "title": "CEO & Director",
+    "age": 57,
+    "yearBorn": 1968
+   },
+   {
+    "name": "Mr. Jamie E. Samath",
+    "title": "Executive VP, CFO & Enterprise Technology Leader",
+    "age": 54,
+    "yearBorn": 1971
+   },
+   {
+    "name": "Mr. Henry L. Charlton",
+    "title": "Senior VP of Global Business Operations",
+    "age": 55,
+    "yearBorn": 1970
+   },
+   {
+    "name": "Mr. Gary H. Loeb J.D.",
+    "title": "Executive VP and Chief Legal & Compliance Officer",
+    "age": 55,
+    "yearBorn": 1970
+   },
+   {
+    "name": "Mr. Mark P. Brosius",
+    "title": "EVP, Chief Manufacturing & Supply Chain Officer",
+    "age": 58,
+    "yearBorn": 1967
+   },
+   {
+    "name": "Mr. Fredrik  Widman",
+    "title": "VP, Principal Accounting Officer & Corporate Controller",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Milind  Wagle",
+    "title": "Chief Information Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Daniel P. Connally C.F.A.",
+    "title": "VP & Head of Investor Relations",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Dr. Christopher R. Carlson Ph.D.",
+    "title": "Executive Vice President of Research, Corporate Development, Corporate Strategy & Intuitive Ventures",
+    "age": null,
+    "yearBorn": null
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.0853,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.066700004,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0467,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Invesco Ltd.",
+    "pct_held": 0.0347,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Price (T.Rowe) Associates Inc",
+    "pct_held": 0.0287,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Geode Capital Management, LLC",
+    "pct_held": 0.024600001,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Capital World Investors",
+    "pct_held": 0.024400001,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Morgan Stanley",
+    "pct_held": 0.0223,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.0215,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "NORGES BANK",
+    "pct_held": 0.0143,
+    "date_reported": "2026-06-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.0053399997,
+  "pct_held_institutions": 0.88683,
+  "business_summary": "Intuitive Surgical, Inc. develops, manufactures, and markets products that enable physicians and healthcare providers to enhance the quality of and access to minimally invasive care in the United States and internationally. It offers the da Vinci Surgical System that enables surgical procedures using a minimally invasive approach; and Ion endoluminal system, which extends its commercial offerings beyond surgery into diagnostic endoluminal procedures enabling minimally invasive biopsies in the lung. The company also provides a suite of stapling, energy, and core instrumentation for its multi-port da Vinci surgical systems; progressive learning pathways to support the use of its technology; infrastructure of customer service and support specialists, a complement of services to its customers, including installation, repair, maintenance, 24/7 technical support, and proactive system health monitoring; and integrated digital capabilities providing connected offerings, streamlining performance for hospitals with program-enhancing insights. It sells its products through direct sales organizations, such as capital and clinical sales teams. Intuitive Surgical, Inc. was incorporated in 1995 and is headquartered in Sunnyvale, California."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-1": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 1 - Summary Of Significant Accounting Policies"
+  },
+  "10K-NOTE-2": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 2 - Financial Instruments"
+  },
+  "10K-NOTE-3": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 3 - Consolidated Financial Statement Details"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 4 - Revenue"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 5 - Leases"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 6 - Intangible Assets"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 7 - Commitments and Contingencies"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 8 - Stockholders' Equity"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 9 - Share-Based Compensation"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 10 - Income Taxes"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 11 - Net Income Per Share"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 12 - SEGMENT INFORMATION"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 13 - Employee Benefit Plans"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "period": "2025-12-31",
+   "title": "10-K Note 14 - Insider Trading Arrangements"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-10-20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000067/isrg-20261020.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2026-03-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000023/isrg-20260313.htm",
+   "title": "Proxy statement (DEF 14A)"
+  }
+ },
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "antitrust class action"
+   },
+   "result_chars": 7238
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "installed base"
+   },
+   "result_chars": 8086
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 4,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q3.c1: quote not found in 10K-NOTE-4: 'Total Instruments and accessories $ 6,018.9 Total Systems $ 2,473.7 Total Servic'\n- q3.c2.b2: quote not found in 10K-NOTE-4: 'Systems $ 2,473.7 $ 1,966.0 $ 1,679.7'\n- q3.c2.b2: number '25.8%' not found in source or data\n- q3.c2.b2: number '$2.47 billion' not found in source or data\n- DUPLICATE: '15%' appears in q1.c1.b4, q2.tile2; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q3.c2.b2: 21 words (max 20); tighten it\n- STYLE: q4.c1.b1: 22 words (max 20); tighten it\n- STYLE: q4.c2.b1: 33 words (max 20); tighten it\n- STYLE: q4.c2.b2: 36 words (max 20); tighten it\n- STYLE: q4.c2.b3: 23 words (max 20); tighten it"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 2,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q3.c2.b2: quote not found in 10K-NOTE-4: 'Systems $ 2,473.7 $ 1,966.0 $ 1,679.7'\n- q3.c2.b2: number '$2,473.7 million' not found in source or data"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 2,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q3.c2.b2: quote not found in 10K-NOTE-4: 'Systems $ 2,473.7 $ 1,966.0 $ 1,679.7'\n- q3.c2.b2: number '$2,473.7 million' not found in source or data"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 2,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q3 uses only 34% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\n- Q4 uses only 42% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Operating lease revenue",
+    "doc_ids": [
+     "10K-NOTE-4"
+    ]
+   },
+   "result_chars": 2888
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 0,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 8,
+ "submissions": 5,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "fill": 0.9186533505154639,
+   "natural_fill": 0.868
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "fill": 0.9715957903780069,
+   "natural_fill": 0.972
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "fill": 0.5001610824742269,
+   "natural_fill": 0.335
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "fill": 0.773840206185567,
+   "natural_fill": 0.416
+  }
+ ],
+ "usage": {
+  "input_tokens": 206439,
+  "output_tokens": 15342,
+  "calls": 8,
+  "cached_calls": 0
+ },
+ "seconds": 53.6
+}

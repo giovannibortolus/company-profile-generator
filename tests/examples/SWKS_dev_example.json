@@ -1,0 +1,333 @@
+{
+ "company": {
+  "name": "Skyworks Solutions, Inc.",
+  "ticker": "SWKS",
+  "sector": "Semiconductors: RF and mixed-signal",
+  "one_liner": "RF, power and mixed-signal chips; Apple-dependent, diversifying through the Qorvo combination"
+ },
+ "fingerprint": {
+  "business_model": "RF and mixed-signal semiconductor design and manufacturing",
+  "revenue_model": "transactional",
+  "customer_type": "B2B",
+  "customer_scale": "single dominant",
+  "major_customers": [
+   {
+    "name": "Apple",
+    "pct_revenue": 61
+   }
+  ],
+  "reportable_segments": 1,
+  "foreign_revenue_pct": 23.6,
+  "management_kpis": [],
+  "ownership_type": "widely held",
+  "recent_mna": "Combination with Qorvo completed October 2026"
+ },
+ "q1": {
+  "title": "Business overview",
+  "description": "U.S.-based global leader in RF, power management and analog/mixed-signal semiconductors; completed its combination with Qorvo on October 5, 2026.",
+  "description_source": {
+   "doc_id": "10K-ITEM1",
+   "quote": "is a U.S.-based global leader in high-performance radio frequency (“RF”), power management, and analog and mixed-signal semiconductor products and solutions. On October 5, 2026, the Company completed its combination with Qorvo, Inc."
+  },
+  "components": [
+   {
+    "type": "bullets",
+    "items": [
+     {
+      "lead": "Products",
+      "text": "RF solutions, acoustic filters, power management, precision timing, connectivity, sensing and advanced packaging",
+      "source": {
+       "doc_id": "10K-ITEM1",
+       "quote": "Our technology portfolio spans RF solutions, acoustic filtering, power management, precision timing, wired and wireless connectivity, sensing, advanced packaging, and system-level integration."
+      }
+     },
+     {
+      "lead": "End markets",
+      "text": "Mobile, plus physical AI/edge, defense & aerospace, data center & networking and automotive",
+      "source": {
+       "doc_id": "10K-ITEM1",
+       "quote": "Our combined capabilities position us to address opportunities in mobile and in diversified markets, including physical AI and connected edge applications, defense and aerospace, data center and networking, and automotive."
+      }
+     },
+     {
+      "lead": "Customers",
+      "text": "Smartphone and device OEMs, auto suppliers, defense primes, networking and data-center players, distributors",
+      "source": {
+       "doc_id": "10K-ITEM1",
+       "quote": "We serve a broad global customer base that includes leading smartphone and consumer-device manufacturers, automotive suppliers, defense and aerospace companies, communications-equipment providers, data center and networking companies, industrial manufacturers, and distributors."
+      }
+     },
+     {
+      "lead": "Manufacturing",
+      "text": "In-house GaAs and RF GaN fabs, SAW/TC-SAW/BAW filters, packaging and test in North America, Europe, Asia",
+      "source": {
+       "doc_id": "10K-ITEM1",
+       "quote": "Our combined manufacturing platform includes GaAs and RF GaN fabrication, SAW, TC-SAW, and BAW filtering, and advanced packaging, assembly, and test capabilities across North America, Europe, and Asia."
+      }
+     },
+     {
+      "lead": "Geographic footprint",
+      "text": "Workforce 53% in Mexico, 24% in the United States, 21% in Asia",
+      "source": {
+       "doc_id": "10K-ITEM1",
+       "quote": "Our workforce was distributed geographically approximately as follows: 53% in Mexico, 24% in the United States, 21% in Asia, 1% in Canada, and less than 1% in Europe."
+      }
+     },
+     {
+      "lead": "Competitors",
+      "text": "Broadcom, Qualcomm, Murata, Analog Devices, Infineon, NXP, Texas Instruments, among others",
+      "source": {
+       "doc_id": "10K-ITEM1",
+       "quote": "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments"
+      }
+     },
+     {
+      "lead": "Latest quarter",
+      "text": "Q4 FY2026 revenue $1,046m; FY2026 revenue $3.96bn",
+      "source": {
+       "doc_id": "ER",
+       "quote": "Skyworks’ revenue for its fourth fiscal quarter of 2026 was $1,046 million."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "q2": {
+  "kpi_tiles": [
+   {
+    "label": "Synergy target",
+    "value": "$500m+",
+    "sub": "annual cost synergies from Qorvo",
+    "basis": "filing",
+    "why": "main driver of post-deal margin expansion",
+    "source": {
+     "doc_id": "ER",
+     "quote": "Targets $500 Million or More of Annual Cost Synergies"
+    }
+   },
+   {
+    "label": "Consensus FY2027E revenue",
+    "value": "$7,429m",
+    "sub": "+87.6% incl. Qorvo; 21 analysts",
+    "basis": "data",
+    "why": "growth is the main valuation driver in the sector"
+   },
+   {
+    "label": "EBITDA margin FY2026",
+    "value": "12.8%",
+    "sub": "gross margin 40.8%",
+    "basis": "data",
+    "why": "profitability"
+   },
+   {
+    "label": "Free cash flow FY2026",
+    "value": "$229.3m",
+    "sub": "5.8% FCF margin",
+    "basis": "data",
+    "why": "cash generation funds synergies and deleveraging"
+   }
+  ]
+ },
+ "q3": {
+  "module_id": "customer_concentration",
+  "title": "Customer concentration & end-customer geography",
+  "subtitle": "Single dominant customer",
+  "rationale": "Apple exceeds the 10% major-customer threshold (ASC 280) by a wide margin; the key risk for any buyer or lender.",
+  "components": [
+   {
+    "type": "callout",
+    "value": "61%",
+    "label": "of FY2026 net revenue from Apple, through distributors and contract manufacturers",
+    "source": {
+     "doc_id": "10K-NOTE-14",
+     "quote": "in the aggregate accounted for 61%, 67%, and 69% of the Company’s net revenue, respectively"
+    }
+   },
+   {
+    "type": "logos",
+    "title": "Customers disclosed above 5% of revenue",
+    "items": [
+     {
+      "name": "Apple Inc.",
+      "domain": "apple.com",
+      "note": "Key customer"
+     }
+    ]
+   },
+   {
+    "type": "bar100",
+    "title": "FY2026 net revenue by customer HQ location",
+    "unit": "musd",
+    "items": [
+     {
+      "label": "United States",
+      "value": 76.3,
+      "raw_value": 3023.2
+     },
+     {
+      "label": "Taiwan",
+      "value": 7.4,
+      "raw_value": 292.9
+     },
+     {
+      "label": "China",
+      "value": 6.4,
+      "raw_value": 254.4
+     },
+     {
+      "label": "Other",
+      "value": 9.9,
+      "raw_value": 389.1,
+      "raw_components": [
+       178.9,
+       170.8,
+       39.4
+      ]
+     }
+    ],
+    "source": {
+     "doc_id": "10K-NOTE-14",
+     "quote": "Net revenue by geographic area is as follows (in millions)"
+    }
+   },
+   {
+    "type": "bullets",
+    "items": [
+     {
+      "lead": "Trend",
+      "text": "Dependence falling: 69% in FY2024, 67% in FY2025",
+      "source": {
+       "doc_id": "10K-NOTE-14",
+       "quote": "in the aggregate accounted for 61%, 67%, and 69% of the Company’s net revenue, respectively"
+      }
+     },
+     {
+      "lead": "Other customers",
+      "text": "No other customer disclosed; three largest receivable balances were 75% of the total",
+      "source": {
+       "doc_id": "10K-NOTE-14",
+       "quote": "three largest accounts receivable balances comprised 75%"
+      }
+     },
+     {
+      "lead": "Diversification",
+      "text": "Qorvo adds physical AI, defense, infrastructure and automotive exposure",
+      "source": {
+       "doc_id": "ER",
+       "quote": "Expands Reach Across Four Secular Growth Markets - Physical AI, Defense, Infrastructure, and Automotive"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "q4": {
+  "module_id": "recent_mna",
+  "title": "Transformational M&A: Qorvo combination",
+  "subtitle": "Cash-and-stock combination",
+  "rationale": "The Qorvo deal roughly doubles revenue (consensus FY2027E) and reshapes mix, scale and credit profile.",
+  "components": [
+   {
+    "type": "timeline",
+    "events": [
+     {
+      "date": "Oct-2025",
+      "title": "Merger agreement",
+      "detail": "0.960 SWKS share + $32.50 cash per Qorvo share",
+      "source": {
+       "doc_id": "10K-NOTE-17",
+       "quote": "was converted into the right to receive 0.960 of a share of Skyworks common stock and $32.50 per share in cash"
+      }
+     },
+     {
+      "date": "Oct-2026",
+      "title": "Deal completed",
+      "detail": "$10.2bn total purchase consideration",
+      "source": {
+       "doc_id": "10K-NOTE-17",
+       "quote": "The total purchase consideration for the Mergers was approximately $10.2 billion"
+      }
+     },
+     {
+      "date": "Nov-2026",
+      "title": "Investment grade",
+      "detail": "Moody's upgrade to Baa3",
+      "source": {
+       "doc_id": "ER",
+       "quote": "including an upgrade to investment grade by Moody’s (Baa3)"
+      }
+     }
+    ]
+   },
+   {
+    "type": "bullets",
+    "items": [
+     {
+      "lead": "Consideration",
+      "text": "Qorvo holders received ~$2.9bn cash and 85.3m Skyworks shares",
+      "source": {
+       "doc_id": "10K-NOTE-17",
+       "quote": "Qorvo stockholders received approximately $2.9 billion in cash and 85.3 million shares of Skyworks common stock in the aggregate"
+      }
+     },
+     {
+      "lead": "Net of cash",
+      "text": "Purchase consideration net of ~$1.3bn cash acquired: ~$8.9bn",
+      "source": {
+       "doc_id": "10K-NOTE-17",
+       "quote": "The total purchase consideration, net of approximately $1.3 billion of cash acquired, was approximately $8.9 billion."
+      }
+     },
+     {
+      "lead": "Financing",
+      "text": "Cash portion funded with 2028, 2032 and 2036 notes, cash on hand and the revolver",
+      "source": {
+       "doc_id": "10K-NOTE-17",
+       "quote": "The Company funded the cash portion of the Mergers with the net proceeds from the issuance of the aforementioned 2028 Notes, 2032 Notes, and 2036 Notes, as well as cash on hand and funds from the Company’s Revolver."
+      }
+     },
+     {
+      "lead": "Deal costs",
+      "text": "Transaction costs of $84.7m expensed in SG&A",
+      "source": {
+       "doc_id": "10K-NOTE-17",
+       "quote": "Transaction costs for the Mergers were $ 84.7 million recorded within selling, general, and administrative"
+      }
+     }
+    ]
+   },
+   {
+    "type": "watchouts",
+    "title": "What could go wrong",
+    "items": [
+     {
+      "lead": "Synergies",
+      "text": "Cost synergies may come later or smaller than planned",
+      "source": {
+       "doc_id": "10K-ITEM1A",
+       "quote": "realizing the anticipated cost and operational synergies from the Mergers in the anticipated amounts or within the anticipated timeframes or cost expectations, if at all"
+      }
+     },
+     {
+      "lead": "Integration",
+      "text": "Could disrupt customer, supplier and employee relationships",
+      "source": {
+       "doc_id": "10K-ITEM1A",
+       "quote": "Efforts to integrate Qorvo could disrupt our relationships with third parties and employees and divert management’s attention"
+      }
+     },
+     {
+      "lead": "Impairment",
+      "text": "Large goodwill and intangibles create write-down risk",
+      "source": {
+       "doc_id": "10K-ITEM1A",
+       "quote": "Our acquisition of Qorvo will result in significant goodwill and acquired intangible assets"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "also_relevant": []
+}

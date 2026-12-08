@@ -1,0 +1,428 @@
+DERIVATIVE FINANCIAL INSTRUMENTS
+
+The Company addresses certain financial exposures through a controlled program 
+of risk management that includes the use of derivative financial instruments. 
+The Company does not utilize derivative financial instruments for trading or 
+speculative purposes. At June 30, 2026, the notional amount of derivatives not 
+designated as hedging instruments was $3,401 million.
+
+Fair Value Hedges
+
+The Company enters into interest rate contracts to manage the exposure to 
+interest rate fluctuations on its funded indebtedness. At June 30, 2026, the 
+Company has interest rate swap contracts, with notional amounts totaling $700 
+million, $300 million and $600 million to effectively convert the fixed rate 
+interest on its 2030 Senior Notes, 2031 Senior Notes and 2034 Senior Notes, 
+respectively, to variable interest rates based on the Secured Overnight 
+Financing Rate ("SOFR") plus a margin. These interest rate swap contracts are 
+designated as fair value hedges of the related long-term debt, and the changes 
+in the fair value of the interest rate swap contracts are exactly offset by the 
+change in the fair value of the underlying long-term debt.
+
+The Company enters into cross-currency swap contracts to manage the exposure of 
+foreign exchange rate fluctuations on its intercompany foreign currency 
+denominated debt. At June 30, 2026, the Company has cross-currency swap 
+contracts with notional amounts totaling $406 million, to hedge the impact of 
+foreign currency changes on certain intercompany foreign currency denominated 
+debt. The cross-currency swap contracts are designated as fair value hedges of 
+the related intercompany debt, and the gains and losses representing hedge 
+components included in the assessment of effectiveness are presented in the same
+income statement line item as the earnings effect of the hedged transaction in 
+the consolidated statements of earnings (loss). Gains and losses on the 
+derivative representing hedge components excluded from the assessment of 
+effectiveness are recognized over the life of the hedge on a systematic and 
+rational basis. The earnings recognition of excluded components is presented in 
+the same income statement line item as the earnings effect of the hedged 
+transaction in the consolidated statements of earnings (loss). Any difference 
+between the changes in the fair value of the excluded components and amounts 
+recognized in earnings (loss) will be recognized in AOCI.
+
+The estimated net gain on the Company’s derivative instruments designated as 
+fair value hedges as of June 30, 2026 that is expected to be reclassified from 
+AOCI into earnings, net of tax, within the next twelve months is $11 million. 
+The accumulated net gain on derivative instruments designated as fair value 
+hedges in AOCI was $6 million and $7 million as of June 30, 2026 and 2025, 
+respectively.
+
+Cash Flow Hedges
+
+The Company enters into foreign currency forward contracts to hedge anticipated 
+transactions denominated in foreign currencies, for periods consistent with the 
+Company’s identified exposures. The purpose of the hedging activities is to 
+minimize the effect of foreign exchange rate movements on the cash flows that 
+the Company receives from foreign subsidiaries. The foreign currency forward 
+contracts entered into to hedge anticipated transactions denominated in foreign 
+currencies have been designated as cash flow hedges and have varying maturities 
+through the end of June 2027. Hedge effectiveness of the foreign currency 
+forward contracts is based on the forward method, which includes forward points 
+in the effectiveness assessment. At June 30, 2026, the Company had cash flow 
+hedges outstanding with a notional amount totaling $1,367 million.
+
+For foreign currency forward contracts that are no longer deemed highly 
+effective, hedge accounting is discontinued and gains and losses in AOCI are 
+reclassified to Net sales when the underlying forecasted transaction occurs. If 
+it is probable that the forecasted transaction will no longer occur, then any 
+gains or losses in AOCI are reclassified to current-period Net sales. As of June
+30, 2026, the Company’s foreign currency cash flow hedges were highly effective.
+
+The Company may enter into interest rate forward contracts to hedge anticipated 
+issuance of debt for periods consistent with the Company’s identified exposures.
+The purpose of the hedging activities is to minimize the effect of interest rate
+movements on the cost of debt issuance.
+
+The estimated net loss on the Company’s derivative instruments designated as 
+cash flow hedges as of June 30, 2026 that is expected to be reclassified from 
+AOCI into earnings, net of tax, within the next twelve months is $5 million. The
+accumulated net gain (loss) on derivative instruments designated as cash flow 
+hedges in AOCI was $25 million and $(13) million as of June 30, 2026 and 2025, 
+respectively.
+
+Net Investment Hedges
+
+The Company enters into foreign currency forward contracts and cross-currency 
+swap contracts, designated as net investment hedges, to hedge a portion of its 
+net investment in certain foreign operations. Forward points and cross-currency 
+basis spreads, respectively, are excluded from the effectiveness assessment and 
+are recognized under a systematic and rational method over the life of the 
+hedging instrument in Selling, general and administrative expenses. The purpose 
+of the hedging activities is to minimize the effect of foreign exchange rate 
+movements on the Company’s net investment in these foreign operations. The net 
+investment hedge contracts have varying maturities through the end of November 
+2029. Hedge effectiveness of the net investment hedge contracts is based on the 
+spot method. At June 30, 2026, the Company had net investment hedges outstanding
+with notional amounts totaling $1,118 million.
+
+Credit Risk
+
+As a matter of policy, the Company only enters into derivative contracts with 
+counterparties that have a long-term credit rating of at least A- or higher by 
+at least two nationally recognized rating agencies. The counterparties to these 
+contracts are major financial institutions. Exposure to credit risk in the event
+of nonperformance by any of the counterparties is limited to the gross fair 
+value of contracts in asset positions, which totaled $74 million at June 30, 
+2026. To manage this risk, the Company has strict counterparty credit guidelines
+that are continually monitored. Accordingly, management believes risk of loss 
+under these hedging contracts is remote.
+
+The fair values of the Company’s derivative financial instruments included in 
+the consolidated balance sheets are presented as follows:
+
+ Asset Derivatives 
+Liability Derivatives
+ 
+ Fair Value (1) 
+Fair Value (1)
+ 
+ June 30, 
+June 30,
+ (In millions) Balance Sheet 
+2026 2025 Balance Sheet 
+2026 2025
+
+ Location 
+Location
+ Derivatives Designated as Hedging Instruments:
+ Foreign currency forward contracts Prepaid expenses and 
+other current assets $ 29 $ 7
+Other accrued liabilities $ 24 $ 82
+ Cross-currency swap contracts(2) Prepaid expenses and 
+other current assets; Other assets 34 50 
+Other accrued liabilities 1 15
+ Interest rate contracts 
+— — Other accrued liabilities 118
+104
+ Total Derivatives Designated as Hedging Instruments 
+63 57 143
+201
+ Derivatives Not Designated as Hedging Instruments:
+ Foreign currency forward contracts Prepaid expenses and 
+other current assets 11 25 
+Other accrued liabilities 23 15
+ Total derivatives 
+$ 74 $ 82 $ 
+166 $ 216
+
+(1) See Note 13 - Fair Value Measurements for further information about how the 
+fair value of derivative assets and liabilities are determined.
+
+(2) Included in the asset derivatives for the cross-currency swap contracts at 
+June 30, 2026 and June 30, 2025 is approximately $17 million and $40 million, 
+respectively, classified within Other assets in the accompanying consolidated 
+balance sheets.
+
+The amounts of the gains and losses related to the Company’s derivative 
+financial instruments designated as hedging instruments that are included in the
+assessment of effectiveness are as follows:
+
+ Amount of Gain 
+(Loss) Location of Gain 
+Amount of Gain (Loss)
+ 
+ Recla
+ssified from AOCI into
+ 
+ Earni
+ngs (Loss)(1)
+ Recognized in OCI
+on Derivatives (Loss) Reclassified
+ June 30, 
+from AOCI into June 30,
+ (In millions) 2026 
+2025 Earnings (Loss) 2026 
+2025
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+─────────────────────────────────────────────────────
+ Derivatives in Cash Flow Hedging Relationships:
+ Foreign currency forward contracts $ 
+11 $ (52) Net sales $ 
+(29) $ 35
+ Interest rate contracts — 
+— Interest expense 2 
+2
+ Total cash flow hedges 11 
+(52) (27) 
+37
+ Derivatives in Net Investment Hedging Relationships(2):
+ Foreign currency forward contracts(3) 13 
+(63) — 
+—
+ Cross-currency swap contracts(4) 42 
+(15) — 
+—
+ Total net investment hedges 55 
+(78) — 
+—
+ Total derivatives $ 
+66 $ (130) $ 
+(27) $ 37
+
+(1) The amount reclassified into the accompanying consolidated statements of 
+earnings (loss) as a result of the discontinuance of cash flow hedges because it
+is probable that forecasted transactions will not occur by the end of the 
+original time period was not material.
+
+(2) Included within translation adjustments as a component of AOCI on the 
+Company’s consolidated balance sheets.
+
+(3) During fiscal 2026 and 2025 the gain recognized in the accompanying 
+consolidated statements of earnings (loss) from foreign currency forward 
+contracts related to the amount excluded from effectiveness testing was $12 
+million and $21 million, respectively.
+
+(4) During fiscal 2026 and 2025 the gain recognized in the accompanying 
+consolidated statements of earnings (loss) from cross-currency swap contracts 
+related to the amount excluded from effectiveness testing was $12 million and $7
+million, respectively.
+
+ 
+ Amount of Gain (Loss)
+
+ 
+ Recognized in Earnings (Loss)
+
+ 
+ on Derivatives
+ Location of Gain (Loss) 
+June 30,
+ (In millions) Recognized in Earnings (Loss) on 
+Derivatives 2026 2025
+ Derivatives in Fair Value Hedging
+
+ Relationships:
+ Cross-currency swap contracts(1) Selling, general and administrative 
+$ 46 $ (45)
+ Interest rate contracts(2) Interest expense 
+$ (14) $ 42
+
+(1) Changes in the fair value representing hedge components included in the 
+assessment of effectiveness of the cross-currency swap contracts are exactly 
+offset by the change in the fair value of the underlying intercompany foreign 
+currency denominated debt. The gain recognized in the accompanying consolidated 
+statements of earnings (loss) from cross-currency swap contracts related to the 
+amount excluded from effectiveness testing in each of fiscal 2026 and 2025 was 
+$19 million.
+
+(2) Changes in the fair value of the interest rate contracts are exactly offset 
+by the change in the fair value of the underlying long-term debt.
+
+Additional information regarding the cumulative amount of fair value hedging 
+gain (loss) recognized in the accompanying consolidated statements of earnings 
+(loss) for items designated and qualifying as hedged items in fair value hedges 
+is as follows:
+
+ (In millions)
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+─────────────────────────────────────
+ Line Item in the Consolidated Balance Sheets in Which the Hedged Item is 
+Included Carrying Amount of the Cumulative Amount of Fair
+
+ 
+ Hedged Liability Value Hedging Gain (Loss)
+
+ 
+ Included in the Carrying Amount 
+of the Hedged Liability
+ 
+ June 30, 2026 June 30, 2026
+ Long-term debt 
+$ 1,472 $ 
+(118)
+ Intercompany debt 
+$ — $ 
+5
+
+Additional information regarding the effects of fair value and cash flow hedging
+relationships for derivatives designated and qualifying as hedging instruments 
+is as follows:
+
+ 
+ 
+ June 30,
+ 
+ 
+ 2026 
+ 2025
+ (In millions) 
+Net Sales Selling, General and Administrative 
+Interest Expense Net Sales Selling, General and 
+Administrative Interest Expense
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+ Total amounts of income and expense line items presented in the consolidated 
+statements of earnings (loss) in which the effects of fair value and cash flow 
+hedges are recorded $ 15,049 $ 
+9,685 $ 334 $ 14,326 $ 
+9,456 $ 357
+ The effects of fair value and cash flow hedging relationships:
+ Gain (loss) on fair value hedge relationships – interest rate contracts:
+ Hedged item 
+N/A N/A 
+14 N/A N/A 
+(42)
+ Derivatives designated as hedging instruments 
+N/A N/A 
+(14) N/A N/A 
+42
+ Gain (loss) on fair value hedge relationships – cross-currency swap contracts:
+ Hedged item 
+N/A (46) 
+N/A N/A 45 
+N/A
+ Derivatives designated as hedging instruments 
+N/A 46 
+N/A N/A (45) 
+N/A
+ Gain on cash flow hedge relationships – interest rate contracts:
+ Amount of gain reclassified from AOCI 
+N/A N/A 2
+N/A N/A 2
+ Gain (loss) on cash flow hedge relationships – foreign currency forward 
+contracts:
+ Amount of (loss) gain reclassified from AOCI 
+(29) N/A 
+N/A 35 N/A 
+N/A
+
+N/A (Not applicable)
+
+ 
+ 
+ June 30,
+ (In millions) 
+Net Sales Selling, General and Administrative 
+Interest Expense
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────
+ 
+ 
+ 2024
+ Total amounts of income and expense line items presented in the consolidated 
+statements of earnings (loss) in which the effects of fair value and cash flow 
+hedges are recorded $ 15,608 $ 
+9,621 $ 378
+ The effects of fair value and cash flow hedging relationships:
+ Gain (loss) on fair value hedge relationships – interest rate contracts:
+ Hedged item 
+N/A N/A 
+(5)
+ Derivatives designated as hedging instruments 
+N/A N/A 5
+ Gain (loss) on fair value hedge relationships – cross-currency swap contracts:
+ Hedged item 
+N/A (44) 
+N/A
+ Derivatives designated as hedging instruments 
+N/A 44 
+N/A
+ Gain on cash flow hedge relationships – interest rate contracts:
+ Amount of gain reclassified from AOCI 
+N/A N/A —
+ Gain on cash flow hedge relationships – foreign currency forward contracts:
+ Amount of gain reclassified from AOCI 
+50 N/A 
+N/A
+
+N/A (Not applicable)
+
+The amount of the gains and losses related to the Company’s derivative financial
+instruments not designated as hedging instruments are presented as follows:
+
+ 
+ Amount of Gain (Loss)
+
+ 
+ Recognized in Earnings (Loss) on Derivatives
+ Location of Gain 
+(Loss) June 30,
+ (In millions) Recognized in Earnings
+(Loss) on Derivatives 2026 
+2025
+ Derivatives Not Designated as Hedging Instruments:
+ Foreign currency forward contracts Selling, general and 
+administrative $ 
+(8) $ (22)
+
+The Company's derivative instruments are subject to enforceable master netting 
+agreements. These agreements permit the net settlement of these contracts on a 
+per-institution basis; however, the Company records the fair value on a gross 
+basis on its consolidated balance sheets based on maturity dates, including 
+those subject to master netting arrangements. The following table provides 
+information as if the Company had elected to offset the asset and liability 
+balances of derivative instruments, netted in accordance with various criteria 
+in the event of default or termination as stipulated by the terms of netting 
+arrangements with each of the counterparties:
+
+ As of June 30, 2026 
+As of June 30, 2025
+ (In millions) Gross Amounts of Assets / (Liabilities) 
+Presented in Balance Sheet Contracts Subject to Netting 
+Net Amounts of Assets / (Liabilities) Gross Amounts of Assets / 
+(Liabilities) Presented in Balance Sheet Contracts Subject to 
+Netting Net Amounts of Assets / (Liabilities)
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+─────────────────────────────────────────────────────────────────────────────
+ Derivative Financial Instruments
+ Derivative assets $ 
+74 $ (40) $ 
+34 $ 
+82 $ (60) $ 
+22
+ Derivative liabilities (166) 
+40 (126) 
+(216) 
+60 (156)
+ Total derivatives $ 
+(92) $ — $ 
+(92) $ 
+(134) $ — $ 
+(134)

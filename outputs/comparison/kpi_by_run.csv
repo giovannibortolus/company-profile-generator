@@ -1,0 +1,49 @@
+ticker,model,essential,recall_pct,precision_pct,missed
+HUBG,gemini-lite,3,33.3,0.0,Intermodal volume (loads); Intermodal revenue per load
+HUBG,gemini-lite-sector,3,33.3,0.0,Intermodal volume (loads); Intermodal revenue per load
+HUBG,dsflash,3,33.3,33.3,Intermodal volume (loads); Intermodal revenue per load
+HUBG,dspro,3,33.3,16.7,Intermodal volume (loads); Intermodal revenue per load
+HUBG,gpt,3,100.0,33.3,
+HUBG,sonnet,3,33.3,16.7,Intermodal volume (loads); Intermodal revenue per load
+YETI,gemini-lite,5,60.0,40.0,Gross margin; Inventory
+YETI,gemini-lite-sector,5,80.0,25.0,Inventory
+YETI,dsflash,5,100.0,33.3,
+YETI,dspro,5,100.0,57.1,
+YETI,gpt,5,80.0,50.0,Gross margin
+YETI,sonnet,5,100.0,42.9,
+CROX,gemini-lite,4,75.0,0.0,Footwear units / average selling price
+CROX,gemini-lite-sector,4,75.0,0.0,Footwear units / average selling price
+CROX,dsflash,4,100.0,33.3,
+CROX,dspro,4,100.0,50.0,
+CROX,gpt,4,100.0,50.0,
+CROX,sonnet,4,75.0,33.3,Footwear units / average selling price
+PZZA,gemini-lite,7,85.7,100.0,Comparable sales (North America / international)
+PZZA,gemini-lite-sector,7,57.1,25.0,Global system-wide sales; Comparable sales (North America / international); Adjusted EBITDA and guidance
+PZZA,dsflash,7,100.0,66.7,
+PZZA,dspro,7,100.0,100.0,
+PZZA,gpt,7,85.7,83.3,Global system-wide sales
+PZZA,sonnet,7,100.0,85.7,
+DLB,gemini-lite,4,75.0,60.0,R&D intensity
+DLB,gemini-lite-sector,4,75.0,25.0,Operating margin
+DLB,dsflash,4,100.0,83.3,
+DLB,dspro,4,75.0,66.7,R&D intensity
+DLB,gpt,4,75.0,50.0,R&D intensity
+DLB,sonnet,4,100.0,66.7,
+UCTT,gemini-lite,3,66.7,33.3,Gross margin by segment
+UCTT,gemini-lite-sector,3,66.7,0.0,Gross margin by segment
+UCTT,dsflash,3,100.0,50.0,
+UCTT,dspro,3,66.7,33.3,Gross margin by segment
+UCTT,gpt,3,66.7,0.0,Segment split Products vs Services
+UCTT,sonnet,3,66.7,33.3,Gross margin by segment
+TTE,gemini-lite,7,85.7,100.0,Gearing
+TTE,gemini-lite-sector,7,57.1,0.0,ROACE; Net investments / capex guidance; Reserve replacement / reserve life
+TTE,dsflash,7,100.0,50.0,
+TTE,dspro,7,85.7,50.0,Net power production (TWh)
+TTE,gpt,7,71.4,62.5,ROACE; Upstream operating cost ($/boe)
+TTE,sonnet,7,100.0,62.5,
+FORTIDIA,gemini-lite,7,85.7,100.0,Royalty-bearing system-wide revenue
+FORTIDIA,gemini-lite-sector,7,85.7,100.0,New master licensees / territories
+FORTIDIA,dsflash,7,100.0,77.8,
+FORTIDIA,dspro,7,85.7,77.8,Net financial position / leverage
+FORTIDIA,gpt,7,85.7,77.8,Net financial position / leverage
+FORTIDIA,sonnet,7,100.0,100.0,

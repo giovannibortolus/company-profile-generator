@@ -1,0 +1,27 @@
+13. Property and Equipment, Net
+
+Property and equipment, net consists of the following:
+
+ (In thousands) December 28, 
+December 29,
+
+ 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────
+ Land $ 26,353 
+$ 26,744
+ Buildings and improvements 79,923 
+88,245
+ Leasehold improvements 145,945 
+149,249
+ Equipment and other 551,156 
+572,978
+ Construction in progress 15,340 
+10,868
+ Total property and equipment 818,717 
+848,084
+ Accumulated depreciation and amortization (567,405) 
+(574,812)
+ Property and equipment, net $ 251,312 
+$ 273,272

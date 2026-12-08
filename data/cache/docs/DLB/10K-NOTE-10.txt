@@ -1,0 +1,94 @@
+Accumulated Other Comprehensive Loss
+
+Other comprehensive income/loss consists of three components: unrealized gains 
+or losses on our AFS marketable investment securities, gains and losses on 
+derivatives in cash flow hedge relationships not yet recognized in earnings, and
+the gains and losses from the translation of assets and liabilities denominated 
+in non-U.S. dollar functional currencies. Until realized and reported as a 
+component of net income, these comprehensive income items accumulate and are 
+included within accumulated other comprehensive loss, a subsection within 
+stockholders’ equity in our consolidated balance sheets. Unrealized gains and 
+losses on our investment securities are reclassified from AOCI into earnings 
+when realized upon sale, and are determined based on specific identification of 
+securities sold. Unrealized gains and losses on our cash flow hedges are 
+reclassified from AOCI into earnings when the hedged operating expenses are 
+recognized, which is also when the gains and losses are realized.
+
+The following table summarizes the changes in the accumulated balances during 
+the period, and includes information regarding the manner in which the 
+reclassifications out of AOCI into earnings affect our consolidated statements 
+of operations (in thousands):
+
+ Fiscal Year 
+Ended 
+Fiscal Year Ended
+ September 25,
+2026 
+September 26, 2025
+ Investment 
+Securities Cash Flow Hedges Currency Translation 
+Adjustments Total Investment Securities 
+Cash Flow Hedges Currency Translation Adjustments 
+Total
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+──────────────────────────────
+ Beginning Balance $ 
+$ 1,251 $ 
+(13,768) $ (12,517) $ (83) $ 
+— $ (19,104) $ 
+(19,187)
+ Other comprehensive income/(loss) before reclassifications:
+ Unrealized gains/(losses) (433) 
+(2,662) — 
+(3,095) (55) 952 
+— 897
+ Foreign currency translation gains(1) — 
+— 
+1,006 1,006 — — 
+5,536 5,536
+ Income tax effect - benefit/(expense) — 
+— 127 
+127 — — 
+(200) (200)
+ Net of tax (433) 
+(2,662) 1,133 
+(1,962) (55) 952 
+5,336 6,233
+ Amounts reclassified from AOCI into earnings:
+ Realized gains(2) 433 
+1,591 — 
+2,024 138 405 
+— 543
+ Income tax effect - expense(3) — 
+(180) — 
+(180) — (106) 
+— (106)
+ Net of tax 433 
+1,411 — 
+1,844 138 299 
+— 437
+ Net current-period other comprehensive income/(loss) — 
+(1,251) 1,133 (118) 
+83 1,251 
+5,336 6,670
+ Ending Balance $ 
+$ — $ 
+(12,635) $ (12,635) $ — $ 
+1,251 $ (13,768) $ 
+(12,517)
+
+(1) The foreign currency translation gains during fiscal 2025 were primarily due
+to the strengthening of other foreign currencies as compared to the U.S. dollar.
+
+(2) Realized gains or losses, if any, from the sale of our AFS investment 
+securities or from foreign currency translation adjustments are included within 
+other income/(expense), net in our consolidated statements of operations. 
+Realized gains or losses on foreign currency contracts designated as cash flow 
+hedges are included in operating expenses in the consolidated statements of 
+operations.
+
+(3) The income tax benefit or expense is included within provision for income 
+taxes in our consolidated statements of operations.

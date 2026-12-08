@@ -1,0 +1,154 @@
+FAIR VALUE MEASUREMENTS
+
+The Company records certain of its financial assets and liabilities at fair 
+value, which is defined as the price that would be received to sell an asset or 
+paid to transfer a liability, in the principal or most advantageous market for 
+the asset or liability, in an orderly transaction between market participants at
+the measurement date. The accounting for fair value measurements must be applied
+to nonfinancial assets and nonfinancial liabilities that require initial 
+measurement or remeasurement at fair value, which principally consist of assets 
+and liabilities acquired through business combinations and goodwill, 
+indefinite-lived intangible assets and long-lived assets for the purposes of 
+calculating potential impairment. The Company is required to maximize the use of
+observable inputs and minimize the use of unobservable inputs when measuring 
+fair value. The three levels of inputs that may be used to measure fair value 
+are as follows:
+
+Level 1: Inputs based on quoted market prices for identical assets or 
+liabilities in active markets at the measurement date.
+
+Level 2: Observable inputs other than quoted prices included in Level 1, such as
+quoted prices for similar assets and liabilities in active markets; quoted 
+prices for identical or similar assets and liabilities in markets that are not 
+active; or other inputs that are observable or can be corroborated by observable
+market data.
+
+Level 3: Inputs reflect management’s best estimate of what market participants 
+would use in pricing the asset or liability at the measurement date. The inputs 
+are unobservable in the market and significant to the instrument’s valuation.
+
+The following table presents the Company’s hierarchy for its financial assets 
+and liabilities measured at fair value on a recurring basis as of June 30, 2026:
+
+ (In millions) Level 1 Level 2 
+Level 3 Total
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────
+ Assets:
+ Money market funds $ 1,509 $ 
+— $ $ 1,509
+ Foreign currency forward contracts — 40 
+— 40
+ Cross-currency swap contracts — 34 
+— 34
+ Total $ 1,509 $ 
+74 $ $ 1,583
+ Liabilities:
+ Foreign currency forward contracts $ — $ 
+47 $ $ 47
+ Interest rate contracts — 118 
+— 118
+ Cross-currency swap contracts — 1 
+— 1
+ Total $ — $ 
+166 $ $ 166
+
+The following table presents the Company’s hierarchy for its financial assets 
+and liabilities measured at fair value on a recurring basis as of June 30, 2025:
+
+ (In millions) Level 1 Level 2 
+Level 3 Total
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────
+ Assets:
+ Money market funds $ 727 $ —
+$ $ 727
+ Foreign currency forward contracts — 32 
+— 32
+ Cross-currency swap contracts — 50 
+— 50
+ Total $ 727 $ 82
+$ $ 809
+ Liabilities:
+ Foreign currency forward contracts $ — $ 97
+$ $ 97
+ Interest rate contracts — 104 
+— 104
+ Cross-currency swap contracts — 15 
+— 15
+ Total $ — $ 216
+$ $ 216
+
+The estimated fair values of the Company’s financial instruments not measured at
+fair value on a recurring basis are as follows:
+
+ June 30,
+ 2026 
+2025
+ (In millions) Carrying Fair 
+Carrying Fair
+
+ Amount Value 
+Amount Value
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────
+ Current and long-term debt $ 7,306 $6,814 
+$7,317 $6,794
+ Notes payable and deferred consideration $ 123 $122 
+$322 $323
+
+The following methods and assumptions were used to estimate the fair value of 
+the Company’s financial instruments for which it is practicable to estimate that
+value:
+
+Cash and cash equivalents - Cash and all highly-liquid securities with original 
+maturities of three months or less are classified as cash and cash equivalents, 
+primarily consisting of cash deposits in interest bearing accounts, time 
+deposits and money market funds (classified within Level 1 of the valuation 
+hierarchy). Cash deposits in interest bearing accounts and time deposits are 
+carried at cost, which approximates fair value, due to the short maturity of 
+these cash equivalent instruments.
+
+Foreign currency forward contracts - The fair values of the Company’s foreign 
+currency forward contracts were determined using an industry-standard valuation 
+model, which is based on an income approach. The significant observable inputs 
+to the model, such as swap yield curves, SOFR forward curves and currency spot 
+and forward rates, were obtained from an independent pricing service.
+
+Cross-currency swap contracts - The fair values of the Company’s cross-currency 
+swap contracts were determined using an industry-standard valuation model, which
+is based on the income approach. The significant observable inputs to the model,
+such as swap yield curves and currency spot and forward rates, were obtained 
+from independent pricing services.
+
+Interest rate contracts - The fair values of the Company’s interest rate 
+contracts were determined using an industry-standard valuation model, which is 
+based on the income approach. The significant observable inputs to the model, 
+such as treasury yield curves, swap yield curves and SOFR forward curves, were 
+obtained from independent pricing services.
+
+Current and long-term debt - The fair value of the Company’s debt was estimated 
+based on the current rates offered to the Company for debt with the same 
+remaining maturities. To a lesser extent, debt also includes finance lease 
+obligations for which the carrying amount approximates the fair value. The 
+Company’s debt is classified within Level 2 of the valuation hierarchy.
+
+Notes payable and deferred consideration - Notes payable and deferred 
+consideration as of June 30, 2026 consist primarily of obligations to a vendor 
+related to deferred service payments, and as of June 30, 2025 consist primarily 
+of deferred payments associated with the fiscal 2023 acquisition of TOM FORD, 
+which was paid during the fiscal 2026 first and third quarters. The fair value 
+of notes payable and deferred consideration are calculated based on the net 
+present value of cash payments using an estimated borrowing rate based on quoted
+prices for a similar liability. The Company’s notes payable and deferred 
+consideration are classified within Level 2 of the valuation hierarchy.
+
+Nonfinancial assets measured at fair value on a nonrecurring basis
+
+In fiscal 2025, in connection with its interim and annual impairment assessment 
+of goodwill and other indefinite-lived intangible assets and the Dr. Jart+ other
+intangible asset impairment, the Company measured certain nonfinancial assets at
+fair value on a nonrecurring basis, classified as Level 3 of the fair value 
+hierarchy. Refer to Note 5 - Goodwill and Other Intangible Assets for discussion
+of the valuation techniques used to measure fair value, the description of the 
+inputs and information used to develop those inputs.

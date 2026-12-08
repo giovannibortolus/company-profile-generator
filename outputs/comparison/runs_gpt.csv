@@ -1,0 +1,9 @@
+ticker,model,verified,items,unverified_final,problems_first_submission,invalid_json_submissions,rule_violations_final,mandatory_missed,duplicates,style_issues,submissions,tool_calls,q3,q4,operating_rows,overflow_px,input_tokens,output_tokens,cost_usd,seconds,accepted
+HUBG,gpt,24,24,0,7,0,0,0,0,0,4,20,customer_concentration,ownership_management,2,0,314091,11976,0.2917,156.8,True
+YETI,gpt,26,26,0,0,0,0,0,0,0,3,6,revenue_by_product_or_channel,revenue_by_geography,2,0,127124,8224,0.1792,101.4,True
+CROX,gpt,27,27,0,4,0,1,1,0,0,5,19,revenue_by_segment,custom,2,0,423362,15649,0.3613,226.1,True
+PZZA,gpt,26,27,3,2,0,1,1,0,0,5,32,revenue_by_segment,leverage_debt,2,0,730867,15530,0.4414,204.8,True
+DLB,gpt,30,30,0,2,0,0,0,0,0,3,17,revenue_by_product_or_channel,ownership_management,2,0,208650,9610,0.2333,123.5,True
+UCTT,gpt,27,27,0,1,0,1,0,0,0,3,12,customer_concentration,ownership_management,2,0,248787,8666,0.2329,117.8,True
+TTE,gpt,32,32,0,4,0,0,0,0,0,2,14,revenue_by_segment,recent_mna,4,3,186975,7132,0.1926,88.0,True
+FORTIDIA,gpt,27,27,0,2,0,0,0,0,0,2,4,ownership_management,recent_mna,5,6,71381,5551,0.1264,73.3,True

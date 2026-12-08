@@ -1,0 +1,1362 @@
+{
+ "ticker": "SWKS",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "reading_list": true,
+ "profile_raw": {
+  "company": {
+   "name": "Skyworks Solutions, Inc.",
+   "ticker": "SWKS",
+   "sector": "Technology",
+   "one_liner": "Global designer and manufacturer of high-performance radio frequency, power management, and analog semiconductor solutions."
+  },
+  "fingerprint": {
+   "business_model": "Semiconductor design and manufacturing of RF and mixed-signal solutions for mobile and diversified markets.",
+   "revenue_model": "transactional",
+   "customer_type": "B2B",
+   "customer_scale": "single dominant",
+   "major_customers": [
+    {
+     "name": "Apple",
+     "pct_revenue": 61
+    }
+   ],
+   "reportable_segments": 1,
+   "foreign_revenue_pct": 23.65,
+   "management_kpis": [
+    "Net income",
+    "Cash provided by operating activities"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Acquired Qorvo, Inc. for $10.2bn purchase consideration on October 5, 2026."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Skyworks Solutions is a global semiconductor leader providing high-performance radio frequency, power management, and analog solutions.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Skyworks Solutions, Inc., together with its consolidated subsidiaries (\u201cSkyworks\u201d or the \u201cCompany\u201d), is a U.S.-based global leader in high-performance radio frequency (\u201cRF\u201d), power management, and analog and mixed-signal semiconductor products and solutions."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Product solutions",
+       "text": "Offers high-performance RF, power management, precision timing, acoustic filtering, and analog and mixed-signal semiconductor solutions.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Skyworks Solutions, Inc., together with its consolidated subsidiaries (\u201cSkyworks\u201d or the \u201cCompany\u201d), is a U.S.-based global leader in high-performance radio frequency (\u201cRF\u201d), power management, and analog and mixed-signal semiconductor products and solutions."
+       }
+      },
+      {
+       "lead": "End markets",
+       "text": "Serves mobile smartphones and diversified growth markets including physical AI, connected edge, defense, data center, and automotive.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our combined capabilities position us to address opportunities in mobile and in diversified markets, including physical AI and connected edge applications, defense and aerospace, data center and networking, and automotive."
+       }
+      },
+      {
+       "lead": "Distribution channels",
+       "text": "Distributes products globally through direct sales force, electronic component distributors, and independent sales representatives.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our products are sold globally through a direct sales force, electronic component distributors, and independent sales representatives."
+       }
+      },
+      {
+       "lead": "Global footprint",
+       "text": "Operates manufacturing facilities with GaAs, RF GaN, acoustic filtering, and advanced packaging capabilities across North America, Europe, and Asia.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our combined manufacturing platform includes GaAs and RF GaN fabrication, SAW, TC-SAW, and BAW filtering, and advanced packaging, assembly, and test capabilities across North America, Europe, and Asia."
+       }
+      },
+      {
+       "lead": "Intellectual property",
+       "text": "Supported by approximately 12,000 issued and pending patents worldwide following the Qorvo combination.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Following the Qorvo combination, our product portfolio is supported by approximately 12,000 issued and pending patents worldwide and other intellectual property that we own or control."
+       }
+      },
+      {
+       "lead": "Strategic scale",
+       "text": "Completed combination with Qorvo on October 5, 2026, expanding scale to serve over 7,000 global customers.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "In these markets, we leverage our scale, intellectual property, engineering breadth, manufacturing capabilities, and worldwide distribution network to serve our now approximately 7,000 customers following the Qorvo combination."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "kpi_tiles": [
+    {
+     "label": "FY2026 Net Revenue",
+     "value": "$3,959.6m",
+     "sub": "-3.1% YoY decline",
+     "basis": "data",
+     "why": "Top sector driver; reflects standalone top-line."
+    },
+    {
+     "label": "FY2026 EBITDA Margin",
+     "value": "12.8%",
+     "sub": "EBITDA of $505.8m",
+     "basis": "data",
+     "why": "Key sector valuation driver."
+    },
+    {
+     "label": "FY2026 Non-GAAP Diluted EPS",
+     "value": "$5.05",
+     "sub": "GAAP diluted EPS of $1.14",
+     "basis": "filing",
+     "why": "Primary non-GAAP earnings metric.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "For fiscal year 2026, Skyworks\u2019 revenue was $3.96 billion, with GAAP diluted earnings per share of $1.14 and non-GAAP diluted earnings per share of $5.05."
+     }
+    },
+    {
+     "label": "Target Annual Synergies",
+     "value": "$500m+",
+     "sub": "Cost synergies from Qorvo deal",
+     "basis": "filing",
+     "why": "Key benchmark post-Qorvo transaction.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Targets $500 Million or more of annual cost synergies"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "customer_concentration",
+   "title": "Customer concentration",
+   "subtitle": "FY2026 revenue concentration; USD in millions",
+   "rationale": "Customer concentration is mandatory as Apple accounted for 61% of FY2026 net revenue.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "61%",
+     "label": "of FY2026 net revenue derived from Apple",
+     "source": {
+      "doc_id": "10K-NOTE-14",
+      "quote": "During fiscal 2026, fiscal 2025, and fiscal 2024, Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, in the aggregate accounted for 61%, 67%, and 69% of the Company\u2019s net revenue, respectively."
+     }
+    },
+    {
+     "type": "logos",
+     "title": "Major Customers Disclosed",
+     "items": [
+      {
+       "name": "Apple",
+       "domain": "apple.com",
+       "note": "Primary OEM customer",
+       "source": {
+        "doc_id": "10K-NOTE-14",
+        "quote": "During fiscal 2026, fiscal 2025, and fiscal 2024, Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, in the aggregate accounted for 61%, 67%, and 69% of the Company\u2019s net revenue, respectively."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Single 10%+ customer",
+       "text": "Apple is the only customer accounting for 10% or more of net revenue in FY2026, FY2025, and FY2024; no other customer is disclosed.",
+       "source": {
+        "doc_id": "10K-NOTE-14",
+        "quote": "During fiscal 2026, fiscal 2025, and fiscal 2024, Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, in the aggregate accounted for 61%, 67%, and 69% of the Company\u2019s net revenue, respectively."
+       }
+      },
+      {
+       "lead": "Receivables exposure",
+       "text": "Three largest accounts receivable balances comprised 75% of aggregate gross receivables as of October 2, 2026.",
+       "source": {
+        "doc_id": "10K-NOTE-14",
+        "quote": "The Company\u2019s three largest accounts receivable balances comprised 75% and 82% of aggregate gross accounts receivable as of October 2, 2026 and October 3, 2025, respectively."
+       }
+      },
+      {
+       "lead": "Multi-device footprint",
+       "text": "Apple sales occur through distributors and contract manufacturers across smartphones, tablets, laptops, watches, and other devices.",
+       "source": {
+        "doc_id": "10K-NOTE-14",
+        "quote": "During fiscal 2026, fiscal 2025, and fiscal 2024, Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, in the aggregate accounted for 61%, 67%, and 69% of the Company\u2019s net revenue, respectively."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "recent_mna",
+   "title": "Transformational M&A",
+   "subtitle": "Combination with Qorvo, Inc. completed October 5, 2026",
+   "rationale": "Transformational acquisition of Qorvo, Inc. completed on October 5, 2026 creates a full-stack RF front-end platform.",
+   "components": [
+    {
+     "type": "timeline",
+     "title": "Qorvo Transaction Milestones",
+     "events": [
+      {
+       "date": "Oct-2025",
+       "title": "Merger Agreement Signed",
+       "detail": "Entered into Merger Agreement to acquire Qorvo on October 27, 2025.",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "Pursuant to the Agreement and Plan of Merger dated October 27, 2025 (the \u201cMerger Agreement\u201d), at the effective time of the transaction, each share of Qorvo common stock issued and outstanding immediately prior to the effective time, subject to certain exceptions set forth in the Merger Agreement, was converted into the right to receive 0.960 of a share of Skyworks common stock and $32.50 per share in cash, without interest and subject to applicable withholding taxes."
+       }
+      },
+      {
+       "date": "Aug-2026",
+       "title": "Senior Notes Issued",
+       "detail": "Issued $800.0m 2028, $600.0m 2032, and $600.0m 2036 Notes on August 10, 2026.",
+       "source": {
+        "doc_id": "10K-NOTE-16",
+        "quote": "On August 10, 2026, the Company issued $800.0 million of its 5.00% Senior Notes due 2028 (the \u201c2028 Notes\u201d), $600.0 million of its 5.75% Senior Notes due 2032 (the \u201c2032 Notes\u201d), and $600.0 million of its 6.25% Senior Notes due 2036 (the \u201c2036 Notes\u201d)."
+       }
+      },
+      {
+       "date": "Oct-2026",
+       "title": "Combination Completed",
+       "detail": "Completed Qorvo deal for $10.2 billion consideration ($8.9 billion net of cash).",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "The total purchase consideration for the Mergers was approximately $10.2 billion, consisting of $7.2 billion in fair value of Skyworks common stock issued to Qorvo stockholders and $2.9 billion of cash consideration, as well as amounts associated with Qorvo equity awards. The total purchase consideration, net of approximately $1.3 billion of cash acquired, was approximately $8.9 billion."
+       }
+      },
+      {
+       "date": "Oct-2026",
+       "title": "Qorvo Notes Exchanged",
+       "detail": "Issued $778.1m 2029 and $646.8m 2031 Notes in exchange for Qorvo notes.",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "In connection with the settlement of the exchange offers, the Company issued $778.1 million aggregate principal amount of 4.375% Senior Notes due 2029 and $646.8 million aggregate principal amount of 3.375% Senior Notes due 2031."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Consideration mix",
+       "text": "Stockholders received $2.9 billion cash and 85.3 million shares of Skyworks common stock.",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "Qorvo stockholders received approximately $2.9 billion in cash and 85.3 million shares of Skyworks common stock in the aggregate."
+       }
+      },
+      {
+       "lead": "Cost synergies",
+       "text": "Management targets $500 million or more in annual cost synergies.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Targets $500 Million or more of annual cost synergies"
+       }
+      },
+      {
+       "lead": "Transaction costs",
+       "text": "Incurred $84.7 million of transaction costs in SG&A during fiscal 2026.",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "Transaction costs for the Mergers were $ 84.7 million recorded within selling, general, and administrative expense during fiscal 2026."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Integration operational risk",
+       "text": "Integration could disrupt third-party relationships and divert management attention.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Efforts to integrate Qorvo could disrupt our relationships with third parties and employees and divert management\u2019s attention, which could adversely impact our operating results and ongoing business."
+       }
+      },
+      {
+       "lead": "Goodwill impairment risk",
+       "text": "Significant goodwill and intangibles pose risk of material future impairment charges.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our acquisition of Qorvo will result in significant goodwill and acquired intangible assets, and changes in operating performance, market conditions, integration plans, product roadmaps or valuation assumptions could result in material impairment charges."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Credit rating upgraded to investment grade Baa3 by Moody's and affirmed BBB+ Stable by Fitch following Qorvo closing.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "Received favorable credit rating actions following completion of the Qorvo combination, including an upgrade to investment grade by Moody\u2019s (Baa3) and an outlook revision to Stable from Negative by Fitch (BBB+ affirmed)"
+    }
+   },
+   {
+    "text": "For Q1 FY2027, management anticipates combined company net revenue of $1.80bn to $1.90bn.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "For the December quarter, our first as a combined company, we anticipate revenue of $1.80 billion to $1.90 billion."
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 25,
+  "n_verified": 25,
+  "verified_share": 1.0,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "Skyworks Solutions is a global semiconductor leader providing high-performance radio frequency, power management, and analog solutions.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Product solutions Offers high-performance RF, power management, precision timing, acoustic filtering, and analog and mixed-signal semiconductor solutions.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "End markets Serves mobile smartphones and diversified growth markets including physical AI, connected edge, defense, data center, and automotive.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Distribution channels Distributes products globally through direct sales force, electronic component distributors, and independent sales representatives.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Global footprint Operates manufacturing facilities with GaAs, RF GaN, acoustic filtering, and advanced packaging capabilities across North America, Europe, and Asia.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "Intellectual property Supported by approximately 12,000 issued and pending patents worldwide following the Qorvo combination.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Strategic scale Completed combination with Qorvo on October 5, 2026, expanding scale to serve over 7,000 global customers.",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "FY2026 Net Revenue: $3,959.6m -3.1% YoY decline",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "FY2026 EBITDA Margin: 12.8% EBITDA of $505.8m",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "$5.05 GAAP diluted EPS of $1.14",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "$500m+ Cost synergies from Qorvo deal",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "61% of FY2026 net revenue derived from Apple",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.l1",
+    "text": "Primary OEM customer",
+    "verified": true
+   },
+   {
+    "where": "q3.c3.b1",
+    "text": "Single 10%+ customer Apple is the only customer accounting for 10% or more of net revenue in FY2026, FY2025, and FY2024; no other customer is disclosed.",
+    "verified": true
+   },
+   {
+    "where": "q3.c3.b2",
+    "text": "Receivables exposure Three largest accounts receivable balances comprised 75% of aggregate gross receivables as of October 2, 2026.",
+    "verified": true
+   },
+   {
+    "where": "q3.c3.b3",
+    "text": "Multi-device footprint Apple sales occur through distributors and contract manufacturers across smartphones, tablets, laptops, watches, and other devices.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e1",
+    "text": "Merger Agreement Signed. Entered into Merger Agreement to acquire Qorvo on October 27, 2025.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e2",
+    "text": "Senior Notes Issued. Issued $800.0m 2028, $600.0m 2032, and $600.0m 2036 Notes on August 10, 2026.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e3",
+    "text": "Combination Completed. Completed Qorvo deal for $10.2 billion consideration ($8.9 billion net of cash).",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e4",
+    "text": "Qorvo Notes Exchanged. Issued $778.1m 2029 and $646.8m 2031 Notes in exchange for Qorvo notes.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b1",
+    "text": "Consideration mix Stockholders received $2.9 billion cash and 85.3 million shares of Skyworks common stock.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b2",
+    "text": "Cost synergies Management targets $500 million or more in annual cost synergies.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b3",
+    "text": "Transaction costs Incurred $84.7 million of transaction costs in SG&A during fiscal 2026.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "Credit rating upgraded to investment grade Baa3 by Moody's and affirmed BBB+ Stable by Fitch following Qorvo closing.",
+    "verified": true
+   },
+   {
+    "where": "also.b2",
+    "text": "For Q1 FY2027, management anticipates combined company net revenue of $1.80bn to $1.90bn.",
+    "verified": true
+   }
+  ],
+  "problems": [],
+  "rule_violations": [
+   {
+    "rule": "geography",
+    "severity": "warning",
+    "detail": "foreign revenue 23.65% not shown"
+   }
+  ],
+  "duplicates": []
+ },
+ "profile": {
+  "company": {
+   "name": "Skyworks Solutions, Inc.",
+   "ticker": "SWKS",
+   "sector": "Technology",
+   "one_liner": "Global designer and manufacturer of high-performance radio frequency, power management, and analog semiconductor solutions."
+  },
+  "fingerprint": {
+   "business_model": "Semiconductor design and manufacturing of RF and mixed-signal solutions for mobile and diversified markets.",
+   "revenue_model": "transactional",
+   "customer_type": "B2B",
+   "customer_scale": "single dominant",
+   "major_customers": [
+    {
+     "name": "Apple",
+     "pct_revenue": 61
+    }
+   ],
+   "reportable_segments": 1,
+   "foreign_revenue_pct": 23.65,
+   "management_kpis": [
+    "Net income",
+    "Cash provided by operating activities"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Acquired Qorvo, Inc. for $10.2bn purchase consideration on October 5, 2026."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Skyworks Solutions is a global semiconductor leader providing high-performance radio frequency, power management, and analog solutions.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Skyworks Solutions, Inc., together with its consolidated subsidiaries (\u201cSkyworks\u201d or the \u201cCompany\u201d), is a U.S.-based global leader in high-performance radio frequency (\u201cRF\u201d), power management, and analog and mixed-signal semiconductor products and solutions."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Product solutions",
+       "text": "Offers high-performance RF, power management, precision timing, acoustic filtering, and analog and mixed-signal semiconductor solutions.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Skyworks Solutions, Inc., together with its consolidated subsidiaries (\u201cSkyworks\u201d or the \u201cCompany\u201d), is a U.S.-based global leader in high-performance radio frequency (\u201cRF\u201d), power management, and analog and mixed-signal semiconductor products and solutions."
+       }
+      },
+      {
+       "lead": "End markets",
+       "text": "Serves mobile smartphones and diversified growth markets including physical AI, connected edge, defense, data center, and automotive.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our combined capabilities position us to address opportunities in mobile and in diversified markets, including physical AI and connected edge applications, defense and aerospace, data center and networking, and automotive."
+       }
+      },
+      {
+       "lead": "Distribution channels",
+       "text": "Distributes products globally through direct sales force, electronic component distributors, and independent sales representatives.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our products are sold globally through a direct sales force, electronic component distributors, and independent sales representatives."
+       }
+      },
+      {
+       "lead": "Global footprint",
+       "text": "Operates manufacturing facilities with GaAs, RF GaN, acoustic filtering, and advanced packaging capabilities across North America, Europe, and Asia.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our combined manufacturing platform includes GaAs and RF GaN fabrication, SAW, TC-SAW, and BAW filtering, and advanced packaging, assembly, and test capabilities across North America, Europe, and Asia."
+       }
+      },
+      {
+       "lead": "Intellectual property",
+       "text": "Supported by approximately 12,000 issued and pending patents worldwide following the Qorvo combination.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Following the Qorvo combination, our product portfolio is supported by approximately 12,000 issued and pending patents worldwide and other intellectual property that we own or control."
+       }
+      },
+      {
+       "lead": "Strategic scale",
+       "text": "Completed combination with Qorvo on October 5, 2026, expanding scale to serve over 7,000 global customers.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "In these markets, we leverage our scale, intellectual property, engineering breadth, manufacturing capabilities, and worldwide distribution network to serve our now approximately 7,000 customers following the Qorvo combination."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "kpi_tiles": [
+    {
+     "label": "FY2026 Net Revenue",
+     "value": "$3,959.6m",
+     "sub": "-3.1% YoY decline",
+     "basis": "data",
+     "why": "Top sector driver; reflects standalone top-line."
+    },
+    {
+     "label": "FY2026 EBITDA Margin",
+     "value": "12.8%",
+     "sub": "EBITDA of $505.8m",
+     "basis": "data",
+     "why": "Key sector valuation driver."
+    },
+    {
+     "label": "FY2026 Non-GAAP Diluted EPS",
+     "value": "$5.05",
+     "sub": "GAAP diluted EPS of $1.14",
+     "basis": "filing",
+     "why": "Primary non-GAAP earnings metric.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "For fiscal year 2026, Skyworks\u2019 revenue was $3.96 billion, with GAAP diluted earnings per share of $1.14 and non-GAAP diluted earnings per share of $5.05."
+     }
+    },
+    {
+     "label": "Target Annual Synergies",
+     "value": "$500m+",
+     "sub": "Cost synergies from Qorvo deal",
+     "basis": "filing",
+     "why": "Key benchmark post-Qorvo transaction.",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Targets $500 Million or more of annual cost synergies"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "customer_concentration",
+   "title": "Customer concentration",
+   "subtitle": "FY2026 revenue concentration; USD in millions",
+   "rationale": "Customer concentration is mandatory as Apple accounted for 61% of FY2026 net revenue.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "61%",
+     "label": "of FY2026 net revenue derived from Apple",
+     "source": {
+      "doc_id": "10K-NOTE-14",
+      "quote": "During fiscal 2026, fiscal 2025, and fiscal 2024, Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, in the aggregate accounted for 61%, 67%, and 69% of the Company\u2019s net revenue, respectively."
+     }
+    },
+    {
+     "type": "logos",
+     "title": "Major Customers Disclosed",
+     "items": [
+      {
+       "name": "Apple",
+       "domain": "apple.com",
+       "note": "Primary OEM customer",
+       "source": {
+        "doc_id": "10K-NOTE-14",
+        "quote": "During fiscal 2026, fiscal 2025, and fiscal 2024, Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, in the aggregate accounted for 61%, 67%, and 69% of the Company\u2019s net revenue, respectively."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Single 10%+ customer",
+       "text": "Apple is the only customer accounting for 10% or more of net revenue in FY2026, FY2025, and FY2024; no other customer is disclosed.",
+       "source": {
+        "doc_id": "10K-NOTE-14",
+        "quote": "During fiscal 2026, fiscal 2025, and fiscal 2024, Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, in the aggregate accounted for 61%, 67%, and 69% of the Company\u2019s net revenue, respectively."
+       }
+      },
+      {
+       "lead": "Receivables exposure",
+       "text": "Three largest accounts receivable balances comprised 75% of aggregate gross receivables as of October 2, 2026.",
+       "source": {
+        "doc_id": "10K-NOTE-14",
+        "quote": "The Company\u2019s three largest accounts receivable balances comprised 75% and 82% of aggregate gross accounts receivable as of October 2, 2026 and October 3, 2025, respectively."
+       }
+      },
+      {
+       "lead": "Multi-device footprint",
+       "text": "Apple sales occur through distributors and contract manufacturers across smartphones, tablets, laptops, watches, and other devices.",
+       "source": {
+        "doc_id": "10K-NOTE-14",
+        "quote": "During fiscal 2026, fiscal 2025, and fiscal 2024, Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, in the aggregate accounted for 61%, 67%, and 69% of the Company\u2019s net revenue, respectively."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "recent_mna",
+   "title": "Transformational M&A",
+   "subtitle": "Combination with Qorvo, Inc. completed October 5, 2026",
+   "rationale": "Transformational acquisition of Qorvo, Inc. completed on October 5, 2026 creates a full-stack RF front-end platform.",
+   "components": [
+    {
+     "type": "timeline",
+     "title": "Qorvo Transaction Milestones",
+     "events": [
+      {
+       "date": "Oct-2025",
+       "title": "Merger Agreement Signed",
+       "detail": "Entered into Merger Agreement to acquire Qorvo on October 27, 2025.",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "Pursuant to the Agreement and Plan of Merger dated October 27, 2025 (the \u201cMerger Agreement\u201d), at the effective time of the transaction, each share of Qorvo common stock issued and outstanding immediately prior to the effective time, subject to certain exceptions set forth in the Merger Agreement, was converted into the right to receive 0.960 of a share of Skyworks common stock and $32.50 per share in cash, without interest and subject to applicable withholding taxes."
+       }
+      },
+      {
+       "date": "Aug-2026",
+       "title": "Senior Notes Issued",
+       "detail": "Issued $800.0m 2028, $600.0m 2032, and $600.0m 2036 Notes on August 10, 2026.",
+       "source": {
+        "doc_id": "10K-NOTE-16",
+        "quote": "On August 10, 2026, the Company issued $800.0 million of its 5.00% Senior Notes due 2028 (the \u201c2028 Notes\u201d), $600.0 million of its 5.75% Senior Notes due 2032 (the \u201c2032 Notes\u201d), and $600.0 million of its 6.25% Senior Notes due 2036 (the \u201c2036 Notes\u201d)."
+       }
+      },
+      {
+       "date": "Oct-2026",
+       "title": "Combination Completed",
+       "detail": "Completed Qorvo deal for $10.2 billion consideration ($8.9 billion net of cash).",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "The total purchase consideration for the Mergers was approximately $10.2 billion, consisting of $7.2 billion in fair value of Skyworks common stock issued to Qorvo stockholders and $2.9 billion of cash consideration, as well as amounts associated with Qorvo equity awards. The total purchase consideration, net of approximately $1.3 billion of cash acquired, was approximately $8.9 billion."
+       }
+      },
+      {
+       "date": "Oct-2026",
+       "title": "Qorvo Notes Exchanged",
+       "detail": "Issued $778.1m 2029 and $646.8m 2031 Notes in exchange for Qorvo notes.",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "In connection with the settlement of the exchange offers, the Company issued $778.1 million aggregate principal amount of 4.375% Senior Notes due 2029 and $646.8 million aggregate principal amount of 3.375% Senior Notes due 2031."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Consideration mix",
+       "text": "Stockholders received $2.9 billion cash and 85.3 million shares of Skyworks common stock.",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "Qorvo stockholders received approximately $2.9 billion in cash and 85.3 million shares of Skyworks common stock in the aggregate."
+       }
+      },
+      {
+       "lead": "Cost synergies",
+       "text": "Management targets $500 million or more in annual cost synergies.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Targets $500 Million or more of annual cost synergies"
+       }
+      },
+      {
+       "lead": "Transaction costs",
+       "text": "Incurred $84.7 million of transaction costs in SG&A during fiscal 2026.",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "Transaction costs for the Mergers were $ 84.7 million recorded within selling, general, and administrative expense during fiscal 2026."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Integration operational risk",
+       "text": "Integration could disrupt third-party relationships and divert management attention.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Efforts to integrate Qorvo could disrupt our relationships with third parties and employees and divert management\u2019s attention, which could adversely impact our operating results and ongoing business."
+       }
+      },
+      {
+       "lead": "Goodwill impairment risk",
+       "text": "Significant goodwill and intangibles pose risk of material future impairment charges.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our acquisition of Qorvo will result in significant goodwill and acquired intangible assets, and changes in operating performance, market conditions, integration plans, product roadmaps or valuation assumptions could result in material impairment charges."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Credit rating upgraded to investment grade Baa3 by Moody's and affirmed BBB+ Stable by Fitch following Qorvo closing.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "Received favorable credit rating actions following completion of the Qorvo combination, including an upgrade to investment grade by Moody\u2019s (Baa3) and an outlook revision to Stable from Negative by Fitch (BBB+ affirmed)"
+    }
+   },
+   {
+    "text": "For Q1 FY2027, management anticipates combined company net revenue of $1.80bn to $1.90bn.",
+    "source": {
+     "doc_id": "ER",
+     "quote": "For the December quarter, our first as a combined company, we anticipate revenue of $1.80 billion to $1.90 billion."
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-04",
+  "history": [
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-09-29",
+    "revenue_musd": 4772.4,
+    "ebitda_musd": 1512.8,
+    "gross_profit_musd": 2107.3,
+    "net_income_musd": 982.8,
+    "fcf_musd": 1646.1,
+    "net_debt_musd": 573.5,
+    "revenue_growth_pct": -13.0,
+    "gross_margin_pct": 44.2,
+    "ebitda_margin_pct": 31.7,
+    "fcf_margin_pct": 34.5
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-09-27",
+    "revenue_musd": 4178.0,
+    "ebitda_musd": 902.2,
+    "gross_profit_musd": 1720.8,
+    "net_income_musd": 596.0,
+    "fcf_musd": 1667.7,
+    "net_debt_musd": -374.3,
+    "revenue_growth_pct": -12.5,
+    "gross_margin_pct": 41.2,
+    "ebitda_margin_pct": 21.6,
+    "fcf_margin_pct": 39.9
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-10-03",
+    "revenue_musd": 4086.9,
+    "ebitda_musd": 778.7,
+    "gross_profit_musd": 1682.1,
+    "net_income_musd": 477.1,
+    "fcf_musd": 1105.8,
+    "net_debt_musd": -165.5,
+    "revenue_growth_pct": -2.2,
+    "gross_margin_pct": 41.2,
+    "ebitda_margin_pct": 19.1,
+    "fcf_margin_pct": 27.1
+   },
+   {
+    "fiscal_year": "FY2026",
+    "period_end": "2026-10-02",
+    "revenue_musd": 3959.6,
+    "ebitda_musd": 505.8,
+    "gross_profit_musd": 1614.9,
+    "net_income_musd": 172.1,
+    "fcf_musd": 229.3,
+    "net_debt_musd": -133.3,
+    "revenue_growth_pct": -3.1,
+    "gross_margin_pct": 40.8,
+    "ebitda_margin_pct": 12.8,
+    "fcf_margin_pct": 5.8
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 7429.0,
+    "growth_pct": 87.6,
+    "n_analysts": 21
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 7893.2,
+    "growth_pct": 6.2,
+    "n_analysts": 20
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": -6.0,
+   "latest_ebitda_margin_pct": 12.8,
+   "net_debt_to_ebitda_x": 0.05
+  },
+  "market": {
+   "name": "Skyworks Solutions, Inc.",
+   "market_cap_musd": 19396.6,
+   "enterprise_value_musd": 19289.1,
+   "ev_to_ebitda_x": 21.719,
+   "ev_to_revenue_x": 4.871,
+   "trailing_pe_x": 72.447365,
+   "employees": 10000,
+   "hq": "Irvine, CA, United States",
+   "sector": "Technology",
+   "industry": "Semiconductors",
+   "website": "https://www.skyworksinc.com",
+   "pct_held_insiders": 0.00403,
+   "pct_held_institutions": 0.79797995
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-04",
+  "officers": [
+   {
+    "name": "Mr. Philip Gordon Brace",
+    "title": "CEO, President & Director",
+    "age": 54,
+    "yearBorn": 1971
+   },
+   {
+    "name": "Mr. Philip Matthew Carter",
+    "title": "Senior VP, CFO and Principal Financial & Accounting Officer",
+    "age": 47,
+    "yearBorn": 1978
+   },
+   {
+    "name": "Dr. Reza  Kasnavi",
+    "title": "Executive VP, Chief Operations & Technology Officer",
+    "age": 52,
+    "yearBorn": 1973
+   },
+   {
+    "name": "Ms. Karilee A. Durham",
+    "title": "Senior Vice President of Human Resources",
+    "age": 57,
+    "yearBorn": 1968
+   },
+   {
+    "name": "Mr. Rajvindra S. Gill",
+    "title": "Vice President of Investor Relations",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Jason K. Givens",
+    "title": "Senior VP, General Counsel & Secretary",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Todd  Lepinski",
+    "title": "Senior VP of Sales & Marketing",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Joel R. King",
+    "title": "Senior VP & GM of Mobile Solutions Business",
+    "age": 51,
+    "yearBorn": 1974
+   },
+   {
+    "name": "Mr. Yusuf  Jamal",
+    "title": "Senior VP & GM of Diversified Analog Solutions",
+    "age": 48,
+    "yearBorn": 1977
+   },
+   {
+    "name": "Mr. Frank P. Stewart",
+    "title": "Senior VP & President of Advanced Cellular",
+    "age": 51,
+    "yearBorn": 1974
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "FMR, LLC",
+    "pct_held": 0.08979999,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.08979999,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Capital World Investors",
+    "pct_held": 0.0646,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Pzena Investment Management LLC",
+    "pct_held": 0.0586,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.0573,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.0557,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Price (T.Rowe) Associates Inc",
+    "pct_held": 0.0471,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0444,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Capital Research Global Investors",
+    "pct_held": 0.0354,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Dimensional Fund Advisors LP",
+    "pct_held": 0.0352,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.00403,
+  "pct_held_institutions": 0.79797995,
+  "business_summary": "Skyworks Solutions, Inc., together with its subsidiaries, develops, manufactures, and markets analog and mixed-signal semiconductor products and solutions in the United States, Taiwan, China, South Korea, Europe, the Middle East, Africa, and the Asia Pacific. The company offers amplifiers, antenna tuners, attenuators, automotive tuners and digital radios, wireless ASoC, Beamformers and antenna solutions, DC/DC converters, demodulators, detectors, digital power isolators, diodes, directional couplers, diversity receive modules, filters, front-end modules, hybrids, light emitting diode drivers, low noise amplifiers, led drivers, mixers, modulators, and optocouplers/optoisolators. It also provides phase locked loops, phase shifters, power dividers/combiners, power over ethernet, power isolators, power management and motor control solutions, ProSLIC family of subscriber line interface circuits, receivers, system in package, switches, synthesizers, timing devices, voltage-controlled oscillators/synthesizers, and voltage regulators. The company sells its products through direct sales force, electronic component distributors, and independent sales representatives. Its products are used in aerospace, automotive, broadband, cellular infrastructure, connected home, defense, industrial, medical, smartphone, and tablet applications. The company was founded in 1962 and is headquartered in Irvine, California."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-1": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 1 - Description Of Business"
+  },
+  "10K-NOTE-2": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 2 - Basis of Presentation And Summary of Significant Accounting Policies"
+  },
+  "10K-NOTE-3": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 3 - Marketable Securities"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 4 - Fair Value"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 5 - Inventory"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 6 - Property, Plant, And Equipment, Net"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 7 - Goodwill and Intangible Assets"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 8 - Income Taxes"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 9 - Stockholders' Equity"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 10 - Leases"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 11 - Commitments And Contingencies"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 12 - Guarantees and Indemnities"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 13 - Earnings Per Share"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 14 - Segment Information And Concentrations"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 15 - Supplemental Financial Information"
+  },
+  "10K-NOTE-16": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 16 - Debt"
+  },
+  "10K-NOTE-17": {
+   "form": "10-K",
+   "date": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm",
+   "period": "2026-10-02",
+   "title": "10-K Note 17 - Subsequent Event"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-11-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000052/swks-20261103.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2026-04-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/4127/000110465926039476/tm261577-5_def14a.htm",
+   "title": "Proxy statement (DEF 14A)"
+  }
+ },
+ "trace": [
+  {
+   "tool": "get_financials",
+   "args": {},
+   "result_chars": 2074
+  },
+  {
+   "tool": "get_management_and_holders",
+   "args": {},
+   "result_chars": 3806
+  },
+  {
+   "tool": "get_sector_valuation_drivers",
+   "args": {},
+   "result_chars": 562
+  },
+  {
+   "tool": "list_documents",
+   "args": {},
+   "result_chars": 2398
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "10K-NOTE-14",
+    "page": 1
+   },
+   "result_chars": 5776
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "page": 1,
+    "doc_id": "10K-ITEM1"
+   },
+   "result_chars": 6157
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Qorvo"
+   },
+   "result_chars": 7977
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "page": 1,
+    "doc_id": "10K-NOTE-17"
+   },
+   "result_chars": 3545
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "page": 1,
+    "doc_id": "10K-NOTE-16"
+   },
+   "result_chars": 6355
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "PROXY"
+    ],
+    "query": "beneficial owner"
+   },
+   "result_chars": 3078
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Security Ownership of Certain",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 2077
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "PROXY"
+    ],
+    "query": "5% Beneficial Owners"
+   },
+   "result_chars": 1039
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "PROXY"
+    ],
+    "query": "The Vanguard Group"
+   },
+   "result_chars": 3036
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "page": 2,
+    "doc_id": "10K-ITEM1"
+   },
+   "result_chars": 6119
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "page": 4,
+    "doc_id": "10K-ITEM1"
+   },
+   "result_chars": 6128
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "page": 1,
+    "doc_id": "10K-ITEM1A"
+   },
+   "result_chars": 6373
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "10K-ITEM7",
+    "page": 1
+   },
+   "result_chars": 6251
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "page": 1,
+    "doc_id": "ER"
+   },
+   "result_chars": 6591
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "10K-ITEM1A"
+    ],
+    "query": "Efforts to integrate Qorvo could disrupt"
+   },
+   "result_chars": 2067
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Our acquisition of Qorvo will result in significant goodwill",
+    "doc_ids": [
+     "10K-ITEM1A"
+    ]
+   },
+   "result_chars": 3133
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "goodwill and acquired intangible assets",
+    "doc_ids": [
+     "10K-ITEM1A"
+    ]
+   },
+   "result_chars": 3088
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 2,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b3: number '$3,394.0m' not found in source or data\n- q4.c2.b1: number '$32.50' not found in source or data\n- RULE geography (warning): foreign revenue 23.65% not shown\n- DUPLICATE: '61%' appears in q1.c1.b5, q3.c1, q3.c2.l1; show each fact once (keep it where it is most visible, use the space elsewhere for new information)"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q1 (business overview) overflows by 18px: shorten bullets or remove the least important element.\n- Q2 (key financials) overflows by 10px: shorten bullets or remove the least important element.\n- Q4 overflows by 66px: shorten bullets or remove the least important element.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 0,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 24,
+ "submissions": 3,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 18,
+   "fill": 1,
+   "natural_fill": 1.034
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 10,
+   "fill": 1,
+   "natural_fill": 1.008
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "fill": 0.8224914965986394,
+   "natural_fill": 0.639
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 66,
+   "fill": 1,
+   "natural_fill": 1.125
+  }
+ ],
+ "usage": {
+  "input_tokens": 450939,
+  "output_tokens": 10265,
+  "calls": 21,
+  "cached_calls": 0
+ },
+ "seconds": 192.0
+}

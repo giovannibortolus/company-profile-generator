@@ -1,0 +1,103 @@
+BORROWING ARRANGEMENTS
+
+On April 4, 2024, the Company entered into a Sixth Amendment to the Credit 
+Agreement dated as of August 27, 2018. The amendment (i) extended the maturity 
+date of the term loan and revolving credit facilities by 30 months; (ii) reduced
+the interest rate applicable to the term loan facility under the Credit 
+Agreement by 0.25% per annum; and (iii) increased the outstanding amount under 
+the Term Loan of $475.4 million to $500 million.
+
+The Sixth Amendment resulted in the receipts of an additional $67.7 million of 
+debt, net of $1.1 million related lender fees from new or existing syndicate 
+lenders which was offset by syndicate lenders who reduced their positions by 
+$44.2 million. The Company capitalized additional $2.5 million of costs related 
+to this amendment and continued to defer previously capitalized costs of $5.2 
+million. The Company expensed the third party transaction costs and the 
+previously capitalized costs of extinguished debt of $3.6 million which was 
+included in the other income (expense), net in the Consolidated Statements of 
+Operations for the fiscal year ended December 27, 2024.
+
+On October 8, 2024, the Company entered into the Seventh Amendment, further 
+reducing the interest rate applicable to the term loan facility under the Credit
+Agreement by 0.25% per annum. This amendment did not modify the revolving credit
+facility.
+
+On September 15, 2025, the Company entered into the Eighth Amendment, reducing 
+the interest rate applicable to the term loan facility by an additional 0.50% 
+per annum. This amendment did not modify the revolving credit facility.
+
+The Term Loan has a maturity date of February 25, 2028. The Company pays monthly
+interest payments in arrears and quarterly principal payments of 0.625% of the 
+outstanding principal balance as of September 15, 2025, with the remaining 
+principal paid upon maturity.
+
+The revolving credit facility has an available commitment of $150.0 million and 
+a maturity date of August 27, 2027. The Company pays a quarterly commitment fee 
+in arrears equal to 0.25% of the average daily available commitment outstanding.
+Outstanding letters of credit reduce the availability of the revolving credit 
+facility and, as of December 26, 2025, the Company had $146.6 million, net of 
+$3.4 million of outstanding letters of credit, available under this revolving 
+credit facility.
+
+The letter of credit facility has an available commitment of $50.0 million and a
+maturity date of August 27, 2027. The Company pays a quarterly fee in arrears 
+equal on the dollar equivalent of all outstanding letters of credit equal to the
+applicable margin for the revolving credit facility, and a fronting fee equal to
+0.125% of the undrawn and unexpired amount of each letter of credit. As of 
+December 26, 2025, the Company had $3.4 million of outstanding letters of credit
+and $46.6 million of available commitments remaining under the letter of credit 
+facility.
+
+Under the Credit Agreement, the Company may elect that the Term Loan bear 
+interest at a rate per annum equal to either (a) “ABR” (as defined in the Credit
+Agreement), plus the applicable margin or (b) the “Term SOFR” (as defined in the
+Credit Agreement), plus the applicable margin. The applicable margin for the 
+Term Loan is equal to a rate per annum equal to either (i) at any time that the 
+Company’s corporate family rating is Ba3 (with a stable outlook) or higher from 
+Moody’s and BB- (with a stable outlook) or higher from S&P, (x) 2.50% for such 
+Term SOFR loans and (y) 1.50% for such ABR term loans or (ii) at all other 
+times, (x) 2.75% for such Term SOFR loans and (y) 1.75% for such ABR term loans.
+Interest on the Term Loan is payable on (1) in the case of such ABR term loans, 
+the last day of each calendar quarter and (2) in the
+
+case of such Term SOFR loans, the last day of each relevant interest period and,
+in the case of any interest period longer than three months, on each successive 
+date three months after the first day of such interest period.
+
+At December 26, 2025, the Company had an outstanding amount under the Term Loan 
+of $481.4 million, gross of unamortized debt issuance costs of $4.5 million. As 
+of December 26, 2025, the interest rate on the outstanding Term Loan was 6.7%.
+
+The Credit Agreement requires the Company to maintain certain financial 
+covenants including a consolidated fixed charge coverage ratio and a 
+consolidated leverage ratio (as defined in the Credit Agreement) as of the last 
+day of any fiscal quarter. The Company currently has no revolving loans 
+outstanding under the Credit Agreement. The Company was in compliance with all 
+financial covenants as of the fiscal year ended December 26, 2025.
+
+The Company maintains credit agreements with a local bank in Czechia and with a 
+financial institution in Israel, which provide for a revolving credit facilities
+of up to 7.0 million euros (approximately $8.2 million) and $5.0 million, 
+respectively.
+
+As of December 26, 2025, the Company’s total bank debt was $476.9 million, net 
+of unamortized debt issuance costs of $4.5 million. As of December 26, 2025, the
+Company had $146.6 million, $6.5 million and $5.0 million available to draw from
+its credit facilities in the U.S., Czechia and Israel, respectively.
+
+The fair value of the Company’s long-term debt was based on Level 2 inputs, and 
+fair value was determined using quoted prices for similar liabilities in 
+inactive markets. The Company’s carrying value approximates fair value for the 
+Company’s long term-debt.
+
+As of December 26, 2025, the Company’s future debt principal payment obligations
+for the respective fiscal years were as follows:
+
+ (In millions) Debt
+
+ (Principal only)
+ ──────────────────────────────────────────────────
+ 2026 $ 12.1
+ 2027 12.1
+ 2028 457.2
+ Total $ 481.4

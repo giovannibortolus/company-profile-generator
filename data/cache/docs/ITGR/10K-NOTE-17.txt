@@ -1,0 +1,108 @@
+STOCKHOLDERS’ EQUITY
+
+Common Stock
+
+The following is a summary of the number of shares of common stock issued and 
+outstanding for the years ended December 31, 2025 and December 31, 2024:
+
+ 
+Issued Treasury Stock Outstanding
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+───────────────
+ December 31, 2023 
+33,329,648 — 33,329,648
+ Stock options exercised 
+23,981 — 23,981
+ Vested and settled RSUs and PRSUs, net of shares withheld to cover taxes 
+192,615 — 192,615
+ Stock issued upon conversion of convertible debt 
+18 — 18
+ Exercise of capped call upon conversion of convertible debt 
+— (6) (6)
+ December 31, 2024 
+33,546,262 (6) 33,546,256
+ Stock options exercised 
+103,148 — 103,148
+ Vested and settled RSUs and PRSUs, net of shares withheld to cover taxes 
+246,144 — 246,144
+ Stock issued upon conversion of convertible debt 
+1,553,858 — 1,553,858
+ Repurchases of common stock 
+— (698,356) 
+(698,356)
+ Exercise of capped call upon conversion of convertible debt 
+— (436,993) 
+(436,993)
+ Stock issued for acquisition 
+32,393 32,393
+ December 31, 2025 
+35,481,805 (1,135,355) 34,346,450
+
+Share Repurchase Program
+
+On November 4, 2025, the Company announced that it’s Board of Directors had 
+approved a share repurchase program whereby the Company may from time to time 
+repurchase on the open market, in privately-negotiated purchases, including 
+accelerated repurchases, or otherwise, up to $200.0 million of its common stock 
+(the “Share Repurchase Program”). The Share Repurchase Program has no expiration
+date and will continue until otherwise suspended or terminated. The Share 
+Repurchase Program does not obligate the Company to repurchase any dollar amount
+or number of shares and may be executed at the discretion of management on an 
+opportunistic basis, or pursuant to trading plans or other arrangements. Shares 
+of our common stock repurchased under the Share Repurchase Program are 
+classified as treasury stock and recorded at cost on the Consolidated Balance 
+Sheets. During 2025, the Company repurchased 698,356 shares of its common stock 
+for a total of $50.0 million, including commissions paid on repurchases.
+
+Accumulated Other Comprehensive Income (Loss)
+
+Accumulated other comprehensive income (loss) comprises the following (in 
+thousands):
+
+ Defined Cash 
+Foreign Total Tax 
+Net-of-Tax
+
+ Benefit Flow 
+Currency Pre-Tax 
+Amount
+
+ Plan Hedges
+Translation Amount
+
+ Liability 
+Adjustment
+ December 31, 2023 $ (28) $ 
+2,153 $ 18,529 $ 20,654 $ 
+(431) $ 20,223
+ Unrealized loss on cash flow hedges — 
+(10,065) — (10,065) 
+2,114 (7,951)
+ Realized loss on foreign currency hedges — 
+1,430 — 1,430 (300) 
+1,130
+ Net defined benefit plan adjustments 95 — 
+— 95 (26) 
+69
+ Foreign currency translation loss — — 
+(27,514) (27,514) — 
+(27,514)
+ December 31, 2024 $ 67 $ 
+(6,482) $ (8,985) $ (15,400) $ 
+1,357 $ (14,043)
+ Unrealized gain on cash flow hedges — 
+17,075 — 17,075 
+(3,586) 13,489
+ Realized gain on foreign currency hedges — 
+(5,372) — (5,372) 
+1,128 (4,244)
+ Net defined benefit plan adjustments (180) — 
+— (180) 51 
+(129)
+ Foreign currency translation gain — — 
+63,129 63,129 — 
+63,129
+ December 31, 2025 $ (113) $ 
+5,221 $ 54,144 $ 59,252 $ 
+(1,050) $ 58,202

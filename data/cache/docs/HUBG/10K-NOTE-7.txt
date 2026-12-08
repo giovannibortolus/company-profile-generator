@@ -1,0 +1,28 @@
+NOTE 3. Earnings Per Share
+
+The following is a reconciliation of our earnings per share (in thousands, 
+except for per share data):
+
+ Years Ended 
+December 31,
+ 
+ 2024 2023 2022
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────────────────────────────────────────────
+ Net income 
+$104,043 $ 167,528 $ 356,948
+ Less: net income attributable to non-controlling interests 
+$50 $ - $ -
+ Net income attributable to Hub Group, Inc. 
+$103,993 $ 167,528 $ 356,948
+ Weighted average shares outstanding - basic 
+60,623 63,324 66,418
+ Dilutive effect of restricted stock 
+481 630 700
+ Weighted average shares outstanding - diluted 
+61,104 63,954 67,118
+ Earnings per share net income
+ Basic 
+$1.72 $ 2.65 $ 5.37
+ Diluted 
+$1.70 $ 2.62 $ 5.32

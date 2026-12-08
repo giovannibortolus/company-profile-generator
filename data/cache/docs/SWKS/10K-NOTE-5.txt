@@ -1,0 +1,12 @@
+5. INVENTORY
+
+Inventory consists of the following (in millions):
+
+ As of
+ October 2, 2026 October 3, 2025
+ Raw materials $ 60.8 $ 
+44.8
+ Work-in-process 691.5 540.6
+ Finished goods 317.7 169.3
+ Total inventory $ 1,070.0 $ 
+754.7

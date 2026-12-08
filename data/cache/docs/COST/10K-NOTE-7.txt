@@ -1,0 +1,57 @@
+Note 7 - Stock-Based Compensation
+
+The 2019 Incentive Plan authorizes the issuance of up to 15,885,000 RSUs. The 
+number of RSUs that may be granted under this Plan is subject to adjustments for
+changes in capital structure. The Company issues new shares of common stock upon
+vesting and settlement of RSUs. Shares for vested RSUs are generally delivered 
+to participants annually, net of shares withheld for taxes.
+
+Summary of Restricted Stock Unit Activity
+
+At the end of 2026, 5,280,000 shares were available to be granted as RSUs, and 
+the following awards were outstanding:
+
+• 1,877,000 time-based RSUs, which vest upon continued employment or service 
+over specified periods of time; and
+
+• 123,000 performance-based RSUs, of which 67,000 were granted to executive 
+officers subject to the determination of the attainment of performance targets 
+for 2026, which occurred in September 2026. At that time, a portion vested as a 
+result of executive officers who met accelerated vesting provisions. The 
+remaining awards vest upon continued employment over specified periods of time. 
+Please refer to Note 1 for accelerated vesting requirements.
+
+The following table summarizes RSU transactions during 2026:
+
+ Number of 
+Weighted-Average
+
+ Units Grant Date 
+Fair
+
+ (in 000’s) Value
+ Outstanding at the end of 2025 2,308 $ 
+597.00
+ Granted 1,088 933.56
+ Vested and delivered (1,303) 669.59
+ Forfeited (93) 696.05
+ Outstanding at the end of 2026 2,000 $ 
+728.17
+
+The weighted-average grant date fair value of RSUs granted was $933.56, $883.46,
+and $547.26 in 2026, 2025, and 2024. The remaining unrecognized compensation 
+cost related to non-vested RSUs at the end of 2026 was $922 and the 
+weighted-average period of time over which this cost will be recognized is 1.5 
+years. Included in the outstanding balance at the end of 2026 were approximately
+704,000 RSUs vested but not yet delivered.
+
+Summary of Stock-Based Compensation
+
+The following table summarizes stock-based compensation expense and the related 
+tax benefits:
+
+ 2026 2025 2024
+ ───────────────────────────────────────────────────────────────────────
+ Stock-based compensation expense $924 $860 $818
+ Less recognized income tax benefit 212 183 173
+ Stock-based compensation expense, net $712 $677 $645

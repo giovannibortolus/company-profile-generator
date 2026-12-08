@@ -1,0 +1,1482 @@
+{
+ "ticker": "DLB",
+ "provider": "deepseek",
+ "model": "deepseek-flash",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "Dolby Laboratories, Inc.",
+   "ticker": "DLB",
+   "sector": "Technology licensing / media technology",
+   "one_liner": "Royalty licensor of Dolby Atmos, Dolby Vision and audio/video codec patents to device makers worldwide."
+  },
+  "fingerprint": {
+   "business_model": "Per-unit royalty licensing of branded audio/video technology and standard-essential patents, plus cinema hardware and services",
+   "revenue_model": "recurring",
+   "customer_type": "B2B",
+   "customer_scale": "hundreds",
+   "major_customers": [],
+   "reportable_segments": 1,
+   "foreign_revenue_pct": 56,
+   "management_kpis": [
+    "Dolby Atmos screens installed or committed",
+    "Dolby Atmos theatrical titles",
+    "Licensing revenue by end market (Broadcast, Mobile, CE, PC, Other)",
+    "Non-GAAP operating margin",
+    "Cash returned to shareholders"
+   ],
+   "ownership_type": "dual-class",
+   "recent_mna": "No business combinations in FY2025 or FY2026; GE Licensing acquired Aug-2024 (patents and technology of $274.2m) and THEO Jul-2024"
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Licenses audio and video technology (Dolby Atmos, Dolby Vision, codecs, patents) to device makers for per-unit royalties, and sells cinema products and services to exhibitors.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "We generate most of our revenue by licensing technology, our brand, and patents to device manufacturers, and selling cinema hardware and services to movie exhibitors."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Royalty engine",
+       "text": "Licensing dominates revenue: about 1,000 device makers pay per-unit royalties on each device shipped.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We generated 93% of our total revenue in fiscal 2026 primarily from agreements to license branded technology and patents that enable approximately 1,000 device makers and implementation licensees"
+       }
+      },
+      {
+       "lead": "Two licensing stacks",
+       "text": "Branded technology (Atmos, Vision, DD+, AC-4) plus standard-essential patents (AAC, AVC, HEVC) licensed through pools.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The two primary components of our licensing business are Branded Technologies which include Branded Audio Codecs, Dolby Atmos, and Dolby Vision, and Patents, which include Audio Patents and Imaging Patents."
+       }
+      },
+      {
+       "lead": "Broadcast is the core",
+       "text": "Broadcast is the largest licensing end market at 34% of FY2026 licensing revenue.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Broadcast $ 120,916 35% $ 107,174 38% $ 446,957 34% $ 428,471 34%"
+       }
+      },
+      {
+       "lead": "Automotive expansion",
+       "text": "Volkswagen, Kia and Hyundai are deploying Atmos deeper into lineups; Mahindra launched India's first Atmos and Vision car.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Automotive partners including Volkswagen, Kia, and Hyundai continue to deploy Dolby Atmos deeper in their lineups, allowing mainstream buyers to have an extraordinary in-cabin experience."
+       }
+      },
+      {
+       "lead": "Cinema revenue share",
+       "text": "Dolby funds exhibitor technology upfront, then earns a share of box office receipts as licensing revenue.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "generate revenue from these sites through a share of box office receipts, which we recognize as licensing revenue."
+       }
+      },
+      {
+       "lead": "Products and services drag",
+       "text": "Products and services gross margin fell to 16% in FY2026 from 24% in FY2025.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Gross margin 16 % 24 %"
+       }
+      },
+      {
+       "lead": "Recoveries",
+       "text": "Licensing revenue includes recoveries from past-usage settlements, which management calls recurring but unpredictable.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Recoveries are a recurring element of our business and are subject to fluctuation and unpredictability."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "FY2023 to FY2026; fiscal year ends late September; USD in millions",
+   "chart": {
+    "series": [
+     "revenue",
+     "cfo"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "gross_margin"
+    },
+    {
+     "data": "operating_income"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "fcf"
+    },
+    {
+     "label": "Licensing share of total revenue",
+     "unit": "%",
+     "values": {
+      "FY2024": "93",
+      "FY2025": "93",
+      "FY2026": "93"
+     },
+     "source": {
+      "doc_id": "10K-ITEM1",
+      "quote": "Licensing 93% 93% 93%"
+     }
+    },
+    {
+     "label": "Dolby Atmos theatrical titles",
+     "unit": "titles",
+     "values": {
+      "FY2026": "5,900+"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "As of the end of fiscal 2026, there are over 8,700 Dolby Atmos screens installed or committed and over 5,900 Dolby Atmos theatrical titles have been announced or released."
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Atmos screens",
+     "value": "8,700+",
+     "sub": "installed or committed, end FY2026",
+     "basis": "filing",
+     "why": "Installed base of Atmos-capable screens underpins content and device licensing",
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "As of the end of fiscal 2026, there are over 8,700 Dolby Atmos screens installed or committed and over 5,900 Dolby Atmos theatrical titles have been announced or released."
+     }
+    },
+    {
+     "label": "FY2027 EPS guide",
+     "value": "$4.27-4.42",
+     "sub": "non-GAAP; revenue guided flat",
+     "basis": "filing",
+     "why": "First full-year guidance under the new CEO, with margins held",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Diluted earnings per share is anticipated to range from $2.67 to $2.82 on a GAAP basis and from $4.27 to $4.42 on a non-GAAP basis."
+     }
+    },
+    {
+     "label": "Non-GAAP op margin",
+     "value": "34.5%",
+     "sub": "vs 33.2% in FY2025",
+     "basis": "filing",
+     "why": "Excludes stock compensation of 9.4% of revenue and intangible amortization",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Non-GAAP operating margin 34.5% 33.2%"
+     }
+    },
+    {
+     "label": "R&D / revenue",
+     "value": "18.5%",
+     "sub": "R&D flat near $263m since FY2023",
+     "basis": "data",
+     "why": "Licensing model is sustained by roughly constant R&D against growing revenue"
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_geography",
+   "title": "Revenue by geography",
+   "subtitle": "FY2026; % of total revenue",
+   "rationale": "With 56% of revenue booked outside the US and China at 22%, where royalties are domiciled, and how that mix is shifting toward US licensees, is the first thing a buyer must underwrite.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2026 revenue by geography",
+     "unit": "%",
+     "items": [
+      {
+       "label": "United States",
+       "value": 44,
+       "raw_value": 44
+      },
+      {
+       "label": "China",
+       "value": 22,
+       "raw_value": 22
+      },
+      {
+       "label": "South Korea",
+       "value": 11,
+       "raw_value": 11
+      },
+      {
+       "label": "Europe",
+       "value": 11,
+       "raw_value": 11
+      },
+      {
+       "label": "Japan",
+       "value": 6,
+       "raw_value": 6
+      },
+      {
+       "label": "Other",
+       "value": 6,
+       "raw_value": 6
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-16",
+      "quote": "United States 44% 37% 35%\nSouth Korea 11% 12% 13%\nChina 22% 26% 22%\nJapan 6% 7% 8%\nEurope 11% 9% 12%\nOther 6% 9% 10%\nTotal 100% 100% 100%"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "US offsetting weakness",
+       "text": "US revenue rose to $630.7m in FY2026 from $497.0m in FY2025, offsetting weaker international revenue.",
+       "source": {
+        "doc_id": "10K-NOTE-16",
+        "quote": "United States $ 630,675 $496,990 $450,265"
+       }
+      },
+      {
+       "lead": "International",
+       "text": "International revenue fell to $790.2m in FY2026 from $852.1m in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-16",
+        "quote": "International 790,192 852,140 823,456"
+       }
+      },
+      {
+       "lead": "Booking basis",
+       "text": "Licensing revenue is attributed to the region where the licensee's headquarters sits, not where devices are sold.",
+       "source": {
+        "doc_id": "10K-NOTE-16",
+        "quote": "Region in which our licensees\u2019 headquarters are located"
+       }
+      },
+      {
+       "lead": "Non-US licensing",
+       "text": "Most licensing revenue is generated from customers outside the U.S., spread across Asian and European device makers.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "The majority of our licensing revenue is generated from customers outside of the U.S."
+       }
+      },
+      {
+       "lead": "Trade exposure",
+       "text": "Higher trade barriers can raise licensee costs or close markets, reducing royalty-bearing shipments.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Increases in trade barriers may, directly or indirectly, increase the cost of producing or delivering our products, increase the costs to our licensees of licensing our technology, preclude licensee products from certain markets"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "ownership_management",
+   "title": "Ownership and control",
+   "subtitle": "25-Sep-2026; Class A and Class B common stock",
+   "rationale": "The Dolby family controls 85.2% of votes through 10-vote Class B stock, so no change of control is possible without family consent, and the Aug-2026 CEO handover resets strategy.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "85.2%",
+     "label": "of combined voting power held by the Dolby family and affiliates",
+     "source": {
+      "doc_id": "10K-ITEM1A",
+      "quote": "As of September 25, 2026, the Dolby family and their affiliates had voting power of 99.8% of our outstanding Class B common stock, which combined with their shares of our Class A common stock, represented 85.2% of the combined voting power of our outstanding Class A and Class B common stock."
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Dual class",
+       "text": "Class B carries 10 votes per share, Class A one; the family owns 99.8% of Class B.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "holders of Class B common stock are entitled to ten votes per share while holders of Class A common stock are entitled to one vote per share."
+       }
+      },
+      {
+       "lead": "New CEO",
+       "text": "Marc Whitten became CEO in Aug-2026; priorities are culture, simplification, AI leadership and durable growth.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "\u201cI joined Dolby this August, inspired by our six decades of success as an industry pioneer and global leader."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Controlled company",
+       "text": "The family can take actions other holders oppose, including blocking any sale or merger.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Moreover, the Dolby family and their affiliates may take actions in their own interests that our other stockholders do not view as beneficial."
+       }
+      },
+      {
+       "lead": "Royalty under-reporting",
+       "text": "Enforcement of IP rights is difficult in some countries and licensees sometimes misreport shipments.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "in certain countries, we and other IP owners face difficulties enforcing contractual and IP rights, including instances in which our licensees fail to accurately report the shipment of products using our technologies."
+       }
+      },
+      {
+       "lead": "Quarterly lumpiness",
+       "text": "Revenue is estimated from licensee reports and trued up a quarter in arrears, so quarters can swing.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "This method can lead to variability in revenue in any given quarter."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "No single customer reached 10% of revenue in FY2026, FY2025 or FY2024.",
+    "source": {
+     "doc_id": "10K-NOTE-2",
+     "quote": "For fiscal 2026, 2025, and 2024, we did not have any individual customers that accounted for 10% or more of our total revenue."
+    }
+   },
+   {
+    "text": "No business combinations in FY2026 or FY2025; the last deal, GE Licensing (Aug-2024), added $274.2m of patents and technology.",
+    "source": {
+     "doc_id": "10K-NOTE-15",
+     "quote": "There were no business combinations entered into during fiscal 2026 and fiscal 2025."
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 30,
+  "n_verified": 30,
+  "verified_share": 1.0,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "Licenses audio and video technology (Dolby Atmos, Dolby Vision, codecs, patents) to device makers for per-unit royalties, and sells cinema products and services to exhibitors.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Royalty engine Licensing dominates revenue: about 1,000 device makers pay per-unit royalties on each device shipped.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Two licensing stacks Branded technology (Atmos, Vision, DD+, AC-4) plus standard-essential patents (AAC, AVC, HEVC) licensed through pools.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Broadcast is the core Broadcast is the largest licensing end market at 34% of FY2026 licensing revenue.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Automotive expansion Volkswagen, Kia and Hyundai are deploying Atmos deeper into lineups; Mahindra launched India's first Atmos and Vision car.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "Cinema revenue share Dolby funds exhibitor technology upfront, then earns a share of box office receipts as licensing revenue.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Products and services drag Products and services gross margin fell to 16% in FY2026 from 24% in FY2025.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b7",
+    "text": "Recoveries Licensing revenue includes recoveries from past-usage settlements, which management calls recurring but unpredictable.",
+    "verified": true
+   },
+   {
+    "where": "q2.row7.row1",
+    "text": "Licensing share of total revenue | 93 | 93 | 93",
+    "verified": true
+   },
+   {
+    "where": "q2.row8.row1",
+    "text": "Dolby Atmos theatrical titles | 5,900+",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "8,700+ installed or committed, end FY2026",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "$4.27-4.42 non-GAAP; revenue guided flat",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "34.5% vs 33.2% in FY2025",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "R&D / revenue: 18.5% R&D flat near $263m since FY2023",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "United States: 44",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "China: 22",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "South Korea: 11",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Europe: 11",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Japan: 6",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Other: 6",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b1",
+    "text": "US offsetting weakness US revenue rose to $630.7m in FY2026 from $497.0m in FY2025, offsetting weaker international revenue.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b2",
+    "text": "International International revenue fell to $790.2m in FY2026 from $852.1m in FY2025.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b3",
+    "text": "Booking basis Licensing revenue is attributed to the region where the licensee's headquarters sits, not where devices are sold.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b4",
+    "text": "Non-US licensing Most licensing revenue is generated from customers outside the U.S., spread across Asian and European device makers.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b5",
+    "text": "Trade exposure Higher trade barriers can raise licensee costs or close markets, reducing royalty-bearing shipments.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1",
+    "text": "85.2% of combined voting power held by the Dolby family and affiliates",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b1",
+    "text": "Dual class Class B carries 10 votes per share, Class A one; the family owns 99.8% of Class B.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b2",
+    "text": "New CEO Marc Whitten became CEO in Aug-2026; priorities are culture, simplification, AI leadership and durable growth.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "No single customer reached 10% of revenue in FY2026, FY2025 or FY2024.",
+    "verified": true
+   },
+   {
+    "where": "also.b2",
+    "text": "No business combinations in FY2026 or FY2025; the last deal, GE Licensing (Aug-2024), added $274.2m of patents and technology.",
+    "verified": true
+   }
+  ],
+  "problems": [],
+  "rule_violations": [],
+  "duplicates": [],
+  "style": []
+ },
+ "profile": {
+  "company": {
+   "name": "Dolby Laboratories, Inc.",
+   "ticker": "DLB",
+   "sector": "Technology licensing / media technology",
+   "one_liner": "Royalty licensor of Dolby Atmos, Dolby Vision and audio/video codec patents to device makers worldwide."
+  },
+  "fingerprint": {
+   "business_model": "Per-unit royalty licensing of branded audio/video technology and standard-essential patents, plus cinema hardware and services",
+   "revenue_model": "recurring",
+   "customer_type": "B2B",
+   "customer_scale": "hundreds",
+   "major_customers": [],
+   "reportable_segments": 1,
+   "foreign_revenue_pct": 56,
+   "management_kpis": [
+    "Dolby Atmos screens installed or committed",
+    "Dolby Atmos theatrical titles",
+    "Licensing revenue by end market (Broadcast, Mobile, CE, PC, Other)",
+    "Non-GAAP operating margin",
+    "Cash returned to shareholders"
+   ],
+   "ownership_type": "dual-class",
+   "recent_mna": "No business combinations in FY2025 or FY2026; GE Licensing acquired Aug-2024 (patents and technology of $274.2m) and THEO Jul-2024"
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Licenses audio and video technology (Dolby Atmos, Dolby Vision, codecs, patents) to device makers for per-unit royalties, and sells cinema products and services to exhibitors.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "We generate most of our revenue by licensing technology, our brand, and patents to device manufacturers, and selling cinema hardware and services to movie exhibitors."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Royalty engine",
+       "text": "Licensing dominates revenue: about 1,000 device makers pay per-unit royalties on each device shipped.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We generated 93% of our total revenue in fiscal 2026 primarily from agreements to license branded technology and patents that enable approximately 1,000 device makers and implementation licensees"
+       }
+      },
+      {
+       "lead": "Two licensing stacks",
+       "text": "Branded technology (Atmos, Vision, DD+, AC-4) plus standard-essential patents (AAC, AVC, HEVC) licensed through pools.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "The two primary components of our licensing business are Branded Technologies which include Branded Audio Codecs, Dolby Atmos, and Dolby Vision, and Patents, which include Audio Patents and Imaging Patents."
+       }
+      },
+      {
+       "lead": "Broadcast is the core",
+       "text": "Broadcast is the largest licensing end market at 34% of FY2026 licensing revenue.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Broadcast $ 120,916 35% $ 107,174 38% $ 446,957 34% $ 428,471 34%"
+       }
+      },
+      {
+       "lead": "Automotive expansion",
+       "text": "Volkswagen, Kia and Hyundai are deploying Atmos deeper into lineups; Mahindra launched India's first Atmos and Vision car.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "Automotive partners including Volkswagen, Kia, and Hyundai continue to deploy Dolby Atmos deeper in their lineups, allowing mainstream buyers to have an extraordinary in-cabin experience."
+       }
+      },
+      {
+       "lead": "Cinema revenue share",
+       "text": "Dolby funds exhibitor technology upfront, then earns a share of box office receipts as licensing revenue.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "generate revenue from these sites through a share of box office receipts, which we recognize as licensing revenue."
+       }
+      },
+      {
+       "lead": "Products and services drag",
+       "text": "Products and services gross margin fell to 16% in FY2026 from 24% in FY2025.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Gross margin 16 % 24 %"
+       }
+      },
+      {
+       "lead": "Recoveries",
+       "text": "Licensing revenue includes recoveries from past-usage settlements, which management calls recurring but unpredictable.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Recoveries are a recurring element of our business and are subject to fluctuation and unpredictability."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "FY2023 to FY2026; fiscal year ends late September; USD in millions",
+   "chart": {
+    "series": [
+     "revenue",
+     "cfo"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "gross_margin"
+    },
+    {
+     "data": "operating_income"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "fcf"
+    },
+    {
+     "label": "Licensing share of total revenue",
+     "unit": "%",
+     "values": {
+      "FY2024": "93",
+      "FY2025": "93",
+      "FY2026": "93"
+     },
+     "source": {
+      "doc_id": "10K-ITEM1",
+      "quote": "Licensing 93% 93% 93%"
+     }
+    },
+    {
+     "label": "Dolby Atmos theatrical titles",
+     "unit": "titles",
+     "values": {
+      "FY2026": "5,900+"
+     },
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "As of the end of fiscal 2026, there are over 8,700 Dolby Atmos screens installed or committed and over 5,900 Dolby Atmos theatrical titles have been announced or released."
+     }
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Atmos screens",
+     "value": "8,700+",
+     "sub": "installed or committed, end FY2026",
+     "basis": "filing",
+     "why": "Installed base of Atmos-capable screens underpins content and device licensing",
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "As of the end of fiscal 2026, there are over 8,700 Dolby Atmos screens installed or committed and over 5,900 Dolby Atmos theatrical titles have been announced or released."
+     }
+    },
+    {
+     "label": "FY2027 EPS guide",
+     "value": "$4.27-4.42",
+     "sub": "non-GAAP; revenue guided flat",
+     "basis": "filing",
+     "why": "First full-year guidance under the new CEO, with margins held",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Diluted earnings per share is anticipated to range from $2.67 to $2.82 on a GAAP basis and from $4.27 to $4.42 on a non-GAAP basis."
+     }
+    },
+    {
+     "label": "Non-GAAP op margin",
+     "value": "34.5%",
+     "sub": "vs 33.2% in FY2025",
+     "basis": "filing",
+     "why": "Excludes stock compensation of 9.4% of revenue and intangible amortization",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Non-GAAP operating margin 34.5% 33.2%"
+     }
+    },
+    {
+     "label": "R&D / revenue",
+     "value": "18.5%",
+     "sub": "R&D flat near $263m since FY2023",
+     "basis": "data",
+     "why": "Licensing model is sustained by roughly constant R&D against growing revenue"
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_geography",
+   "title": "Revenue by geography",
+   "subtitle": "FY2026; % of total revenue",
+   "rationale": "With 56% of revenue booked outside the US and China at 22%, where royalties are domiciled, and how that mix is shifting toward US licensees, is the first thing a buyer must underwrite.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "FY2026 revenue by geography",
+     "unit": "%",
+     "items": [
+      {
+       "label": "United States",
+       "value": 44,
+       "raw_value": 44
+      },
+      {
+       "label": "China",
+       "value": 22,
+       "raw_value": 22
+      },
+      {
+       "label": "South Korea",
+       "value": 11,
+       "raw_value": 11
+      },
+      {
+       "label": "Europe",
+       "value": 11,
+       "raw_value": 11
+      },
+      {
+       "label": "Japan",
+       "value": 6,
+       "raw_value": 6
+      },
+      {
+       "label": "Other",
+       "value": 6,
+       "raw_value": 6
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-16",
+      "quote": "United States 44% 37% 35%\nSouth Korea 11% 12% 13%\nChina 22% 26% 22%\nJapan 6% 7% 8%\nEurope 11% 9% 12%\nOther 6% 9% 10%\nTotal 100% 100% 100%"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "US offsetting weakness",
+       "text": "US revenue rose to $630.7m in FY2026 from $497.0m in FY2025, offsetting weaker international revenue.",
+       "source": {
+        "doc_id": "10K-NOTE-16",
+        "quote": "United States $ 630,675 $496,990 $450,265"
+       }
+      },
+      {
+       "lead": "International",
+       "text": "International revenue fell to $790.2m in FY2026 from $852.1m in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-16",
+        "quote": "International 790,192 852,140 823,456"
+       }
+      },
+      {
+       "lead": "Booking basis",
+       "text": "Licensing revenue is attributed to the region where the licensee's headquarters sits, not where devices are sold.",
+       "source": {
+        "doc_id": "10K-NOTE-16",
+        "quote": "Region in which our licensees\u2019 headquarters are located"
+       }
+      },
+      {
+       "lead": "Non-US licensing",
+       "text": "Most licensing revenue is generated from customers outside the U.S., spread across Asian and European device makers.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "The majority of our licensing revenue is generated from customers outside of the U.S."
+       }
+      },
+      {
+       "lead": "Trade exposure",
+       "text": "Higher trade barriers can raise licensee costs or close markets, reducing royalty-bearing shipments.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Increases in trade barriers may, directly or indirectly, increase the cost of producing or delivering our products, increase the costs to our licensees of licensing our technology, preclude licensee products from certain markets"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "ownership_management",
+   "title": "Ownership and control",
+   "subtitle": "25-Sep-2026; Class A and Class B common stock",
+   "rationale": "The Dolby family controls 85.2% of votes through 10-vote Class B stock, so no change of control is possible without family consent, and the Aug-2026 CEO handover resets strategy.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "85.2%",
+     "label": "of combined voting power held by the Dolby family and affiliates",
+     "source": {
+      "doc_id": "10K-ITEM1A",
+      "quote": "As of September 25, 2026, the Dolby family and their affiliates had voting power of 99.8% of our outstanding Class B common stock, which combined with their shares of our Class A common stock, represented 85.2% of the combined voting power of our outstanding Class A and Class B common stock."
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Dual class",
+       "text": "Class B carries 10 votes per share, Class A one; the family owns 99.8% of Class B.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "holders of Class B common stock are entitled to ten votes per share while holders of Class A common stock are entitled to one vote per share."
+       }
+      },
+      {
+       "lead": "New CEO",
+       "text": "Marc Whitten became CEO in Aug-2026; priorities are culture, simplification, AI leadership and durable growth.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "\u201cI joined Dolby this August, inspired by our six decades of success as an industry pioneer and global leader."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Controlled company",
+       "text": "The family can take actions other holders oppose, including blocking any sale or merger.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Moreover, the Dolby family and their affiliates may take actions in their own interests that our other stockholders do not view as beneficial."
+       }
+      },
+      {
+       "lead": "Royalty under-reporting",
+       "text": "Enforcement of IP rights is difficult in some countries and licensees sometimes misreport shipments.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "in certain countries, we and other IP owners face difficulties enforcing contractual and IP rights, including instances in which our licensees fail to accurately report the shipment of products using our technologies."
+       }
+      },
+      {
+       "lead": "Quarterly lumpiness",
+       "text": "Revenue is estimated from licensee reports and trued up a quarter in arrears, so quarters can swing.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "This method can lead to variability in revenue in any given quarter."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "No single customer reached 10% of revenue in FY2026, FY2025 or FY2024.",
+    "source": {
+     "doc_id": "10K-NOTE-2",
+     "quote": "For fiscal 2026, 2025, and 2024, we did not have any individual customers that accounted for 10% or more of our total revenue."
+    }
+   },
+   {
+    "text": "No business combinations in FY2026 or FY2025; the last deal, GE Licensing (Aug-2024), added $274.2m of patents and technology.",
+    "source": {
+     "doc_id": "10K-NOTE-15",
+     "quote": "There were no business combinations entered into during fiscal 2026 and fiscal 2025."
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-06",
+  "history": [
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-09-29",
+    "revenue_musd": 1299.7,
+    "ebitda_musd": 298.3,
+    "gross_profit_musd": 1147.2,
+    "net_income_musd": 200.7,
+    "fcf_musd": 336.7,
+    "net_debt_musd": null,
+    "revenue_growth_pct": 3.7,
+    "gross_margin_pct": 88.3,
+    "ebitda_margin_pct": 23.0,
+    "fcf_margin_pct": 25.9,
+    "operating_income_musd": 215.8,
+    "cfo_musd": 367.1,
+    "capex_musd": 30.3,
+    "capex_pct_revenue": 2.3,
+    "dividends_musd": 103.4,
+    "buybacks_musd": 149.3,
+    "shareholder_returns_musd": 252.7,
+    "r_and_d_musd": 271.5,
+    "r_and_d_pct_revenue": 20.9,
+    "net_debt_to_ebitda_x": null
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-09-27",
+    "revenue_musd": 1273.7,
+    "ebitda_musd": 333.9,
+    "gross_profit_musd": 1133.2,
+    "net_income_musd": 261.8,
+    "fcf_musd": 297.2,
+    "net_debt_musd": null,
+    "revenue_growth_pct": -2.0,
+    "gross_margin_pct": 89.0,
+    "ebitda_margin_pct": 26.2,
+    "fcf_margin_pct": 23.3,
+    "operating_income_musd": 258.3,
+    "cfo_musd": 327.3,
+    "capex_musd": 30.0,
+    "capex_pct_revenue": 2.4,
+    "dividends_musd": 114.6,
+    "buybacks_musd": 160.0,
+    "shareholder_returns_musd": 274.6,
+    "r_and_d_musd": 263.7,
+    "r_and_d_pct_revenue": 20.7,
+    "net_debt_to_ebitda_x": null
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-09-26",
+    "revenue_musd": 1349.1,
+    "ebitda_musd": 352.8,
+    "gross_profit_musd": 1189.0,
+    "net_income_musd": 255.0,
+    "fcf_musd": 435.9,
+    "net_debt_musd": null,
+    "revenue_growth_pct": 5.9,
+    "gross_margin_pct": 88.1,
+    "ebitda_margin_pct": 26.1,
+    "fcf_margin_pct": 32.3,
+    "operating_income_musd": 265.0,
+    "cfo_musd": 472.2,
+    "capex_musd": 36.3,
+    "capex_pct_revenue": 2.7,
+    "dividends_musd": 126.6,
+    "buybacks_musd": 125.0,
+    "shareholder_returns_musd": 251.6,
+    "r_and_d_musd": 261.8,
+    "r_and_d_pct_revenue": 19.4,
+    "net_debt_to_ebitda_x": null
+   },
+   {
+    "fiscal_year": "FY2026",
+    "period_end": "2026-09-25",
+    "revenue_musd": 1420.9,
+    "ebitda_musd": 399.0,
+    "gross_profit_musd": 1234.4,
+    "net_income_musd": 257.7,
+    "fcf_musd": 359.9,
+    "net_debt_musd": null,
+    "revenue_growth_pct": 5.3,
+    "gross_margin_pct": 86.9,
+    "ebitda_margin_pct": 28.1,
+    "fcf_margin_pct": 25.3,
+    "operating_income_musd": 304.0,
+    "cfo_musd": 399.5,
+    "capex_musd": 39.6,
+    "capex_pct_revenue": 2.8,
+    "dividends_musd": 136.3,
+    "buybacks_musd": 265.0,
+    "shareholder_returns_musd": 401.3,
+    "r_and_d_musd": 262.8,
+    "r_and_d_pct_revenue": 18.5,
+    "net_debt_to_ebitda_x": null
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 1415.9,
+    "growth_pct": -0.3,
+    "n_analysts": 4
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 1452.7,
+    "growth_pct": 2.6,
+    "n_analysts": 4
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": 3.0,
+   "latest_ebitda_margin_pct": 28.1,
+   "net_debt_to_ebitda_x": -1.39
+  },
+  "market": {
+   "name": "Dolby Laboratories, Inc.",
+   "market_cap_musd": 5178.0,
+   "enterprise_value_musd": 4557.1,
+   "ev_to_ebitda_x": 10.981,
+   "ev_to_revenue_x": 3.207,
+   "trailing_pe_x": 20.028986,
+   "employees": 2000,
+   "hq": "San Francisco, CA, United States",
+   "sector": "Industrials",
+   "industry": "Specialty Business Services",
+   "website": "https://www.dolby.com",
+   "pct_held_insiders": 0.01881,
+   "pct_held_institutions": 1.08909
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-06",
+  "officers": [
+   {
+    "name": "Mr. Robert J. Park",
+    "title": "Senior VP & CFO",
+    "age": 55,
+    "yearBorn": 1970
+   },
+   {
+    "name": "Mr. Andy  Sherman J.D.",
+    "title": "Executive VP, General Counsel & Corporate Secretary",
+    "age": 58,
+    "yearBorn": 1967
+   },
+   {
+    "name": "Mr. Kevin J. Yeaman",
+    "title": "Consultant",
+    "age": 59,
+    "yearBorn": 1966
+   },
+   {
+    "name": "Mr. John D. Couling",
+    "title": "Senior Vice President of Entertainment",
+    "age": 50,
+    "yearBorn": 1975
+   },
+   {
+    "name": "Dr. Shriram  Revankar",
+    "title": "Senior Vice President of Advanced Technology Group",
+    "age": 63,
+    "yearBorn": 1962
+   },
+   {
+    "name": "Mr. Marc  Whitten",
+    "title": "President, CEO & Director",
+    "age": 54,
+    "yearBorn": 1971
+   },
+   {
+    "name": "Mr. Ryan  Nicholson",
+    "title": "VP, Corporate Controller & Chief Accounting Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Edwin  Marin",
+    "title": "Senior VP & Chief Information Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Peter L. Goldmacher",
+    "title": "Vice President of Investor Relations",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Todd  Pendleton",
+    "title": "Senior VP & Chief Marketing Officer",
+    "age": 53,
+    "yearBorn": 1972
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.11399999,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Bank Of New York Mellon Corporation",
+    "pct_held": 0.0871,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.0828,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Morgan Stanley",
+    "pct_held": 0.0543,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "First Trust Advisors LP",
+    "pct_held": 0.048899997,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.0458,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0387,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Dimensional Fund Advisors LP",
+    "pct_held": 0.0334,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Geode Capital Management, LLC",
+    "pct_held": 0.031600002,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "FMR, LLC",
+    "pct_held": 0.0313,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.01881,
+  "pct_held_institutions": 1.08909,
+  "business_summary": "Dolby Laboratories, Inc. engages in the design and manufacture of audio, imaging, accessibility, and other hardware and software solutions for television, broadcast, and live entertainment industries in the United States and internationally. The company develops and licenses its audio technologies, such as AAC, HE-AAC, and extended HE-AAC, a digital audio codec solution; AVC, a digital video codec used in STBs, mobile devices, cameras, and broadcast television services and other products; and Dolby Atmos and Dolby Vision include encoding technologies that artists use to create more compelling and immersive audio and video experiences. It also provides DD+, an advanced surround sound audio codec technology; Dolby AC-4, an audio codec that uses cutting edge compression; and HEVC, a digital video codec that compresses video. In addition, the company offers Dolby Cinemas, a premium large format cinemas that deliver a Dolby branded premium cinema offering with Dolby Vision, Dolby Atmos, and a Dolby theater design; Dolby.io, a SaaS product of immersive, interactive, and social experiences with real-time engagement for live events, especially sports; and digital cinema servers, cinema processors, amplifiers, loudspeakers, and audio and imaging hardware and software products for the cinema, television, broadcast, communication, and entertainment industries. Further, it provides various services to support theatrical and television production for cinema exhibition, broadcast, and home entertainment. It serves film studios, content creators, post-production facilities, and broadcasters. Dolby Laboratories, Inc. was founded in 1965 and is headquartered in San Francisco, California."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-1": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 1 - Basis Of Presentation"
+  },
+  "10K-NOTE-2": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 2 - Summary Of Significant Accounting Policies"
+  },
+  "10K-NOTE-3": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 3 - Revenue Recognition"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 4 - Composition Of Certain Financial Statement Captions"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 5 - Fair Value Measurements"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 6 - Property, Plant & Equipment"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 7 - Leases"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 8 - Goodwill & Intangible Assets"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 9 - Stockholders' Equity And Stock-Based Compensation"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 10 - Accumulated Other Comprehensive Income"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 11 - Earnings Per Share"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 12 - Income Taxes"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 13 - Restructuring"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 14 - Commitments And Contingencies"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 15 - Business Combinations"
+  },
+  "10K-NOTE-16": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 16 - Operating Segments and Geographic Data"
+  },
+  "10K-NOTE-17": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 17 - Legal Matters"
+  },
+  "10K-NOTE-18": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 18 - Related Party Transactions"
+  },
+  "10K-NOTE-19": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 19 - Retirement Plans"
+  },
+  "10K-NOTE-20": {
+   "form": "10-K",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000130854726000017/dlb-20260925.htm",
+   "period": "2026-09-25",
+   "title": "10-K Note 20 - Insider Trading Arrangements"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-11-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000119312526465542/d144812d8k.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2025-12-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308547/000119312525320032/d32653ddef14a.htm",
+   "title": "Proxy statement (DEF 14A)"
+  }
+ },
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "customer accounted for 10% of revenue"
+   },
+   "result_chars": 3153
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Dolby family Class B voting power"
+   },
+   "result_chars": 6281
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "ER",
+    "page": 4
+   },
+   "result_chars": 8694
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Dolby Cinema locations screens installed"
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "read_document",
+   "args": {
+    "doc_id": "ER",
+    "page": 5
+   },
+   "result_chars": 11298
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "risk factor heading licensing renewal patent pool",
+    "doc_ids": [
+     "10K-ITEM1A"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "licensing revenue decline licensees standard",
+    "doc_ids": [
+     "10K-ITEM1A"
+    ]
+   },
+   "result_chars": 62
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Dolby Cinema",
+    "doc_ids": [
+     "10K-ITEM1"
+    ]
+   },
+   "result_chars": 3033
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 9,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.description: quote not found in 10K-NOTE-16: 'We derive the majority of our revenue from licensing audio and video technology '\n- q1.c1.b3: quote not found in ER: 'Broadcast $ 446,957 34% $ 428,471 34%'\n- q1.c1.b3: number '34%' not found in source or data\n- q2.row7.row1: number '1,248.0' not found\n- q2.row7.row1: number '1,321.2' not found\n- q3.c2.b1: number '$630.7m' not found in source or data\n- q3.c2.b1: number '$497.0m' not found in source or data\n- q4.c2.b2: number '33.9m' not found in source or data\n- also.b2: number '19' not found in source or data\n- DUPLICATE: '22%' appears in q3.c2.b2, q3 chart (same value); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '$401m' appears in q2.tile4, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q1.c1.b3: 21 words (max 20); tighten it\n- STYLE: q1.c1.b4: 21 words (max 20); tighten it\n- STYLE: q1.c1.b5: 24 words (max 20); tighten it\n- STYLE: q3.c2.b1: 21 words (max 20); tighten it\n- STYLE: q4.c2.b1: express amounts in $m or $bn (e.g. $2.99bn), not thousands or 7+ digit figures\n- STYLE: q4.c2.b2: 21 words (max 20); tighten it"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- STYLE: q1.c1.b3: 21 words (max 20); tighten it\n- STYLE: q1.c1.b5: 21 words (max 20); tighten it\n- STYLE: q4.c2.b1: 21 words (max 20); tighten it"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- STYLE: q1.c1.b3: 22 words (max 20); tighten it"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q3 uses only 58% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 0,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 13,
+ "submissions": 5,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8775862068965518,
+   "natural_fill": 0.878
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9708512931034483,
+   "natural_fill": 0.971
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.7915409482758621,
+   "natural_fill": 0.584
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8120689655172414,
+   "natural_fill": 0.812
+  }
+ ],
+ "usage": {
+  "input_tokens": 405968,
+  "output_tokens": 49130,
+  "calls": 8,
+  "cached_calls": 0
+ },
+ "seconds": 211.3
+}

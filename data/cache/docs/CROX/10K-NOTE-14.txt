@@ -1,0 +1,41 @@
+EARNINGS PER SHARE
+
+Basic and diluted EPS for the years ended December 31, 2025, 2024, and 2023, 
+were as follows:
+
+ 
+ Year Ended December 31,
+ 
+ 2025 2024 
+2023
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+──────────────────────
+ 
+ (in thousands, except per share data)
+ Numerator:
+ Net income attributable to common stockholders 
+$ (81,198) $ 950,071 
+$ 792,566
+ Denominator:
+ Weighted average common shares outstanding - basic 
+54,208 59,381 61,386
+ Plus: Dilutive effect of stock options and unvested restricted stock units 
+— 451 
+566
+ Weighted average common shares outstanding - diluted 
+54,208 59,832 61,952
+ Net income per common share:
+ Basic 
+$ (1.50) $ 16.00 
+$ 12.91
+ Diluted 
+$ (1.50) $ 15.88 
+$ 12.79
+
+For the year ended December 31, 2025, 0.5 million outstanding shares issued 
+under share-based compensation awards were anti-dilutive and, therefore, 
+excluded from the calculation of diluted EPS. For the years ended December 31, 
+2024, and 2023, an insignificant number of outstanding shares issued under 
+share-based compensation awards were anti-dilutive and, therefore, excluded from
+the calculation of diluted EPS.

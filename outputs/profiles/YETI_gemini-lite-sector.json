@@ -1,0 +1,1271 @@
+{
+ "ticker": "YETI",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "YETI Holdings, Inc.",
+   "ticker": "YETI",
+   "sector": "Consumer Cyclical",
+   "one_liner": "Global designer, retailer, and distributor of premium outdoor products, coolers, drinkware, and equipment."
+  },
+  "fingerprint": {
+   "business_model": "Omni-channel designer and distributor of premium branded outdoor equipment and drinkware",
+   "revenue_model": "transactional",
+   "customer_type": "mixed",
+   "customer_scale": "thousands",
+   "major_customers": [],
+   "reportable_segments": 1,
+   "foreign_revenue_pct": 21.1,
+   "management_kpis": [
+    "Adjusted sales growth",
+    "Adjusted operating income margin",
+    "Free cash flow",
+    "Adjusted EPS"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Acquired Mystery Ranch in Feb 2024 for $36.2m and Helimix assets in Q3 2025 for $38.0m."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "YETI Holdings designs, retails, and distributes high-performance outdoor products across three core categories: Coolers and Equipment, Drinkware, and Other. The company sells globally through an omni-channel model combining wholesale and direct-to-consumer channels.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Headquartered in Austin, Texas, YETI is a global designer, retailer, and distributor of innovative outdoor products. From coolers and drinkware to bags and apparel, YETI products are built to meet the unique and varying needs of diverse outdoor pursuits, whether in the remote wilderness, at the beach, or anywhere life takes you."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Founded in 2006",
+       "text": "Founded by Roy and Ryan Seiders, introducing nearly indestructible hard coolers with superior ice retention.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We were founded in 2006 by avid outdoorsmen, Roy and Ryan Seiders, who were frustrated with equipment that could not keep pace with their interests in hunting and fishing."
+       }
+      },
+      {
+       "lead": "Product Portfolio",
+       "text": "Comprises Coolers & Equipment, Drinkware, and Other categories with continuous innovation and expansion.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our product portfolio consists of three categories: Coolers & Equipment; Drinkware; and Other. We have a history of consistently broadening our high-performance, premium-priced product portfolio to meet our expanding customer base and their evolving pursuits."
+       }
+      },
+      {
+       "lead": "Omni-Channel Strategy",
+       "text": "Products reach consumers through a diverse omni-channel strategy comprising wholesale and direct-to-consumer channels.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We offer our products in the United States, Canada, Australia, New Zealand, the United Kingdom, Europe, and Japan, among others, through a diverse omni-channel strategy, comprised of our wholesale and our direct-to-consumer (\u201cDTC\u201d) channels."
+       }
+      },
+      {
+       "lead": "Global Retail Partners",
+       "text": "Sold through approximately 5,300 retail partners worldwide as of January 3, 2026.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "As of January 3, 2026, we sold through a diverse base of approximately 5,300 retail partners worldwide."
+       }
+      },
+      {
+       "lead": "International Footprint",
+       "text": "International sales represented 21% of net sales in 2025, expanding across Europe, Asia, and Australasia.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our net sales in the United States accounted for approximately 79% of our net sales for 2025, while our international sales represented 21% of our 2025 net sales."
+       }
+      },
+      {
+       "lead": "Supply Chain Diversification",
+       "text": "Accelerated manufacturing diversification beyond China to mitigate tariff impacts.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "As a result, a majority of our Drinkware manufacturing capacity is now outside of China."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "FY2022-FY2026; USD in millions",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "net_debt_to_ebitda"
+    },
+    {
+     "data": "fcf_margin"
+    },
+    {
+     "data": "net_income"
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Gross Margin",
+     "value": "57.4%",
+     "sub": "FY2025 gross margin",
+     "basis": "data",
+     "why": "Profitability baseline"
+    },
+    {
+     "label": "Net Debt / EBITDA",
+     "value": "-0.41x",
+     "sub": "FY2025 net cash",
+     "basis": "data",
+     "why": "Sector valuation driver rank 3"
+    },
+    {
+     "label": "FCF Margin",
+     "value": "11.3%",
+     "sub": "FY2025 FCF $212.1m",
+     "basis": "data",
+     "why": "Sector valuation driver rank 4"
+    },
+    {
+     "label": "EBITDA Margin",
+     "value": "14.3%",
+     "sub": "FY2025 EBITDA margin",
+     "basis": "data",
+     "why": "Profitability metric"
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_product_or_channel",
+   "title": "Revenue by Product Category & Channel",
+   "subtitle": "FY2025 net sales breakdown",
+   "rationale": "Illustrates product diversification across Drinkware, Coolers & Equipment, and sales channels.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "Net Sales by Category (2025)",
+     "unit": "%",
+     "items": [
+      {
+       "label": "Drinkware",
+       "value": 58.1,
+       "raw_value": 1085838
+      },
+      {
+       "label": "Coolers & Equipment",
+       "value": 40.1,
+       "raw_value": 748523
+      },
+      {
+       "label": "Other",
+       "value": 1.8,
+       "raw_value": 34133
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-3",
+      "quote": "Coolers & Equipment $748,523 $698,606 $597,511 Drinkware 1,085,838 1,094,165 1,022,982 Other 34,133 37,102 38,220 Total net sales $1,868,494 $1,829,873 $1,658,713"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Drinkware Core",
+       "text": "Drinkware represents the largest product category, supported by continuous platform introductions and innovations.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our Drinkware category consists of four platforms: bottles and jugs, cups, mugs, and tumblers, tableware, coffeeware, barware, and containers, and cookware."
+       }
+      },
+      {
+       "lead": "Coolers & Equipment",
+       "text": "Coolers & Equipment spans seven platforms including hard coolers, soft cooler bags, and various travel bags.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our Coolers & Equipment category consists of seven platforms: hard coolers, soft cooler bags, everyday bags, travel bags, pursuit bags, cargo and storage, and outdoor living."
+       }
+      },
+      {
+       "lead": "Wholesale & DTC Channels",
+       "text": "Omni-channel distribution balances traditional wholesale partnerships with direct-to-consumer e-commerce and retail stores.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We offer our products in the United States, Canada, Australia, New Zealand, the United Kingdom, Europe, and Japan, among others, through a diverse omni-channel strategy, comprised of our wholesale and our direct-to-consumer (\u201cDTC\u201d) channels."
+       }
+      },
+      {
+       "lead": "Wholesale Retailers",
+       "text": "We sell to several large retailers in the United States, including Dick's Sporting Goods, REI, and Bass Pro Shops.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "In our wholesale channel, we sell to several large retailers in the United States, including Dick\u2019s Sporting Goods, REI, Academy Sports + Outdoors, Bass Pro Shops, Ace Hardware, Scheels, and Tractor Supply Company"
+       }
+      },
+      {
+       "lead": "International Retailers",
+       "text": "Notable international retail partners include SportChek in Canada, BCF and Rebel in Australia.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "In our international regions, our notable retailers include FGL Sports and SportChek in Canada, BCF and Rebel in Australia, and GO Outdoors in the United Kingdom."
+       }
+      },
+      {
+       "lead": "Corporate Sales Program",
+       "text": "We offer customized products with licensed marks and original artwork primarily to our DTC channel through corporate sales.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Additionally, we offer customized products with licensed marks and original artwork primarily to our DTC channel, through our corporate sales program, on our websites, and at select retail stores."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "recent_mna",
+   "title": "Recent M&A & Strategic Transactions",
+   "subtitle": "Key acquisitions and brand expansion",
+   "rationale": "Highlights bolt-on acquisitions expanding YETI's product capabilities in bags and cookware.",
+   "components": [
+    {
+     "type": "timeline",
+     "title": "Recent M&A Timeline",
+     "events": [
+      {
+       "date": "Feb-2024",
+       "title": "Mystery Ranch Acquisition",
+       "detail": "Completed acquisition of Mystery Ranch for $36.2m net of cash to expand load-bearing backpack and bag capabilities.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "On February 2, 2024, we completed the acquisition of all of the equity interests of Mystery Ranch, a designer and manufacturer of durable load-bearing backpacks, bags, and pack accessories. The total purchase price consideration was $36.2 million"
+       }
+      },
+      {
+       "date": "Q1-2024",
+       "title": "Butter Pat Industries",
+       "detail": "Acquired substantially all assets of Butter Pat Industries, expanding capabilities into premium cast iron cookware.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "During the first quarter of 2024, we acquired substantially all of the assets of Butter Pat Industries, LLC (\u201cButter Pat\u201d), a designer and manufacturer of cast iron cookware."
+       }
+      },
+      {
+       "date": "Q3-2025",
+       "title": "Helimix Asset Acquisition",
+       "detail": "Acquired Helimix branded shaker bottle assets, tooling, and IP for $38.0m in cash to enter sport and wellness.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "During the third quarter of 2025, we acquired certain assets, including designs, tooling, and intellectual property, related to the Helimix branded shaker bottle for $38.0 million in cash."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Brand & Demand Risk",
+       "text": "Our business depends on maintaining and strengthening our brand to attract customers and generate demand.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our business depends on maintaining and strengthening our brand to attract new customers and generating and maintaining ongoing demand for our products, and a significant reduction in such demand could harm our results of operations."
+       }
+      },
+      {
+       "lead": "Manufacturer Concentration",
+       "text": "Our business is subject to the risk of manufacturer concentrations and third-party reliance.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our business is subject to the risk of manufacturer concentrations."
+       }
+      },
+      {
+       "lead": "Tariff Exposure",
+       "text": "Adverse changes in international trade policies and tariffs may materially affect our operations.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Adverse changes in international trade policies, tariffs and treaties, including increases in tariff rates and the imposition of additional tariffs, may materially adversely affect our business and results of operations."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "No single customer accounted for 10% or more of gross sales in 2025.",
+    "source": {
+     "doc_id": "10K-NOTE-3",
+     "quote": "No individual customer accounted for 10% or more of our gross sales during 2025, 2024, and 2023."
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 24,
+  "n_verified": 24,
+  "verified_share": 1.0,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "YETI Holdings designs, retails, and distributes high-performance outdoor products across three core categories: Coolers and Equipment, Drinkware, and Other. The company sells globally through an omni-channel model combining wholesale and direct-to-consumer channels.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Founded in 2006 Founded by Roy and Ryan Seiders, introducing nearly indestructible hard coolers with superior ice retention.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Product Portfolio Comprises Coolers & Equipment, Drinkware, and Other categories with continuous innovation and expansion.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Omni-Channel Strategy Products reach consumers through a diverse omni-channel strategy comprising wholesale and direct-to-consumer channels.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Global Retail Partners Sold through approximately 5,300 retail partners worldwide as of January 3, 2026.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "International Footprint International sales represented 21% of net sales in 2025, expanding across Europe, Asia, and Australasia.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Supply Chain Diversification Accelerated manufacturing diversification beyond China to mitigate tariff impacts.",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "Gross Margin: 57.4% FY2025 gross margin",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "Net Debt / EBITDA: -0.41x FY2025 net cash",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "FCF Margin: 11.3% FY2025 FCF $212.1m",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "EBITDA Margin: 14.3% FY2025 EBITDA margin",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Drinkware: 58.1",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Coolers & Equipment: 40.1",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Other: 1.8",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b1",
+    "text": "Drinkware Core Drinkware represents the largest product category, supported by continuous platform introductions and innovations.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b2",
+    "text": "Coolers & Equipment Coolers & Equipment spans seven platforms including hard coolers, soft cooler bags, and various travel bags.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b3",
+    "text": "Wholesale & DTC Channels Omni-channel distribution balances traditional wholesale partnerships with direct-to-consumer e-commerce and retail stores.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b4",
+    "text": "Wholesale Retailers We sell to several large retailers in the United States, including Dick's Sporting Goods, REI, and Bass Pro Shops.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b5",
+    "text": "International Retailers Notable international retail partners include SportChek in Canada, BCF and Rebel in Australia.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b6",
+    "text": "Corporate Sales Program We offer customized products with licensed marks and original artwork primarily to our DTC channel through corporate sales.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e1",
+    "text": "Mystery Ranch Acquisition. Completed acquisition of Mystery Ranch for $36.2m net of cash to expand load-bearing backpack and bag capabilities.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e2",
+    "text": "Butter Pat Industries. Acquired substantially all assets of Butter Pat Industries, expanding capabilities into premium cast iron cookware.",
+    "verified": true
+   },
+   {
+    "where": "q4.c1.e3",
+    "text": "Helimix Asset Acquisition. Acquired Helimix branded shaker bottle assets, tooling, and IP for $38.0m in cash to enter sport and wellness.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "No single customer accounted for 10% or more of gross sales in 2025.",
+    "verified": true
+   }
+  ],
+  "problems": [],
+  "rule_violations": [],
+  "duplicates": [
+   {
+    "fact": "57.4%",
+    "places": [
+     "q2.tile1",
+     "Q2 table / header (drawn from data)"
+    ]
+   },
+   {
+    "fact": "14.3%",
+    "places": [
+     "q2.tile4",
+     "Q2 table / header (drawn from data)"
+    ]
+   }
+  ],
+  "style": [
+   "q3.c2.b4: 21 words (max 20); tighten it",
+   "q3.c2.b6: 21 words (max 20); tighten it"
+  ]
+ },
+ "profile": {
+  "company": {
+   "name": "YETI Holdings, Inc.",
+   "ticker": "YETI",
+   "sector": "Consumer Cyclical",
+   "one_liner": "Global designer, retailer, and distributor of premium outdoor products, coolers, drinkware, and equipment."
+  },
+  "fingerprint": {
+   "business_model": "Omni-channel designer and distributor of premium branded outdoor equipment and drinkware",
+   "revenue_model": "transactional",
+   "customer_type": "mixed",
+   "customer_scale": "thousands",
+   "major_customers": [],
+   "reportable_segments": 1,
+   "foreign_revenue_pct": 21.1,
+   "management_kpis": [
+    "Adjusted sales growth",
+    "Adjusted operating income margin",
+    "Free cash flow",
+    "Adjusted EPS"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": "Acquired Mystery Ranch in Feb 2024 for $36.2m and Helimix assets in Q3 2025 for $38.0m."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "YETI Holdings designs, retails, and distributes high-performance outdoor products across three core categories: Coolers and Equipment, Drinkware, and Other. The company sells globally through an omni-channel model combining wholesale and direct-to-consumer channels.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Headquartered in Austin, Texas, YETI is a global designer, retailer, and distributor of innovative outdoor products. From coolers and drinkware to bags and apparel, YETI products are built to meet the unique and varying needs of diverse outdoor pursuits, whether in the remote wilderness, at the beach, or anywhere life takes you."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Founded in 2006",
+       "text": "Founded by Roy and Ryan Seiders, introducing nearly indestructible hard coolers with superior ice retention.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We were founded in 2006 by avid outdoorsmen, Roy and Ryan Seiders, who were frustrated with equipment that could not keep pace with their interests in hunting and fishing."
+       }
+      },
+      {
+       "lead": "Product Portfolio",
+       "text": "Comprises Coolers & Equipment, Drinkware, and Other categories with continuous innovation and expansion.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our product portfolio consists of three categories: Coolers & Equipment; Drinkware; and Other. We have a history of consistently broadening our high-performance, premium-priced product portfolio to meet our expanding customer base and their evolving pursuits."
+       }
+      },
+      {
+       "lead": "Omni-Channel Strategy",
+       "text": "Products reach consumers through a diverse omni-channel strategy comprising wholesale and direct-to-consumer channels.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We offer our products in the United States, Canada, Australia, New Zealand, the United Kingdom, Europe, and Japan, among others, through a diverse omni-channel strategy, comprised of our wholesale and our direct-to-consumer (\u201cDTC\u201d) channels."
+       }
+      },
+      {
+       "lead": "Global Retail Partners",
+       "text": "Sold through approximately 5,300 retail partners worldwide as of January 3, 2026.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "As of January 3, 2026, we sold through a diverse base of approximately 5,300 retail partners worldwide."
+       }
+      },
+      {
+       "lead": "International Footprint",
+       "text": "International sales represented 21% of net sales in 2025, expanding across Europe, Asia, and Australasia.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our net sales in the United States accounted for approximately 79% of our net sales for 2025, while our international sales represented 21% of our 2025 net sales."
+       }
+      },
+      {
+       "lead": "Supply Chain Diversification",
+       "text": "Accelerated manufacturing diversification beyond China to mitigate tariff impacts.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "As a result, a majority of our Drinkware manufacturing capacity is now outside of China."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "FY2022-FY2026; USD in millions",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "net_debt_to_ebitda"
+    },
+    {
+     "data": "fcf_margin"
+    },
+    {
+     "data": "net_income"
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Gross Margin",
+     "value": "57.4%",
+     "sub": "FY2025 gross margin",
+     "basis": "data",
+     "why": "Profitability baseline"
+    },
+    {
+     "label": "Net Debt / EBITDA",
+     "value": "-0.41x",
+     "sub": "FY2025 net cash",
+     "basis": "data",
+     "why": "Sector valuation driver rank 3"
+    },
+    {
+     "label": "FCF Margin",
+     "value": "11.3%",
+     "sub": "FY2025 FCF $212.1m",
+     "basis": "data",
+     "why": "Sector valuation driver rank 4"
+    },
+    {
+     "label": "EBITDA Margin",
+     "value": "14.3%",
+     "sub": "FY2025 EBITDA margin",
+     "basis": "data",
+     "why": "Profitability metric"
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_product_or_channel",
+   "title": "Revenue by Product Category & Channel",
+   "subtitle": "FY2025 net sales breakdown",
+   "rationale": "Illustrates product diversification across Drinkware, Coolers & Equipment, and sales channels.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "Net Sales by Category (2025)",
+     "unit": "%",
+     "items": [
+      {
+       "label": "Drinkware",
+       "value": 58.1,
+       "raw_value": 1085838
+      },
+      {
+       "label": "Coolers & Equipment",
+       "value": 40.1,
+       "raw_value": 748523
+      },
+      {
+       "label": "Other",
+       "value": 1.8,
+       "raw_value": 34133
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-3",
+      "quote": "Coolers & Equipment $748,523 $698,606 $597,511 Drinkware 1,085,838 1,094,165 1,022,982 Other 34,133 37,102 38,220 Total net sales $1,868,494 $1,829,873 $1,658,713"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Drinkware Core",
+       "text": "Drinkware represents the largest product category, supported by continuous platform introductions and innovations.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our Drinkware category consists of four platforms: bottles and jugs, cups, mugs, and tumblers, tableware, coffeeware, barware, and containers, and cookware."
+       }
+      },
+      {
+       "lead": "Coolers & Equipment",
+       "text": "Coolers & Equipment spans seven platforms including hard coolers, soft cooler bags, and various travel bags.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Our Coolers & Equipment category consists of seven platforms: hard coolers, soft cooler bags, everyday bags, travel bags, pursuit bags, cargo and storage, and outdoor living."
+       }
+      },
+      {
+       "lead": "Wholesale & DTC Channels",
+       "text": "Omni-channel distribution balances traditional wholesale partnerships with direct-to-consumer e-commerce and retail stores.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We offer our products in the United States, Canada, Australia, New Zealand, the United Kingdom, Europe, and Japan, among others, through a diverse omni-channel strategy, comprised of our wholesale and our direct-to-consumer (\u201cDTC\u201d) channels."
+       }
+      },
+      {
+       "lead": "Wholesale Retailers",
+       "text": "We sell to several large retailers in the United States, including Dick's Sporting Goods, REI, and Bass Pro Shops.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "In our wholesale channel, we sell to several large retailers in the United States, including Dick\u2019s Sporting Goods, REI, Academy Sports + Outdoors, Bass Pro Shops, Ace Hardware, Scheels, and Tractor Supply Company"
+       }
+      },
+      {
+       "lead": "International Retailers",
+       "text": "Notable international retail partners include SportChek in Canada, BCF and Rebel in Australia.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "In our international regions, our notable retailers include FGL Sports and SportChek in Canada, BCF and Rebel in Australia, and GO Outdoors in the United Kingdom."
+       }
+      },
+      {
+       "lead": "Corporate Sales Program",
+       "text": "We offer customized products with licensed marks and original artwork primarily to our DTC channel through corporate sales.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Additionally, we offer customized products with licensed marks and original artwork primarily to our DTC channel, through our corporate sales program, on our websites, and at select retail stores."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "recent_mna",
+   "title": "Recent M&A & Strategic Transactions",
+   "subtitle": "Key acquisitions and brand expansion",
+   "rationale": "Highlights bolt-on acquisitions expanding YETI's product capabilities in bags and cookware.",
+   "components": [
+    {
+     "type": "timeline",
+     "title": "Recent M&A Timeline",
+     "events": [
+      {
+       "date": "Feb-2024",
+       "title": "Mystery Ranch Acquisition",
+       "detail": "Completed acquisition of Mystery Ranch for $36.2m net of cash to expand load-bearing backpack and bag capabilities.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "On February 2, 2024, we completed the acquisition of all of the equity interests of Mystery Ranch, a designer and manufacturer of durable load-bearing backpacks, bags, and pack accessories. The total purchase price consideration was $36.2 million"
+       }
+      },
+      {
+       "date": "Q1-2024",
+       "title": "Butter Pat Industries",
+       "detail": "Acquired substantially all assets of Butter Pat Industries, expanding capabilities into premium cast iron cookware.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "During the first quarter of 2024, we acquired substantially all of the assets of Butter Pat Industries, LLC (\u201cButter Pat\u201d), a designer and manufacturer of cast iron cookware."
+       }
+      },
+      {
+       "date": "Q3-2025",
+       "title": "Helimix Asset Acquisition",
+       "detail": "Acquired Helimix branded shaker bottle assets, tooling, and IP for $38.0m in cash to enter sport and wellness.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "During the third quarter of 2025, we acquired certain assets, including designs, tooling, and intellectual property, related to the Helimix branded shaker bottle for $38.0 million in cash."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Brand & Demand Risk",
+       "text": "Our business depends on maintaining and strengthening our brand to attract customers and generate demand.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our business depends on maintaining and strengthening our brand to attract new customers and generating and maintaining ongoing demand for our products, and a significant reduction in such demand could harm our results of operations."
+       }
+      },
+      {
+       "lead": "Manufacturer Concentration",
+       "text": "Our business is subject to the risk of manufacturer concentrations and third-party reliance.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our business is subject to the risk of manufacturer concentrations."
+       }
+      },
+      {
+       "lead": "Tariff Exposure",
+       "text": "Adverse changes in international trade policies and tariffs may materially affect our operations.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Adverse changes in international trade policies, tariffs and treaties, including increases in tariff rates and the imposition of additional tariffs, may materially adversely affect our business and results of operations."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "No single customer accounted for 10% or more of gross sales in 2025.",
+    "source": {
+     "doc_id": "10K-NOTE-3",
+     "quote": "No individual customer accounted for 10% or more of our gross sales during 2025, 2024, and 2023."
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-06",
+  "history": [
+   {
+    "fiscal_year": "FY2022",
+    "period_end": "2022-12-31",
+    "revenue_musd": 1595.2,
+    "ebitda_musd": 166.2,
+    "gross_profit_musd": 763.4,
+    "net_income_musd": 89.7,
+    "fcf_musd": 55.0,
+    "net_debt_musd": -122.2,
+    "revenue_growth_pct": 46.1,
+    "gross_margin_pct": 47.9,
+    "ebitda_margin_pct": 10.4,
+    "fcf_margin_pct": 3.4,
+    "operating_income_musd": 126.4,
+    "cfo_musd": 100.9,
+    "capex_musd": 45.9,
+    "capex_pct_revenue": 2.9,
+    "dividends_musd": 0.0,
+    "buybacks_musd": 100.0,
+    "shareholder_returns_musd": 100.0,
+    "r_and_d_musd": 15.4,
+    "r_and_d_pct_revenue": 1.0,
+    "net_debt_to_ebitda_x": -0.74
+   },
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-12-30",
+    "revenue_musd": 1658.7,
+    "ebitda_musd": 271.9,
+    "gross_profit_musd": 943.2,
+    "net_income_musd": 169.9,
+    "fcf_musd": 235.3,
+    "net_debt_musd": -352.5,
+    "revenue_growth_pct": 4.0,
+    "gross_margin_pct": 56.9,
+    "ebitda_margin_pct": 16.4,
+    "fcf_margin_pct": 14.2,
+    "operating_income_musd": 225.5,
+    "cfo_musd": 285.9,
+    "capex_musd": 50.7,
+    "capex_pct_revenue": 3.1,
+    "dividends_musd": null,
+    "buybacks_musd": 0.0,
+    "shareholder_returns_musd": 0.0,
+    "r_and_d_musd": 15.5,
+    "r_and_d_pct_revenue": 0.9,
+    "net_debt_to_ebitda_x": -1.3
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-12-28",
+    "revenue_musd": 1829.9,
+    "ebitda_musd": 293.5,
+    "gross_profit_musd": 1063.3,
+    "net_income_musd": 175.7,
+    "fcf_musd": 219.6,
+    "net_debt_musd": -276.5,
+    "revenue_growth_pct": 10.3,
+    "gross_margin_pct": 58.1,
+    "ebitda_margin_pct": 16.0,
+    "fcf_margin_pct": 12.0,
+    "operating_income_musd": 245.4,
+    "cfo_musd": 261.4,
+    "capex_musd": 41.8,
+    "capex_pct_revenue": 2.3,
+    "dividends_musd": null,
+    "buybacks_musd": 200.0,
+    "shareholder_returns_musd": 200.0,
+    "r_and_d_musd": 21.1,
+    "r_and_d_pct_revenue": 1.2,
+    "net_debt_to_ebitda_x": -0.94
+   },
+   {
+    "fiscal_year": "FY2026",
+    "period_end": "2026-01-03",
+    "revenue_musd": 1868.5,
+    "ebitda_musd": 267.8,
+    "gross_profit_musd": 1072.7,
+    "net_income_musd": 165.4,
+    "fcf_musd": 212.1,
+    "net_debt_musd": -110.3,
+    "revenue_growth_pct": 2.1,
+    "gross_margin_pct": 57.4,
+    "ebitda_margin_pct": 14.3,
+    "fcf_margin_pct": 11.3,
+    "operating_income_musd": 213.6,
+    "cfo_musd": 254.7,
+    "capex_musd": 42.7,
+    "capex_pct_revenue": 2.3,
+    "dividends_musd": null,
+    "buybacks_musd": 297.8,
+    "shareholder_returns_musd": 297.8,
+    "r_and_d_musd": 25.2,
+    "r_and_d_pct_revenue": 1.3,
+    "net_debt_to_ebitda_x": -0.41
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 1980.4,
+    "growth_pct": 6.0,
+    "n_analysts": 17
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 2097.2,
+    "growth_pct": 5.9,
+    "n_analysts": 17
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": 5.4,
+   "latest_ebitda_margin_pct": 14.3,
+   "net_debt_to_ebitda_x": 0.59
+  },
+  "market": {
+   "name": "YETI Holdings, Inc.",
+   "market_cap_musd": 2692.5,
+   "enterprise_value_musd": 2843.0,
+   "ev_to_ebitda_x": 11.239,
+   "ev_to_revenue_x": 1.452,
+   "trailing_pe_x": 15.424999,
+   "employees": 1390,
+   "hq": "Austin, TX, United States",
+   "sector": "Consumer Cyclical",
+   "industry": "Leisure",
+   "website": "https://www.yeti.com",
+   "pct_held_insiders": 0.0066799996,
+   "pct_held_institutions": 1.2629
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-06",
+  "officers": [
+   {
+    "name": "Mr. Matthew J. Reintjes",
+    "title": "President, CEO & Chairman",
+    "age": 50,
+    "yearBorn": 1975
+   },
+   {
+    "name": "Mr. Martin H. Duff IV",
+    "title": "Senior VP, Chief Supply Chain & Operations Officer",
+    "age": 49,
+    "yearBorn": 1976
+   },
+   {
+    "name": "Mr. Bryan C. Barksdale J.D.",
+    "title": "Senior VP, Chief Legal Officer & Secretary",
+    "age": 54,
+    "yearBorn": 1971
+   },
+   {
+    "name": "Mr. Scott C. Bomar",
+    "title": "CFO, Senior VP & Treasurer",
+    "age": 53,
+    "yearBorn": 1972
+   },
+   {
+    "name": "Mr. Arvind  Bhatia C.F.A.",
+    "title": "Vice President of Investor Relations",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Corrine  Doran",
+    "title": "Vice President of Corporate Development",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Bill  Neff",
+    "title": "Head of Marketing",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Evonne  Delaney",
+    "title": "Chief Human Resources Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Layne  Rigney",
+    "title": "Head of Soft Goods",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Hannah  Mara",
+    "title": "Head of Product - Home & Hydration",
+    "age": null,
+    "yearBorn": null
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.098900005,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "FMR, LLC",
+    "pct_held": 0.080699995,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Wellington Management Group, LLP",
+    "pct_held": 0.0582,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Reinhart Partners, LLC",
+    "pct_held": 0.0535,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.049099997,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.044899996,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "American Century Companies Inc",
+    "pct_held": 0.044099998,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "BAILLIE GIFFORD & CO",
+    "pct_held": 0.040900003,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Quantinno Capital Management, LP",
+    "pct_held": 0.0339,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0324,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.0066799996,
+  "pct_held_institutions": 1.2629,
+  "business_summary": "YETI Holdings, Inc. designs, retails, and distributes outdoor products under the YETI brand name in the United States, Canada, Australia, New Zealand, Europe, and Japan. It offers hard coolers, including the YETI Tundra, YETI Roadie, YETI V Series hard coolers, YETI TANK ice bucket, and YETI Silo 6G water cooler, as well as related accessories comprising locks, dry baskets, beverage holders, and dividers. The company also provides soft cooler bags, such as under the Hopper collection and Daytrip collection; duffel bags, backpacks, luggage, and packing cubes comprising the Panga collection, Crossroads collection, Camino Caryall, SideKick Dry gear case, Cayo collection, and Ranchero collection; cargo and storage solutions that include the LoadOut GoBox, LoadOut bucket, and LoadOut swivel seat names; and outdoor living products, which consist of Trailhead camp chair, Lowlands blanket, Boomer dog bowls, Hondo beach chair, can crusher, and the YETI Fire Pit. In addition, it offers bottles and jugs under the Rambler, Yonder, and Silo collections; cups, mugs, and tumblers under the Rambler collection; Rambler products, including tableware, coffeeware, barware, and containers, as well as insulated bowls and food jars, ceramic-lined mugs and stackable cups, French presses, pitchers, wine chillers, wine tumblers, the beverage bucket, colsters, and cocktail shakers; and cookware. Further, the company provides apparel, such as hats, shirts, and sweatshirts, as well as ice substitutes and other YETI branded products. It sells its products through its direct-to-consumer channel, including websites, corporate sales programs, and retail stores, as well as through its wholesale channel. YETI Holdings, Inc. was founded in 2006 and is headquartered in Austin, Texas."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-1": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 1 - ORGANIZATION AND SIGNIFICANT ACCOUNTING POLICIES"
+  },
+  "10K-NOTE-2": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 2 - ACQUISITIONS"
+  },
+  "10K-NOTE-3": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 3 - REVENUE"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 4 - PREPAID EXPENSES AND OTHER CURRENT ASSETS"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 5 - PROPERTY AND EQUIPMENT"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 6 - LEASES"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 7 - INTANGIBLE ASSETS"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 8 - ACCRUED EXPENSES AND OTHER CURRENT LIABILITIES"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 9 - LONG-TERM DEBT"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 10 - STOCK-BASED COMPENSATION"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 11 - STOCKHOLDERS' EQUITY"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 12 - COMMITMENTS AND CONTINGENCIES"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 13 - INCOME TAXES"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 14 - EARNINGS PER SHARE"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm",
+   "period": "2026-01-03",
+   "title": "10-K Note 15 - SEGMENT INFORMATION"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-11-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000043/yeti-20261112.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2026-03-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1670592/000114036126011375/edge20057452x1_def14a.htm",
+   "title": "Proxy statement (DEF 14A)"
+  }
+ },
+ "kpi_mode": "sector",
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "recall reserves"
+   },
+   "result_chars": 8195
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "retail partners worldwide"
+   },
+   "result_chars": 2995
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 6,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q2.tile4: number '8.9%' not found in source or data\n- q3.c1: value 1085.8 for 'Drinkware' not found in source or data\n- q3.c2.b1: number '$1,085.8m' not found in source or data\n- q3.c2.b2: number '40%' not found in source or data\n- q3.c2.b3: number '$1,127.8m' not found in source or data\n- q3.c2.b3: number '60%' not found in source or data\n- DUPLICATE: '40%' appears in q1.c1.b2, q1.c1.b3, q3.c2.b2; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '60%' appears in q1.c1.b3, q3.c2.b3; show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '$1,085.8m' appears in q3.c2.b1, q3 chart (same value); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '$748.5m' appears in q3.c2.b2, q3 chart (same value); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '2.1%' appears in q2.tile1, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q4.c2.b1: 21 words (max 20); tighten it"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 1,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.c1.b3: quote not found in 10K-ITEM1: 'We distribute our products through a balanced omni-channel platform, consisting '\n- DUPLICATE: '$1,085,838' appears in q3.c2.b1, q3 chart (same value); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '$748,523' appears in q3.c2.b2, q3 chart (same value); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '2.1%' appears in q2.tile1, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '57.4%' appears in q2.tile4, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q1.c1.b5: express amounts in $m or $bn (e.g. $2.99bn), not thousands or 7+ digit figures\n- STYLE: q3.c2.b1: express amounts in $m or $bn (e.g. $2.99bn), not thousands or 7+ digit figures\n- STYLE: q3.c2.b2: express amounts in $m or $bn (e.g. $2.99bn), not thousands or 7+ digit figures\n- STYLE: q3.c2.b3: express amounts in $m or $bn (e.g. $2.99bn), not thousands or 7+ digit figures"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 1,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q2.tile4: number '8.9%' not found in source or data\n- DUPLICATE: '57.4%' appears in q2.tile1, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 0,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q3 uses only 58% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 0,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 7,
+ "submissions": 5,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9218211206896552,
+   "natural_fill": 0.871
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9708512931034483,
+   "natural_fill": 0.971
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8214439655172414,
+   "natural_fill": 0.584
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8746228448275862,
+   "natural_fill": 0.816
+  }
+ ],
+ "usage": {
+  "input_tokens": 210285,
+  "output_tokens": 17066,
+  "calls": 7,
+  "cached_calls": 0
+ },
+ "seconds": 74.4
+}

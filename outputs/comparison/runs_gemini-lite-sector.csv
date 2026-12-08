@@ -1,0 +1,9 @@
+ticker,model,verified,items,unverified_final,problems_first_submission,invalid_json_submissions,rule_violations_final,mandatory_missed,duplicates,style_issues,submissions,tool_calls,q3,q4,operating_rows,overflow_px,input_tokens,output_tokens,cost_usd,seconds,accepted
+HUBG,gemini-lite-sector,20,21,1,9,1,1,1,2,2,6,21,ownership_management,leverage_debt,0,44,695177,22398,0.0,160.2,True
+YETI,gemini-lite-sector,24,24,0,6,0,0,0,2,2,5,7,revenue_by_product_or_channel,recent_mna,0,0,210285,17066,0.0,74.4,True
+CROX,gemini-lite-sector,27,27,0,7,0,0,0,3,3,5,21,revenue_by_segment,ownership_management,0,0,742086,13446,0.0,137.1,True
+PZZA,gemini-lite-sector,20,20,0,4,0,0,0,0,0,4,6,ownership_management,recent_mna,0,0,190081,12099,0.0,67.5,True
+DLB,gemini-lite-sector,20,20,0,3,0,0,0,0,0,4,26,ownership_management,leverage_debt,0,0,725866,11127,0.0,201.8,True
+UCTT,gemini-lite-sector,22,22,0,5,0,0,0,0,0,5,26,ownership_management,leverage_debt,0,0,850235,17548,0.0,224.2,True
+TTE,gemini-lite-sector,24,24,0,2,0,1,0,1,0,4,5,revenue_by_segment,recent_mna,0,0,163933,12322,0.0,46.5,True
+FORTIDIA,gemini-lite-sector,25,26,1,6,0,0,0,0,0,4,5,ownership_management,recent_mna,2,0,152861,13409,0.0,33.5,True

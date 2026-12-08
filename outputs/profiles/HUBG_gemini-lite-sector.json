@@ -1,0 +1,1383 @@
+{
+ "ticker": "HUBG",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "Hub Group, Inc.",
+   "ticker": "HUBG",
+   "sector": "Industrials",
+   "one_liner": "Leading North American supply chain solutions provider offering intermodal, dedicated, and logistics services."
+  },
+  "fingerprint": {
+   "business_model": "Asset-light transportation and logistics management",
+   "revenue_model": "transactional",
+   "customer_type": "B2B",
+   "customer_scale": "thousands",
+   "major_customers": [
+    {
+     "name": "Top 50 customers",
+     "pct_revenue": 68.0
+    }
+   ],
+   "reportable_segments": 2,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Intermodal volume",
+    "Intermodal revenue per load",
+    "Brokerage volume",
+    "Daily sales outstanding"
+   ],
+   "ownership_type": "founder/family",
+   "recent_mna": "Acquired controlling 51% stake in EASO in October 2024 to expand Mexican cross-border intermodal capabilities."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Hub Group is a leading supply chain solutions provider founded in 1971, offering comprehensive freight transportation and logistics management across North America.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Hub Group, Inc. (the \u201cCompany\u201d, \u201cHub\u201d, \u201cwe\u201d, \u201cus\u201d or \u201cour\u201d) is a leading supply chain solutions provider that offers comprehensive transportation and logistics management services focused on reliability, visibility and value for our customers."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Dual-Segment",
+       "text": "Operates via two reportable segments: Intermodal and Transportation Solutions (ITS) and Logistics.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We have two reportable segments: Intermodal and Transportation Solutions (\u201cITS\u201d) and Logistics which are based primarily on the services each segment provides."
+       }
+      },
+      {
+       "lead": "Asset-Light",
+       "text": "Employs a combination of company-operated equipment and third-party rail, drayage, and brokerage capacity.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We utilize an asset-light strategy that employs a combination of our company-operated equipment as well as assets operated by third parties to transport and store our customers\u2019 goods"
+       }
+      },
+      {
+       "lead": "Containers",
+       "text": "Owned ~50,000 dry 53-foot containers and 900 refrigerated 53-foot containers as of year-end 2024.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "As of December 31, 2024, we owned approximately 50,000 dry, 53-foot containers and 900 refrigerated 53-foot containers."
+       }
+      },
+      {
+       "lead": "Trucking",
+       "text": "Maintained ~2,300 tractors, 3,200 employee drivers, and 4,700 trailers as of December 31, 2024.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "As of December 31, 2024, our trucking transportation operation consisted of approximately 2,300 tractors, 3,200 employee drivers and 4,700 trailers."
+       }
+      },
+      {
+       "lead": "Customer Base",
+       "text": "Top 50 customers represented approximately 68% of revenue for fiscal 2024.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Hub\u2019s top 50 customers represent approximately 68% of revenue for fiscal 2024 while one customer accounted for more than 10% of our annual revenue in 2024 in both segments."
+       }
+      },
+      {
+       "lead": "Cross-Border Buy",
+       "text": "Acquired controlling 51% interest in EASO in October 2024 to enhance Mexican cross-border intermodal trade.",
+       "source": {
+        "doc_id": "10K-NOTE-8",
+        "quote": "On October 23, 2024, we entered into an investment agreement with Corporaci\u00f3n Interamericana de Log\u00edstica, S.A. de C.V. and certain associated entities (commonly known as \u201cEASO\u201d), a family-led, intermodal and trucking logistics provider headquartered in Mexico City to acquire a controlling interest in EASO."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "Historical financial summary (FY2021-FY2024; USD in millions)",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "gross_margin"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "net_income"
+    },
+    {
+     "data": "fcf_margin"
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Employees",
+     "value": "6,604",
+     "sub": "Full-time workforce",
+     "basis": "data",
+     "why": "Scale indicator for enterprise size."
+    },
+    {
+     "label": "Log Market Cap",
+     "value": "$1,318m",
+     "sub": "Market snapshot Dec-2026",
+     "basis": "data",
+     "why": "Size metric (log market cap) ranked #2 valuation driver."
+    },
+    {
+     "label": "EV / EBITDA",
+     "value": "5.3x",
+     "sub": "Valuation multiple",
+     "basis": "data",
+     "why": "Core valuation multiple for Industrials."
+    },
+    {
+     "label": "FCF Margin",
+     "value": "3.6%",
+     "sub": "FY2024 FCF / revenue",
+     "basis": "data",
+     "why": "Free cash flow conversion efficiency driver."
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "ownership_management",
+   "title": "Ownership & Governance",
+   "subtitle": "Yeager family control and executive leadership",
+   "rationale": "The Yeager family controls ~61.7% of voting power through Class B shares, establishing controlled company status under Nasdaq rules.",
+   "components": [
+    {
+     "type": "donut",
+     "title": "Voting Power Distribution",
+     "unit": "%",
+     "items": [
+      {
+       "label": "Yeager Family Voting Power",
+       "value": 61.7,
+       "raw_value": 61.7
+      },
+      {
+       "label": "Other Public Shareholders",
+       "value": 38.3,
+       "raw_value": 38.3
+      }
+     ],
+     "source": {
+      "doc_id": "PROXY",
+      "quote": "Through their ownership of the Class B Shares, the Class B Stockholders control approximately 61.7% of the voting power on all matters presented for stockholder action."
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Voting Control",
+       "text": "Yeager family owns all Class B shares, controlling 61.7% voting power.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "As of March 17, 2025, members of the Yeager family, directly or by trust, own all 574,903 outstanding Class B Shares (the \u201cClass B Stockholders\u201d). Through their ownership of the Class B Shares, the Class B Stockholders control approximately 61.7% of the voting power on all matters presented for stockholder action."
+       }
+      },
+      {
+       "lead": "Controlled Status",
+       "text": "Company qualifies as a controlled company under Nasdaq rules.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "The Board of Directors has determined that the Company is a \u201ccontrolled company\u201d as that term is defined by Nasdaq since the members of the Yeager family, pursuant to their ownership of Class A Shares and all outstanding Class B Shares, control approximately 61.7% of the voting power of the Company as of March 17, 2025."
+       }
+      },
+      {
+       "lead": "Leadership",
+       "text": "David P. Yeager is Chairman and CEO (age 72); Phillip D. Yeager is President and Vice Chairman (age 37).",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Mr. Yeager is the father of Phillip D. Yeager. Phillip D. Yeager became our President and Chief Executive Officer on January 1, 2023 and was appointed Vice Chairman of the Board of Directors..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "leverage_debt",
+   "title": "Capital Structure & Liquidity",
+   "subtitle": "Debt, credit facilities, and recent preliminary liquidity updates",
+   "rationale": "Examines debt structure, available liquidity, and credit agreement terms amid ongoing restatement processes.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "$66m",
+     "label": "Net debt at 30-Jun-2026 ($198m debt less $132m cash)",
+     "source": {
+      "doc_id": "ER",
+      "quote": "As of June 30, 2026, Hub Group had cash and cash equivalents of approximately $132 million and restricted cash of approximately $28 million. Debt at June 30, 2026 totaled approximately $198 million, which after giving effect to cash and cash equivalents of approximately $132 million, resulted in net debt of approximately $66 million."
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Unused Borrowings",
+       "text": "Unused and available borrowings were $349 million as of December 31, 2024.",
+       "source": {
+        "doc_id": "10K-NOTE-14",
+        "quote": "Our unused and available borrowings were $349 million as of both December 31, 2024 and December 31, 2023, respectively."
+       }
+      },
+      {
+       "lead": "Credit Amendment",
+       "text": "Amended revolving facility in September 2026 to extend reporting deadlines and permit restatement cost add-backs.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "On September 11, 2026, the Company amended its revolving credit agreement. The amendment extends the deadline for delivery to the lenders of the Company\u2019s audited annual financial statements for the year ended December 31, 2025... The amendment also provides that costs and expenses incurred on or prior to December 31, 2026 in connection with the accounting review and restatement process may be added back in the calculation of EBITDA"
+       }
+      },
+      {
+       "lead": "Nasdaq Determination",
+       "text": "Received Staff Determination on September 16, 2026 for delayed filings; will request hearing.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "OAK BROOK, Ill., September 17, 2026 - Hub Group, Inc. (Nasdaq: HUBG) today announced that on September 16, 2026, it received a Staff Delisting Determination (the \u201cStaff Determination\u201d) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d), which notified the Company that it has initiated a process to delist its Class A common stock."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Intermodal Demand Risk",
+       "text": "We derived 57% of our revenue from our Intermodal and Transportation Solutions in 2024... any decrease in demand for intermodal transportation services could have a material adverse effect on our results of operations.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We derived 57% of our revenue from our Intermodal and Transportation Solutions in 2024, 59% in 2023 and 62% in 2022. As a result, any decrease in demand for intermodal transportation services could have a material adverse effect on our results of operations."
+       }
+      },
+      {
+       "lead": "Driver Shortage",
+       "text": "Our ability to expand our business or maintain our profitability is adversely affected by a shortage of drivers and capacity.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our ability to expand our business or maintain our profitability is adversely affected by a shortage of drivers and capacity."
+       }
+      },
+      {
+       "lead": "Listing Delinquency",
+       "text": "Delayed filings and Nasdaq delisting review create potential financing and governance uncertainty.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "The Staff Determination was issued because the Company has not filed its Annual Report on Form 10-K for the year ended December 31, 2025 and its Quarterly Reports on Form 10-Q for the periods ended March 31, 2026 and June 30, 2026... and therefore is not in compliance with Nasdaq Listing Rule 5250(c)(1)."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Executive succession planning is highlighted by the roles of Chairman and CEO David P. Yeager (age 72) and President Phillip D. Yeager (age 37).",
+    "source": {
+     "doc_id": "10K-ITEM1",
+     "quote": "Mr. Yeager is the father of Phillip D. Yeager. Phillip D. Yeager became our President and Chief Executive Officer on January 1, 2023 and was appointed Vice Chairman of the Board of Directors..."
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 21,
+  "n_verified": 20,
+  "verified_share": 0.952,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "Hub Group is a leading supply chain solutions provider founded in 1971, offering comprehensive freight transportation and logistics management across North America.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Dual-Segment Operates via two reportable segments: Intermodal and Transportation Solutions (ITS) and Logistics.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Asset-Light Employs a combination of company-operated equipment and third-party rail, drayage, and brokerage capacity.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Containers Owned ~50,000 dry 53-foot containers and 900 refrigerated 53-foot containers as of year-end 2024.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Trucking Maintained ~2,300 tractors, 3,200 employee drivers, and 4,700 trailers as of December 31, 2024.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "Customer Base Top 50 customers represented approximately 68% of revenue for fiscal 2024.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b6",
+    "text": "Cross-Border Buy Acquired controlling 51% interest in EASO in October 2024 to enhance Mexican cross-border intermodal trade.",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "Employees: 6,604 Full-time workforce",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": "Log Market Cap: $1,318m Market snapshot Dec-2026",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "EV / EBITDA: 5.3x Valuation multiple",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": "FCF Margin: 3.6% FY2024 FCF / revenue",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Yeager Family Voting Power: 61.7",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Other Public Shareholders: 38.3",
+    "verified": false
+   },
+   {
+    "where": "q3.c2.b1",
+    "text": "Voting Control Yeager family owns all Class B shares, controlling 61.7% voting power.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b2",
+    "text": "Controlled Status Company qualifies as a controlled company under Nasdaq rules.",
+    "verified": true
+   },
+   {
+    "where": "q3.c2.b3",
+    "text": "Leadership David P. Yeager is Chairman and CEO (age 72); Phillip D. Yeager is President and Vice Chairman (age 37).",
+    "verified": true
+   },
+   {
+    "where": "q4.c1",
+    "text": "$66m Net debt at 30-Jun-2026 ($198m debt less $132m cash)",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b1",
+    "text": "Unused Borrowings Unused and available borrowings were $349 million as of December 31, 2024.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b2",
+    "text": "Credit Amendment Amended revolving facility in September 2026 to extend reporting deadlines and permit restatement cost add-backs.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b3",
+    "text": "Nasdaq Determination Received Staff Determination on September 16, 2026 for delayed filings; will request hearing.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "Executive succession planning is highlighted by the roles of Chairman and CEO David P. Yeager (age 72) and President Phillip D. Yeager (age 37).",
+    "verified": true
+   }
+  ],
+  "problems": [
+   "q3.c1: value 38.3 for 'Other Public Shareholders' not found in source or data"
+  ],
+  "rule_violations": [
+   {
+    "rule": "freshness",
+    "severity": "mandatory",
+    "detail": "the page shows net debt 198 but the latest release (ER, 2026-09-15) states net debt 66: use the most recent figure and give its date"
+   }
+  ],
+  "duplicates": [
+   {
+    "fact": "61.7%",
+    "places": [
+     "q3.c2.b1",
+     "q3 chart (same value)"
+    ]
+   },
+   {
+    "fact": "5.3x",
+    "places": [
+     "q2.tile3",
+     "Q2 table / header (drawn from data)"
+    ]
+   }
+  ],
+  "style": [
+   "q4.c3.b1: 36 words (max 20); tighten it",
+   "q4.c3.b2: 22 words (max 20); tighten it"
+  ]
+ },
+ "profile": {
+  "company": {
+   "name": "Hub Group, Inc.",
+   "ticker": "HUBG",
+   "sector": "Industrials",
+   "one_liner": "Leading North American supply chain solutions provider offering intermodal, dedicated, and logistics services."
+  },
+  "fingerprint": {
+   "business_model": "Asset-light transportation and logistics management",
+   "revenue_model": "transactional",
+   "customer_type": "B2B",
+   "customer_scale": "thousands",
+   "major_customers": [
+    {
+     "name": "Top 50 customers",
+     "pct_revenue": 68.0
+    }
+   ],
+   "reportable_segments": 2,
+   "foreign_revenue_pct": null,
+   "management_kpis": [
+    "Intermodal volume",
+    "Intermodal revenue per load",
+    "Brokerage volume",
+    "Daily sales outstanding"
+   ],
+   "ownership_type": "founder/family",
+   "recent_mna": "Acquired controlling 51% stake in EASO in October 2024 to expand Mexican cross-border intermodal capabilities."
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Hub Group is a leading supply chain solutions provider founded in 1971, offering comprehensive freight transportation and logistics management across North America.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Hub Group, Inc. (the \u201cCompany\u201d, \u201cHub\u201d, \u201cwe\u201d, \u201cus\u201d or \u201cour\u201d) is a leading supply chain solutions provider that offers comprehensive transportation and logistics management services focused on reliability, visibility and value for our customers."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Dual-Segment",
+       "text": "Operates via two reportable segments: Intermodal and Transportation Solutions (ITS) and Logistics.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We have two reportable segments: Intermodal and Transportation Solutions (\u201cITS\u201d) and Logistics which are based primarily on the services each segment provides."
+       }
+      },
+      {
+       "lead": "Asset-Light",
+       "text": "Employs a combination of company-operated equipment and third-party rail, drayage, and brokerage capacity.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "We utilize an asset-light strategy that employs a combination of our company-operated equipment as well as assets operated by third parties to transport and store our customers\u2019 goods"
+       }
+      },
+      {
+       "lead": "Containers",
+       "text": "Owned ~50,000 dry 53-foot containers and 900 refrigerated 53-foot containers as of year-end 2024.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "As of December 31, 2024, we owned approximately 50,000 dry, 53-foot containers and 900 refrigerated 53-foot containers."
+       }
+      },
+      {
+       "lead": "Trucking",
+       "text": "Maintained ~2,300 tractors, 3,200 employee drivers, and 4,700 trailers as of December 31, 2024.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "As of December 31, 2024, our trucking transportation operation consisted of approximately 2,300 tractors, 3,200 employee drivers and 4,700 trailers."
+       }
+      },
+      {
+       "lead": "Customer Base",
+       "text": "Top 50 customers represented approximately 68% of revenue for fiscal 2024.",
+       "source": {
+        "doc_id": "10K-ITEM7",
+        "quote": "Hub\u2019s top 50 customers represent approximately 68% of revenue for fiscal 2024 while one customer accounted for more than 10% of our annual revenue in 2024 in both segments."
+       }
+      },
+      {
+       "lead": "Cross-Border Buy",
+       "text": "Acquired controlling 51% interest in EASO in October 2024 to enhance Mexican cross-border intermodal trade.",
+       "source": {
+        "doc_id": "10K-NOTE-8",
+        "quote": "On October 23, 2024, we entered into an investment agreement with Corporaci\u00f3n Interamericana de Log\u00edstica, S.A. de C.V. and certain associated entities (commonly known as \u201cEASO\u201d), a family-led, intermodal and trucking logistics provider headquartered in Mexico City to acquire a controlling interest in EASO."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "title": "Key financials and operations",
+   "subtitle": "Historical financial summary (FY2021-FY2024; USD in millions)",
+   "chart": {
+    "series": [
+     "revenue",
+     "ebitda"
+    ]
+   },
+   "table_rows": [
+    {
+     "data": "revenue"
+    },
+    {
+     "data": "revenue_growth"
+    },
+    {
+     "data": "gross_margin"
+    },
+    {
+     "data": "ebitda_margin"
+    },
+    {
+     "data": "net_income"
+    },
+    {
+     "data": "fcf_margin"
+    }
+   ],
+   "kpi_tiles": [
+    {
+     "label": "Employees",
+     "value": "6,604",
+     "sub": "Full-time workforce",
+     "basis": "data",
+     "why": "Scale indicator for enterprise size."
+    },
+    {
+     "label": "Log Market Cap",
+     "value": "$1,318m",
+     "sub": "Market snapshot Dec-2026",
+     "basis": "data",
+     "why": "Size metric (log market cap) ranked #2 valuation driver."
+    },
+    {
+     "label": "EV / EBITDA",
+     "value": "5.3x",
+     "sub": "Valuation multiple",
+     "basis": "data",
+     "why": "Core valuation multiple for Industrials."
+    },
+    {
+     "label": "FCF Margin",
+     "value": "3.6%",
+     "sub": "FY2024 FCF / revenue",
+     "basis": "data",
+     "why": "Free cash flow conversion efficiency driver."
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "ownership_management",
+   "title": "Ownership & Governance",
+   "subtitle": "Yeager family control and executive leadership",
+   "rationale": "The Yeager family controls ~61.7% of voting power through Class B shares, establishing controlled company status under Nasdaq rules.",
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Voting Control",
+       "text": "Yeager family owns all Class B shares, controlling 61.7% voting power.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "As of March 17, 2025, members of the Yeager family, directly or by trust, own all 574,903 outstanding Class B Shares (the \u201cClass B Stockholders\u201d). Through their ownership of the Class B Shares, the Class B Stockholders control approximately 61.7% of the voting power on all matters presented for stockholder action."
+       }
+      },
+      {
+       "lead": "Controlled Status",
+       "text": "Company qualifies as a controlled company under Nasdaq rules.",
+       "source": {
+        "doc_id": "PROXY",
+        "quote": "The Board of Directors has determined that the Company is a \u201ccontrolled company\u201d as that term is defined by Nasdaq since the members of the Yeager family, pursuant to their ownership of Class A Shares and all outstanding Class B Shares, control approximately 61.7% of the voting power of the Company as of March 17, 2025."
+       }
+      },
+      {
+       "lead": "Leadership",
+       "text": "David P. Yeager is Chairman and CEO (age 72); Phillip D. Yeager is President and Vice Chairman (age 37).",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Mr. Yeager is the father of Phillip D. Yeager. Phillip D. Yeager became our President and Chief Executive Officer on January 1, 2023 and was appointed Vice Chairman of the Board of Directors..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "leverage_debt",
+   "title": "Capital Structure & Liquidity",
+   "subtitle": "Debt, credit facilities, and recent preliminary liquidity updates",
+   "rationale": "Examines debt structure, available liquidity, and credit agreement terms amid ongoing restatement processes.",
+   "components": [
+    {
+     "type": "callout",
+     "value": "$66m",
+     "label": "Net debt at 30-Jun-2026 ($198m debt less $132m cash)",
+     "source": {
+      "doc_id": "ER",
+      "quote": "As of June 30, 2026, Hub Group had cash and cash equivalents of approximately $132 million and restricted cash of approximately $28 million. Debt at June 30, 2026 totaled approximately $198 million, which after giving effect to cash and cash equivalents of approximately $132 million, resulted in net debt of approximately $66 million."
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Unused Borrowings",
+       "text": "Unused and available borrowings were $349 million as of December 31, 2024.",
+       "source": {
+        "doc_id": "10K-NOTE-14",
+        "quote": "Our unused and available borrowings were $349 million as of both December 31, 2024 and December 31, 2023, respectively."
+       }
+      },
+      {
+       "lead": "Credit Amendment",
+       "text": "Amended revolving facility in September 2026 to extend reporting deadlines and permit restatement cost add-backs.",
+       "source": {
+        "doc_id": "ER",
+        "quote": "On September 11, 2026, the Company amended its revolving credit agreement. The amendment extends the deadline for delivery to the lenders of the Company\u2019s audited annual financial statements for the year ended December 31, 2025... The amendment also provides that costs and expenses incurred on or prior to December 31, 2026 in connection with the accounting review and restatement process may be added back in the calculation of EBITDA"
+       }
+      },
+      {
+       "lead": "Nasdaq Determination",
+       "text": "Received Staff Determination on September 16, 2026 for delayed filings; will request hearing.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "OAK BROOK, Ill., September 17, 2026 - Hub Group, Inc. (Nasdaq: HUBG) today announced that on September 16, 2026, it received a Staff Delisting Determination (the \u201cStaff Determination\u201d) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (\u201cNasdaq\u201d), which notified the Company that it has initiated a process to delist its Class A common stock."
+       }
+      }
+     ]
+    },
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Intermodal Demand Risk",
+       "text": "We derived 57% of our revenue from our Intermodal and Transportation Solutions in 2024... any decrease in demand for intermodal transportation services could have a material adverse effect on our results of operations.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We derived 57% of our revenue from our Intermodal and Transportation Solutions in 2024, 59% in 2023 and 62% in 2022. As a result, any decrease in demand for intermodal transportation services could have a material adverse effect on our results of operations."
+       }
+      },
+      {
+       "lead": "Driver Shortage",
+       "text": "Our ability to expand our business or maintain our profitability is adversely affected by a shortage of drivers and capacity.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our ability to expand our business or maintain our profitability is adversely affected by a shortage of drivers and capacity."
+       }
+      },
+      {
+       "lead": "Listing Delinquency",
+       "text": "Delayed filings and Nasdaq delisting review create potential financing and governance uncertainty.",
+       "source": {
+        "doc_id": "NEWS-1",
+        "quote": "The Staff Determination was issued because the Company has not filed its Annual Report on Form 10-K for the year ended December 31, 2025 and its Quarterly Reports on Form 10-Q for the periods ended March 31, 2026 and June 30, 2026... and therefore is not in compliance with Nasdaq Listing Rule 5250(c)(1)."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "Executive succession planning is highlighted by the roles of Chairman and CEO David P. Yeager (age 72) and President Phillip D. Yeager (age 37).",
+    "source": {
+     "doc_id": "10K-ITEM1",
+     "quote": "Mr. Yeager is the father of Phillip D. Yeager. Phillip D. Yeager became our President and Chief Executive Officer on January 1, 2023 and was appointed Vice Chairman of the Board of Directors..."
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-06",
+  "history": [
+   {
+    "fiscal_year": "FY2021",
+    "period_end": "2021-12-31",
+    "revenue_musd": 4232.4,
+    "ebitda_musd": 369.1,
+    "gross_profit_musd": 599.6,
+    "net_income_musd": 171.5,
+    "fcf_musd": 119.9,
+    "net_debt_musd": 212.2,
+    "revenue_growth_pct": 21.1,
+    "gross_margin_pct": 14.2,
+    "ebitda_margin_pct": 8.7,
+    "fcf_margin_pct": 2.8,
+    "operating_income_musd": 238.5,
+    "cfo_musd": 252.8,
+    "capex_musd": 133.0,
+    "capex_pct_revenue": 3.1,
+    "dividends_musd": null,
+    "buybacks_musd": 0.0,
+    "shareholder_returns_musd": 0.0,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 0.58
+   },
+   {
+    "fiscal_year": "FY2022",
+    "period_end": "2022-12-31",
+    "revenue_musd": 5340.5,
+    "ebitda_musd": 628.4,
+    "gross_profit_musd": 889.5,
+    "net_income_musd": 356.9,
+    "fcf_musd": 239.0,
+    "net_debt_musd": 157.6,
+    "revenue_growth_pct": 26.2,
+    "gross_margin_pct": 16.7,
+    "ebitda_margin_pct": 11.8,
+    "fcf_margin_pct": 4.5,
+    "operating_income_musd": 474.7,
+    "cfo_musd": 458.2,
+    "capex_musd": 219.1,
+    "capex_pct_revenue": 4.1,
+    "dividends_musd": 0.0,
+    "buybacks_musd": 75.0,
+    "shareholder_returns_musd": 75.0,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 0.25
+   },
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-12-31",
+    "revenue_musd": 4202.6,
+    "ebitda_musd": 396.7,
+    "gross_profit_musd": null,
+    "net_income_musd": 167.5,
+    "fcf_musd": 282.1,
+    "net_debt_musd": 268.5,
+    "revenue_growth_pct": -21.3,
+    "gross_margin_pct": null,
+    "ebitda_margin_pct": 9.4,
+    "fcf_margin_pct": 6.7,
+    "operating_income_musd": 212.2,
+    "cfo_musd": 422.2,
+    "capex_musd": 140.1,
+    "capex_pct_revenue": 3.3,
+    "dividends_musd": 0.0,
+    "buybacks_musd": 143.8,
+    "shareholder_returns_musd": 143.8,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 0.68
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-12-31",
+    "revenue_musd": 3946.4,
+    "ebitda_musd": 332.9,
+    "gross_profit_musd": null,
+    "net_income_musd": 104.0,
+    "fcf_musd": 143.6,
+    "net_debt_musd": 266.1,
+    "revenue_growth_pct": -6.1,
+    "gross_margin_pct": null,
+    "ebitda_margin_pct": 8.4,
+    "fcf_margin_pct": 3.6,
+    "operating_income_musd": 140.3,
+    "cfo_musd": 194.4,
+    "capex_musd": 50.8,
+    "capex_pct_revenue": 1.3,
+    "dividends_musd": 30.2,
+    "buybacks_musd": 68.3,
+    "shareholder_returns_musd": 98.5,
+    "r_and_d_musd": null,
+    "r_and_d_pct_revenue": null,
+    "net_debt_to_ebitda_x": 0.8
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 3675.4,
+    "growth_pct": -6.9,
+    "n_analysts": 8
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 3735.2,
+    "growth_pct": 1.6,
+    "n_analysts": 8
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": -2.3,
+   "latest_ebitda_margin_pct": 8.4,
+   "net_debt_to_ebitda_x": 1.14
+  },
+  "market": {
+   "name": "Hub Group, Inc.",
+   "market_cap_musd": 1317.9,
+   "enterprise_value_musd": 1750.1,
+   "ev_to_ebitda_x": 5.256,
+   "ev_to_revenue_x": 0.469,
+   "trailing_pe_x": 12.3850565,
+   "employees": 6604,
+   "hq": "Oak Brook, IL, United States",
+   "sector": "Industrials",
+   "industry": "Integrated Freight & Logistics",
+   "website": "https://www.hubgroup.com",
+   "pct_held_insiders": 0.02869,
+   "pct_held_institutions": 1.0419201
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-06",
+  "officers": [
+   {
+    "name": "Mr. David P. Yeager",
+    "title": "Chairman & CEO",
+    "age": 72,
+    "yearBorn": 1953
+   },
+   {
+    "name": "Mr. Phillip D. Yeager",
+    "title": "President & Vice Chairman of the Board",
+    "age": 37,
+    "yearBorn": 1988
+   },
+   {
+    "name": "Mr. Todd  Heeter",
+    "title": "Interim CFO & Interim Treasurer",
+    "age": 52,
+    "yearBorn": 1973
+   },
+   {
+    "name": "Mr. Dennis  Mathews",
+    "title": "Chief Accounting Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Dhruv  Bansal",
+    "title": "Executive VP & Chief Information Officer",
+    "age": 49,
+    "yearBorn": 1976
+   },
+   {
+    "name": "Mr. Garrett Anthony Holland CFA",
+    "title": "Senior VP of Investor Relations",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Michael  Daly",
+    "title": "Senior Vice President of Corporate Development & Strategy",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Mike  Taylor",
+    "title": "Executive Vice President of Sales & Marketing",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Carmen  Smith",
+    "title": "Executive VP & Chief Human Resources Officer",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Matthew  Yeager",
+    "title": "Executive Vice President of Procurement",
+    "age": null,
+    "yearBorn": null
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.1527,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Dimensional Fund Advisors LP",
+    "pct_held": 0.0686,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.0582,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Sachem Head Capital Management, LP",
+    "pct_held": 0.0493,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "UBS Group AG",
+    "pct_held": 0.048899997,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0442,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.0419,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Broad Bay Capital Management, LP",
+    "pct_held": 0.0399,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Wellington Management Group, LLP",
+    "pct_held": 0.0398,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "T. Rowe Price Investment Management, Inc.",
+    "pct_held": 0.0292,
+    "date_reported": "2026-09-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.02869,
+  "pct_held_institutions": 1.0419201,
+  "business_summary": "Hub Group, Inc., a supply chain solutions provider, offers transportation and logistics management services in North America. It operates in two segments, Intermodal and Transportation Solutions (ITS), and Logistics. The ITS segment offers intermodal and dedicated trucking services, including freight transportation, truckload, less-than-truckload, flatbed, temperature-controlled, and dedicated and regional trucking services. The Logistics segment provides transportation management, freight brokerage, shipment optimization, load consolidation, mode selection, carrier management, load planning and execution, warehousing, fulfillment, cross-docking, and consolidation and final mile delivery services. It also provides trucking transportation services, including dry van, expedited, less-than-truckload, and refrigerated and flatbed services. As of December 31, 2024, the company operated a fleet of approximately 2,300 tractors, 3,200 employee drivers, 500 independent owner-operators, and 4,700 trailers; and owned approximately 50,000 dry and 53-foot containers, as well as 900 refrigerated 53-foot containers. It serves a range of industries, including retail, consumer products, automotive, and durable goods. The company was founded in 1971 and is headquartered in Oak Brook, Illinois."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 4 - Cybersecurity Risk Management, Strategy and Governance"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 5 - Description of Business and Summary of Significant Accounting Policies"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 6 - Capital Structure"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 7 - Earnings Per Share"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 8 - Business Combinations"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 9 - Segment Reporting"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 10 - Goodwill and Other Intangible Assets"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 11 - Income Taxes"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 12 - Fair Value Measurement"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 13 - Property and Equipment"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 14 - Long-Term Debt and Financing Arrangements"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 15 - Leases"
+  },
+  "10K-NOTE-16": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 16 - Internal-Use Software"
+  },
+  "10K-NOTE-17": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 17 - Stock-Based Compensation Plans"
+  },
+  "10K-NOTE-18": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 18 - Employee Benefit Plans"
+  },
+  "10K-NOTE-19": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 19 - Legal Matters"
+  },
+  "10K-NOTE-20": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 20 - Stock Repurchase Plans"
+  },
+  "10K-NOTE-21": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 21 - Related Party Transactions"
+  },
+  "10K-NOTE-22": {
+   "form": "10-K",
+   "date": "2025-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "period": "2024-12-31",
+   "title": "10-K Note 22 - VALUATION AND QUALIFYING ACCOUNTS"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-09-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000119312526391228/d137221d8k.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2025-04-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000114036125012045/ny20037326x1_def14a.htm",
+   "title": "Proxy statement (DEF 14A)"
+  },
+  "NEWS-1": {
+   "form": "8-K EX-99.1 (press release)",
+   "date": "2026-09-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000119312526394408/d574815d8k.htm",
+   "title": "News: Hub Group Receives Expected Nasdaq Staff Delisting Determination Related to Delayed Filing of Periodic Reports OAK BROOK, Ill., September 17, 2026 - Hub Group, Inc. (Nasdaq: HUBG) today announced that on September 16, 20"
+  }
+ },
+ "kpi_mode": "sector",
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "10K-ITEM1"
+    ],
+    "query": "Intermodal and Transportation Solutions"
+   },
+   "result_chars": 3057
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "customer",
+    "doc_ids": [
+     "10K-ITEM1"
+    ]
+   },
+   "result_chars": 2828
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "10K-ITEM1"
+    ],
+    "query": "revenue"
+   },
+   "result_chars": 3097
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "founded",
+    "doc_ids": [
+     "10K-ITEM1"
+    ]
+   },
+   "result_chars": 3006
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "ER"
+    ],
+    "query": "operating revenue"
+   },
+   "result_chars": 3078
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "ER"
+    ],
+    "query": "net debt"
+   },
+   "result_chars": 1009
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "EASO",
+    "doc_ids": [
+     "10K-ITEM1"
+    ]
+   },
+   "result_chars": 3025
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Forward Air Final Mile",
+    "doc_ids": [
+     "10K-ITEM1"
+    ]
+   },
+   "result_chars": 2034
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 9,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q2.tile3: number '2.6%' not found in source or data\n- q3.c1: value 2243.4 for 'Intermodal & Transport Solutions' not found in source or data\n- q3.c1: value 1829.5 for 'Logistics' not found in source or data\n- q3.c2.b1: number '$2,243.4m' not found in source or data\n- q3.c2.b1: number '$57.0m' not found in source or data\n- q3.c2.b2: number '$1,829.5m' not found in source or data\n- q3.c2.b2: number '$83.3m' not found in source or data\n- q4.c2.b1: quote not found in 10K-NOTE-14: 'Our unused and available borrowings were $349 million as of both December 31, 20'\n- q4.c2.b1: number '$349 million' not found in source or data\n- RULE controlling_holder (mandatory): a holder group controls about 62% of voting power (PROXY): use the ownership_management module (who controls, share classes, management ages)\n- RULE succession (warning): CEO aged 72: succession not mentioned\n- RULE freshness (mandatory): the page shows net debt 198 but the latest release (ER, 2026-09-15) states net debt 66: use the most recent figure and give its date\n- DUPLICATE: '$2,243.4m' appears in q3.c2.b1, q3 chart (same value); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '$1,829.5m' appears in q3.c2.b2, q3 chart (same value); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '-6.1%' appears in q2.tile1, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q4.c2.b2: 22 words (max 20); tighten it\n- STYLE: q4.c2.b3: 24 words (max 20); tighten it"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "10K-NOTE-14"
+    ],
+    "query": "borrowings"
+   },
+   "result_chars": 2908
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "PROXY"
+    ],
+    "query": "Class A"
+   },
+   "result_chars": 3870
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Class B",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 3870
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 4,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q1.description: quote not found in 10K-ITEM1: 'Hub Group, Inc. (the \u201cCompany\u201d, \u201cHub\u201d, \u201cus\u201d or \u201cour\u201d) is a leading supply chain '\n- q3.c1: value 2243.4 for 'Intermodal & Transport Solutions' not found in source or data\n- q3.c1: value 1829.5 for 'Logistics' not found in source or data\n- q3.c2.b1: number '$56.9m' not found in source or data\n- RULE controlling_holder (mandatory): a holder group controls about 62% of voting power (PROXY): use the ownership_management module (who controls, share classes, management ages)\n- RULE succession (warning): CEO aged 72: succession not mentioned\n- RULE freshness (mandatory): the page shows net debt 198 but the latest release (ER, 2026-09-15) states net debt 66: use the most recent figure and give its date\n- DUPLICATE: '-6.1%' appears in q2.tile1, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '16.7%' appears in q2.tile3, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)"
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Hub Group, Inc.",
+    "doc_ids": [
+     "10K-ITEM1"
+    ]
+   },
+   "result_chars": 1305
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "10K-NOTE-9"
+    ],
+    "query": "56,952"
+   },
+   "result_chars": 1044
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "2,243,440",
+    "doc_ids": [
+     "10K-NOTE-9"
+    ]
+   },
+   "result_chars": 1055
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "voting power",
+    "doc_ids": [
+     "PROXY"
+    ]
+   },
+   "result_chars": 3104
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 1,
+   "feedback": "Verification found problems. Fix them (correct the quote, cite another passage, or remove the statement) and call submit_profile again with the full corrected JSON.\n- q3: module ownership_management needs a visual component (bar100, donut, timeline, callout or table), not only bullets\n- RULE freshness (mandatory): the page shows net debt 198 but the latest release (ER, 2026-09-15) states net debt 66: use the most recent figure and give its date\n- DUPLICATE: '-6.1%' appears in q2.tile1, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- DUPLICATE: '16.7%' appears in q2.tile3, Q2 table / header (drawn from data); show each fact once (keep it where it is most visible, use the space elsewhere for new information)\n- STYLE: q3.c1.b3: 23 words (max 20); tighten it"
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 1,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q1 (business overview) overflows by 6px: shorten bullets or remove the least important element.\n- Q3 uses only 30% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\n- Q4 uses only 51% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "submit_profile",
+   "status": "rejected",
+   "n_problems": null,
+   "feedback": [
+    "profile_json is not valid JSON: Expecting ',' delimiter: line 283 column 3 (char 11732)"
+   ]
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 1,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 21,
+ "submissions": 6,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 6,
+   "shrink": 0.98,
+   "fill": 0.9542902542372881,
+   "natural_fill": 0.991
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.9708512931034483,
+   "natural_fill": 0.971
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.5040948275862069,
+   "natural_fill": 0.297
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "shrink": 1,
+   "fill": 0.8042025862068966,
+   "natural_fill": 0.51
+  }
+ ],
+ "usage": {
+  "input_tokens": 695177,
+  "output_tokens": 22398,
+  "calls": 21,
+  "cached_calls": 0
+ },
+ "seconds": 160.2
+}

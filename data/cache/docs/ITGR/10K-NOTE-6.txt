@@ -1,0 +1,49 @@
+PROPERTY, PLANT AND EQUIPMENT, NET
+
+PP&E comprises the following (in thousands):
+
+ December 31,
+ 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────────────
+ Manufacturing machinery and equipment $ 580,863 
+$ 508,869
+ Buildings and building improvements 183,504 
+159,974
+ Information technology hardware and software 86,513 
+80,994
+ Leasehold improvements 115,669 
+102,988
+ Furniture and fixtures 18,323 
+16,902
+ Land and land improvements 12,499 
+11,809
+ Construction work in process 106,465 
+84,891
+ Other 1,628 
+1,552
+ 1,105,464 
+967,979
+ Accumulated depreciation (569,037) 
+(502,181)
+ Total $ 536,427 
+$ 465,798
+
+Depreciation expense for PP&E was as follows for the years ended December 31, 
+2025, 2024 and 2023 (in thousands):
+
+ 2025 2024 
+2023
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────
+ Cost of sales $ 53,880 $ 44,927 
+$ 35,569
+ SG&A 4,570 4,611 
+4,415
+ RD&E 3,152 2,981 
+3,450
+ Restructuring and other charges — 349 
+—
+ Total depreciation expense $ 61,602 $ 52,868 
+$ 43,434

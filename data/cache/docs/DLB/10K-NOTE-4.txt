@@ -1,0 +1,132 @@
+Composition of Certain Financial Statement Captions
+
+The following tables present detailed information from our consolidated balance 
+sheets as of September 25, 2026 and September 26, 2025 (in thousands).
+
+Accounts Receivable and Contract Assets
+
+ 
+ September 25, September 26,
+
+ 
+ 2026 2025
+ Trade accounts receivable 
+$ 187,424 $ 186,221
+ Accounts receivable from patent administration program licensees 
+124,101 152,096
+ Contract assets 
+230,870 180,905
+ Accounts receivable and contract assets, gross 
+542,395 519,222
+ Less: allowance for credit losses on accounts receivable and contract assets 
+(10,523) (7,322)
+ Total accounts receivable and contract assets, net 
+$ 531,872 $ 511,900
+
+Accounts receivable as of September 25, 2026 and September 26, 2025, 
+respectively, includes unbilled accounts receivable balances of $146.6 million 
+and $173.5 million, related to amounts that are contractually owed. The unbilled
+balance represents our unconditional right to consideration related to fixed fee
+contracts which we are entitled to as a result of satisfying, or partially 
+satisfying, performance obligations, as well as Via's unconditional right to 
+consideration related to its patent administration programs.
+
+ Allowance for Credit Losses Beginning Balance 
+Charges/(Credits) Deductions Ending Balance
+
+ to S&M and
+G&A
+ For fiscal year ended:
+ September 27, 2024 $ 10,969 $ 
+(2,256) $ (1,877) $ 6,836
+ September 26, 2025 6,836 
+2,434 (988) 8,282
+ September 25, 2026 8,282 
+5,018 (1,960) 11,340
+
+Allowance for credit losses includes the provision for estimated credit losses 
+on our sales-type leases, which was not material as of September 25, 2026 and 
+September 26, 2025.
+
+Inventories
+
+ September 25, September 26,
+
+ 2026 2025
+ Raw materials $ 7,178 $ 
+4,254
+ Work in process 2,572 
+4,187
+ Finished goods 18,704 
+21,983
+ Total inventories $ 28,454 $ 
+30,424
+
+Inventories are stated at the lower of cost and net realizable value. Inventory 
+with a consumption period expected to exceed twelve months is recorded within 
+other non-current assets in our consolidated balance sheets. We have included 
+$2.9 million and $7.5 million of inventory within non-current assets as of 
+September 25, 2026 and September 26, 2025, respectively. Based on anticipated 
+inventory consumption rates, and aside from existing write-downs due to excess 
+inventory, we do not believe that material risk of obsolescence exists prior to 
+ultimate sale.
+
+Prepaid Expenses and Other Current Assets
+
+ September 25, 
+September 26,
+
+ 2026 
+2025
+ Prepaid expenses $28,126 
+$28,006
+ Other current assets 42,362 
+23,867
+ Total prepaid expenses and other current assets $70,488 
+$51,873
+
+Accrued Liabilities
+
+ September 25, 
+September 26,
+
+ 2026 
+2025
+ Amounts payable to patent administration program partners $ 
+104,492 $ 166,315
+ Accrued compensation and benefits 
+105,767 106,579
+ Accrued professional fees 
+21,060 21,165
+ Unpaid property, plant, and equipment additions 
+2,674 3,439
+ Accrued customer refunds 
+8,950 4,218
+ Accrued market development funds 
+1,950 2,578
+ Other accrued liabilities (1) 
+114,601 64,962
+ Total accrued liabilities $ 
+359,494 $ 369,256
+
+(1) Includes a $37.2 million litigation accrual. Refer to Note 17 "Legal 
+Matters" for additional information.
+
+Other Non-Current Liabilities
+
+ September 25, 
+September 26,
+
+ 2026 
+2025
+ Supplemental retirement plan obligations $ 5,587 $
+5,315
+ Non-current tax liabilities (1) 51,931 
+46,159
+ Other liabilities 22,794 
+48,369
+ Total other non-current liabilities $ 80,312 $
+99,843
+
+(1) Refer to Note 12 "Income Taxes" for additional information related to our 
+tax liabilities.

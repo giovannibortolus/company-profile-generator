@@ -1,0 +1,1172 @@
+{
+ "ticker": "ADBE",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "reading_list": true,
+ "dossier": true,
+ "profile_raw": {
+  "company": {
+   "name": "Adobe Inc.",
+   "ticker": "ADBE",
+   "sector": "Technology",
+   "one_liner": "Global software leader in digital media and digital experience platforms powered by AI innovation."
+  },
+  "fingerprint": {
+   "business_model": "Software-as-a-Service and subscription-based digital platforms across creative and document workflows.",
+   "revenue_model": "recurring",
+   "customer_type": "mixed",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 3,
+   "foreign_revenue_pct": 40.6,
+   "management_kpis": [
+    "Annualized Recurring Revenue (ARR)",
+    "Remaining Performance Obligations (RPO)",
+    "Monthly Active Users (MAU)",
+    "AI-first ARR growth"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": null
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Adobe empowers individuals, teams, and enterprises to create and transform digital content, documents, and customer experiences. Its integrated software portfolio spans Creative Cloud, Document Cloud, and Experience Cloud, underpinned by proprietary Firefly generative AI models.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Adobe\u2019s mission is to empower everyone to create. We build innovative platforms and tools that unleash creativity, productivity and personalized customer experiences."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Reportable segments",
+       "text": "Operates across Digital Media, Digital Experience, and Publishing and Advertising segments.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "During fiscal 2025, our business was organized into the following reportable segments: Digital Media, Digital Experience, Publishing and Advertising"
+       }
+      },
+      {
+       "lead": "Subscription scale",
+       "text": "Subscription revenue reached $22,904 million in FY2025, representing 96% of total company revenue.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "Total subscription revenue $ 22,904 $ 20,521 $ 18,284"
+       }
+      },
+      {
+       "lead": "Customer groups",
+       "text": "Generated $16,303 million from Creative and Marketing Professionals and $6,495 million from Business Professionals and Consumers in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "Creative & Marketing Professionals $16,303 $14,749 $13,425 Business Professionals & Consumers 6,495 5,662 4,744"
+       }
+      },
+      {
+       "lead": "Global footprint",
+       "text": "Generated FY2025 revenue of $14,120 million in the Americas, $6,289 million in EMEA, and $3,360 million in APAC.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "Total Americas 14,120 12,891 11,654 EMEA 6,289 5,554 4,881 APAC 3,360 3,060 2,874"
+       }
+      },
+      {
+       "lead": "AI platform",
+       "text": "Infuses generative AI across applications using proprietary Firefly models and integrated partner AI models.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Within certain applications, customers can choose from our Adobe Firefly models and partner models to meet their creativity, productivity and marketing needs."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "kpi_tiles": [
+    {
+     "label": "Ending ARR Growth",
+     "value": "10.2%",
+     "sub": "FY2026 target YoY",
+     "basis": "filing",
+     "why": "Management guidance for annualized recurring revenue expansion",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Total Adobe ending ARR growth 10.2% year over year"
+     }
+    },
+    {
+     "label": "Monthly Active Users",
+     "value": ">1.0bn",
+     "sub": "Across creativity & productivity",
+     "basis": "filing",
+     "why": "Reports total user reach milestone across solutions",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Achieves major milestone of 1 billion monthly active users (MAU) across creativity and productivity solutions"
+     }
+    },
+    {
+     "label": "Remaining Performance",
+     "value": "$22.5bn",
+     "sub": "FY2025 RPO balance",
+     "basis": "filing",
+     "why": "Measures total committed future subscription contract value",
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "Remaining performance obligations of $22.52 billion as of November 28, 2025 increased by 13% from $19.96 billion as of November 29, 2024."
+     }
+    },
+    {
+     "label": "AI-first ARR Growth",
+     "value": ">150%",
+     "sub": "Q3 FY2026 YoY growth",
+     "basis": "filing",
+     "why": "Highlights rapid adoption and monetization of AI offerings",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Adobe AI-first ARR grew more than 150% year over year"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Revenue by Segment & Geography",
+   "subtitle": "FY2025 segment and regional breakdown; USD in millions",
+   "rationale": "Illustrates segment diversification and international market contribution across Digital Media and Digital Experience.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "Segment Revenue Breakdown (FY2025)",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Digital Media",
+       "value": 74.3,
+       "raw_value": 17649.0
+      },
+      {
+       "label": "Digital Experience",
+       "value": 24.7,
+       "raw_value": 5864.0
+      },
+      {
+       "label": "Publishing and Advertising",
+       "value": 1.1,
+       "raw_value": 256.0
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-2",
+      "quote": "Digital Media $ 17,649 Digital Experience $ 5,864 Publishing and Advertising $ 256 Total $ 23,769"
+     }
+    },
+    {
+     "type": "bar100",
+     "title": "Geographic Revenue Breakdown (FY2025)",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Americas",
+       "value": 59.4,
+       "raw_value": 14120.0
+      },
+      {
+       "label": "EMEA",
+       "value": 26.5,
+       "raw_value": 6289.0
+      },
+      {
+       "label": "APAC",
+       "value": 14.1,
+       "raw_value": 3360.0
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-2",
+      "quote": "Total Americas 14,120 12,891 11,654 EMEA 6,289 5,554 4,881 APAC 3,360 3,060 2,874"
+     }
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Digital Media margins",
+       "text": "Digital Media gross profit reached $16,808 million, representing a 95% gross margin in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "Digital Media Revenue $ 17,649 Cost of revenue 841 Gross profit $ 16,808 Gross profit as a percentage of revenue 95 %"
+       }
+      },
+      {
+       "lead": "Digital Experience margins",
+       "text": "Digital Experience gross profit reached $4,239 million, representing a 72% gross margin in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "Digital Experience Revenue $ 5,864 Cost of revenue 1,625 Gross profit $ 4,239 Gross profit as a percentage of revenue 72 %"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "custom",
+   "title": "Watchouts & Risk Factors",
+   "subtitle": "Key operational and strategic risks from 10-K Item 1A",
+   "rationale": "Highlights critical execution, AI adoption, and debt risks identified by management.",
+   "components": [
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Innovation and AI risks",
+       "text": "We may be unsuccessful at innovating in response to rapid technological or industry changes to meet customer needs, which could cause our business and financial results to suffer materially.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We may be unsuccessful at innovating in response to rapid technological or industry changes to meet customer needs, which could cause our business and financial results to suffer materially."
+       }
+      },
+      {
+       "lead": "Acquisition integration",
+       "text": "We may not realize the anticipated benefits of acquisitions, investments or other strategic transactions, and they may disrupt our business and adversely affect our business and financial results.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We may not realize the anticipated benefits of acquisitions, investments or other strategic transactions, and they may disrupt our business and adversely affect our business and financial results."
+       }
+      },
+      {
+       "lead": "Debt obligations",
+       "text": "Our existing and future debt obligations may adversely affect our financial condition and future financial results.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our existing and future debt obligations may adversely affect our financial condition and future financial results."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Senior notes issuance",
+       "text": "In January 2025, Adobe issued $800 million of notes due 2028, $700 million due 2030, and $500 million due 2035.",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "In January 2025, we issued $800 million of senior notes due January 17, 2028, $700 million of senior notes due January 17, 2030 and $500 million of senior notes due January 17, 2035."
+       }
+      },
+      {
+       "lead": "Debt repayment",
+       "text": "In February 2025, $1.5 billion of senior notes became due and were repaid.",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "In February 2025, $1.5 billion of senior notes became due and were repaid."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "As of November 28, 2025, total debt outstanding at par was $6,150 million, consisting entirely of senior unsecured notes.",
+    "source": {
+     "doc_id": "10K-NOTE-17",
+     "quote": "Total debt outstanding, at par $ 6,150"
+    }
+   }
+  ]
+ },
+ "verification": {
+  "n_items": 21,
+  "n_verified": 18,
+  "verified_share": 0.857,
+  "items": [
+   {
+    "where": "q1.description",
+    "text": "Adobe empowers individuals, teams, and enterprises to create and transform digital content, documents, and customer experiences. Its integrated software portfolio spans Creative Cloud, Document Cloud, and Experience Cloud, underpinned by proprietary Firefly generative AI models.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b1",
+    "text": "Reportable segments Operates across Digital Media, Digital Experience, and Publishing and Advertising segments.",
+    "verified": false
+   },
+   {
+    "where": "q1.c1.b2",
+    "text": "Subscription scale Subscription revenue reached $22,904 million in FY2025, representing 96% of total company revenue.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b3",
+    "text": "Customer groups Generated $16,303 million from Creative and Marketing Professionals and $6,495 million from Business Professionals and Consumers in FY2025.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b4",
+    "text": "Global footprint Generated FY2025 revenue of $14,120 million in the Americas, $6,289 million in EMEA, and $3,360 million in APAC.",
+    "verified": true
+   },
+   {
+    "where": "q1.c1.b5",
+    "text": "AI platform Infuses generative AI across applications using proprietary Firefly models and integrated partner AI models.",
+    "verified": true
+   },
+   {
+    "where": "q2.tile1",
+    "text": "10.2% FY2026 target YoY",
+    "verified": true
+   },
+   {
+    "where": "q2.tile2",
+    "text": ">1.0bn Across creativity & productivity",
+    "verified": true
+   },
+   {
+    "where": "q2.tile3",
+    "text": "$22.5bn FY2025 RPO balance",
+    "verified": true
+   },
+   {
+    "where": "q2.tile4",
+    "text": ">150% Q3 FY2026 YoY growth",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Digital Media: 74.3",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Digital Experience: 24.7",
+    "verified": true
+   },
+   {
+    "where": "q3.c1",
+    "text": "Publishing and Advertising: 1.1",
+    "verified": true
+   },
+   {
+    "where": "q3.c2",
+    "text": "Americas: 59.4",
+    "verified": true
+   },
+   {
+    "where": "q3.c2",
+    "text": "EMEA: 26.5",
+    "verified": true
+   },
+   {
+    "where": "q3.c2",
+    "text": "APAC: 14.1",
+    "verified": true
+   },
+   {
+    "where": "q3.c3.b1",
+    "text": "Digital Media margins Digital Media gross profit reached $16,808 million, representing a 95% gross margin in FY2025.",
+    "verified": false
+   },
+   {
+    "where": "q3.c3.b2",
+    "text": "Digital Experience margins Digital Experience gross profit reached $4,239 million, representing a 72% gross margin in FY2025.",
+    "verified": false
+   },
+   {
+    "where": "q4.c2.b1",
+    "text": "Senior notes issuance In January 2025, Adobe issued $800 million of notes due 2028, $700 million due 2030, and $500 million due 2035.",
+    "verified": true
+   },
+   {
+    "where": "q4.c2.b2",
+    "text": "Debt repayment In February 2025, $1.5 billion of senior notes became due and were repaid.",
+    "verified": true
+   },
+   {
+    "where": "also.b1",
+    "text": "As of November 28, 2025, total debt outstanding at par was $6,150 million, consisting entirely of senior unsecured notes.",
+    "verified": true
+   }
+  ],
+  "problems": [
+   "q1.c1.b1: quote not found in 10K-NOTE-2: 'During fiscal 2025, our business was organized into the following reportable seg'",
+   "q3.c1: quote not found in 10K-NOTE-2: 'Digital Media $ 17,649 Digital Experience $ 5,864 Publishing and Advertising $ 2'",
+   "q3.c3.b1: quote not found in 10K-NOTE-2: 'Digital Media Revenue $ 17,649 Cost of revenue 841 Gross profit $ 16,808 Gross p'",
+   "q3.c3.b1: number '$16,808 million' not found in source or data",
+   "q3.c3.b1: number '95%' not found in source or data",
+   "q3.c3.b2: quote not found in 10K-NOTE-2: 'Digital Experience Revenue $ 5,864 Cost of revenue 1,625 Gross profit $ 4,239 Gr'",
+   "q3.c3.b2: number '$4,239 million' not found in source or data",
+   "q3.c3.b2: number '72%' not found in source or data"
+  ],
+  "rule_violations": [],
+  "duplicates": [
+   {
+    "fact": "10.2%",
+    "places": [
+     "q2.tile1",
+     "Q2 table / header (drawn from data)"
+    ]
+   }
+  ],
+  "style": [
+   "q4.c1.b1: 33 words (max 20); tighten it",
+   "q4.c1.b2: 30 words (max 20); tighten it",
+   "q4.c2.b1: 23 words (max 20); tighten it"
+  ]
+ },
+ "profile": {
+  "company": {
+   "name": "Adobe Inc.",
+   "ticker": "ADBE",
+   "sector": "Technology",
+   "one_liner": "Global software leader in digital media and digital experience platforms powered by AI innovation."
+  },
+  "fingerprint": {
+   "business_model": "Software-as-a-Service and subscription-based digital platforms across creative and document workflows.",
+   "revenue_model": "recurring",
+   "customer_type": "mixed",
+   "customer_scale": "millions",
+   "major_customers": [],
+   "reportable_segments": 3,
+   "foreign_revenue_pct": 40.6,
+   "management_kpis": [
+    "Annualized Recurring Revenue (ARR)",
+    "Remaining Performance Obligations (RPO)",
+    "Monthly Active Users (MAU)",
+    "AI-first ARR growth"
+   ],
+   "ownership_type": "widely held",
+   "recent_mna": null
+  },
+  "q1": {
+   "title": "Business overview",
+   "description": "Adobe empowers individuals, teams, and enterprises to create and transform digital content, documents, and customer experiences. Its integrated software portfolio spans Creative Cloud, Document Cloud, and Experience Cloud, underpinned by proprietary Firefly generative AI models.",
+   "description_source": {
+    "doc_id": "10K-ITEM1",
+    "quote": "Adobe\u2019s mission is to empower everyone to create. We build innovative platforms and tools that unleash creativity, productivity and personalized customer experiences."
+   },
+   "components": [
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Subscription scale",
+       "text": "Subscription revenue reached $22,904 million in FY2025, representing 96% of total company revenue.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "Total subscription revenue $ 22,904 $ 20,521 $ 18,284"
+       }
+      },
+      {
+       "lead": "Customer groups",
+       "text": "Generated $16,303 million from Creative and Marketing Professionals and $6,495 million from Business Professionals and Consumers in FY2025.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "Creative & Marketing Professionals $16,303 $14,749 $13,425 Business Professionals & Consumers 6,495 5,662 4,744"
+       }
+      },
+      {
+       "lead": "Global footprint",
+       "text": "Generated FY2025 revenue of $14,120 million in the Americas, $6,289 million in EMEA, and $3,360 million in APAC.",
+       "source": {
+        "doc_id": "10K-NOTE-2",
+        "quote": "Total Americas 14,120 12,891 11,654 EMEA 6,289 5,554 4,881 APAC 3,360 3,060 2,874"
+       }
+      },
+      {
+       "lead": "AI platform",
+       "text": "Infuses generative AI across applications using proprietary Firefly models and integrated partner AI models.",
+       "source": {
+        "doc_id": "10K-ITEM1",
+        "quote": "Within certain applications, customers can choose from our Adobe Firefly models and partner models to meet their creativity, productivity and marketing needs."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "kpi_tiles": [
+    {
+     "label": "Ending ARR Growth",
+     "value": "10.2%",
+     "sub": "FY2026 target YoY",
+     "basis": "filing",
+     "why": "Management guidance for annualized recurring revenue expansion",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Total Adobe ending ARR growth 10.2% year over year"
+     }
+    },
+    {
+     "label": "Monthly Active Users",
+     "value": ">1.0bn",
+     "sub": "Across creativity & productivity",
+     "basis": "filing",
+     "why": "Reports total user reach milestone across solutions",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Achieves major milestone of 1 billion monthly active users (MAU) across creativity and productivity solutions"
+     }
+    },
+    {
+     "label": "Remaining Performance",
+     "value": "$22.5bn",
+     "sub": "FY2025 RPO balance",
+     "basis": "filing",
+     "why": "Measures total committed future subscription contract value",
+     "source": {
+      "doc_id": "10K-ITEM7",
+      "quote": "Remaining performance obligations of $22.52 billion as of November 28, 2025 increased by 13% from $19.96 billion as of November 29, 2024."
+     }
+    },
+    {
+     "label": "AI-first ARR Growth",
+     "value": ">150%",
+     "sub": "Q3 FY2026 YoY growth",
+     "basis": "filing",
+     "why": "Highlights rapid adoption and monetization of AI offerings",
+     "source": {
+      "doc_id": "ER",
+      "quote": "Adobe AI-first ARR grew more than 150% year over year"
+     }
+    }
+   ]
+  },
+  "q3": {
+   "module_id": "revenue_by_segment",
+   "title": "Revenue by Segment & Geography",
+   "subtitle": "FY2025 segment and regional breakdown; USD in millions",
+   "rationale": "Illustrates segment diversification and international market contribution across Digital Media and Digital Experience.",
+   "components": [
+    {
+     "type": "bar100",
+     "title": "Segment Revenue Breakdown (FY2025)",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Digital Media",
+       "value": 74.3,
+       "raw_value": 17649.0
+      },
+      {
+       "label": "Digital Experience",
+       "value": 24.7,
+       "raw_value": 5864.0
+      },
+      {
+       "label": "Publishing and Advertising",
+       "value": 1.1,
+       "raw_value": 256.0
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-2",
+      "quote": "Digital Media $ 17,649 Digital Experience $ 5,864 Publishing and Advertising $ 256 Total $ 23,769"
+     }
+    },
+    {
+     "type": "bar100",
+     "title": "Geographic Revenue Breakdown (FY2025)",
+     "unit": "musd",
+     "items": [
+      {
+       "label": "Americas",
+       "value": 59.4,
+       "raw_value": 14120.0
+      },
+      {
+       "label": "EMEA",
+       "value": 26.5,
+       "raw_value": 6289.0
+      },
+      {
+       "label": "APAC",
+       "value": 14.1,
+       "raw_value": 3360.0
+      }
+     ],
+     "source": {
+      "doc_id": "10K-NOTE-2",
+      "quote": "Total Americas 14,120 12,891 11,654 EMEA 6,289 5,554 4,881 APAC 3,360 3,060 2,874"
+     }
+    }
+   ]
+  },
+  "q4": {
+   "module_id": "custom",
+   "title": "Watchouts & Risk Factors",
+   "subtitle": "Key operational and strategic risks from 10-K Item 1A",
+   "rationale": "Highlights critical execution, AI adoption, and debt risks identified by management.",
+   "components": [
+    {
+     "type": "watchouts",
+     "title": "What could go wrong",
+     "items": [
+      {
+       "lead": "Innovation and AI risks",
+       "text": "We may be unsuccessful at innovating in response to rapid technological or industry changes to meet customer needs, which could cause our business and financial results to suffer materially.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We may be unsuccessful at innovating in response to rapid technological or industry changes to meet customer needs, which could cause our business and financial results to suffer materially."
+       }
+      },
+      {
+       "lead": "Acquisition integration",
+       "text": "We may not realize the anticipated benefits of acquisitions, investments or other strategic transactions, and they may disrupt our business and adversely affect our business and financial results.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "We may not realize the anticipated benefits of acquisitions, investments or other strategic transactions, and they may disrupt our business and adversely affect our business and financial results."
+       }
+      },
+      {
+       "lead": "Debt obligations",
+       "text": "Our existing and future debt obligations may adversely affect our financial condition and future financial results.",
+       "source": {
+        "doc_id": "10K-ITEM1A",
+        "quote": "Our existing and future debt obligations may adversely affect our financial condition and future financial results."
+       }
+      }
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      {
+       "lead": "Senior notes issuance",
+       "text": "In January 2025, Adobe issued $800 million of notes due 2028, $700 million due 2030, and $500 million due 2035.",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "In January 2025, we issued $800 million of senior notes due January 17, 2028, $700 million of senior notes due January 17, 2030 and $500 million of senior notes due January 17, 2035."
+       }
+      },
+      {
+       "lead": "Debt repayment",
+       "text": "In February 2025, $1.5 billion of senior notes became due and were repaid.",
+       "source": {
+        "doc_id": "10K-NOTE-17",
+        "quote": "In February 2025, $1.5 billion of senior notes became due and were repaid."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "also_relevant": [
+   {
+    "text": "As of November 28, 2025, total debt outstanding at par was $6,150 million, consisting entirely of senior unsecured notes.",
+    "source": {
+     "doc_id": "10K-NOTE-17",
+     "quote": "Total debt outstanding, at par $ 6,150"
+    }
+   }
+  ]
+ },
+ "financials": {
+  "currency": "USD",
+  "unit": "millions",
+  "source": "SEC XBRL companyfacts (10-K); Yahoo Finance",
+  "market_snapshot_date": "2026-12-05",
+  "history": [
+   {
+    "fiscal_year": "FY2022",
+    "period_end": "2022-12-02",
+    "revenue_musd": 17606.0,
+    "ebitda_musd": 6954.0,
+    "gross_profit_musd": 15441.0,
+    "net_income_musd": 4756.0,
+    "fcf_musd": 7396.0,
+    "net_debt_musd": -107.0,
+    "revenue_growth_pct": 11.5,
+    "gross_margin_pct": 87.7,
+    "ebitda_margin_pct": 39.5,
+    "fcf_margin_pct": 42.0
+   },
+   {
+    "fiscal_year": "FY2023",
+    "period_end": "2023-12-01",
+    "revenue_musd": 19409.0,
+    "ebitda_musd": 7522.0,
+    "gross_profit_musd": 17055.0,
+    "net_income_musd": 5428.0,
+    "fcf_musd": 6942.0,
+    "net_debt_musd": -3507.0,
+    "revenue_growth_pct": 10.2,
+    "gross_margin_pct": 87.9,
+    "ebitda_margin_pct": 38.8,
+    "fcf_margin_pct": 35.8
+   },
+   {
+    "fiscal_year": "FY2024",
+    "period_end": "2024-11-29",
+    "revenue_musd": 21505.0,
+    "ebitda_musd": 7598.0,
+    "gross_profit_musd": 19147.0,
+    "net_income_musd": 5560.0,
+    "fcf_musd": 7873.0,
+    "net_debt_musd": -1984.0,
+    "revenue_growth_pct": 10.8,
+    "gross_margin_pct": 89.0,
+    "ebitda_margin_pct": 35.3,
+    "fcf_margin_pct": 36.6
+   },
+   {
+    "fiscal_year": "FY2025",
+    "period_end": "2025-11-28",
+    "revenue_musd": 23769.0,
+    "ebitda_musd": 9524.0,
+    "gross_profit_musd": 21218.0,
+    "net_income_musd": 7130.0,
+    "fcf_musd": 9852.0,
+    "net_debt_musd": 779.0,
+    "revenue_growth_pct": 10.5,
+    "gross_margin_pct": 89.3,
+    "ebitda_margin_pct": 40.1,
+    "fcf_margin_pct": 41.4
+   }
+  ],
+  "consensus_revenue": [
+   {
+    "period": "0y",
+    "revenue_avg_musd": 26607.2,
+    "growth_pct": 11.9,
+    "n_analysts": 35
+   },
+   {
+    "period": "+1y",
+    "revenue_avg_musd": 29039.7,
+    "growth_pct": 9.1,
+    "n_analysts": 36
+   }
+  ],
+  "computed": {
+   "revenue_cagr_pct": 10.5,
+   "latest_ebitda_margin_pct": 40.1,
+   "net_debt_to_ebitda_x": 0.12
+  },
+  "market": {
+   "name": "Adobe Inc.",
+   "market_cap_musd": 85079.1,
+   "enterprise_value_musd": 86224.1,
+   "ev_to_ebitda_x": 8.695,
+   "ev_to_revenue_x": 3.32,
+   "trailing_pe_x": 12.205472,
+   "employees": 31360,
+   "hq": "San Jose, CA, United States",
+   "sector": "Technology",
+   "industry": "Software - Application",
+   "website": "https://www.adobe.com",
+   "pct_held_insiders": 0.0026,
+   "pct_held_institutions": 0.87608004
+  }
+ },
+ "management": {
+  "source": "Yahoo Finance",
+  "snapshot_date": "2026-12-05",
+  "officers": [
+   {
+    "name": "Mr. Shantanu  Narayen",
+    "title": "Executive Chairman",
+    "age": 61,
+    "yearBorn": 1964
+   },
+   {
+    "name": "Dr. Anil S. Chakravarthy",
+    "title": "CEO, President & Director",
+    "age": 57,
+    "yearBorn": 1968
+   },
+   {
+    "name": "Ms. Adele Louise  Pentland",
+    "title": "EVP of Legal & Government Relations, Chief Legal Officer and Corporate Secretary",
+    "age": 53,
+    "yearBorn": 1972
+   },
+   {
+    "name": "Mr. Steven  Day",
+    "title": "Interim CFO and Senior VP of Finance, Technology, Security & Operations",
+    "age": 57,
+    "yearBorn": 1968
+   },
+   {
+    "name": "Ms. Jillian  Forusz",
+    "title": "Senior VP, Chief Accounting Officer & Corporate Controller",
+    "age": 50,
+    "yearBorn": 1975
+   },
+   {
+    "name": "Mr. Douglas G. Clark C.F.A.",
+    "title": "Vice President of Investor Relations",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Ms. Lara H. Balazs",
+    "title": "Chief Marketing Officer & Executive Vice President of Global Marketing",
+    "age": 55,
+    "yearBorn": 1970
+   },
+   {
+    "name": "Ms. Gloria  Chen",
+    "title": "Chief People Officer & Executive VP of Employee Experience",
+    "age": 60,
+    "yearBorn": 1965
+   },
+   {
+    "name": "Mr. Shanmugh  Natarajan",
+    "title": "MD of India & VP of Products",
+    "age": null,
+    "yearBorn": null
+   },
+   {
+    "name": "Mr. Abhigyan  Modi",
+    "title": "Senior Vice President of Document Cloud",
+    "age": null,
+    "yearBorn": null
+   }
+  ],
+  "top_institutional_holders": [
+   {
+    "holder": "Blackrock Inc.",
+    "pct_held": 0.1062,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Capital Management LLC",
+    "pct_held": 0.0668,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "State Street Corporation",
+    "pct_held": 0.0519,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Invesco Ltd.",
+    "pct_held": 0.037100002,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Geode Capital Management, LLC",
+    "pct_held": 0.0299,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Vanguard Portfolio Management LLC",
+    "pct_held": 0.0225,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Arrowstreet Capital, Limited Partnership",
+    "pct_held": 0.0167,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Morgan Stanley",
+    "pct_held": 0.014099999,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "Primecap Management Company",
+    "pct_held": 0.0134000005,
+    "date_reported": "2026-09-30 00:00:00"
+   },
+   {
+    "holder": "NORGES BANK",
+    "pct_held": 0.0128,
+    "date_reported": "2026-06-30 00:00:00"
+   }
+  ],
+  "pct_held_insiders": 0.0026,
+  "pct_held_institutions": 0.87608004,
+  "business_summary": "Adobe Inc. operates as a technology company worldwide. The Digital Media segment offers products and services that enable individuals, teams, and enterprises to create, publish, and promote content. This segment serves photographers, video editors, graphic and experience designers, game developers, content creators, students, marketers, business owners, knowledge workers, and consumers. The Digital Experience segment provides an integrated platform; and products, services, and solutions that enable brands and businesses to create, manage, execute, measure, monetize, and optimize customer experiences from analytics to commerce. This segment serves marketers, advertisers, agencies, publishers, merchandisers, merchants, web analysts, data scientists, developers, and executives across the C-suite. The Publishing and Advertising segment offers e-learning, technical document publishing, web conferencing, document and forms platform, web application development, printing, and Adobe Advertising solutions. It also provides consulting, training, customer management, technical support, and learning services. The company offers its solutions to enterprise customers, and businesses and consumers; and licenses its products to end-user customers through app stores and website at adobe.com. It markets and distributes its products through distributors, retailers, software developers, mobile app stores, systems integrators, independent software vendors, value-added resellers, and original equipment and hardware manufacturers. The company also provides an online visibility management and content marketing software-as-a-service platform. The company has a strategic alliance with HUMAIN for the development of generative AI models and AI-powered applications. The company was formerly known as Adobe Systems Incorporated and changed its name to Adobe Inc. in October 2018. Adobe Inc. was founded in 1982 and is headquartered in San Jose, California."
+ },
+ "documents": {
+  "10K-ITEM1": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Item 1 - Business"
+  },
+  "10K-ITEM1A": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Item 1A - Risk factors"
+  },
+  "10K-ITEM7": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Item 7 - MD&A"
+  },
+  "10K-NOTE-1": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 1 - BASIS OF PRESENTATION AND SIGNIFICANT ACCOUNTING POLICIES"
+  },
+  "10K-NOTE-2": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 2 - REVENUE"
+  },
+  "10K-NOTE-3": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 3 - CASH, CASH EQUIVALENTS AND SHORT-TERM INVESTMENTS"
+  },
+  "10K-NOTE-4": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 4 - FAIR VALUE MEASUREMENTS"
+  },
+  "10K-NOTE-5": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 5 - DERIVATIVE FINANCIAL INSTRUMENTS"
+  },
+  "10K-NOTE-6": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 6 - PROPERTY AND EQUIPMENT"
+  },
+  "10K-NOTE-7": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 7 - LEASES"
+  },
+  "10K-NOTE-8": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 8 - GOODWILL AND OTHER INTANGIBLES"
+  },
+  "10K-NOTE-9": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 9 - ACCRUED EXPENSES AND OTHER CURRENT LIABILITIES"
+  },
+  "10K-NOTE-10": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 10 - INCOME TAXES"
+  },
+  "10K-NOTE-11": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 11 - BENEFIT PLANS"
+  },
+  "10K-NOTE-12": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 12 - STOCK-BASED COMPENSATION"
+  },
+  "10K-NOTE-13": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 13 - ACCUMULATED OTHER COMPREHENSIVE INCOME (LOSS)"
+  },
+  "10K-NOTE-14": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 14 - STOCK REPURCHASE PROGRAM"
+  },
+  "10K-NOTE-15": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 15 - NET INCOME PER SHARE"
+  },
+  "10K-NOTE-16": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 16 - COMMITMENTS AND CONTINGENCIES"
+  },
+  "10K-NOTE-17": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 17 - Debt"
+  },
+  "10K-NOTE-18": {
+   "form": "10-K",
+   "date": "2026-01-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "period": "2025-11-28",
+   "title": "10-K Note 18 - NON-OPERATING INCOME (EXPENSE)"
+  },
+  "ER": {
+   "form": "8-K Item 2.02 (Ex. 99.1)",
+   "date": "2026-09-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000147/adbe-20260910.htm",
+   "title": "Latest earnings release (8-K Ex. 99.1)"
+  },
+  "PROXY": {
+   "form": "DEF 14A",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000043/adbe-20260227.htm",
+   "title": "Proxy statement (DEF 14A)"
+  }
+ },
+ "trace": [
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "artificial intelligence",
+    "doc_ids": [
+     "10K-ITEM1A"
+    ]
+   },
+   "result_chars": 1017
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "10K-ITEM1A"
+    ],
+    "query": "acquisitions"
+   },
+   "result_chars": 3097
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "10K-ITEM1A"
+    ],
+    "query": "debt obligations"
+   },
+   "result_chars": 3046
+  },
+  {
+   "tool": "submit_profile",
+   "status": "rejected",
+   "n_problems": null,
+   "feedback": [
+    "profile_json is not valid JSON: Expecting ',' delimiter: line 20 column 180 (char 3144)"
+   ]
+  },
+  {
+   "tool": "submit_profile",
+   "status": "rejected",
+   "n_problems": null,
+   "feedback": [
+    "profile_json is not valid JSON: Expecting ',' delimiter: line 22 column 180 (char 3150)"
+   ]
+  },
+  {
+   "tool": "submit_profile",
+   "status": "rejected",
+   "n_problems": null,
+   "feedback": [
+    "profile_json is not valid JSON: Expecting ',' delimiter: line 81 column 28 (char 3464)"
+   ]
+  },
+  {
+   "tool": "submit_profile",
+   "status": "needs_revision",
+   "n_problems": 9,
+   "feedback": "Content verified. Layout check on the rendered slide:\n- Q3 uses only 24% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\n- Q4 uses only 49% of its space. If the filings contain more relevant facts for this topic, add them (a visual component or 1-3 sourced bullets); otherwise leave it, spacing will be adjusted automatically.\nSubmit the full corrected JSON again (keep all verified content)."
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "doc_ids": [
+     "10K-NOTE-2"
+    ],
+    "query": "Americas EMEA APAC"
+   },
+   "result_chars": 3864
+  },
+  {
+   "tool": "search_documents",
+   "args": {
+    "query": "Senior Notes",
+    "doc_ids": [
+     "10K-NOTE-17"
+    ]
+   },
+   "result_chars": 3152
+  },
+  {
+   "tool": "submit_profile",
+   "status": "accepted",
+   "n_problems": 8,
+   "feedback": null
+  }
+ ],
+ "n_tool_calls": 10,
+ "submissions": 5,
+ "layout_qa": [
+  {
+   "quadrant": 1,
+   "overflow_px": 0,
+   "fill": 0.8972830756013745,
+   "natural_fill": 0.677
+  },
+  {
+   "quadrant": 2,
+   "overflow_px": 0,
+   "fill": 0.9715957903780069,
+   "natural_fill": 0.972
+  },
+  {
+   "quadrant": 3,
+   "overflow_px": 0,
+   "fill": 0.23711340206185566,
+   "natural_fill": 0.237
+  },
+  {
+   "quadrant": 4,
+   "overflow_px": 0,
+   "fill": 0.7932237972508591,
+   "natural_fill": 0.488
+  }
+ ],
+ "usage": {
+  "input_tokens": 248444,
+  "output_tokens": 13354,
+  "calls": 10,
+  "cached_calls": 0
+ },
+ "seconds": 48.5
+}

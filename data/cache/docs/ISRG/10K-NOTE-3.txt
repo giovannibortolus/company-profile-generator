@@ -1,0 +1,135 @@
+CONSOLIDATED FINANCIAL STATEMENT DETAILS
+
+Balance Sheet Details
+
+The following tables provide details of selected consolidated financial 
+statement items (in millions):
+
+ December 31,
+ Accounts receivable, net 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────
+ Trade accounts receivable, net $ 1,357.7 $ 
+1,117.2
+ Unbilled accounts receivable and other 196.3 
+138.7
+ Sales returns and allowances (26.7) 
+(30.5)
+ Total accounts receivable, net $ 1,527.3 $ 
+1,225.4
+
+ December 31,
+ Inventory 2025 2024
+ ──────────────────────────────────────────────────────────────────────────
+ Raw materials $ 561.1 $ 563.9
+ Work-in-process 287.9 205.7
+ Finished goods 991.0 717.6
+ Total inventory $ 1,840.0 $ 1,487.2
+
+ December 31,
+ Prepaids and other current assets 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────
+ Net investment in sales-type leases – short-term $ 100.9 
+$131.4
+ Other prepaids and other current assets 376.4 
+253.7
+ Total prepaids and other current assets $ 477.3 
+$385.1
+
+ 
+ December 31,
+ Property, plant, and equipment, net 
+2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+───────────────────────────────────────────────────────────────────────────
+ Land 
+$ 479.7 $ 476.4
+ Building and building/leasehold improvements 
+2,833.9 1,486.3
+ Machinery and equipment 
+1,023.6 886.3
+ Operating lease assets – Intuitive System Leasing 
+2,096.6 1,579.1
+ Computer and office equipment 
+247.7 184.5
+ Capitalized software 
+299.3 283.7
+ Construction-in-process 
+638.1 1,631.6
+ Gross property, plant, and equipment 
+7,618.9 6,527.9
+ Less: Accumulated depreciation* 
+(2,276.5) (1,881.3)
+ Total property, plant, and equipment, net 
+$ 5,342.4 $ 4,646.6
+ *Accumulated depreciation associated with operating lease assets – Intuitive 
+System Leasing $ (725.2) $ (574.5)
+
+ December 31,
+ Other accrued liabilities – short-term 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────────────
+ Income and other taxes payable $ 125.4
+$ 154.4
+ Accrued construction-related capital expenditures 58.3 
+57.2
+ Other accrued liabilities 412.3 
+335.9
+ Total other accrued liabilities – short-term $ 596.0
+$ 547.5
+
+ December 31,
+ Other long-term liabilities 2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+─────────
+ Income taxes – long-term $ 193.6 $ 
+239.0
+ Deferred revenue – long-term 91.4 54.1
+ Other long-term liabilities 225.8 175.2
+ Total other long-term liabilities $ 510.8 $ 
+468.3
+
+Supplemental Cash Flow Information
+
+The following table provides details of income taxes paid and supplemental 
+non-cash investing and financing activities (in millions):
+
+ 
+ Year Ended December 31,
+ 
+ 2025 2024 2023
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────────────────────
+─
+ Income taxes paid, net 
+$537.9 $466.5 $447.8
+ Supplemental non-cash investing and financing activities:
+ Equipment transfers, including operating lease assets, from inventory to 
+property, plant, and equipment $808.9 $614.9 
+$422.4
+ Acquisition of property, plant, and equipment in accounts payable and accrued 
+liabilities $70.6 $77.2 $153.7
+
+Restricted Cash
+
+The following table provides details of total cash, cash equivalents, and 
+restricted cash as of the periods presented (in millions):
+
+ As of
+ December 31, 
+December 31,
+
+ 2025 
+2024
+ Cash and cash equivalents $ 
+3,368.0 $ 2,027.4
+ Restricted cash within other current assets 24.4 
+20.0
+ Restricted cash within other assets 15.0 
+15.0
+ Total cash, cash equivalents, and restricted cash $ 
+3,407.4 $ 2,062.4

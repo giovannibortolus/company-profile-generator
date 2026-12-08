@@ -1,0 +1,240 @@
+12. Debt
+
+Long-term debt, net consists of the following:
+
+ (In thousands) December 28, December
+29,
+
+ 2025 2024
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────────
+ Senior notes $ 400,000 $ 
+400,000
+ Term Loan 200,000 —
+ Revolving facilities 122,257 
+346,732
+ Outstanding debt $ 722,257 $ 
+746,732
+ Unamortized debt issuance costs (6,824) 
+(5,082)
+ Current portion of long-term debt (4,997) —
+ Total long-term debt, net $ 710,436 $ 
+741,650
+
+Senior Notes
+
+On September 14, 2021, the Company issued $400.0 million of 3.875% senior notes 
+(the “Notes”) which will mature on September 15, 2029. The Notes are guaranteed 
+by each of the Company’s existing and future Domestic restricted subsidiaries 
+that are guarantors or borrowers under the Credit Agreement (as defined below) 
+or other certain indebtedness. The Notes were offered and sold either to persons
+reasonably believed to be “qualified institutional buyers” pursuant to Rule 144A
+under the Securities Act of 1933, as amended (the “Securities Act”), or to 
+persons outside the United States under Regulation S of the Securities Act. 
+Interest on the Notes is payable semi-annually in cash in arrears on March 15 
+and September 15 of each year at a fixed interest rate of 3.875% per annum. In 
+connection with the Notes, the Company recorded $7.1 million of debt issuance 
+costs, which are being amortized into Net interest expense over the term of the 
+Notes.
+
+The Company may redeem the Notes, in whole or in part, at any time on or after 
+September 15, 2024 at established redemption prices ranging from 97 to 194 basis
+points depending on when the Notes are redeemed. The Notes also contain 
+customary redemption provisions related to asset sales and certain change of 
+control transactions.
+
+The Indenture governing the Notes contains customary events of default, 
+including, among other things, payment default, failure to comply with covenants
+or agreements contained in the Indenture or the Notes and certain provisions 
+related to bankruptcy events. The Indenture also contains customary negative 
+covenants.
+
+Term Loan and Revolving Facilities
+
+On March 26, 2025, the Company amended and restated the Amended and Restated 
+Credit Agreement, dated as of September 14, 2021 and amended May 30, 2023 
+(together, the “Previous Credit Agreement”) pursuant to the Second Amended and 
+Restated Credit Agreement dated as of March 26, 2025 (the “Credit Agreement”). 
+The Credit Agreement provides for a senior secured term loan in a principal 
+amount of $200.0 million (the “Term Loan”) and a senior secured revolving credit
+facility in an aggregate available principal amount of $600.0 million (the “PJI 
+Revolving Facility” together with the Term Loan, the “PJI Credit Facilities”), 
+of which up to $40.0 million is available as swingline loans and up to $80.0 
+million as letters of credit. The PJI Credit Facilities will mature on March 26,
+2030 (the “Maturity Date”) with term loans amortizing in quarterly installments 
+commencing on June 30, 2026 in amounts as set forth in the Credit Agreement and 
+the unpaid balance maturing on the Maturity Date. The remaining availability 
+under the PJI Revolving Facility was approximately $477.7 million as of December
+28, 2025.
+
+The Term Loan was advanced in full at the closing of the Credit Agreement, with 
+the proceeds used to repay borrowings outstanding under the senior secured 
+revolving credit facility under the Previous Credit Agreement. The Company 
+incurred $3.2 million of lender and third-party fees, which are being amortized 
+into Net interest expense over the term of the Credit Agreement.
+
+Up to $50.0 million of the PJI Revolving Facility may be advanced in certain 
+agreed foreign currencies, including Euros, Pounds Sterling, Canadian Dollars, 
+Japanese Yen, and Mexican Pesos. Additionally, the Credit Agreement includes an 
+accordion feature allowing for a future increase of the PJI Revolving Facility 
+and/or incremental term loans in an aggregate amount of up to $500.0 million, 
+subject to certain conditions, including obtaining commitments from one or more 
+new or existing lenders to provide such increased amounts and ongoing compliance
+with financial covenants.
+
+Loans under the PJI Revolving Facility accrue interest at a per annum rate equal
+to, at the Company’s election, either a SOFR rate plus a margin ranging from 
+1.25% to 2.00% or a base rate (generally determined according to the greater of 
+a prime rate, federal funds rate plus 0.50%, or a SOFR rate plus 1.00%) plus a 
+margin ranging from 0.25% to 1.00%. In each case, the actual margin is 
+determined according to a ratio of the Company’s total indebtedness to an 
+earnings calculation, Consolidated EBITDA (as defined in the Credit Agreement), 
+for the then most recently ended four quarter period (the “Leverage Ratio”). An 
+unused commitment fee ranging from 18 to 30 basis points per annum, determined 
+according to the Leverage Ratio, applies to the underutilized commitments under 
+the PJI Revolving Facility. Loans outstanding under the PJI Revolving Facility 
+may be prepaid at any time without premium or penalty, subject to customary 
+breakage costs in the case of borrowings for which a SOFR rate election is in 
+effect.
+
+The Credit Agreement contains customary affirmative and negative covenants that,
+among other things, require customary reporting obligations, and restrict, 
+subject to certain exceptions, the incurrence of additional indebtedness and 
+liens, the consummation of certain mergers, consolidations, sales of assets and 
+similar transactions, the making of investments, equity distributions and other 
+restricted payments, and transactions with affiliates. The Company is subject to
+the following financial covenants: (1) a maximum Leverage Ratio of 5.25 to 1.00,
+subject to the Company’s election to increase the maximum Leverage Ratio by 0.50
+to 1.00 in connection with material acquisitions if the Company satisfies 
+certain
+
+requirements, and (2) a minimum interest coverage ratio defined as Consolidated 
+EBITDA (as defined in the Credit Agreement) plus consolidated rental expense to 
+consolidated interest expense plus consolidated rental expense of 2.00 to 1.00. 
+We were in compliance with these financial covenants at December 28, 2025.
+
+Obligations under the Credit Agreement are guaranteed by certain direct and 
+indirect material Domestic subsidiaries of the Company (the “Guarantors”) and 
+are secured by a security interest in substantially all of the capital stock and
+equity interests of the Company’s and the Guarantors’ Domestic and first tier 
+material foreign subsidiaries. The Credit Agreement contains customary events of
+default including, among other things, payment defaults, breach of covenants, 
+cross acceleration to material indebtedness, bankruptcy-related defaults, 
+judgment defaults, and the occurrence of certain change of control events. The 
+occurrence of an event of default may result in the termination of the PJI 
+Revolving Facility, acceleration of repayment obligations and the exercise of 
+remedies by the Lenders with respect to the Guarantors.
+
+Future principal maturities under the Notes and PJI Credit Facilities by fiscal 
+year are as follows (in thousands):
+
+ Fiscal Year
+ 2026 $5,000
+ 2027 12,500
+ 2028 18,750
+ 2029 413,750
+ 2030 272,257
+ Total future payments $722,257
+
+PJMF Revolving Facility
+
+PJMF has a $30.0 million revolving line of credit (the “PJMF Revolving 
+Facility”) pursuant to a Revolving Loan Agreement, dated September 30, 2015, and
+most recently amended on September 30, 2025. The PJMF Revolving Facility is 
+secured by substantially all the assets of PJMF. The PJMF Revolving Facility 
+matures on September 30, 2026, but is subject to annual renewals. The borrowings
+under the PJMF Revolving Facility accrue interest at a variable rate of a one 
+month SOFR plus 1.975%. There was no debt outstanding under the PJMF Revolving 
+Facility as of December 28, 2025 or December 29, 2024. The PJMF operating 
+results and the related debt outstanding do not impact the financial covenants 
+under the Credit Agreement.
+
+Derivative Financial Instruments
+
+The Company has historically entered into interest rate swaps with the objective
+of mitigating the Company’s exposure to the impact of interest rate changes 
+associated with our variable rate debt under the PJI Revolving Facility. During 
+the year ended December 28, 2025, the Company executed two new interest rate 
+swaps, each with notional values of $50.0 million, to replace the Company’s 
+interest rate swaps that matured on June 30, 2025. As of December 28, 2025, we 
+have the following interest rate swap agreements with a total notional value of 
+$100.0 million:
+
+ Effective Dates Floating Rate Debt 
+Fixed Rates
+ ───────────────────────────────────────────────────────────────────────────────
+────────────────
+ April 29, 2025 through April 25, 2028 $50 million 
+3.49%
+ June 30, 2025 through June 30, 2028 $50 million 
+3.72%
+
+We have designated the interest rate swaps as cash flow hedges and assess hedge 
+effectiveness on a quarterly basis. The interest rate swaps are recorded at fair
+value at each reporting date, and any unrealized gains or losses are included in
+Accumulated other comprehensive loss in the Consolidated Balance Sheets and 
+reclassified to Net interest expense in the Consolidated Statements of 
+Operations in the same period or periods during which the hedged transaction 
+affect earnings. We recognized a loss of $0.6 million ($0.5 million after tax) 
+in 2025 and income of $0.2 million ($0.2 million after tax)
+
+and $1.5 million ($1.1 million after tax) in 2024 and 2023, respectively, in 
+other comprehensive income for the net change in the fair value of our interest 
+rate swaps.
+
+The following table provides information on the location and amounts of our 
+swaps in the accompanying Consolidated Balance Sheets:
+
+ (In thousands) Interest Rate Swap 
+Derivatives
+ Balance Sheet Location Fair Value 
+Fair Value
+
+ December 28, 
+December 29,
+
+ 2025 
+2024
+ ───────────────────────────────────────────────────────────────────────────────
+──────────────────────────────────────────
+ Prepaid expenses and other current assets $ 
+— $ —
+ Accrued expense and other current liabilities $ 
+193 $ 161
+ Other long-term liabilities $ 
+614 $ —
+
+As of December 28, 2025, the portion of the aggregate $0.8 million interest rate
+swap liability that would be reclassified into interest expense during the next 
+twelve months is a liability of approximately $0.2 million.
+
+The effect of derivative instruments on the accompanying Consolidated Financial 
+Statements is as follows (in thousands):
+
+ Derivatives - Amount of Gain or Location of (Loss) 
+Amount of (Loss) Net Interest Expense
+
+ Cash Flow (Loss) Recognized or Gain 
+or Gain on Consolidated
+
+ Hedging in AOCL Reclassified from 
+Reclassified from Statements of
+
+ Relationships on Derivative AOCL into 
+AOCL into Operations
+
+ Income 
+Income
+ ───────────────────────────────────────────────────────────────────────────────
+─────────────────────────────────────────────────────────
+ Interest rate swaps:
+ 2025 $(500) Net interest expense 
+$223 $ (40,769)
+ 2024 $167 Net interest expense 
+$632 $ (42,578)
+ 2023 $1,125 Net interest expense 
+$173 $ (43,469)
+
+Net interest paid, including payments made or received under the swaps, was 
+$39.9 million, $41.1 million and $37.3 million in fiscal 2025, 2024 and 2023, 
+respectively.
